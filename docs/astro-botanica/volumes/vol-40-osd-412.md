@@ -4,13 +4,13 @@ volume: 40
 title: "Three Greens Under One Fan"
 accession: OSD-412
 script_status: partial
-pages_covered: 29/32
+pages_covered: 30/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 87)
 ---
 
 > [!NOTE]
-> Script status **partial**: 29/32 pages have their own heading.
+> Script status **partial**: 30/32 pages have their own heading.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*

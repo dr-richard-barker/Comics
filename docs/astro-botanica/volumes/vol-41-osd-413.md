@@ -4,13 +4,13 @@ volume: 41
 title: "The Clean Chamber's First Crop"
 accession: OSD-413
 script_status: partial
-pages_covered: 29/32
+pages_covered: 30/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 89)
 ---
 
 > [!NOTE]
-> Script status **partial**: 29/32 pages have their own heading.
+> Script status **partial**: 30/32 pages have their own heading.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*

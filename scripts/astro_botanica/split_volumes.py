@@ -127,7 +127,7 @@ def as_strings(v) -> list[str]:
 # Page coverage
 # ----------------------------------------------------------------------------
 PAGE_HEAD = re.compile(
-    r"^(?:#{2,4}\s*|\*\*)\s*Pages?\s+(\d+)(?:\s*(?:[–—-]|to|&|and)\s*(\d+))?", re.M | re.I)
+    r"^(?:-\s*)?(?:#{2,4}\s*|\*\*)\s*Pages?\s+(\d+)(?:\s*(?:[–—-]|to|&|and)\s*(\d+))?", re.M | re.I)
 
 
 def page_coverage(text: str) -> dict:

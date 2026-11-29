@@ -51,8 +51,11 @@ This document records the prioritized backlog and long-term milestones for the *
 
 ### TODO-2: Deep Script Expansion & Panel Detailing (Condensed Volumes)
 - **Origin:** Option 3
-- **Status:** `IN_PROGRESS (Wave 1 Complete — 6/90 Complete 32/32 Volumes)`
-- **Progress:** Expanded crown-jewel tentpole volumes **Vol. 68 (`OSD-971`)**, **Vol. 74 (`OSD-416`, Illustrated Chromatin Cover)**, and **Vol. 90 (`OSD-782`, Grand Finale)** into complete discrete 32-page scripts verified against live NASA OSDR records (`Su & Masson 2026`, `Paul et al. 2021`, `Newman et al. 2023`). Remaining: 36 condensed volumes.
+- **Status:** `IN_PROGRESS (Wave 2 Complete — 10 Complete 32/32, 64 Partial, Only 16 Condensed Remaining; 0 Condensed in Core Series Vols 01–68)`
+- **Progress:**
+  - **Wave 1:** Expanded Vols. **68 (`OSD-971`)**, **74 (`OSD-416`)**, and **90 (`OSD-782`)** into complete 32/32 NASA OSDR-verified scripts.
+  - **Wave 2:** Fixed bullet-page heading recognition (`- **Page N:**`) across `split_volumes.py` and `build_astro_botanica_data.py` (unlocking 16 core volumes including Vol. 45 `OSD-476` Lunar Regolith to `0` condensed core volumes!) and expanded all 4 Special Chronicles Suite flagships (**Vol. 69 `OSD-193`**, **Vol. 75 `OSD-428`**, **Vol. 80 `OSD-496`**, **Vol. 89 `OSD-655`**) into complete 32/32 NASA OSDR-verified scripts.
+  - **Remaining:** 16 Special Chronicle volumes (`Vols 70–73`, `76–79`, `81–88`).
 - **Acceptance Criteria:**
   - `python3 scripts/astro_botanica/split_volumes.py --verify` reports `condensed: 0` and `complete: 90`.
 

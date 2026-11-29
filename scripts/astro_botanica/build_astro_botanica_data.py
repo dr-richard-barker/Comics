@@ -303,7 +303,7 @@ def parse_volume_markdown(path: Path) -> dict:
         r"(?:^|\n)(?:"
         r"(?P<act>#{2,4}\s*Act\s+[IVX]+[^\n]*)"
         r"|"
-        r"(?P<page>(?:#{2,4}\s*|\*\*\s*)Pages?\s+\d+(?:[–—-]\d+)?[^\n]*)"
+        r"(?P<page>(?:-\s*)?(?:#{2,4}\s*|\*\*\s*)Pages?\s+\d+(?:[–—-]\d+)?[^\n]*)"
         r")",
         re.I,
     )
@@ -330,12 +330,17 @@ def parse_volume_markdown(path: Path) -> dict:
 
         # Extract page label & optional inline act/subtitle
         pm = re.match(
-            r"(?:#{2,4}\s*|\*\*\s*)Pages?\s+(\d+(?:[–—-]\d+)?)(?:\*\*)?\s*(.*)$",
+            r"(?:-\s*)?(?:#{2,4}\s*|\*\*\s*)Pages?\s+(\d+(?:[–—-]\d+)?):?(?:\*\*)?:?\s*(.*)$",
             page_head_raw,
             re.I,
         )
         p_id = pm.group(1).strip() if pm else str(len(pages) + 1)
         head_rest = clean_text(pm.group(2)) if pm else ""
+
+        # If page prose sits inline right after `- **Page N:** ...`, treat it as p_body
+        if not p_body and len(head_rest) > 48:
+            p_body = head_rest
+            head_rest = ""
 
         page_act = current_act
         page_act_num = current_act_num

@@ -3,14 +3,14 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 51
 title: "Walls Woven in Zero-G"
 accession: OSD-615
-script_status: condensed
+script_status: partial
 pages_covered: 30/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 111)
 ---
 
 > [!NOTE]
-> Script status **condensed**: 30/32 pages have their own heading; condensed ranges: 4-6, 11-13, 14-16, 17-19, 20-22, 23-25, 26-28.
+> Script status **partial**: 30/32 pages have their own heading; condensed ranges: 4-6, 11-13, 14-16, 17-19, 20-22, 23-25, 26-28.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*

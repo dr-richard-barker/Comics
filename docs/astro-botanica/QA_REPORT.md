@@ -4,9 +4,9 @@
 
 ## Summary
 
-- Volumes ingested: **90** (complete: 6, partial: 48, condensed: 36)
+- Volumes ingested: **90** (complete: 10, partial: 64, condensed: 16)
 - Science verification: **0 / 90 verified** (all `unverified` — Phase B)
-- Molecular characters in merged bible: **43**; hardware entries: **126**
+- Molecular characters in merged bible: **48**; hardware entries: **126**
 - Next queued accession: `None`
 - Live OSDR reconciliation: not yet run
 
@@ -14,37 +14,18 @@
 
 None.
 
-## Condensed volumes — pages merged into ranges (36)
+## Condensed volumes — pages merged into ranges (16)
 
 | Vol | Accession | Title | Detail |
 |---:|---|---|---|
-| 9 | OSD-45 | The Dual-Axis Pendulum | 9 page headings; ranges 3-8, 9-11, 14-24, 25-30 |
-| 11 | OSD-57 | Vol. 11 — The Single-Cell Compass | 12 page headings; ranges 4-10, 13-18, 19-22, 23-26, 27-30 |
-| 12 | OSD-59 | Vol. 12 — The Over-Watered Greenhouse | 12 page headings; ranges 4-10, 13-18, 19-22, 23-25, 26-30 |
-| 13 | OSD-120 | Vol. 13 — The Dispensable Alarm | 11 page headings; ranges 3-10, 13-18, 19-22, 23-25, 26-30 |
-| 24 | OSD-218 | The Skewing Compass | 11 page headings; ranges 4-6, 7-10, 13-16, 17-22, 23-26, 27-30 |
-| 29 | OSD-281 | The Skewed Cost of Letting Go | 10 page headings; ranges 4-6, 7-10, 11-13, 14-18, 19-22, 23-26, 27-30 |
-| 30 | OSD-296 | The UV-B Handshake | 10 page headings; ranges 2-4, 5-7, 8-10, 11-14, 15-18, 19-22, 23-26, 27-30 |
-| 31 | OSD-301 | The Slow Clock in Dry Seeds | 10 page headings; ranges 2-4, 5-7, 8-10, 11-14, 15-18, 19-22, 23-26, 27-30 |
-| 32 | OSD-313 | Red Light in the Nucleolus | 10 page headings; ranges 2-4, 5-7, 8-10, 11-14, 15-18, 19-22, 23-26, 27-30 |
-| 33 | OSD-314 | A Red Light for Mars | 10 page headings; ranges 2-4, 5-7, 8-10, 11-14, 15-18, 19-22, 23-26, 27-30 |
-| 43 | OSD-427 | Marks That Steer the Root | 0 page headings; ranges — |
-| 44 | OSD-437 | Two Rotors, One Truth | 0 page headings; ranges — |
-| 45 | OSD-476 | First Roots in Lunar Dust | 0 page headings; ranges — |
-| 50 | OSD-594 | Blades in the Bead Mill | 12 page headings; ranges 4-6, 11-13, 14-16, 17-19, 20-22, 23-25, 26-28 |
-| 51 | OSD-615 | Walls Woven in Zero-G | 12 page headings; ranges 4-6, 11-13, 14-16, 17-19, 20-22, 23-25, 26-28 |
-| 52 | OSD-624 | Three Minutes on the Calf | 12 page headings; ranges 4-6, 11-13, 14-16, 17-19, 20-22, 23-25, 26-28 |
-| 69 | OSD-193 | The Helical Skew: Tubulin Dynamics in Orbit | 10 page headings; ranges 5-10, 11-15, 16-20, 21-25, 26-30 |
 | 70 | OSD-282 | Submerged in Vacuum: The Anoxia Rescue | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 71 | OSD-329 | The Double-Strand Vanguard: ATM and ADM | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 72 | OSD-346 | Spectral Shades: Phytochrome Fractional Gravity | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 73 | OSD-411 | The Gravity Threshold: Plant Gravity Perception Pilot | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 75 | OSD-428 | Supersonic Parabola: Starfighter G-Transitions | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 76 | OSD-434 | Mach-Speed Signaling: The Starfighter Maiden Run | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 77 | OSD-436 | Thirty Seconds of Weightlessness: The C-9 Parabolic Pulse | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 78 | OSD-450 | The Parabolic Relay: Live Phosphoprotein Tracking | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 79 | OSD-480 | The Gravi-Photo Nexus: Vector Competition on the ISS | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 80 | OSD-496 | The Genome Sentinel: SOG1 ChIP-Seq Binding | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 81 | OSD-498 | The Radiation Checkpoint: Gamma versus Mock | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 82 | OSD-502 | The Repressor Triple: myb3r135 Mutant Rescue | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 83 | OSD-508 | Chronos of the Break: Temporal Repair Kinetics | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
@@ -53,9 +34,8 @@ None.
 | 86 | OSD-519 | The Lateral Brake: PUCHI Primordium Architecture | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 87 | OSD-531 | The Bending Stalk: Inflorescence Gravity Tracers | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 | 88 | OSD-622 | The Recoverable Satellite: Dwarf Wheat on SJ-10 | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 89 | OSD-655 | The Orbital Harvest: Multi-Elemental Mizuna | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
 
-## Partial volumes — some pages lack their own heading (48)
+## Partial volumes — some pages lack their own heading (64)
 
 | Vol | Accession | Title | Detail |
 |---:|---|---|---|
@@ -66,7 +46,11 @@ None.
 | 6 | OSD-37 | Four Flags in the Dark Vault | 32/32 pages; missing [] |
 | 7 | OSD-38 | The Uncoupled Proteome | 32/32 pages; missing [] |
 | 8 | OSD-44 | The Ruptured Tip | 32/32 pages; missing [] |
+| 9 | OSD-45 | The Dual-Axis Pendulum | 32/32 pages; missing [] |
 | 10 | OSD-46 | Vol. 10 — The Iron Track and the False Dawn | 32/32 pages; missing [] |
+| 11 | OSD-57 | Vol. 11 — The Single-Cell Compass | 32/32 pages; missing [] |
+| 12 | OSD-59 | Vol. 12 — The Over-Watered Greenhouse | 32/32 pages; missing [] |
+| 13 | OSD-120 | Vol. 13 — The Dispensable Alarm | 32/32 pages; missing [] |
 | 15 | OSD-134 | The Thin-Air Dissection | 32/32 pages; missing [] |
 | 16 | OSD-136 | Five Days Old in Thin Air | 32/32 pages; missing [] |
 | 17 | OSD-144 | The Accelerated Clock | 32/32 pages; missing [] |
@@ -75,23 +59,35 @@ None.
 | 21 | OSD-210 | Seeds Under the Polar Sky | 32/32 pages; missing [] |
 | 22 | OSD-213 | The Centrifuge Alibi | 32/32 pages; missing [] |
 | 23 | OSD-217 | The Methylation Veil | 32/32 pages; missing [] |
+| 24 | OSD-218 | The Skewing Compass | 32/32 pages; missing [] |
 | 25 | OSD-220 | The Recoverable Epigenome | 32/32 pages; missing [] |
 | 26 | OSD-223 | The Fractional Gradient | 32/32 pages; missing [] |
 | 27 | OSD-251 | Blue Light on the Moon | 32/32 pages; missing [] |
 | 28 | OSD-267 | The Outredgeous Harvest | 32/32 pages; missing [] |
+| 29 | OSD-281 | The Skewed Cost of Letting Go | 32/32 pages; missing [] |
+| 30 | OSD-296 | The UV-B Handshake | 32/32 pages; missing [] |
+| 31 | OSD-301 | The Slow Clock in Dry Seeds | 32/32 pages; missing [] |
+| 32 | OSD-313 | Red Light in the Nucleolus | 32/32 pages; missing [] |
+| 33 | OSD-314 | A Red Light for Mars | 32/32 pages; missing [] |
 | 34 | OSD-320 | The Iron Track and the False Night | 30/32 pages; missing [31, 32] |
 | 35 | OSD-321 | The Equalizer in the Dark | 30/32 pages; missing [31, 32] |
 | 36 | OSD-375 | Three Grasses Under the Veggie Canopy | 30/32 pages; missing [31, 32] |
 | 37 | OSD-385 | The Clean Seed Paradox | 30/32 pages; missing [31, 32] |
-| 38 | OSD-386 | The Mustard's Quiet Border | 29/32 pages; missing [8, 31, 32] |
-| 39 | OSD-406 | Two Rides to the Edge | 29/32 pages; missing [8, 31, 32] |
-| 40 | OSD-412 | Three Greens Under One Fan | 29/32 pages; missing [8, 31, 32] |
-| 41 | OSD-413 | The Clean Chamber's First Crop | 29/32 pages; missing [8, 31, 32] |
-| 42 | OSD-414 | The Veteran Chamber's Red Harvest | 29/32 pages; missing [8, 31, 32] |
+| 38 | OSD-386 | The Mustard's Quiet Border | 30/32 pages; missing [31, 32] |
+| 39 | OSD-406 | Two Rides to the Edge | 30/32 pages; missing [31, 32] |
+| 40 | OSD-412 | Three Greens Under One Fan | 30/32 pages; missing [31, 32] |
+| 41 | OSD-413 | The Clean Chamber's First Crop | 30/32 pages; missing [31, 32] |
+| 42 | OSD-414 | The Veteran Chamber's Red Harvest | 30/32 pages; missing [31, 32] |
+| 43 | OSD-427 | Marks That Steer the Root | 30/32 pages; missing [31, 32] |
+| 44 | OSD-437 | Two Rotors, One Truth | 30/32 pages; missing [31, 32] |
+| 45 | OSD-476 | First Roots in Lunar Dust | 30/32 pages; missing [31, 32] |
 | 46 | OSD-520 | Threshold of the Third Seed | 30/32 pages; missing [31, 32] |
 | 47 | OSD-522 | Two Ledgers, One Orbit | 30/32 pages; missing [31, 32] |
 | 48 | OSD-565 | Triple-Contained for Three Minutes | 30/32 pages; missing [31, 32] |
 | 49 | OSD-581 | Iron in the Mojave Dust | 30/32 pages; missing [31, 32] |
+| 50 | OSD-594 | Blades in the Bead Mill | 30/32 pages; missing [31, 32] |
+| 51 | OSD-615 | Walls Woven in Zero-G | 30/32 pages; missing [31, 32] |
+| 52 | OSD-624 | Three Minutes on the Calf | 30/32 pages; missing [31, 32] |
 | 53 | OSD-625 | Flap-Cleaved Epialleles | 30/32 pages; missing [31, 32] |
 | 54 | OSD-658 | Six Ions in the Dark | 30/32 pages; missing [31, 32] |
 | 55 | OSD-670 | The Carbonaceous Crust | 30/32 pages; missing [31, 32] |

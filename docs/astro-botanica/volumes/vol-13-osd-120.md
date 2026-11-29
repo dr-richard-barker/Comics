@@ -3,14 +3,14 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 13
 title: "Vol. 13 — The Dispensable Alarm"
 accession: OSD-120
-script_status: condensed
+script_status: partial
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 33)
 ---
 
 > [!NOTE]
-> Script status **condensed**: 32/32 pages have their own heading; condensed ranges: 3-10, 13-18, 19-22, 23-25, 26-30.
+> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 3-10, 3-5, 6-8, 13-18, 13-15, 16-18, 19-22, 23-25, 26-30.
 ## 1. Volume Metadata Header
 
 - **Volume Title:** *Vol. 13 — The Dispensable Alarm*

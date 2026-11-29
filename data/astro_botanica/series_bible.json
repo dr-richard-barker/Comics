@@ -2151,6 +2151,26 @@
       ]
     },
     {
+      "gene": "SKU6",
+      "symbols_seen": [
+        "SKU6"
+      ],
+      "first_volume": 69,
+      "role_archetypes": [
+        "Cortical Microtubule Linker (At2g03680 / SPIRAL1)"
+      ],
+      "visual_motifs": [
+        "Helical tubulin clasp setting cellulose weave pitch"
+      ],
+      "appearances": [
+        {
+          "volume": 69,
+          "accession": "OSD-193",
+          "direction": "knockout mutant alters spaceflight developmental transcriptome"
+        }
+      ]
+    },
+    {
       "gene": "MET1",
       "symbols_seen": [
         "MET1"
@@ -2194,6 +2214,86 @@
           "volume": 74,
           "accession": "OSD-416",
           "direction": "knockout mutant (elp2-5) severely impairs orbital growth"
+        }
+      ]
+    },
+    {
+      "gene": "14-3-3K",
+      "symbols_seen": [
+        "14-3-3k"
+      ],
+      "first_volume": 75,
+      "role_archetypes": [
+        "Phosphoprotein Regulatory Scaffold (GRF8)"
+      ],
+      "visual_motifs": [
+        "Emerald fluorescent protein clamp bridging kinases and pumps"
+      ],
+      "appearances": [
+        {
+          "volume": 75,
+          "accession": "OSD-428",
+          "direction": "overexpression reporter profiling suborbital metabolic remodeling"
+        }
+      ]
+    },
+    {
+      "gene": "SOG1",
+      "symbols_seen": [
+        "SOG1"
+      ],
+      "first_volume": 80,
+      "role_archetypes": [
+        "NAC-Family Master DNA Damage Activator (Plant p53)"
+      ],
+      "visual_motifs": [
+        "Violet-cyan sentinel clasping palindromic CTT(N)7AAG DNA motifs"
+      ],
+      "appearances": [
+        {
+          "volume": 80,
+          "accession": "OSD-496",
+          "direction": "direct transcriptional activator of >300 radiation response genes"
+        }
+      ]
+    },
+    {
+      "gene": "MYB3R",
+      "symbols_seen": [
+        "MYB3R"
+      ],
+      "first_volume": 80,
+      "role_archetypes": [
+        "G2/M Cell-Cycle Repressor Trio (MYB3R1/3/5)"
+      ],
+      "visual_motifs": [
+        "Dark-armored mitotic brake gatekeepers"
+      ],
+      "appearances": [
+        {
+          "volume": 80,
+          "accession": "OSD-496",
+          "direction": "downstream repressor arm halting division after DNA damage"
+        }
+      ]
+    },
+    {
+      "gene": "ORAC",
+      "symbols_seen": [
+        "ORAC"
+      ],
+      "first_volume": 89,
+      "role_archetypes": [
+        "Antioxidant Free-Radical Scavenging Index"
+      ],
+      "visual_motifs": [
+        "Fluorescent emerald shield quenching spaceflight peroxyl radicals"
+      ],
+      "appearances": [
+        {
+          "volume": 89,
+          "accession": "OSD-655",
+          "direction": "robust in orbital mizuna; tuned by LED spectrum"
         }
       ]
     },

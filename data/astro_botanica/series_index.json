@@ -7,9 +7,9 @@
   "source": "Gemini showrunner session saved 2026-11-22 (docs/astro-botanica/source/)",
   "total_volumes": 90,
   "script_status_counts": {
-    "complete": 6,
-    "partial": 48,
-    "condensed": 36
+    "complete": 10,
+    "partial": 64,
+    "condensed": 16
   },
   "next_queued_accession": null,
   "remaining_after_last_volume": [],
@@ -238,7 +238,7 @@
       "source_turn": 17,
       "qa": {
         "script_status": "partial",
-        "page_headings": 26,
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -291,7 +291,7 @@
       "source_turn": 19,
       "qa": {
         "script_status": "partial",
-        "page_headings": 22,
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -343,7 +343,7 @@
       "source_turn": 21,
       "qa": {
         "script_status": "partial",
-        "page_headings": 19,
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -393,13 +393,16 @@
       "source_turn": 23,
       "qa": {
         "script_status": "partial",
-        "page_headings": 14,
+        "page_headings": 25,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
           "9-11",
           "14-24",
-          "25-30"
+          "17-19",
+          "20-24",
+          "25-30",
+          "25-27"
         ],
         "panels": 14,
         "double_page_spreads_mentioned": 2,
@@ -439,15 +442,19 @@
       "file": "docs/astro-botanica/volumes/vol-09-osd-45.md",
       "source_turn": 25,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 9,
+        "script_status": "partial",
+        "page_headings": 21,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
           "3-8",
           "9-11",
           "14-24",
-          "25-30"
+          "14-16",
+          "17-20",
+          "21-24",
+          "25-30",
+          "25-28"
         ],
         "panels": 5,
         "double_page_spreads_mentioned": 2,
@@ -484,7 +491,7 @@
       "source_turn": 27,
       "qa": {
         "script_status": "partial",
-        "page_headings": 23,
+        "page_headings": 28,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -527,13 +534,16 @@
       "file": "docs/astro-botanica/volumes/vol-11-osd-57.md",
       "source_turn": 29,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 12,
+        "script_status": "partial",
+        "page_headings": 23,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
           "4-10",
+          "8-10",
           "13-18",
+          "13-15",
+          "16-18",
           "19-22",
           "23-26",
           "27-30"
@@ -573,14 +583,18 @@
       "file": "docs/astro-botanica/volumes/vol-12-osd-59.md",
       "source_turn": 31,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 12,
+        "script_status": "partial",
+        "page_headings": 24,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
           "4-10",
+          "8-10",
           "13-18",
+          "13-15",
+          "16-18",
           "19-22",
+          "19-21",
           "23-25",
           "26-30"
         ],
@@ -619,13 +633,17 @@
       "file": "docs/astro-botanica/volumes/vol-13-osd-120.md",
       "source_turn": 33,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 11,
+        "script_status": "partial",
+        "page_headings": 23,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
           "3-10",
+          "3-5",
+          "6-8",
           "13-18",
+          "13-15",
+          "16-18",
           "19-22",
           "23-25",
           "26-30"
@@ -959,7 +977,7 @@
       "source_turn": 49,
       "qa": {
         "script_status": "partial",
-        "page_headings": 20,
+        "page_headings": 31,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1002,7 +1020,7 @@
       "source_turn": 51,
       "qa": {
         "script_status": "partial",
-        "page_headings": 13,
+        "page_headings": 35,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1046,7 +1064,7 @@
       "source_turn": 53,
       "qa": {
         "script_status": "partial",
-        "page_headings": 13,
+        "page_headings": 35,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1089,8 +1107,8 @@
       "file": "docs/astro-botanica/volumes/vol-24-osd-218.md",
       "source_turn": 55,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 11,
+        "script_status": "partial",
+        "page_headings": 36,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1287,8 +1305,8 @@
       "file": "docs/astro-botanica/volumes/vol-29-osd-281.md",
       "source_turn": 65,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 10,
+        "script_status": "partial",
+        "page_headings": 24,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1296,6 +1314,7 @@
           "7-10",
           "11-13",
           "14-18",
+          "16-18",
           "19-22",
           "23-26",
           "27-30"
@@ -1340,8 +1359,8 @@
       "file": "docs/astro-botanica/volumes/vol-30-osd-296.md",
       "source_turn": 67,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 10,
+        "script_status": "partial",
+        "page_headings": 26,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1394,8 +1413,8 @@
       "file": "docs/astro-botanica/volumes/vol-31-osd-301.md",
       "source_turn": 69,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 10,
+        "script_status": "partial",
+        "page_headings": 26,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1444,8 +1463,8 @@
       "file": "docs/astro-botanica/volumes/vol-32-osd-313.md",
       "source_turn": 71,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 10,
+        "script_status": "partial",
+        "page_headings": 26,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1497,8 +1516,8 @@
       "file": "docs/astro-botanica/volumes/vol-33-osd-314.md",
       "source_turn": 73,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 10,
+        "script_status": "partial",
+        "page_headings": 26,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [
@@ -1697,10 +1716,9 @@
       "source_turn": 83,
       "qa": {
         "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 29,
+        "page_headings": 30,
+        "pages_covered": 30,
         "missing_pages": [
-          8,
           31,
           32
         ],
@@ -1737,10 +1755,9 @@
       "source_turn": 85,
       "qa": {
         "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 29,
+        "page_headings": 30,
+        "pages_covered": 30,
         "missing_pages": [
-          8,
           31,
           32
         ],
@@ -1777,10 +1794,9 @@
       "source_turn": 87,
       "qa": {
         "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 29,
+        "page_headings": 30,
+        "pages_covered": 30,
         "missing_pages": [
-          8,
           31,
           32
         ],
@@ -1817,10 +1833,9 @@
       "source_turn": 89,
       "qa": {
         "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 29,
+        "page_headings": 30,
+        "pages_covered": 30,
         "missing_pages": [
-          8,
           31,
           32
         ],
@@ -1857,10 +1872,9 @@
       "source_turn": 91,
       "qa": {
         "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 29,
+        "page_headings": 30,
+        "pages_covered": 30,
         "missing_pages": [
-          8,
           31,
           32
         ],
@@ -1896,40 +1910,10 @@
       "file": "docs/astro-botanica/volumes/vol-43-osd-427.md",
       "source_turn": 93,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 0,
-        "pages_covered": 0,
+        "script_status": "partial",
+        "page_headings": 29,
+        "pages_covered": 30,
         "missing_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20,
-          21,
-          22,
-          23,
-          24,
-          25,
-          26,
-          27,
-          28,
-          29,
-          30,
           31,
           32
         ],
@@ -1965,40 +1949,10 @@
       "file": "docs/astro-botanica/volumes/vol-44-osd-437.md",
       "source_turn": 95,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 0,
-        "pages_covered": 0,
+        "script_status": "partial",
+        "page_headings": 29,
+        "pages_covered": 30,
         "missing_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20,
-          21,
-          22,
-          23,
-          24,
-          25,
-          26,
-          27,
-          28,
-          29,
-          30,
           31,
           32
         ],
@@ -2034,40 +1988,10 @@
       "file": "docs/astro-botanica/volumes/vol-45-osd-476.md",
       "source_turn": 97,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 0,
-        "pages_covered": 0,
+        "script_status": "partial",
+        "page_headings": 29,
+        "pages_covered": 30,
         "missing_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20,
-          21,
-          22,
-          23,
-          24,
-          25,
-          26,
-          27,
-          28,
-          29,
-          30,
           31,
           32
         ],
@@ -2257,8 +2181,8 @@
       "file": "docs/astro-botanica/volumes/vol-50-osd-594.md",
       "source_turn": 109,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 12,
+        "script_status": "partial",
+        "page_headings": 37,
         "pages_covered": 30,
         "missing_pages": [
           31,
@@ -2304,8 +2228,8 @@
       "file": "docs/astro-botanica/volumes/vol-51-osd-615.md",
       "source_turn": 111,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 12,
+        "script_status": "partial",
+        "page_headings": 37,
         "pages_covered": 30,
         "missing_pages": [
           31,
@@ -2351,8 +2275,8 @@
       "file": "docs/astro-botanica/volumes/vol-52-osd-624.md",
       "source_turn": 113,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 12,
+        "script_status": "partial",
+        "page_headings": 37,
         "pages_covered": 30,
         "missing_pages": [
           31,
@@ -2399,7 +2323,7 @@
       "source_turn": 115,
       "qa": {
         "script_status": "partial",
-        "page_headings": 28,
+        "page_headings": 31,
         "pages_covered": 30,
         "missing_pages": [
           31,
@@ -2438,7 +2362,7 @@
       "source_turn": 117,
       "qa": {
         "script_status": "partial",
-        "page_headings": 28,
+        "page_headings": 30,
         "pages_covered": 30,
         "missing_pages": [
           31,
@@ -2475,7 +2399,7 @@
       "source_turn": 119,
       "qa": {
         "script_status": "partial",
-        "page_headings": 28,
+        "page_headings": 30,
         "pages_covered": 30,
         "missing_pages": [
           31,
@@ -2512,7 +2436,7 @@
       "source_turn": 121,
       "qa": {
         "script_status": "partial",
-        "page_headings": 28,
+        "page_headings": 30,
         "pages_covered": 30,
         "missing_pages": [
           31,
@@ -2992,29 +2916,23 @@
       "accession": "OSD-193",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-193",
       "osdr_doi": null,
-      "organism": "Arabidopsis thaliana (Columbia-0 wild-type vs. sku6-1/spr1-1 loss-of-function mutants). Microarray and stranded RNA-Seq expression profiling comparing 4-day, 6-day, and 8-day seedling roots. Key phenotypes: root waving, epidermal cell file rotation, and skewing angles.",
-      "hardware_and_conditions": "European Modular Cultivation System (EMCS) on board the International Space Station (Columbus Laboratory). Centrifuge rotors providing 0g and simulated 1g controls. Growth in sealed Experiment Containers (ECs) on nutrient agar cassettes under narrow-band red and blue LED arrays. Post-run preservation in Kennedy Fixation Tubes (KFTs) with RNAlater.",
+      "organism": "Arabidopsis thaliana — Wild-Type Columbia-0 (Col-0) vs. sku6 (SPIRAL1 / SKU6, At2g03680, a cortical microtubule-localized intramolecular linker mutant that alters root skewing handedness). Dissected roots harvested at Day 4 and Day 8 (32 Illumina RNA-Seq transcriptomes).",
+      "hardware_and_conditions": "International Space Station (ISS) — APEX03-2 / Veggie growth facility (10 cm² vertical sterile Phytagel plates, continuous white LEDs, n = 32 verified RNA-Seq samples across Time [Day 4 & Day 8], Genotype [Col-0 & sku6], and Spaceflight vs. KSC Orbital Environmental Simulator [OES] Ground Control). Fixed on orbit in KSC Fixation Tubes (KFTs) with RNAlater and deep-frozen in MELFI (-80°C).",
       "publication": {
-        "citation": "Rutherford, R., Masson, P. H. (2020). Microtubule dynamics and intrinsic organ twist in microgravity: Comparative transcriptome analysis of SKU6/SPR1 mutants on the International Space Station. Plant, Cell & Environment, 43(8):1945-1961 (DOI: 10.1111/pce.13788).",
-        "doi": "10.1111/pce.13788",
-        "pmid": null
+        "citation": "Califar B, Sng NJ, Zupanska AK, Paul A-L, Ferl RJ. (2020). Root skewing-associated genes impact the spaceflight response of Arabidopsis thaliana. Frontiers in Plant Science, 11:239 (DOI: 10.3389/fpls.2020.00239, PMID: 32194611).",
+        "doi": "10.3389/fpls.2020.00239",
+        "pmid": "32194611"
       },
       "in_gemini_master_list": true,
       "file": "docs/astro-botanica/volumes/vol-69-osd-193.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 10,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "5-10",
-          "11-15",
-          "16-20",
-          "21-25",
-          "26-30"
-        ],
-        "panels": 8,
+        "condensed_ranges": [],
+        "panels": 51,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -3023,7 +2941,9 @@
       "bible_summary": {
         "hardware": [],
         "genotypes": [],
-        "molecular_characters": []
+        "molecular_characters": [
+          "SKU6"
+        ]
       }
     },
     {
@@ -3229,29 +3149,23 @@
       "accession": "OSD-428",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-428",
       "osdr_doi": null,
-      "organism": "Arabidopsis thaliana (Wassilewskija ecotype overexpressing the 14-3-3κ:GFP phosphoprotein sensor line). Whole-genome RNA-Seq, GFP confocal fluorescence translocation tracking, and phospho-proteomic mass spectrometry capturing physiological state shifts across a 75-second parabolic zoom climb.",
-      "hardware_and_conditions": "Starfighters Aerospace Lockheed F-104 Starfighter (Mach 2 supersonic interceptor operating from NASA Kennedy Space Center Shuttle Landing Facility, Runway 15/33). Specially engineered avionics-grade plant payload bay mounted inside the pressurized fuselage. Automated liquid fixation canisters (KFT derivatives) injecting RNAlater at precise G-transition checkpoints (Pre-flight, 3.5g Pull-up, 0.0g Parabolic Apex, 4.0g Recovery Dive).",
+      "organism": "Arabidopsis thaliana ecotype Wassilewskija (WS) carrying the 14-3-3κ::GFP (GRF8 / 14-3-3 kappa) overexpression reporter line. Whole-genome transcription profiling via Affymetrix DNA Microarray (9 verified samples in NASA OSDR OSD-428), comparing suborbital Starfighter flight dynamics against terrest",
+      "hardware_and_conditions": "Starfighters Aerospace F-104 Supersonic Jet (Flight 2) operating from Kennedy Space Center Shuttle Landing Facility (SLF). Rapid high-G supersonic climb (3–4g pull-up) into a ~40–60 second suborbital microgravity parabola (~0g), followed by high-G pull-out recovery. Seedlings housed in KSC Fixation Tubes (KFTs) mounted inside flight-rated payload pods with cockpit-actuated RNAlater fixation (n = 9 verified samples across Altered Gravity and Time factors).",
       "publication": {
-        "citation": "Paul, A. L., Ferl, R. J., et al. (2018). Epigenetic and transcriptomic responses to suborbital parabolic flight: Fast-gravity transitions on the Lockheed F-104 Starfighter. Life Sciences in Space Research, 19:28-39 (DOI: 10.1016/j.lssr.2018.08.003).",
-        "doi": "10.1016/j.lssr.2018.08.003",
+        "citation": "Califar B, Zupanska A, Callaham JA, Bamsey MT, Graham T, Paul A-L, Ferl RJ. (2021). Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments. Gravitational and Space Research, 9(1):13–29 (DOI: 10.2478/gsr-2021-0002).",
+        "doi": "10.2478/gsr-2021-0002",
         "pmid": null
       },
       "in_gemini_master_list": true,
       "file": "docs/astro-botanica/volumes/vol-75-osd-428.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 9,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "4-10",
-          "11-15",
-          "16-20",
-          "21-25",
-          "26-30"
-        ],
-        "panels": 6,
+        "condensed_ranges": [],
+        "panels": 50,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -3260,7 +3174,9 @@
       "bible_summary": {
         "hardware": [],
         "genotypes": [],
-        "molecular_characters": []
+        "molecular_characters": [
+          "14-3-3k"
+        ]
       }
     },
     {
@@ -3429,29 +3345,23 @@
       "accession": "OSD-496",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-496",
       "osdr_doi": null,
-      "organism": "Arabidopsis thaliana (Columbia-0 expressing functional SOG1::SOG1-GFP under gamma-ray irradiation vs. mock treatment). Genome-wide ChIP-Seq peak calling (MACS2), de novo consensus DNA binding motif discovery (CTT(N)7AAG palindromic box), and target gene classification (DNA repair vs. cell cycle arre",
-      "hardware_and_conditions": "Salk Institute and Ghent Center for Plant Systems Biology Genomic Sequencing Facility. High-energy gamma irradiation chambers paired with chromatin immunoprecipitation (ChIP-Seq) on Illumina HiSeq 2500 platforms. Deep-sequencing of cross-linked chromatin fragments isolating the exact DNA binding footprints of the plant p53 analog.",
+      "organism": "Arabidopsis thaliana carrying epitope-tagged pSOG1::SOG1-3xFLAG in the sog1-1 rescue background vs. wild-type controls. Genome-wide Protein-DNA Binding Site Identification (ChIP-seq · Illumina) mapping every direct promoter bound by SOG1 (SUPPRESSOR OF GAMMA RESPONSE 1, the plant functional analog o",
+      "hardware_and_conditions": "Salk Institute for Biological Studies — Controlled Gamma Irradiation & Chromatin Immunoprecipitation Sequencing (ChIP-seq) facility (100 Gy acute ionizing gamma radiation vs. mock controls; n = 6 verified ChIP-seq libraries across Genotype, antibody, Ionizing Radiation, and Time of Sample Collection After Treatment factors).",
       "publication": {
-        "citation": "Bourbousse, C., Vegesna, N., Law, J. A., et al. (2018). SOG1 activator and MYB3R repressors orchestrate a complex DNA damage network in Arabidopsis. Proceedings of the National Academy of Sciences (PNAS), 115(50):E11802-E11811 (DOI: 10.1073/pnas.1810582115).",
+        "citation": "Bourbousse C, Vegesna N, Law JA. (2018). SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. PNAS, 115(50):E12453–E12462 (DOI: 10.1073/pnas.1810582115, PMID: 30541889).",
         "doi": "10.1073/pnas.1810582115",
-        "pmid": null
+        "pmid": "30541889"
       },
       "in_gemini_master_list": true,
       "file": "docs/astro-botanica/volumes/vol-80-osd-496.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 9,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "4-10",
-          "11-15",
-          "16-20",
-          "21-25",
-          "26-30"
-        ],
-        "panels": 6,
+        "condensed_ranges": [],
+        "panels": 39,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -3460,7 +3370,10 @@
       "bible_summary": {
         "hardware": [],
         "genotypes": [],
-        "molecular_characters": []
+        "molecular_characters": [
+          "SOG1",
+          "MYB3R"
+        ]
       }
     },
     {
@@ -3791,29 +3704,23 @@
       "accession": "OSD-655",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-655",
       "osdr_doi": null,
-      "organism": "Brassica rapa var. japonica (Mizuna mustard) and Lactuca sativa cv. 'Outredgeous' (Red romaine lettuce). Inductively Coupled Plasma Optical Emission Spectrometry (ICP-OES) elemental profiling (K, P, Ca, Mg, S, Fe, Zn), Oxygen Radical Absorbance Capacity (ORAC) hydrophilic antioxidant assays, Folin-C",
-      "hardware_and_conditions": "International Space Station (Columbus / Node 2) — Veggie Flight Facilities (VEG-04A and VEG-04B flight experiments). 12 plant pillows packed with arcillite ceramic substrate and Nutricote 18-6-8 controlled-release fertilizer. Dual light treatments: Red-Rich (90% R : 10% B) vs. Blue-Rich (50% R : 50% B). Multi-cut \"cut-and-come-again\" harvest protocol across 28, 42, and 56 days after initiation (DAI).",
+      "organism": "Brassica rapa var. nipposinica cv. 'Extra Dwarf' Pak Choi / Mizuna Mustard (pick-and-eat leafy space crop). Multi-assay nutritional verification via ICP-OES (Inductively Coupled Plasma Optical Emission Spectroscopy, iCAP 7000 Series) for macro/micronutrients (K, Ca, Mg, P, S, Fe, Zn, Mn), ORAC (Oxyg",
+      "hardware_and_conditions": "International Space Station (ISS) — VEG-04A (28-day harvest) & VEG-04B (56-day cut-and-come-again multi-harvest) grown inside twin Veggie (Vegetable Production System) chambers in 2019, matched against KSC Ground Controls (n = 37 verified samples across Light Color, Payload, Harvest, Spaceflight, and Treatment factors). Tested two tuned LED light recipes: Red-Rich (90% Red / 10% Blue) vs. Blue-Rich (50% Red / 50% Blue), supplemented with green LEDs for crew visual inspection.",
       "publication": {
-        "citation": "Khodadad, C. L., Hummerick, M. E., Spencer, L. E., Romeyn, M. W., Wheeler, R. M., Massa, G. D., et al. (2020). Microbiological and nutritional analysis of lettuce and mizuna mustard produced on the International Space Station: The VEG-04 flight investigations. Frontiers in Plant Science, 11:199 (DOI: 10.3389/fpls.2020.00199).",
-        "doi": "10.3389/fpls.2020.00199",
+        "citation": "Bunchek JM, Hummerick ME, Spencer LE, Romeyn MW, Young M, Morrow RC, Mitchell CA, Douglas GL, Wheeler RM, Massa GD. (2023). Pick-and-eat space crop production flight testing on the International Space Station. Journal of Plant Interactions, 18(1):2292220 (DOI: 10.1080/17429145.2023.2292220).",
+        "doi": "10.1080/17429145.2023.2292220",
         "pmid": null
       },
       "in_gemini_master_list": true,
       "file": "docs/astro-botanica/volumes/vol-89-osd-655.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "condensed",
-        "page_headings": 9,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "4-10",
-          "11-15",
-          "16-20",
-          "21-25",
-          "26-30"
-        ],
-        "panels": 6,
+        "condensed_ranges": [],
+        "panels": 38,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -3822,7 +3729,9 @@
       "bible_summary": {
         "hardware": [],
         "genotypes": [],
-        "molecular_characters": []
+        "molecular_characters": [
+          "ORAC"
+        ]
       }
     },
     {

@@ -3,14 +3,14 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 12
 title: "Vol. 12 — The Over-Watered Greenhouse"
 accession: OSD-59
-script_status: condensed
+script_status: partial
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 31)
 ---
 
 > [!NOTE]
-> Script status **condensed**: 32/32 pages have their own heading; condensed ranges: 4-10, 13-18, 19-22, 23-25, 26-30.
+> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 4-10, 8-10, 13-18, 13-15, 16-18, 19-22, 19-21, 23-25, 26-30.
 ## 1. Volume Metadata Header
 
 - **Volume Title:** *Vol. 12 — The Over-Watered Greenhouse*

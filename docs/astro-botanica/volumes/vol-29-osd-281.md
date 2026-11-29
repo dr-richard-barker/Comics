@@ -3,14 +3,14 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 29
 title: "The Skewed Cost of Letting Go"
 accession: OSD-281
-script_status: condensed
+script_status: partial
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 65)
 ---
 
 > [!NOTE]
-> Script status **condensed**: 32/32 pages have their own heading; condensed ranges: 4-6, 7-10, 11-13, 14-18, 19-22, 23-26, 27-30.
+> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 4-6, 7-10, 11-13, 14-18, 16-18, 19-22, 23-26, 27-30.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*

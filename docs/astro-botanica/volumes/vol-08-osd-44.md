@@ -10,7 +10,7 @@ source: docs/astro-botanica/source/conversation.md (turn 23)
 ---
 
 > [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 9-11, 14-24, 25-30.
+> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 9-11, 14-24, 17-19, 20-24, 25-30, 25-27.
 ## 1. Volume Metadata Header
 
 - **Volume:** `Vol. 8 — The Ruptured Tip`

@@ -12,11 +12,11 @@
 | 6 | [OSD-37](https://osdr.nasa.gov/bio/repo/data/studies/OSD-37) | [Four Flags in the Dark Vault](volumes/vol-06-osd-37.md) | Arabidopsis thaliana | 32/32 | 🟡 |
 | 7 | [OSD-38](https://osdr.nasa.gov/bio/repo/data/studies/OSD-38) | [The Uncoupled Proteome](volumes/vol-07-osd-38.md) | Arabidopsis thaliana Col-0 (Columbia Wild Type, ABRC). | 32/32 | 🟡 |
 | 8 | [OSD-44](https://osdr.nasa.gov/bio/repo/data/studies/OSD-44) | [The Ruptured Tip](volumes/vol-08-osd-44.md) | Arabidopsis thaliana | 32/32 | 🟡 |
-| 9 | [OSD-45](https://osdr.nasa.gov/bio/repo/data/studies/OSD-45) | [The Dual-Axis Pendulum](volumes/vol-09-osd-45.md) | Arabidopsis thaliana Col-0 (Columbia), Plant Roots (boyes de | 32/32 | 🟠 |
+| 9 | [OSD-45](https://osdr.nasa.gov/bio/repo/data/studies/OSD-45) | [The Dual-Axis Pendulum](volumes/vol-09-osd-45.md) | Arabidopsis thaliana Col-0 (Columbia), Plant Roots (boyes de | 32/32 | 🟡 |
 | 10 | [OSD-46](https://osdr.nasa.gov/bio/repo/data/studies/OSD-46) | [Vol. 10 — The Iron Track and the False Dawn](volumes/vol-10-osd-46.md) | Arabidopsis thaliana ecotype Wassilewskija (Ws) Wild Type (W | 32/32 | 🟡 |
-| 11 | [OSD-57](https://osdr.nasa.gov/bio/repo/data/studies/OSD-57) | [Vol. 11 — The Single-Cell Compass](volumes/vol-11-osd-57.md) | Ceratopteris richardii (aquatic homosporous fern, Parkeriace | 32/32 | 🟠 |
-| 12 | [OSD-59](https://osdr.nasa.gov/bio/repo/data/studies/OSD-59) | [Vol. 12 — The Over-Watered Greenhouse](volumes/vol-12-osd-59.md) | Brassica rapa var. nipposinica (Mizuna), leaf tissue (27 day | 32/32 | 🟠 |
-| 13 | [OSD-120](https://osdr.nasa.gov/bio/repo/data/studies/OSD-120) | [Vol. 13 — The Dispensable Alarm](volumes/vol-13-osd-120.md) | Arabidopsis thaliana root tips (2 mm light-grown / 1 mm dark | 32/32 | 🟠 |
+| 11 | [OSD-57](https://osdr.nasa.gov/bio/repo/data/studies/OSD-57) | [Vol. 11 — The Single-Cell Compass](volumes/vol-11-osd-57.md) | Ceratopteris richardii (aquatic homosporous fern, Parkeriace | 32/32 | 🟡 |
+| 12 | [OSD-59](https://osdr.nasa.gov/bio/repo/data/studies/OSD-59) | [Vol. 12 — The Over-Watered Greenhouse](volumes/vol-12-osd-59.md) | Brassica rapa var. nipposinica (Mizuna), leaf tissue (27 day | 32/32 | 🟡 |
+| 13 | [OSD-120](https://osdr.nasa.gov/bio/repo/data/studies/OSD-120) | [Vol. 13 — The Dispensable Alarm](volumes/vol-13-osd-120.md) | Arabidopsis thaliana root tips (2 mm light-grown / 1 mm dark | 32/32 | 🟡 |
 | 14 | [OSD-121](https://osdr.nasa.gov/bio/repo/data/studies/OSD-121) | [The Three Canisters and the Zero-Waste Wall](volumes/vol-14-osd-121.md) | Arabidopsis thaliana Landsberg erecta (Ler-0, J. Z. Kiss lab | 32/32 | ✅ |
 | 15 | [OSD-134](https://osdr.nasa.gov/bio/repo/data/studies/OSD-134) | [The Thin-Air Dissection](volumes/vol-15-osd-134.md) | Arabidopsis thaliana Wassilewskija (WS), 10-day-old seedling | 32/32 | 🟡 |
 | 16 | [OSD-136](https://osdr.nasa.gov/bio/repo/data/studies/OSD-136) | [Five Days Old in Thin Air](volumes/vol-16-osd-136.md) | Arabidopsis thaliana Wassilewskija (WS / Ws-0), 5-day-old se | 32/32 | 🟡 |
@@ -27,35 +27,35 @@
 | 21 | [OSD-210](https://osdr.nasa.gov/bio/repo/data/studies/OSD-210) | [Seeds Under the Polar Sky](volumes/vol-21-osd-210.md) | Arabidopsis thaliana ecotype Columbia-0 (Col-0, ABRC seed st | 32/32 | 🟡 |
 | 22 | [OSD-213](https://osdr.nasa.gov/bio/repo/data/studies/OSD-213) | [The Centrifuge Alibi](volumes/vol-22-osd-213.md) | Arabidopsis thaliana wild-type ecotype Columbia (Col-0) | 32/32 | 🟡 |
 | 23 | [OSD-217](https://osdr.nasa.gov/bio/repo/data/studies/OSD-217) | [The Methylation Veil](volumes/vol-23-osd-217.md) | Arabidopsis thaliana wild-type cultivar Wassilewskija (WS, F | 32/32 | 🟡 |
-| 24 | [OSD-218](https://osdr.nasa.gov/bio/repo/data/studies/OSD-218) | [The Skewing Compass](volumes/vol-24-osd-218.md) | Arabidopsis thaliana wild-type Col-0 (CS70000) and WS (CS915 | 32/32 | 🟠 |
+| 24 | [OSD-218](https://osdr.nasa.gov/bio/repo/data/studies/OSD-218) | [The Skewing Compass](volumes/vol-24-osd-218.md) | Arabidopsis thaliana wild-type Col-0 (CS70000) and WS (CS915 | 32/32 | 🟡 |
 | 25 | [OSD-220](https://osdr.nasa.gov/bio/repo/data/studies/OSD-220) | [The Recoverable Epigenome](volumes/vol-25-osd-220.md) | Arabidopsis thaliana ecotype Columbia (Col-0) | 32/32 | 🟡 |
 | 26 | [OSD-223](https://osdr.nasa.gov/bio/repo/data/studies/OSD-223) | [The Fractional Gradient](volumes/vol-26-osd-223.md) | Arabidopsis thaliana (Col-0 wild type and transgenic InsP 5- | 32/32 | 🟡 |
 | 27 | [OSD-251](https://osdr.nasa.gov/bio/repo/data/studies/OSD-251) | [Blue Light on the Moon](volumes/vol-27-osd-251.md) | Arabidopsis thaliana ecotype Landsberg erecta (Ler) | 32/32 | 🟡 |
 | 28 | [OSD-267](https://osdr.nasa.gov/bio/repo/data/studies/OSD-267) | [The Outredgeous Harvest](volumes/vol-28-osd-267.md) | Lactuca sativa cv. 'Outredgeous' (red romaine lettuce) + phy | 32/32 | 🟡 |
-| 29 | [OSD-281](https://osdr.nasa.gov/bio/repo/data/studies/OSD-281) | [The Skewed Cost of Letting Go](volumes/vol-29-osd-281.md) | Arabidopsis thaliana Wassilewskija (WS, CS915) wild type and | 32/32 | 🟠 |
-| 30 | [OSD-296](https://osdr.nasa.gov/bio/repo/data/studies/OSD-296) | [The UV-B Handshake](volumes/vol-30-osd-296.md) | Arabidopsis thaliana Col (cop1-4, hy5-215, uvr8-6 [SALK03346 | 32/32 | 🟠 |
-| 31 | [OSD-301](https://osdr.nasa.gov/bio/repo/data/studies/OSD-301) | [The Slow Clock in Dry Seeds](volumes/vol-31-osd-301.md) | Eruca sativa Mill. (salad rocket, Brassicaceae; cultivar TZ  | 32/32 | 🟠 |
-| 32 | [OSD-313](https://osdr.nasa.gov/bio/repo/data/studies/OSD-313) | [Red Light in the Nucleolus](volumes/vol-32-osd-313.md) | Arabidopsis thaliana Columbia (Col-0 WT), nuc1-2 (Salk002764 | 32/32 | 🟠 |
-| 33 | [OSD-314](https://osdr.nasa.gov/bio/repo/data/studies/OSD-314) | [A Red Light for Mars](volumes/vol-33-osd-314.md) | Arabidopsis thaliana Columbia (Col-0 WT). | 32/32 | 🟠 |
+| 29 | [OSD-281](https://osdr.nasa.gov/bio/repo/data/studies/OSD-281) | [The Skewed Cost of Letting Go](volumes/vol-29-osd-281.md) | Arabidopsis thaliana Wassilewskija (WS, CS915) wild type and | 32/32 | 🟡 |
+| 30 | [OSD-296](https://osdr.nasa.gov/bio/repo/data/studies/OSD-296) | [The UV-B Handshake](volumes/vol-30-osd-296.md) | Arabidopsis thaliana Col (cop1-4, hy5-215, uvr8-6 [SALK03346 | 32/32 | 🟡 |
+| 31 | [OSD-301](https://osdr.nasa.gov/bio/repo/data/studies/OSD-301) | [The Slow Clock in Dry Seeds](volumes/vol-31-osd-301.md) | Eruca sativa Mill. (salad rocket, Brassicaceae; cultivar TZ  | 32/32 | 🟡 |
+| 32 | [OSD-313](https://osdr.nasa.gov/bio/repo/data/studies/OSD-313) | [Red Light in the Nucleolus](volumes/vol-32-osd-313.md) | Arabidopsis thaliana Columbia (Col-0 WT), nuc1-2 (Salk002764 | 32/32 | 🟡 |
+| 33 | [OSD-314](https://osdr.nasa.gov/bio/repo/data/studies/OSD-314) | [A Red Light for Mars](volumes/vol-33-osd-314.md) | Arabidopsis thaliana Columbia (Col-0 WT). | 32/32 | 🟡 |
 | 34 | [OSD-320](https://osdr.nasa.gov/bio/repo/data/studies/OSD-320) | [The Iron Track and the False Night](volumes/vol-34-osd-320.md) | Arabidopsis thaliana | 30/32 | 🟡 |
 | 35 | [OSD-321](https://osdr.nasa.gov/bio/repo/data/studies/OSD-321) | [The Equalizer in the Dark](volumes/vol-35-osd-321.md) | Arabidopsis thaliana | 30/32 | 🟡 |
 | 36 | [OSD-375](https://osdr.nasa.gov/bio/repo/data/studies/OSD-375) | [Three Grasses Under the Veggie Canopy](volumes/vol-36-osd-375.md) | Brachypodium distachyon (monocot temperate grass model) | 30/32 | 🟡 |
 | 37 | [OSD-385](https://osdr.nasa.gov/bio/repo/data/studies/OSD-385) | [The Clean Seed Paradox](volumes/vol-37-osd-385.md) | Lactuca sativa cv. 'Outredgeous' (Red Romaine lettuce) leaf  | 30/32 | 🟡 |
-| 38 | [OSD-386](https://osdr.nasa.gov/bio/repo/data/studies/OSD-386) | [The Mustard's Quiet Border](volumes/vol-38-osd-386.md) | Brassica rapa var. japonica (mizuna mustard, Johnny's Select | 29/32 | 🟡 |
-| 39 | [OSD-406](https://osdr.nasa.gov/bio/repo/data/studies/OSD-406) | [Two Rides to the Edge](volumes/vol-39-osd-406.md) | Arabidopsis thaliana roots (n = 24 samples, 3 biological rep | 29/32 | 🟡 |
-| 40 | [OSD-412](https://osdr.nasa.gov/bio/repo/data/studies/OSD-412) | [Three Greens Under One Fan](volumes/vol-40-osd-412.md) | Simultaneous mixed crop (2 pillows each) of Brassica rapa va | 29/32 | 🟡 |
-| 41 | [OSD-413](https://osdr.nasa.gov/bio/repo/data/studies/OSD-413) | [The Clean Chamber's First Crop](volumes/vol-41-osd-413.md) | Simultaneous mixed crop of Brassica rapa var. japonica (mizu | 29/32 | 🟡 |
-| 42 | [OSD-414](https://osdr.nasa.gov/bio/repo/data/studies/OSD-414) | [The Veteran Chamber's Red Harvest](volumes/vol-42-osd-414.md) | Simultaneous mixed crop of Lactuca sativa cv. 'Outredgeous'  | 29/32 | 🟡 |
-| 43 | [OSD-427](https://osdr.nasa.gov/bio/repo/data/studies/OSD-427) | [Marks That Steer the Root](volumes/vol-43-osd-427.md) | Arabidopsis thaliana | 0/32 | 🟠 |
-| 44 | [OSD-437](https://osdr.nasa.gov/bio/repo/data/studies/OSD-437) | [Two Rotors, One Truth](volumes/vol-44-osd-437.md) | Arabidopsis thaliana Col-0 wild-type shoots (dissected from  | 0/32 | 🟠 |
-| 45 | [OSD-476](https://osdr.nasa.gov/bio/repo/data/studies/OSD-476) | [First Roots in Lunar Dust](volumes/vol-45-osd-476.md) | Arabidopsis thaliana Col-0 wild-type (TAIR CS70000) abovegro | 0/32 | 🟠 |
+| 38 | [OSD-386](https://osdr.nasa.gov/bio/repo/data/studies/OSD-386) | [The Mustard's Quiet Border](volumes/vol-38-osd-386.md) | Brassica rapa var. japonica (mizuna mustard, Johnny's Select | 30/32 | 🟡 |
+| 39 | [OSD-406](https://osdr.nasa.gov/bio/repo/data/studies/OSD-406) | [Two Rides to the Edge](volumes/vol-39-osd-406.md) | Arabidopsis thaliana roots (n = 24 samples, 3 biological rep | 30/32 | 🟡 |
+| 40 | [OSD-412](https://osdr.nasa.gov/bio/repo/data/studies/OSD-412) | [Three Greens Under One Fan](volumes/vol-40-osd-412.md) | Simultaneous mixed crop (2 pillows each) of Brassica rapa va | 30/32 | 🟡 |
+| 41 | [OSD-413](https://osdr.nasa.gov/bio/repo/data/studies/OSD-413) | [The Clean Chamber's First Crop](volumes/vol-41-osd-413.md) | Simultaneous mixed crop of Brassica rapa var. japonica (mizu | 30/32 | 🟡 |
+| 42 | [OSD-414](https://osdr.nasa.gov/bio/repo/data/studies/OSD-414) | [The Veteran Chamber's Red Harvest](volumes/vol-42-osd-414.md) | Simultaneous mixed crop of Lactuca sativa cv. 'Outredgeous'  | 30/32 | 🟡 |
+| 43 | [OSD-427](https://osdr.nasa.gov/bio/repo/data/studies/OSD-427) | [Marks That Steer the Root](volumes/vol-43-osd-427.md) | Arabidopsis thaliana | 30/32 | 🟡 |
+| 44 | [OSD-437](https://osdr.nasa.gov/bio/repo/data/studies/OSD-437) | [Two Rotors, One Truth](volumes/vol-44-osd-437.md) | Arabidopsis thaliana Col-0 wild-type shoots (dissected from  | 30/32 | 🟡 |
+| 45 | [OSD-476](https://osdr.nasa.gov/bio/repo/data/studies/OSD-476) | [First Roots in Lunar Dust](volumes/vol-45-osd-476.md) | Arabidopsis thaliana Col-0 wild-type (TAIR CS70000) abovegro | 30/32 | 🟡 |
 | 46 | [OSD-520](https://osdr.nasa.gov/bio/repo/data/studies/OSD-520) | [Threshold of the Third Seed](volumes/vol-46-osd-520.md) | Arabidopsis thaliana (Columbia ecotype) 21-day-old rosettes  | 30/32 | 🟡 |
 | 47 | [OSD-522](https://osdr.nasa.gov/bio/repo/data/studies/OSD-522) | [Two Ledgers, One Orbit](volumes/vol-47-osd-522.md) | Arabidopsis thaliana (Col-0) 10-day-old seedlings (n = 36 sa | 30/32 | 🟡 |
 | 48 | [OSD-565](https://osdr.nasa.gov/bio/repo/data/studies/OSD-565) | [Triple-Contained for Three Minutes](volumes/vol-48-osd-565.md) | Arabidopsis thaliana (Col-0 wild-type) 7-day-old seedlings ( | 30/32 | 🟡 |
 | 49 | [OSD-581](https://osdr.nasa.gov/bio/repo/data/studies/OSD-581) | [Iron in the Mojave Dust](volumes/vol-49-osd-581.md) | Lolium multiflorum Lam. (Italian ryegrass, Poaceae). Assays: | 30/32 | 🟡 |
-| 50 | [OSD-594](https://osdr.nasa.gov/bio/repo/data/studies/OSD-594) | [Blades in the Bead Mill](volumes/vol-50-osd-594.md) | Three crop pathosystems—Lactuca sativa cv. 'Outredgeous Red' | 30/32 | 🟠 |
-| 51 | [OSD-615](https://osdr.nasa.gov/bio/repo/data/studies/OSD-615) | [Walls Woven in Zero-G](volumes/vol-51-osd-615.md) | Arabidopsis thaliana (Col-0) roots (n = 12: 6-day and 11-day | 30/32 | 🟠 |
-| 52 | [OSD-624](https://osdr.nasa.gov/bio/repo/data/studies/OSD-624) | [Three Minutes on the Calf](volumes/vol-52-osd-624.md) | Arabidopsis thaliana (Col-0, 7-day-old roots and leaves); n  | 30/32 | 🟠 |
+| 50 | [OSD-594](https://osdr.nasa.gov/bio/repo/data/studies/OSD-594) | [Blades in the Bead Mill](volumes/vol-50-osd-594.md) | Three crop pathosystems—Lactuca sativa cv. 'Outredgeous Red' | 30/32 | 🟡 |
+| 51 | [OSD-615](https://osdr.nasa.gov/bio/repo/data/studies/OSD-615) | [Walls Woven in Zero-G](volumes/vol-51-osd-615.md) | Arabidopsis thaliana (Col-0) roots (n = 12: 6-day and 11-day | 30/32 | 🟡 |
+| 52 | [OSD-624](https://osdr.nasa.gov/bio/repo/data/studies/OSD-624) | [Three Minutes on the Calf](volumes/vol-52-osd-624.md) | Arabidopsis thaliana (Col-0, 7-day-old roots and leaves); n  | 30/32 | 🟡 |
 | 53 | [OSD-625](https://osdr.nasa.gov/bio/repo/data/studies/OSD-625) | [Flap-Cleaved Epialleles](volumes/vol-53-osd-625.md) | Arabidopsis thaliana (Col-0 wild-type and elp2-5 mutant), 11 | 30/32 | 🟡 |
 | 54 | [OSD-658](https://osdr.nasa.gov/bio/repo/data/studies/OSD-658) | [Six Ions in the Dark](volumes/vol-54-osd-658.md) | Arabidopsis thaliana (Col-0, whole 10-day-old seedlings, n = | 30/32 | 🟡 |
 | 55 | [OSD-670](https://osdr.nasa.gov/bio/repo/data/studies/OSD-670) | [The Carbonaceous Crust](volumes/vol-55-osd-670.md) | Three space-crop species (n = 83 sample records, n = 39 phot | 30/32 | 🟡 |
@@ -72,18 +72,18 @@
 | 66 | [OSD-883](https://osdr.nasa.gov/bio/repo/data/studies/OSD-883) | [Fra Mauro's Breccia: The 21-Day Contact](volumes/vol-66-osd-883.md) | Four foundational space vegetable crops (14 to 21 days culti | 30/32 | 🟡 |
 | 67 | [OSD-895](https://osdr.nasa.gov/bio/repo/data/studies/OSD-895) | [The Polar Citadel: 268 Days at Neumayer III](volumes/vol-67-osd-895.md) | Comprehensive multi-crop CEA portfolio across 12 space crop  | 30/32 | 🟡 |
 | 68 | [OSD-971](https://osdr.nasa.gov/bio/repo/data/studies/OSD-971) | [The Polyamine Shield: Unlocking the Orbital Genome](volumes/vol-68-osd-971.md) | Arabidopsis thaliana (Col-0 wild-type) compared against gene | 32/32 | ✅ |
-| 69 | [OSD-193](https://osdr.nasa.gov/bio/repo/data/studies/OSD-193) | [The Helical Skew: Tubulin Dynamics in Orbit](volumes/vol-69-osd-193.md) | Arabidopsis thaliana (Columbia-0 wild-type vs. sku6-1/spr1-1 | 32/32 | 🟠 |
+| 69 | [OSD-193](https://osdr.nasa.gov/bio/repo/data/studies/OSD-193) | [The Helical Skew: Tubulin Dynamics in Orbit](volumes/vol-69-osd-193.md) | Arabidopsis thaliana | 32/32 | ✅ |
 | 70 | [OSD-282](https://osdr.nasa.gov/bio/repo/data/studies/OSD-282) | [Submerged in Vacuum: The Anoxia Rescue](volumes/vol-70-osd-282.md) | Arabidopsis thaliana (Col-0 wild-type vs. hsfa2 knockout mut | 32/32 | 🟠 |
 | 71 | [OSD-329](https://osdr.nasa.gov/bio/repo/data/studies/OSD-329) | [The Double-Strand Vanguard: ATM and ADM](volumes/vol-71-osd-329.md) | Arabidopsis thaliana (Columbia-0 wild-type vs. atm-2 kinase- | 32/32 | 🟠 |
 | 72 | [OSD-346](https://osdr.nasa.gov/bio/repo/data/studies/OSD-346) | [Spectral Shades: Phytochrome Fractional Gravity](volumes/vol-72-osd-346.md) | Arabidopsis thaliana (Wild-type Col-0 vs. phyA-211 single mu | 32/32 | 🟠 |
 | 73 | [OSD-411](https://osdr.nasa.gov/bio/repo/data/studies/OSD-411) | [The Gravity Threshold: Plant Gravity Perception Pilot](volumes/vol-73-osd-411.md) | Arabidopsis thaliana wild-type Col-0 vs. starch-deficient ph | 32/32 | 🟠 |
 | 74 | [OSD-416](https://osdr.nasa.gov/bio/repo/data/studies/OSD-416) | [The Epigenetic Imprint: Bisulfite Methylomes in Orbit](volumes/vol-74-osd-416.md) | Arabidopsis thaliana | 32/32 | ✅ |
-| 75 | [OSD-428](https://osdr.nasa.gov/bio/repo/data/studies/OSD-428) | [Supersonic Parabola: Starfighter G-Transitions](volumes/vol-75-osd-428.md) | Arabidopsis thaliana (Wassilewskija ecotype overexpressing t | 32/32 | 🟠 |
+| 75 | [OSD-428](https://osdr.nasa.gov/bio/repo/data/studies/OSD-428) | [Supersonic Parabola: Starfighter G-Transitions](volumes/vol-75-osd-428.md) | Arabidopsis thaliana ecotype Wassilewskija (WS) carrying the | 32/32 | ✅ |
 | 76 | [OSD-434](https://osdr.nasa.gov/bio/repo/data/studies/OSD-434) | [Mach-Speed Signaling: The Starfighter Maiden Run](volumes/vol-76-osd-434.md) | Arabidopsis thaliana (Wassilewskija ecotype overexpressing 1 | 32/32 | 🟠 |
 | 77 | [OSD-436](https://osdr.nasa.gov/bio/repo/data/studies/OSD-436) | [Thirty Seconds of Weightlessness: The C-9 Parabolic Pulse](volumes/vol-77-osd-436.md) | Arabidopsis thaliana (Wassilewskija wild-type). Time-course  | 32/32 | 🟠 |
 | 78 | [OSD-450](https://osdr.nasa.gov/bio/repo/data/studies/OSD-450) | [The Parabolic Relay: Live Phosphoprotein Tracking](volumes/vol-78-osd-450.md) | Arabidopsis thaliana (WS ecotype overexpressing the 14-3-3κ: | 32/32 | 🟠 |
 | 79 | [OSD-480](https://osdr.nasa.gov/bio/repo/data/studies/OSD-480) | [The Gravi-Photo Nexus: Vector Competition on the ISS](volumes/vol-79-osd-480.md) | Arabidopsis thaliana (Wild-type Col-0 vs. starchless pgm1 vs | 32/32 | 🟠 |
-| 80 | [OSD-496](https://osdr.nasa.gov/bio/repo/data/studies/OSD-496) | [The Genome Sentinel: SOG1 ChIP-Seq Binding](volumes/vol-80-osd-496.md) | Arabidopsis thaliana (Columbia-0 expressing functional SOG1: | 32/32 | 🟠 |
+| 80 | [OSD-496](https://osdr.nasa.gov/bio/repo/data/studies/OSD-496) | [The Genome Sentinel: SOG1 ChIP-Seq Binding](volumes/vol-80-osd-496.md) | Arabidopsis thaliana carrying epitope-tagged pSOG1::SOG1-3xF | 32/32 | ✅ |
 | 81 | [OSD-498](https://osdr.nasa.gov/bio/repo/data/studies/OSD-498) | [The Radiation Checkpoint: Gamma versus Mock](volumes/vol-81-osd-498.md) | Arabidopsis thaliana (Columbia-0 wild-type). Direct comparis | 32/32 | 🟠 |
 | 82 | [OSD-502](https://osdr.nasa.gov/bio/repo/data/studies/OSD-502) | [The Repressor Triple: myb3r135 Mutant Rescue](volumes/vol-82-osd-502.md) | Arabidopsis thaliana (Columbia-0 wild-type vs. myb3r1 myb3r3 | 32/32 | 🟠 |
 | 83 | [OSD-508](https://osdr.nasa.gov/bio/repo/data/studies/OSD-508) | [Chronos of the Break: Temporal Repair Kinetics](volumes/vol-83-osd-508.md) | Arabidopsis thaliana (Columbia-0 wild-type). Kinetic traject | 32/32 | 🟠 |
@@ -92,7 +92,7 @@
 | 86 | [OSD-519](https://osdr.nasa.gov/bio/repo/data/studies/OSD-519) | [The Lateral Brake: PUCHI Primordium Architecture](volumes/vol-86-osd-519.md) | Arabidopsis thaliana (Col-0 wild-type vs. puchi-1 loss-of-fu | 32/32 | 🟠 |
 | 87 | [OSD-531](https://osdr.nasa.gov/bio/repo/data/studies/OSD-531) | [The Bending Stalk: Inflorescence Gravity Tracers](volumes/vol-87-osd-531.md) | Arabidopsis thaliana (Col-0 wild-type inflorescence stems).  | 32/32 | 🟠 |
 | 88 | [OSD-622](https://osdr.nasa.gov/bio/repo/data/studies/OSD-622) | [The Recoverable Satellite: Dwarf Wheat on SJ-10](volumes/vol-88-osd-622.md) | Triticum aestivum (Dwarf wheat, cultivar 'Jimai 22'). Transm | 32/32 | 🟠 |
-| 89 | [OSD-655](https://osdr.nasa.gov/bio/repo/data/studies/OSD-655) | [The Orbital Harvest: Multi-Elemental Mizuna](volumes/vol-89-osd-655.md) | Brassica rapa var. japonica (Mizuna mustard) and Lactuca sat | 32/32 | 🟠 |
+| 89 | [OSD-655](https://osdr.nasa.gov/bio/repo/data/studies/OSD-655) | [The Orbital Harvest: Multi-Elemental Mizuna](volumes/vol-89-osd-655.md) | Brassica rapa var. nipposinica cv. 'Extra Dwarf' Pak Choi /  | 32/32 | ✅ |
 | 90 | [OSD-782](https://osdr.nasa.gov/bio/repo/data/studies/OSD-782) | [The Planetary Hormone: Ethylene and Epigenetic Resilience](volumes/vol-90-osd-782.md) | Arabidopsis thaliana seedlings profiled across three verifie | 32/32 | ✅ |
 
 **Next queued:** `None` · **Remaining after last volume:** 0 accessions

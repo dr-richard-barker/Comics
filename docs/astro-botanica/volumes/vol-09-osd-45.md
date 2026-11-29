@@ -3,14 +3,14 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 9
 title: "The Dual-Axis Pendulum"
 accession: OSD-45
-script_status: condensed
+script_status: partial
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 25)
 ---
 
 > [!NOTE]
-> Script status **condensed**: 32/32 pages have their own heading; condensed ranges: 3-8, 9-11, 14-24, 25-30.
+> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 3-8, 9-11, 14-24, 14-16, 17-20, 21-24, 25-30, 25-28.
 ## 1. Volume Metadata Header
 
 - **Volume:** `Vol. 9 — The Dual-Axis Pendulum`
