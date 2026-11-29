@@ -5,8 +5,8 @@ window.COSE_GRAPHIC_NOVELS = {
   "total_novels": 10,
   "total_pages": 60,
   "total_plates": 70,
-  "raster_plates": 58,
-  "vector_studio_plates": 12,
+  "raster_plates": 67,
+  "vector_studio_plates": 3,
   "teacher_curriculum_map_pdf": "exports/pdf/CoSE_Chronicles_Teacher_NGSS_Curriculum_Map.pdf",
   "cast_glossary_poster_pdf": "exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf",
   "worlds": [
@@ -3403,7 +3403,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-08-crew-vital/page-05.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol08_p05_roda_orbital_capoeira"
@@ -3464,7 +3464,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-08-crew-vital/page-06.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol08_p06_crew_vital_finale"
@@ -3478,7 +3478,7 @@ window.COSE_GRAPHIC_NOVELS = {
         "height": 1200,
         "scene_key": "vol08_cover"
       },
-      "raster_plate_count": 5,
+      "raster_plate_count": 7,
       "print_pdfs": {
         "booklets": {}
       }
@@ -3648,7 +3648,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-09-mission-control-everywhere/page-02.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol09_p02_astroroot_painter"
@@ -3709,7 +3709,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-09-mission-control-everywhere/page-03.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol09_p03_fluorescence_prism"
@@ -3770,7 +3770,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-09-mission-control-everywhere/page-04.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol09_p04_3d_atlas_hologram"
@@ -3831,7 +3831,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-09-mission-control-everywhere/page-05.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol09_p05_student_rocket_launch"
@@ -3906,7 +3906,7 @@ window.COSE_GRAPHIC_NOVELS = {
         "height": 1200,
         "scene_key": "vol09_cover"
       },
-      "raster_plate_count": 2,
+      "raster_plate_count": 6,
       "print_pdfs": {
         "booklets": {}
       }
@@ -4079,7 +4079,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-10-the-closed-loop-frontier/page-02.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol10_p02_lunar_night_crisis"
@@ -4140,7 +4140,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-10-the-closed-loop-frontier/page-03.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol10_p03_biosim_war_room"
@@ -4201,7 +4201,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-10-the-closed-loop-frontier/page-04.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol10_p04_closed_loop_cutaway"
@@ -4337,7 +4337,7 @@ window.COSE_GRAPHIC_NOVELS = {
         "height": 1200,
         "scene_key": "vol10_cover"
       },
-      "raster_plate_count": 2,
+      "raster_plate_count": 5,
       "print_pdfs": {
         "booklets": {}
       }

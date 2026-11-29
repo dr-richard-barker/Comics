@@ -238,6 +238,20 @@
       "height": 788,
       "bytes": 289026,
       "kb": 282.3
+    },
+    "page-05": {
+      "path": "assets/novels/vol-08-crew-vital/page-05.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 310518,
+      "kb": 303.2
+    },
+    "page-06": {
+      "path": "assets/novels/vol-08-crew-vital/page-06.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 265502,
+      "kb": 259.3
     }
   },
   "vol-06-the-red-robin-harvest": {
@@ -356,6 +370,34 @@
       "height": 788,
       "bytes": 344590,
       "kb": 336.5
+    },
+    "page-02": {
+      "path": "assets/novels/vol-09-mission-control-everywhere/page-02.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 328258,
+      "kb": 320.6
+    },
+    "page-03": {
+      "path": "assets/novels/vol-09-mission-control-everywhere/page-03.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 336180,
+      "kb": 328.3
+    },
+    "page-04": {
+      "path": "assets/novels/vol-09-mission-control-everywhere/page-04.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 224824,
+      "kb": 219.6
+    },
+    "page-05": {
+      "path": "assets/novels/vol-09-mission-control-everywhere/page-05.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 280780,
+      "kb": 274.2
     }
   },
   "vol-10-the-closed-loop-frontier": {
@@ -372,6 +414,27 @@
       "height": 788,
       "bytes": 306998,
       "kb": 299.8
+    },
+    "page-02": {
+      "path": "assets/novels/vol-10-the-closed-loop-frontier/page-02.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 287894,
+      "kb": 281.1
+    },
+    "page-03": {
+      "path": "assets/novels/vol-10-the-closed-loop-frontier/page-03.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 220070,
+      "kb": 214.9
+    },
+    "page-04": {
+      "path": "assets/novels/vol-10-the-closed-loop-frontier/page-04.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 288726,
+      "kb": 282.0
     }
   },
   "vol-02-artemis-one-small-sprout": {
