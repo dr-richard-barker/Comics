@@ -14,19 +14,19 @@
       "bytes": 360752,
       "kb": 352.3
     },
-    "page-03": {
-      "path": "assets/novels/vol-01-breathless-in-zero-g/page-03.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 151648,
-      "kb": 148.1
-    },
     "page-02": {
       "path": "assets/novels/vol-01-breathless-in-zero-g/page-02.webp",
       "width": 1400,
       "height": 788,
       "bytes": 229502,
       "kb": 224.1
+    },
+    "page-03": {
+      "path": "assets/novels/vol-01-breathless-in-zero-g/page-03.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 151648,
+      "kb": 148.1
     },
     "page-04": {
       "path": "assets/novels/vol-01-breathless-in-zero-g/page-04.webp",
@@ -48,6 +48,57 @@
       "height": 788,
       "bytes": 210362,
       "kb": 205.4
+    }
+  },
+  "vol-02-artemis-one-small-sprout": {
+    "cover": {
+      "path": "assets/novels/vol-02-artemis-one-small-sprout/cover.webp",
+      "width": 900,
+      "height": 1200,
+      "bytes": 179558,
+      "kb": 175.3
+    },
+    "page-01": {
+      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-01.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 210162,
+      "kb": 205.2
+    },
+    "page-02": {
+      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-02.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 162152,
+      "kb": 158.4
+    },
+    "page-03": {
+      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-03.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 342412,
+      "kb": 334.4
+    },
+    "page-04": {
+      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-04.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 173112,
+      "kb": 169.1
+    },
+    "page-05": {
+      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-05.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 416456,
+      "kb": 406.7
+    },
+    "page-06": {
+      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-06.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 206212,
+      "kb": 201.4
     }
   },
   "vol-03-ghost-in-the-genome": {
@@ -203,57 +254,6 @@
       "kb": 116.2
     }
   },
-  "vol-08-crew-vital": {
-    "cover": {
-      "path": "assets/novels/vol-08-crew-vital/cover.webp",
-      "width": 900,
-      "height": 1200,
-      "bytes": 196452,
-      "kb": 191.8
-    },
-    "page-01": {
-      "path": "assets/novels/vol-08-crew-vital/page-01.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 243244,
-      "kb": 237.5
-    },
-    "page-02": {
-      "path": "assets/novels/vol-08-crew-vital/page-02.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 258348,
-      "kb": 252.3
-    },
-    "page-03": {
-      "path": "assets/novels/vol-08-crew-vital/page-03.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 256814,
-      "kb": 250.8
-    },
-    "page-04": {
-      "path": "assets/novels/vol-08-crew-vital/page-04.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 289026,
-      "kb": 282.3
-    },
-    "page-05": {
-      "path": "assets/novels/vol-08-crew-vital/page-05.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 310518,
-      "kb": 303.2
-    },
-    "page-06": {
-      "path": "assets/novels/vol-08-crew-vital/page-06.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 265502,
-      "kb": 259.3
-    }
-  },
   "vol-06-the-red-robin-harvest": {
     "cover": {
       "path": "assets/novels/vol-06-the-red-robin-harvest/cover.webp",
@@ -356,6 +356,57 @@
       "kb": 257.0
     }
   },
+  "vol-08-crew-vital": {
+    "cover": {
+      "path": "assets/novels/vol-08-crew-vital/cover.webp",
+      "width": 900,
+      "height": 1200,
+      "bytes": 196452,
+      "kb": 191.8
+    },
+    "page-01": {
+      "path": "assets/novels/vol-08-crew-vital/page-01.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 243244,
+      "kb": 237.5
+    },
+    "page-02": {
+      "path": "assets/novels/vol-08-crew-vital/page-02.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 258348,
+      "kb": 252.3
+    },
+    "page-03": {
+      "path": "assets/novels/vol-08-crew-vital/page-03.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 256814,
+      "kb": 250.8
+    },
+    "page-04": {
+      "path": "assets/novels/vol-08-crew-vital/page-04.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 289026,
+      "kb": 282.3
+    },
+    "page-05": {
+      "path": "assets/novels/vol-08-crew-vital/page-05.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 310518,
+      "kb": 303.2
+    },
+    "page-06": {
+      "path": "assets/novels/vol-08-crew-vital/page-06.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 265502,
+      "kb": 259.3
+    }
+  },
   "vol-09-mission-control-everywhere": {
     "cover": {
       "path": "assets/novels/vol-09-mission-control-everywhere/cover.webp",
@@ -398,6 +449,13 @@
       "height": 788,
       "bytes": 280780,
       "kb": 274.2
+    },
+    "page-06": {
+      "path": "assets/novels/vol-09-mission-control-everywhere/page-06.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 240046,
+      "kb": 234.4
     }
   },
   "vol-10-the-closed-loop-frontier": {
@@ -435,57 +493,20 @@
       "height": 788,
       "bytes": 288726,
       "kb": 282.0
-    }
-  },
-  "vol-02-artemis-one-small-sprout": {
-    "cover": {
-      "path": "assets/novels/vol-02-artemis-one-small-sprout/cover.webp",
-      "width": 900,
-      "height": 1200,
-      "bytes": 179558,
-      "kb": 175.3
-    },
-    "page-01": {
-      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-01.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 210162,
-      "kb": 205.2
-    },
-    "page-02": {
-      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-02.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 162152,
-      "kb": 158.4
-    },
-    "page-03": {
-      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-03.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 342412,
-      "kb": 334.4
-    },
-    "page-04": {
-      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-04.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 173112,
-      "kb": 169.1
     },
     "page-05": {
-      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-05.webp",
+      "path": "assets/novels/vol-10-the-closed-loop-frontier/page-05.webp",
       "width": 1400,
       "height": 788,
-      "bytes": 416456,
-      "kb": 406.7
+      "bytes": 251754,
+      "kb": 245.9
     },
     "page-06": {
-      "path": "assets/novels/vol-02-artemis-one-small-sprout/page-06.webp",
+      "path": "assets/novels/vol-10-the-closed-loop-frontier/page-06.webp",
       "width": 1400,
       "height": 788,
-      "bytes": 206212,
-      "kb": 201.4
+      "bytes": 344252,
+      "kb": 336.2
     }
   }
 }

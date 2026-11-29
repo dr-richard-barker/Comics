@@ -5,10 +5,11 @@ window.COSE_GRAPHIC_NOVELS = {
   "total_novels": 10,
   "total_pages": 60,
   "total_plates": 70,
-  "raster_plates": 67,
-  "vector_studio_plates": 3,
+  "raster_plates": 70,
+  "vector_studio_plates": 0,
   "teacher_curriculum_map_pdf": "exports/pdf/CoSE_Chronicles_Teacher_NGSS_Curriculum_Map.pdf",
   "cast_glossary_poster_pdf": "exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf",
+  "student_worksheets_pdf": "exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf",
   "worlds": [
     "ISS",
     "Moon",
@@ -3480,7 +3481,14 @@ window.COSE_GRAPHIC_NOVELS = {
       },
       "raster_plate_count": 7,
       "print_pdfs": {
-        "booklets": {}
+        "booklets": {
+          "k5": "exports/pdf/booklets/CoSE_Chronicles_Vol08_Crew_Vital_K-5_Booklet_11x8.5.pdf",
+          "ms": "exports/pdf/booklets/CoSE_Chronicles_Vol08_Crew_Vital_6-8_Booklet_11x8.5.pdf",
+          "hs": "exports/pdf/booklets/CoSE_Chronicles_Vol08_Crew_Vital_9-12_Teacher_Booklet_11x8.5.pdf"
+        },
+        "k5": "exports/pdf/CoSE_Chronicles_Vol08_Crew_Vital_K-5.pdf",
+        "ms": "exports/pdf/CoSE_Chronicles_Vol08_Crew_Vital_6-8.pdf",
+        "hs": "exports/pdf/CoSE_Chronicles_Vol08_Crew_Vital_9-12_Teacher.pdf"
       }
     },
     {
@@ -3892,7 +3900,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-09-mission-control-everywhere/page-06.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol09_p06_global_classroom_network"
@@ -3906,7 +3914,7 @@ window.COSE_GRAPHIC_NOVELS = {
         "height": 1200,
         "scene_key": "vol09_cover"
       },
-      "raster_plate_count": 6,
+      "raster_plate_count": 7,
       "print_pdfs": {
         "booklets": {}
       }
@@ -4262,7 +4270,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-10-the-closed-loop-frontier/page-05.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol10_p05_lunar_dawn_triumph"
@@ -4323,7 +4331,7 @@ window.COSE_GRAPHIC_NOVELS = {
           },
           "art": {
             "path": "assets/novels/vol-10-the-closed-loop-frontier/page-06.webp",
-            "has_raster": false,
+            "has_raster": true,
             "width": 1400,
             "height": 788,
             "scene_key": "vol10_p06_grand_finale_ensemble"
@@ -4337,7 +4345,7 @@ window.COSE_GRAPHIC_NOVELS = {
         "height": 1200,
         "scene_key": "vol10_cover"
       },
-      "raster_plate_count": 5,
+      "raster_plate_count": 7,
       "print_pdfs": {
         "booklets": {}
       }
