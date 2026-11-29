@@ -4,9 +4,9 @@
 
 ## Summary
 
-- Volumes ingested: **90** (complete: 10, partial: 64, condensed: 16)
+- Volumes ingested: **90** (complete: 26, partial: 64)
 - Science verification: **0 / 90 verified** (all `unverified` — Phase B)
-- Molecular characters in merged bible: **48**; hardware entries: **126**
+- Molecular characters in merged bible: **68**; hardware entries: **126**
 - Next queued accession: `None`
 - Live OSDR reconciliation: not yet run
 
@@ -14,26 +14,9 @@
 
 None.
 
-## Condensed volumes — pages merged into ranges (16)
+## Condensed volumes — pages merged into ranges (0)
 
-| Vol | Accession | Title | Detail |
-|---:|---|---|---|
-| 70 | OSD-282 | Submerged in Vacuum: The Anoxia Rescue | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 71 | OSD-329 | The Double-Strand Vanguard: ATM and ADM | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 72 | OSD-346 | Spectral Shades: Phytochrome Fractional Gravity | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 73 | OSD-411 | The Gravity Threshold: Plant Gravity Perception Pilot | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 76 | OSD-434 | Mach-Speed Signaling: The Starfighter Maiden Run | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 77 | OSD-436 | Thirty Seconds of Weightlessness: The C-9 Parabolic Pulse | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 78 | OSD-450 | The Parabolic Relay: Live Phosphoprotein Tracking | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 79 | OSD-480 | The Gravi-Photo Nexus: Vector Competition on the ISS | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 81 | OSD-498 | The Radiation Checkpoint: Gamma versus Mock | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 82 | OSD-502 | The Repressor Triple: myb3r135 Mutant Rescue | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 83 | OSD-508 | Chronos of the Break: Temporal Repair Kinetics | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 84 | OSD-510 | Dynamic Regulatory Events: The DREM Circuit Topology | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 85 | OSD-518 | The Branch Angle Duel: TAC1 versus LAZY1 | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 86 | OSD-519 | The Lateral Brake: PUCHI Primordium Architecture | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 87 | OSD-531 | The Bending Stalk: Inflorescence Gravity Tracers | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
-| 88 | OSD-622 | The Recoverable Satellite: Dwarf Wheat on SJ-10 | 9 page headings; ranges 4-10, 11-15, 16-20, 21-25, 26-30 |
+None.
 
 ## Partial volumes — some pages lack their own heading (64)
 
@@ -123,7 +106,7 @@ None.
 | 61 | OSD-773 | Roots in Thin Air | found later in the run; verify against live OSDR |
 | 62 | OSD-780 | Red-Rich, Blue-Rich, Pick-and-Eat | found later in the run; verify against live OSDR |
 
-## No primary-paper DOI parsed from header (15)
+## No primary-paper DOI parsed from header (17)
 
 | Vol | Accession | Title | Detail |
 |---:|---|---|---|
@@ -142,14 +125,16 @@ None.
 | 64 | OSD-856 | The Simulant Threshold: Batch #005 | check citation manually |
 | 65 | OSD-877 | The Elemental Ledger: Hadley and Descartes | check citation manually |
 | 66 | OSD-883 | Fra Mauro's Breccia: The 21-Day Contact | check citation manually |
+| 71 | OSD-329 | The Double-Strand Vanguard: ATM and ADM | check citation manually |
+| 73 | OSD-411 | The Gravity Threshold: Plant Gravity Perception Pilot | check citation manually |
 
 ## Data duplicates
 
 - `OSD-46` and `OSD-320` are the same gamma/HZE dataset listed twice in OSDR; both were scripted (Vols 10, 34).
 
-## Continuity flags — genes with more than one visual motif (1)
+## Continuity flags — genes with more than one visual motif (2)
 
-`MET1` (2)
+`TCH4` (2), `MET1` (2)
 
 ## Series naming
 

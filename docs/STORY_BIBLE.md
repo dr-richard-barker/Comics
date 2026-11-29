@@ -19,9 +19,9 @@
 | **05** | **LIGHTNING WITHOUT A BRAIN**: *The Cellular Alarm Network* | Earth, ISS | Phytonaut, Mission Control | Shōnen Kinetic Action Manga | 7/7 AI WebP + 0/7 Vector Art Studio |
 | **06** | **THE RED ROBIN HARVEST**: *Tomatoes of the Orbital Garden* | ISS, Earth | Astronaut, Phytonaut | Botanical Iyashikei / Ghibli Watercolor Manga | 7/7 AI WebP + 0/7 Vector Art Studio |
 | **07** | **ALCHEMISTS OF MOON DUST**: *Myco & the Living Habitat* | Moon, Earth | Phytonaut, Astronaut | Marvel Solarpunk / Mythic Graphic Novel | 7/7 AI WebP + 0/7 Vector Art Studio |
-| **08** | **CREW VITAL**: *The Molecular Counterattack* | ISS, Earth | Astronaut, Mission Control | Bio-Action Medical Manga (Cells at Work! Style) | 5/7 AI WebP + 2/7 Vector Art Studio |
-| **09** | **MISSION CONTROL EVERYWHERE**: *The Citizen-Scientist Uprising* | Earth, ISS | Mission Control | Modern Marvel Pop-Art (Spider-Verse Energy) | 2/7 AI WebP + 5/7 Vector Art Studio |
-| **10** | **THE CLOSED-LOOP FRONTIER**: *Architects of Artemis City* | Earth, ISS, Moon | Astronaut, Phytonaut, Mission Control | Marvel Cinematic Crossover Event | 2/7 AI WebP + 5/7 Vector Art Studio |
+| **08** | **CREW VITAL**: *The Molecular Counterattack* | ISS, Earth | Astronaut, Mission Control | Bio-Action Medical Manga (Cells at Work! Style) | 7/7 AI WebP + 0/7 Vector Art Studio |
+| **09** | **MISSION CONTROL EVERYWHERE**: *The Citizen-Scientist Uprising* | Earth, ISS | Mission Control | Modern Marvel Pop-Art (Spider-Verse Energy) | 6/7 AI WebP + 1/7 Vector Art Studio |
+| **10** | **THE CLOSED-LOOP FRONTIER**: *Architects of Artemis City* | Earth, ISS, Moon | Astronaut, Phytonaut, Mission Control | Marvel Cinematic Crossover Event | 5/7 AI WebP + 2/7 Vector Art Studio |
 
 ---
 
@@ -612,7 +612,7 @@
 - **Science Data HUD:** **Opposite-Forcing Nutritional Countermeasures** — `Score_reversal = −corr(ΔGene_spaceflight, ΔGene_phytochemical)` (Sulforaphane · Flavonoids · Space Veggie Carotenoids · *Astronaut_brain_food & OSDR-Veggie-Nutrition-Dashboard*)
 
 #### Page 5 (Act III — Roda Orbital: Flying Through 1/6th Gravity) — Low-Gravity Capoeira & Bone-Loading Biomechanics
-- **Art Plate:** `assets/novels/vol-08-crew-vital/page-05.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `WHOOOSH—SPIN!!`
+- **Art Plate:** `assets/novels/vol-08-crew-vital/page-05.webp` (AI-Illustrated WebP) · **SFX:** `WHOOOSH—SPIN!!`
 - **Director's Camera & Lighting:** Dazzling kinetic sports-manga spread! Inside a sunlit low-gravity habitat ring, Commander Astra executes a soaring aerial Capoeira spin with luminous emerald angular-momentum ribbons tracing her core and landing force vectors. Dynamic rim-lit athletic silhouette bursting with electric-emerald biomechanics arcs and crisp manga motion lines.
 - **Pacing & Data Story:** Joyful, rhythmic kinetic flight—celebrating human agility in fractional gravity. *Highlights Roda_Orbital_Capoeira: in lunar 0.166g, aerial flips hang 6× longer, requiring new angular-momentum timing while engaging core, balance, and bone-loading landings.*
 - **Narration (6–8):** RODA ORBITAL BIOMECHANICS. Dynamic full-body martial arts and rebounding landings in 0.166g engage core stability, angular momentum, and bone-strengthening impact!
@@ -621,7 +621,7 @@
 - **Science Data HUD:** **Roda Orbital Low-Gravity Biomechanics** — `t_hang = 2 v_y / g  ⇒  t_Moon ≈ 6 × t_Earth` (6× Hang Time · Core, Vestibular & Bone Loading · *Roda_Orbital_Capoeira & AstronautHealth*)
 
 #### Page 6 (Act III — Engines at Full Power) — Healthy Plants, Strong Crew, One Biological Family
-- **Art Plate:** `assets/novels/vol-08-crew-vital/page-06.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `VITALITY 100%!`
+- **Art Plate:** `assets/novels/vol-08-crew-vital/page-06.webp` (AI-Illustrated WebP) · **SFX:** `VITALITY 100%!`
 - **Director's Camera & Lighting:** Radiant Bio-Action Manga finale! Commander Astra beams beside the lush ISS Veggie wall while two crisp luminous inset windows show blazing golden mitochondrial power cores and strong crimson muscle bundles flexing at full health. Vibrant sunrise gold, healthy emerald foliage, and glowing energetic crimson-teal vitality highlights.
 - **Pacing & Data Story:** Uplifting triumph—closing the human-plant circle before opening the doors to classrooms worldwide in Vol. 09! *Synthesizes AstronautHealth Hub: turning the spacecraft greenhouse into a preventive health clinic for deep space.*
 - **Narration (6–8):** THE CREW VITAL LOOP CLOSED. From 6-species mitochondrial maps to sulforaphane super-greens and low-g movement, biology protects its explorers.
@@ -661,7 +661,7 @@
 - **Science Data HUD:** **$0 Light Diffuser & ABCD v2 Calibration** — `H_homography + M_color_3×3 ⇒ Exact mm Scale & True RGB` (Smartphone Photo → Research-Grade Phenomics · *ABCD_v2 & Space_Photography_Guide.io*)
 
 #### Page 2 (Act I — Train Your Own AI in Five Minutes) — AstroRoot, Painter & Germinator AI
-- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-02.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `SWISH—LEARN!!`
+- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-02.webp` (AI-Illustrated WebP) · **SFX:** `SWISH—LEARN!!`
 - **Director's Camera & Lighting:** Panel-breaking pop-art action! A student's glowing neon-teal stylus strokes across fuzzy roots on a laptop while Pixel erupts outward with luminous traced root skeletons and smooth T50 germination curves. Vibrant electric-teal, hot-coral, and gold halftone bursts radiating straight off the browser viewport.
 - **Pacing & Data Story:** Playful instant gratification—watching AI learn from human brushstrokes in real time. *Synthesizes astroroot, astroroot-painter (human-in-the-loop training), germinator-ai (T50 germination speed), and cose-fiji (ImageJ.JS).*
 - **Narration (6–8):** ASTROROOT PAINTER & GERMINATOR AI. In minutes of interactive painting, students train razor-sharp root trackers and measure exact seed sprouting curves (T50)!
@@ -670,7 +670,7 @@
 - **Science Data HUD:** **In-Browser Root AI & Germination Kinetics** — `G(t) = G_max / (1 + e^(−k(t − T₅₀)))` (Human-in-the-Loop AI + Zero-Install ImageJ.JS · *astroroot, astroroot-painter & germinator-ai*)
 
 #### Page 3 (Act II — Seeing the Invisible Glow) — Anthocyanin Armor, PathoFluor & Noise Subtraction
-- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-03.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `FLUO—DETECT!!`
+- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-03.webp` (AI-Illustrated WebP) · **SFX:** `FLUO—DETECT!!`
 - **Director's Camera & Lighting:** Pop-art neon prism spread! A rainbow hyperspectral beam sweeps across a healthy-looking green leaf, revealing hidden glowing magenta pathogen halos and sparkling purple anthocyanin stress shields inside a floating microscope lens. Ultraviolet-violet, glowing magenta, and emerald fluorescence contrasting crisp white-and-teal lab-notebook comic grids.
 - **Pacing & Data Story:** Detective awe—giving students X-ray/fluorescence vision into living plants. *Synthesizes Anthocyanin-Image-analysis, PathoFluor-At (early invisible pathogen fluorescence + FLS2-independent surprise), and RatioFluor (subtracting camera noise to reveal true 12-hour rhythms).*
 - **Narration (6–8):** ANTHOCYANIN & PATHOFLUOR-AT. Students watch purple antioxidant armor build up live—while hyperspectral fluorescence catches hidden pathogen signals normal cameras miss!
@@ -679,7 +679,7 @@
 - **Science Data HUD:** **Non-Destructive Pigment & Fluorescence Vision** — `R_true = (I_GFP − B_dark) / (I_mCherry − B_dark) · C_lamp` (Early Pathogen Halos · Real-Time Anthocyanin · Noise-Free Ratios · *Anthocyanin-Image-analysis, PathoFluor-At & RatioFluor*)
 
 #### Page 4 (Act II — Hold a 3D Digital Twin in Your Hands) — The Arabidopsis 3D Atlas & Gene Trading Cards
-- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-04.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `ZOOM—3D!!`
+- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-04.webp` (AI-Illustrated WebP) · **SFX:** `ZOOM—3D!!`
 - **Director's Camera & Lighting:** Pop-art holographic spectacle! Rising straight out of a student's open laptop is a translucent crystalline 3D Arabidopsis plant illuminated with glowing emerald, amber, and magenta organ gene-expression heatmaps surrounded by clean vector metabolic pathway rings. Radiant teal-emerald-magenta 3D glow popping over graphic pop-art halftone rays.
 - **Pacing & Data Story:** Interactive delight—making intimidating genomics tangible, visual, and collectible. *Synthesizes arabidopsis-atlas, rice-atlas, plant-pathway-atlas / SBGN-Pathway-viewer, and eFP-report-generator ('Gene Trading Cards').*
 - **Narration (6–8):** ARABIDOPSIS 3D ATLAS & PATHWAY VIEWER. Click an organ to color it with real NASA ISS gene and protein shifts—zero coding required to see which enzymes speed up or slow down!
@@ -688,7 +688,7 @@
 - **Science Data HUD:** **3D Plant Digital Twins & Gene Trading Cards** — `3D Organ Mesh × NASA OSDR Fold-Change → Visual eFP Card` (Arabidopsis & Rice 3D · SBGN Pathways · Zero Code · *arabidopsis-atlas, plant-pathway-atlas & eFP-report-generator*)
 
 #### Page 5 (Act III — Students Launch to the Sky) — MadWest Rockets, AIRI & The FAIR Jupyter Book
-- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-05.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `FWOOSH—LAUNCH!!`
+- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-05.webp` (AI-Illustrated WebP) · **SFX:** `FWOOSH—LAUNCH!!`
 - **Director's Camera & Lighting:** Exhilarating outdoor Spider-Verse pop-art launch splash! Diverse cheering high-school and undergrad explorers watch their sleek student sounding rocket streak up a cobalt sky on golden comic smoke while a circular inset shows tiny seed capsules riding the G-forces. Sun-drenched sky blue, vivid golden smoke clouds, and crisp comic ink celebration silhouettes.
 - **Pacing & Data Story:** Pure triumph and empowerment—students as real flight principal investigators! *Synthesizes madwest-astrobotany (launch G-forces + ABCD root tracking), AIRI / AIR_for_undergrads, and OSDR_jupyter_book.io (step-by-step FAIR Python/PCA recipes).*
 - **Narration (6–8):** MADWEST ASTROBOTANY & AIRI. When students measure their own seedlings first, real NASA OSDR gene tables suddenly click—turning classrooms into original research teams!
@@ -737,7 +737,7 @@
 - **Science Data HUD:** **Lunar Foundation Model & Siting Law** — `Site Score = f(Solar Illumination, Crater Ice Distance, Slope)` (Optical + Elevation + Thermal AI Fusion · *lunar-lfm-explorer & LunarSims*)
 
 #### Page 2 (Act I — The 14-Day Night Falls) — Sintered Shields Against Cold and Cosmic Fire
-- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-02.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `CRACK—FREEZE!!`
+- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-02.webp` (AI-Illustrated WebP) · **SFX:** `CRACK—FREEZE!!`
 - **Director's Camera & Lighting:** High-stakes Marvel event crisis splash! A colossal wave of night shadow sweeps across the lunar plain frosting exterior radiators blue while thick sintered-regolith overhead vaults deflect streaking crimson cosmic rays. Icy glacial-blue lunar darkness clashing against blazing crimson GCR streaks and warm amber sanctuary light glowing deep beneath the regolith roofs.
 - **Pacing & Data Story:** Dramatic tension—showing why lunar survival is an unforgiving systems puzzle. *Synthesizes Lunar-and-Martian-frontier-game-prototype (14-day energy storage crisis), lunar-arcade (underground regolith radiation shielding), and Lunar_Red_Alert (supply-line bottlenecks).*
 - **Narration (6–8):** THE 14-DAY LUNAR NIGHT CRISIS. Unlike Mars's 24-hour day, the Moon demands massive energy storage, underground sintered-regolith roofs, and rock-solid supply chains!
@@ -746,7 +746,7 @@
 - **Science Data HUD:** **14-Day Lunar Night & Regolith Shielding** — `Dose_GCR(z) ≈ Dose_0 · e^(−z / λ_regolith)  +  336h Energy Buffer` (Underground Sintered Roofs Slash Radiation Dose · *lunar-arcade, Lunar_Red_Alert & Lunar-and-Martian-frontier-game-prototype*)
 
 #### Page 3 (Act II — Heroes Assemble Around the Digital Twin) — BioSim Next-Gen: War Room of the Living Loop
-- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-03.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `SIMULATE—LOCK!`
+- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-03.webp` (AI-Illustrated WebP) · **SFX:** `SIMULATE—LOCK!`
 - **Director's Camera & Lighting:** Iconic Marvel Avengers war-room splash! Commander Astra, full-body holographic Doc B, floating Pixel, glowing Sprout, amber Myco, and violet Statolith gather around a colossal glowing 4K holographic BioSim twin of Artemis City. Dazzling emerald, sapphire, and golden holographic light illuminating all six heroes' determined faces in a dramatic circular composition.
 - **Pacing & Data Story:** Team-up adrenaline—every single discovery from Volumes 01–09 slots into place! *Synthesizes biosim-nextgen (4K ASTRO-USA Digital Twin) and Settlers_of_the_Moon_or_Mars (ISRU & mycoponics resource trading).*
 - **Narration (6–8):** BIOSIM NEXT-GEN DIGITAL TWIN. Watch the invisible dance live: every breath of crew CO₂, every kilowatt of LED light, every drop of recycled water balanced to the gram!
@@ -755,7 +755,7 @@
 - **Science Data HUD:** **BioSim Next-Gen Stoichiometric Balance** — `6 CO₂ + 6 H₂O + Photons ⇄ C₆H₁₂O₆ + 6 O₂  (Crew ⇄ Canopy)` (4K Habitat Digital Twin · Real-Time O₂/CO₂/H₂O Loop · *biosim-nextgen & Settlers_of_the_Moon_or_Mars*)
 
 #### Page 4 (Act II — The Living Circle in Full Symphony) — Cutaway of Artemis City Breathing as One
-- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-04.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `HARMONY—FLOW!!`
+- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-04.webp` (AI-Illustrated WebP) · **SFX:** `HARMONY—FLOW!!`
 - **Director's Camera & Lighting:** Breathtaking architectural Marvel cross-section cutaway of the entire multi-level Artemis City dome! Top deck: astronauts exercising exhaling glowing cyan CO₂ streams down into radial LED vertical crop towers; lower deck: Myco's golden fungal beds feeding sintered ceramic roots sending shimmering emerald O₂ waves right back up to the crew! Jewel-like vertical symphony of sapphire water pipes, magenta-emerald crop decks, warm golden mycelial basements, and bright sunlit crew quarters.
 - **Pacing & Data Story:** Pure visual ecstasy—the entire closed-loop ecosystem understood in one unforgettable glance. *The ultimate educational diagram-as-art: synthesizing gas exchange, water recovery, solid-waste mycoponics, nutrition, and crew health in one continuous loop.*
 - **Narration (6–8):** ONE CLOSED-LOOP SYMPHONY. Airflow fans thin the boundary layers, blue-red LEDs power antioxidants, sintered ceramics hold water, and fungi close the waste loop!

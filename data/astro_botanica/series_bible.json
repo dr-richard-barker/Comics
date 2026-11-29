@@ -1360,33 +1360,34 @@
         32,
         32
       ]
-    },
-    {
-      "name": "Col-0 wild-type vs myb3r1 myb3r3 myb3r5 triple mutant",
-      "first_volume": 82,
-      "volumes": [
-        82
-      ]
     }
   ],
   "molecular_characters": [
     {
       "gene": "TCH4",
       "symbols_seen": [
-        "TCH4 (At5g57560)"
+        "TCH4 (At5g57560)",
+        "TCH4"
       ],
       "first_volume": 1,
       "role_archetypes": [
-        "Cell Wall & Structural Enzyme (Xyloglucan Endotransglycosylase)"
+        "Cell Wall & Structural Enzyme (Xyloglucan Endotransglycosylase)",
+        "Mechanosensitive Xyloglucan Endotransglucosylase (At5g57560)"
       ],
       "visual_motifs": [
-        "Engineer with glowing molecular shears re-stitching xyloglucan wall tethers"
+        "Engineer with glowing molecular shears re-stitching xyloglucan wall tethers",
+        "Elastic cell-wall spring flexing across 1.8g-to-0g parabolas"
       ],
       "appearances": [
         {
           "volume": 1,
           "accession": "OSD-7",
           "direction": "upregulated"
+        },
+        {
+          "volume": 77,
+          "accession": "OSD-436",
+          "direction": "induced by oscillatory parabolic gravity transitions"
         }
       ]
     },
@@ -2171,6 +2172,146 @@
       ]
     },
     {
+      "gene": "HSFA2",
+      "symbols_seen": [
+        "HSFA2"
+      ],
+      "first_volume": 70,
+      "role_archetypes": [
+        "Heat- & Anoxia-Cross-Tolerance Master Regulator (At2g26150)"
+      ],
+      "visual_motifs": [
+        "Amber-cyan transcription knight wielding ATP-free HSP chaperone shields"
+      ],
+      "appearances": [
+        {
+          "volume": 70,
+          "accession": "OSD-282",
+          "direction": "strongly upregulated in Heat+Anoxia; overexpression confers direct anoxia tolerance"
+        }
+      ]
+    },
+    {
+      "gene": "APX2",
+      "symbols_seen": [
+        "APX2"
+      ],
+      "first_volume": 70,
+      "role_archetypes": [
+        "Ascorbate Peroxidase 2 Re-Oxygenation Scavenger"
+      ],
+      "visual_motifs": [
+        "Crystalline H2O2 quencher guarding plasma membranes"
+      ],
+      "appearances": [
+        {
+          "volume": 70,
+          "accession": "OSD-282",
+          "direction": "upregulated by HsfA2"
+        }
+      ]
+    },
+    {
+      "gene": "ATM",
+      "symbols_seen": [
+        "ATM"
+      ],
+      "first_volume": 71,
+      "role_archetypes": [
+        "Primary Double-Strand Break Sensor Kinase (At3g48190)"
+      ],
+      "visual_motifs": [
+        "Cobalt PI3K-like titan clamping severed DNA ends at 45 minutes"
+      ],
+      "appearances": [
+        {
+          "volume": 71,
+          "accession": "OSD-329",
+          "direction": "required for >90% of early gamma-ray transcriptional induction"
+        }
+      ]
+    },
+    {
+      "gene": "ATR",
+      "symbols_seen": [
+        "ATR"
+      ],
+      "first_volume": 71,
+      "role_archetypes": [
+        "Single-Strand DNA & Stalled Fork Sensor Kinase (At5g40820 / ADM)"
+      ],
+      "visual_motifs": [
+        "Emerald-gold replication fork sentinel"
+      ],
+      "appearances": [
+        {
+          "volume": 71,
+          "accession": "OSD-329",
+          "direction": "guards dividing root S-phase forks and backs up ATM"
+        }
+      ]
+    },
+    {
+      "gene": "PHYA",
+      "symbols_seen": [
+        "PHYA"
+      ],
+      "first_volume": 72,
+      "role_archetypes": [
+        "Phytochrome A Fractional-Gravity Photomodulator (At1g09570)"
+      ],
+      "visual_motifs": [
+        "Silver-violet spectral lens balancing blue-light and low-g cues"
+      ],
+      "appearances": [
+        {
+          "volume": 72,
+          "accession": "OSD-346",
+          "direction": "loss of phyA dampens sensory-conflict DEG spike at <0.1g"
+        }
+      ]
+    },
+    {
+      "gene": "PHYB",
+      "symbols_seen": [
+        "PHYB"
+      ],
+      "first_volume": 72,
+      "role_archetypes": [
+        "Phytochrome B Red-Light & Plastid Master Sensor (At2g18790)"
+      ],
+      "visual_motifs": [
+        "Crimson-gold chloroplast and cell-wall conductor"
+      ],
+      "appearances": [
+        {
+          "volume": 72,
+          "accession": "OSD-346",
+          "direction": "required for plastid and cell-wall homeostasis across partial gravity"
+        }
+      ]
+    },
+    {
+      "gene": "PGM1",
+      "symbols_seen": [
+        "PGM1"
+      ],
+      "first_volume": 73,
+      "role_archetypes": [
+        "Plastidial Phosphoglucomutase Statolith Forger (At5g51820)"
+      ],
+      "visual_motifs": [
+        "Golden starch-granule smith weighting columella statoliths"
+      ],
+      "appearances": [
+        {
+          "volume": 73,
+          "accession": "OSD-411",
+          "direction": "pgm-1 knockout removes dense statoliths to isolate ultra-early gravity perception"
+        }
+      ]
+    },
+    {
       "gene": "MET1",
       "symbols_seen": [
         "MET1"
@@ -2238,6 +2379,66 @@
       ]
     },
     {
+      "gene": "GRF8",
+      "symbols_seen": [
+        "GRF8"
+      ],
+      "first_volume": 76,
+      "role_archetypes": [
+        "14-3-3kappa Phosphoprotein Signaling Clamp (At5g65430)"
+      ],
+      "visual_motifs": [
+        "Emerald GFP-tagged W-dimer bridging gravity spikes to metabolic enzymes"
+      ],
+      "appearances": [
+        {
+          "volume": 76,
+          "accession": "OSD-434",
+          "direction": "constitutive sensor line revealing rapid suborbital metabolic remodeling"
+        }
+      ]
+    },
+    {
+      "gene": "AHA2",
+      "symbols_seen": [
+        "AHA2"
+      ],
+      "first_volume": 78,
+      "role_archetypes": [
+        "14-3-3-Gated Plasma Membrane H+-ATPase Proton Pump (At4g30190)"
+      ],
+      "visual_motifs": [
+        "Cyan proton turbine unlocked by emerald 14-3-3kappa clamps"
+      ],
+      "appearances": [
+        {
+          "volume": 78,
+          "accession": "OSD-450",
+          "direction": "phospho-regulated client coupling altered gravity to apoplastic pH and wall growth"
+        }
+      ]
+    },
+    {
+      "gene": "PIN3",
+      "symbols_seen": [
+        "PIN3"
+      ],
+      "first_volume": 79,
+      "role_archetypes": [
+        "Columella Polar Auxin Efflux Gravity Gatekeeper (At1g70940)"
+      ],
+      "visual_motifs": [
+        "Directional cyan membrane sluice steering System I auxin flow below 0.02g"
+      ],
+      "appearances": [
+        {
+          "volume": 79,
+          "accession": "OSD-480",
+          "direction": "mediates ultra-sensitive statolith-dependent gravity signaling"
+        }
+      ]
+    },
+    {
       "gene": "SOG1",
       "symbols_seen": [
         "SOG1"
@@ -2274,6 +2475,206 @@
           "volume": 80,
           "accession": "OSD-496",
           "direction": "downstream repressor arm halting division after DNA damage"
+        }
+      ]
+    },
+    {
+      "gene": "SMR7",
+      "symbols_seen": [
+        "SMR7"
+      ],
+      "first_volume": 81,
+      "role_archetypes": [
+        "SIAMESE-RELATED 7 CDK Inhibitor Brake (At3g27630)"
+      ],
+      "visual_motifs": [
+        "Crimson caliper locking mitotic CDK gears after gamma strike"
+      ],
+      "appearances": [
+        {
+          "volume": 81,
+          "accession": "OSD-498",
+          "direction": "strongly upregulated in gamma vs time-matched mock"
+        }
+      ]
+    },
+    {
+      "gene": "MYB3R3",
+      "symbols_seen": [
+        "MYB3R3"
+      ],
+      "first_volume": 82,
+      "role_archetypes": [
+        "MSA-Binding Mitotic Repressor Gatekeeper (At3g09370)"
+      ],
+      "visual_motifs": [
+        "Obsidian-crimson sentinel locking AACGG G2/M promoters"
+      ],
+      "appearances": [
+        {
+          "volume": 82,
+          "accession": "OSD-502",
+          "direction": "stabilized post-translationally after gamma to repress mitosis; lost in myb3r135"
+        }
+      ]
+    },
+    {
+      "gene": "ANAC044",
+      "symbols_seen": [
+        "ANAC044"
+      ],
+      "first_volume": 82,
+      "role_archetypes": [
+        "SOG1-Direct Lieutenant Stabilizing MYB3R Repressors (At3g01600)"
+      ],
+      "visual_motifs": [
+        "Violet courier shielding MYB3R3/5 from proteasomal degradation"
+      ],
+      "appearances": [
+        {
+          "volume": 82,
+          "accession": "OSD-502",
+          "direction": "upregulated directly by SOG1 in both WT and myb3r135"
+        }
+      ]
+    },
+    {
+      "gene": "PARP2",
+      "symbols_seen": [
+        "PARP2"
+      ],
+      "first_volume": 83,
+      "role_archetypes": [
+        "20-Minute Poly(ADP-Ribose) Polymerase Break Responder (At4g02390)"
+      ],
+      "visual_motifs": [
+        "Lightning-fast golden ribose beacon firing 20 minutes post-gamma"
+      ],
+      "appearances": [
+        {
+          "volume": 83,
+          "accession": "OSD-508",
+          "direction": "surges at 20 minutes in WT; completely abolished in sog1-1"
+        }
+      ]
+    },
+    {
+      "gene": "KNOLLE",
+      "symbols_seen": [
+        "KNOLLE"
+      ],
+      "first_volume": 84,
+      "role_archetypes": [
+        "Cytokinesis Cell-Plate Syntaxin Silenced on DREM Path D10 (At1g08560)"
+      ],
+      "visual_motifs": [
+        "Crimson cell-division bridge lowered offline by MYB3R during repair"
+      ],
+      "appearances": [
+        {
+          "volume": 84,
+          "accession": "OSD-510",
+          "direction": "deeply downregulated on DREM MSA-enriched path"
+        }
+      ]
+    },
+    {
+      "gene": "TAC1",
+      "symbols_seen": [
+        "TAC1"
+      ],
+      "first_volume": 85,
+      "role_archetypes": [
+        "TILLER ANGLE CONTROL 1 Outward Light-Driven Branch Regulator (At2g46610)"
+      ],
+      "visual_motifs": [
+        "Golden solar-winged IGT archer spreading lateral shoots toward light"
+      ],
+      "appearances": [
+        {
+          "volume": 85,
+          "accession": "OSD-518",
+          "direction": "promotes wider branch angles under photosynthetic light; repressed in darkness"
+        }
+      ]
+    },
+    {
+      "gene": "LAZY1",
+      "symbols_seen": [
+        "LAZY1"
+      ],
+      "first_volume": 85,
+      "role_archetypes": [
+        "CCL-Domain Upward Shoot Gravitropism Architect (At5g14090)"
+      ],
+      "visual_motifs": [
+        "Cobalt anti-gravity winch lifting lateral branches skyward"
+      ],
+      "appearances": [
+        {
+          "volume": 85,
+          "accession": "OSD-518",
+          "direction": "epistatically required for upward lateral shoot orientation"
+        }
+      ]
+    },
+    {
+      "gene": "PUCHI",
+      "symbols_seen": [
+        "PUCHI"
+      ],
+      "first_volume": 86,
+      "role_archetypes": [
+        "AP2/EREBP Lateral Root Primordium Timing Brake (At5g18560)"
+      ],
+      "visual_motifs": [
+        "Emerald collar sculpting 4-layer primordia via VLCFA lipid shields"
+      ],
+      "appearances": [
+        {
+          "volume": 86,
+          "accession": "OSD-519",
+          "direction": "activates VLCFA elongases and represses premature meristem formation"
+        }
+      ]
+    },
+    {
+      "gene": "IAA5",
+      "symbols_seen": [
+        "IAA5"
+      ],
+      "first_volume": 87,
+      "role_archetypes": [
+        "Endogenous Shoot Gravitropism Lower-Flank Indicator (At1g15580)"
+      ],
+      "visual_motifs": [
+        "Golden ratiometric tracer blazing along the lower flank of rising stalks"
+      ],
+      "appearances": [
+        {
+          "volume": 87,
+          "accession": "OSD-531",
+          "direction": "strongly upregulated in lower stem flank and depleted in upper flank within 30-60 minutes"
+        }
+      ]
+    },
+    {
+      "gene": "RBCL",
+      "symbols_seen": [
+        "RBCL"
+      ],
+      "first_volume": 88,
+      "role_archetypes": [
+        "Rubisco Large Subunit Canopy Carbon Fixer (Triticum aestivum)"
+      ],
+      "visual_motifs": [
+        "Emerald-gold carbon-fixing dynamo humming steadily inside ventilated orbital wheat leaves"
+      ],
+      "appearances": [
+        {
+          "volume": 88,
+          "accession": "OSD-622",
+          "direction": "maintains terrestrial-equivalent photosynthetic carbon assimilation across 73 days in orbit"
         }
       ]
     },
@@ -3855,6 +4256,11 @@
     }
   ],
   "consistency_flags": [
+    {
+      "gene": "TCH4",
+      "issue": "multiple visual motifs",
+      "count": 2
+    },
     {
       "gene": "MET1",
       "issue": "multiple visual motifs",
