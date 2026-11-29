@@ -3916,7 +3916,14 @@ window.COSE_GRAPHIC_NOVELS = {
       },
       "raster_plate_count": 7,
       "print_pdfs": {
-        "booklets": {}
+        "booklets": {
+          "k5": "exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_K-5_Booklet_11x8.5.pdf",
+          "ms": "exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_6-8_Booklet_11x8.5.pdf",
+          "hs": "exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_9-12_Teacher_Booklet_11x8.5.pdf"
+        },
+        "k5": "exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_K-5.pdf",
+        "ms": "exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_6-8.pdf",
+        "hs": "exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_9-12_Teacher.pdf"
       }
     },
     {
@@ -4347,7 +4354,14 @@ window.COSE_GRAPHIC_NOVELS = {
       },
       "raster_plate_count": 7,
       "print_pdfs": {
-        "booklets": {}
+        "booklets": {
+          "k5": "exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_K-5_Booklet_11x8.5.pdf",
+          "ms": "exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_6-8_Booklet_11x8.5.pdf",
+          "hs": "exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_9-12_Teacher_Booklet_11x8.5.pdf"
+        },
+        "k5": "exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_K-5.pdf",
+        "ms": "exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_6-8.pdf",
+        "hs": "exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_9-12_Teacher.pdf"
       }
     }
   ],

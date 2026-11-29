@@ -227,6 +227,7 @@ def main() -> None:
 
     curr_map_rel = "exports/pdf/CoSE_Chronicles_Teacher_NGSS_Curriculum_Map.pdf"
     cast_poster_rel = "exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf"
+    worksheets_rel = "exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf"
     payload = {
         "anthology_title": "The CoSE Chronicles: 10 Flagship Space Biology Graphic Novels",
         "anthology_subtitle": "Adventures across the ISS, the Moon, and Earth—through the eyes of Astronauts, Phytonauts, and Mission Control Scientists in Marvel & Manga Art Styles",
@@ -237,6 +238,7 @@ def main() -> None:
         "vector_studio_plates": total_vector,
         "teacher_curriculum_map_pdf": curr_map_rel if (ROOT / curr_map_rel).exists() else None,
         "cast_glossary_poster_pdf": cast_poster_rel if (ROOT / cast_poster_rel).exists() else None,
+        "student_worksheets_pdf": worksheets_rel if (ROOT / worksheets_rel).exists() else None,
         "worlds": ["ISS", "Moon", "Earth"],
         "perspectives": ["Astronaut", "Phytonaut", "Mission Control"],
         "art_families": [

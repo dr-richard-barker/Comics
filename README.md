@@ -32,6 +32,7 @@ Every completed volume is pre-compiled into publication-grade **8-page US Letter
 
 - **📋 1-Page Teacher NGSS Curriculum Map**: [`exports/pdf/CoSE_Chronicles_Teacher_NGSS_Curriculum_Map.pdf`](exports/pdf/CoSE_Chronicles_Teacher_NGSS_Curriculum_Map.pdf)
 - **🎭 1-Page Cast & 16-Term Space Biology Glossary Wall Poster**: [`exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf`](exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf)
+- **📝 10-Page Printable Student Lab Worksheet Pack**: [`exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf`](exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf) (1 photocopy-ready NGSS investigation lab sheet per volume)
 - **📚 Standard 8.5" × 11" Comic PDFs** (`exports/pdf/`): Print 8 portrait pages double-sided (**Flip on Long Edge**) at 100% scale; staple along the left gutter.
 - **📖 2-Sheet Fold-and-Staple Mini-Comics** (`exports/pdf/booklets/*_Booklet_11x8.5.pdf`): Print 4 landscape pages double-sided (**Flip on Short Edge** — `[8|1]`, `[2|7]`, `[6|3]`, `[4|5]`), fold in half, and staple twice down the spine!
 
@@ -44,7 +45,9 @@ Every completed volume is pre-compiled into publication-grade **8-page US Letter
 | **05** | **Lightning Without a Brain** | [PDF](exports/pdf/CoSE_Chronicles_Vol05_Lightning_Without_A_Brain_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol05_Lightning_Without_A_Brain_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol05_Lightning_Without_A_Brain_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol05_Lightning_Without_A_Brain_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol05_Lightning_Without_A_Brain_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol05_Lightning_Without_A_Brain_9-12_Teacher_Booklet_11x8.5.pdf) |
 | **06** | **The Red Robin Harvest** | [PDF](exports/pdf/CoSE_Chronicles_Vol06_The_Red_Robin_Harvest_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol06_The_Red_Robin_Harvest_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol06_The_Red_Robin_Harvest_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol06_The_Red_Robin_Harvest_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol06_The_Red_Robin_Harvest_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol06_The_Red_Robin_Harvest_9-12_Teacher_Booklet_11x8.5.pdf) |
 | **07** | **Alchemists of Moon Dust** | [PDF](exports/pdf/CoSE_Chronicles_Vol07_Alchemists_Of_Moon_Dust_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol07_Alchemists_Of_Moon_Dust_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol07_Alchemists_Of_Moon_Dust_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol07_Alchemists_Of_Moon_Dust_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol07_Alchemists_Of_Moon_Dust_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol07_Alchemists_Of_Moon_Dust_9-12_Teacher_Booklet_11x8.5.pdf) |
-| **08–10** | *Crew Vital · Mission Control Everywhere · The Closed-Loop Frontier* | *Interactive web edition live; print PDFs arrive upon final art pass* | — | — |
+| **08** | **Crew Vital** | [PDF](exports/pdf/CoSE_Chronicles_Vol08_Crew_Vital_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol08_Crew_Vital_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol08_Crew_Vital_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol08_Crew_Vital_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol08_Crew_Vital_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol08_Crew_Vital_9-12_Teacher_Booklet_11x8.5.pdf) |
+| **09** | **Mission Control Everywhere** | [PDF](exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_9-12_Teacher_Booklet_11x8.5.pdf) |
+| **10** | **The Closed-Loop Frontier** | [PDF](exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_9-12_Teacher_Booklet_11x8.5.pdf) |
 
 To regenerate all print PDFs, saddle-stitch booklets, and the Teacher NGSS Map locally:
 
@@ -54,6 +57,7 @@ python3 scripts/export_novels_pdf.py --level ms --only-complete --booklet
 python3 scripts/export_novels_pdf.py --level hs --only-complete --booklet
 python3 scripts/export_curriculum_map_pdf.py
 python3 scripts/export_cast_glossary_poster_pdf.py
+python3 scripts/export_student_worksheets_pdf.py
 python3 scripts/build_graphic_novels.py --verify
 ```
 

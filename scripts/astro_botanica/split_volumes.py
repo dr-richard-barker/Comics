@@ -127,24 +127,44 @@ def as_strings(v) -> list[str]:
 # Page coverage
 # ----------------------------------------------------------------------------
 PAGE_HEAD = re.compile(
-    r"^(?:-\s*)?(?:#{2,4}\s*|\*\*)\s*Pages?\s+(\d+)(?:\s*(?:[–—-]|to|&|and)\s*(\d+))?", re.M | re.I)
+    r"(?:"
+    r"^(?:-\s*)?(?:#{2,4}\s*(?:(?:Left|Right)\s+Spread\s*[\(:—–-]+\s*)?|\*\*?\s*(?:(?:Left|Right)\s+Spread\s*[\(:—–-]+\s*)?)\s*Pages?\s+(\d+)(?:\s*(?:[–—-]|to|&|and)\s*(\d+))?"
+    r"|"
+    r"^\s*-\s*\*\*Panel\s*\d+\s*[\[\(]\s*Pages?\s+(\d+)(?:\s*[–—-]\s*(\d+))?"
+    r")",
+    re.M | re.I,
+)
 
 
 def page_coverage(text: str) -> dict:
-    covered: set[int] = set()
-    ranges = []
-    headings = 0
+    spans: list[tuple[int, int]] = []
     for m in PAGE_HEAD.finditer(text):
-        a = int(m.group(1))
-        b = int(m.group(2)) if m.group(2) else a
+        a_s = m.group(1) or m.group(3)
+        b_s = m.group(2) or m.group(4)
+        a = int(a_s)
+        b = int(b_s) if b_s else a
         if not (1 <= a <= PAGES_PER_VOLUME) or b < a or b > PAGES_PER_VOLUME:
             continue
-        headings += 1
+        spans.append((a, b))
+
+    fine_covered: set[int] = set()
+    fine_headings = 0
+    for a, b in spans:
+        if b - a <= 1:
+            fine_covered.update(range(a, b + 1))
+            fine_headings += 1
+
+    covered: set[int] = set()
+    ranges = []
+    for a, b in spans:
         covered.update(range(a, b + 1))
-        # 2-page spans are normal double-page spreads; longer spans are condensed.
-        if b - a >= 2:
+        # 2-page spans are normal double-page spreads; longer spans are condensed
+        # ONLY if not already subdivided into 1–2 page child headings below them.
+        if b - a >= 2 and not set(range(a, b + 1)).issubset(fine_covered):
             ranges.append(f"{a}-{b}")
-    panels = len(re.findall(r"\*\*Panel\s*\d+", text, re.I))
+
+    headings = fine_headings if fine_headings >= len(ranges) else len(spans)
+    panels = len(re.findall(r"\*\*Panel\s*\d+|\*Panel\s*\d+", text, re.I))
     spreads = len(re.findall(r"double[- ]page spread", text, re.I))
     return {
         "page_headings": headings,
@@ -185,7 +205,8 @@ def parse_title(header: str) -> str | None:
     for lab in ("Chapter Title", "Title"):
         v = labeled(header, lab)
         if v:
-            return strip_md(v)
+            cleaned = re.sub(r"^Vol\.?\s*\d+\s*[—–-]+\s*", "", strip_md(v)).strip()
+            return cleaned or strip_md(v)
     v = labeled(header, "Volume")
     if v:
         m = re.search(r"(?:Vol\.\s*)?\d+\s*[—–-]+\s*(.+)", strip_md(v))

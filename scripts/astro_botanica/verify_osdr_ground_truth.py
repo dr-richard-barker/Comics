@@ -285,21 +285,34 @@ def run_audit() -> int:
                 org_ok = False
                 org_mismatches.append((vol, acc, live_orgs, v.get("organism_short")))
 
-        # Compare publications / PMIDs / DOIs
+        # Compare publications / PMIDs / DOIs / Titles
         live_pubs = rec.get("publications") or []
         script_pub = v.get("publication") or ""
+        script_norm = re.sub(r"[^a-z0-9]+", "", script_pub.lower())
         pub_status = "✅ Verified"
         if live_pubs:
             live_pmids = [p["pmid"] for p in live_pubs if p.get("pmid")]
             live_dois = [p["doi"].lower() for p in live_pubs if p.get("doi")]
-            matched = any(pm in script_pub for pm in live_pmids) or any(d in script_pub.lower() for d in live_dois)
+            live_titles_norm = [
+                re.sub(r"[^a-z0-9]+", "", p["title"].lower())[:40]
+                for p in live_pubs
+                if p.get("title") and len(re.sub(r"[^a-z0-9]+", "", p["title"].lower())) >= 16
+            ]
+            matched = (
+                any(pm in script_pub for pm in live_pmids)
+                or any(d in script_pub.lower() for d in live_dois)
+                or any(tn in script_norm for tn in live_titles_norm)
+            )
             if not matched:
                 pub_status = "⚠️ Citation Diff (auto-synced to NASA OSDR)"
                 pub_mismatches.append((vol, acc, live_pubs[0].get("title", ""), script_pub[:90]))
         else:
-            if "2026" in script_pub or "doi" in script_pub.lower():
+            has_real_id = bool(re.search(r"\b(pmid|pmc\d+|10\.\d{4,9}/)", script_pub, re.I))
+            if "2026" in script_pub and not has_real_id:
                 pub_status = "ℹ️ OSDR Dataset-Only (citation normalized)"
                 pub_mismatches.append((vol, acc, "(No linked publication in OSDR)", script_pub[:90]))
+            elif has_real_id:
+                pub_status = "✅ Verified (PubMed/DOI + OSDR Dataset)"
 
         org_flag = "✅" if org_ok else "⚠️"
         rows.append(

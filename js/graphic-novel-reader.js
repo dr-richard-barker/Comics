@@ -20,6 +20,43 @@
   let filterPov = "all";
   let filterStyle = "all";
 
+  const COLLECTED_KEY = "cose_chronicles_collected_v1";
+
+  function loadCollectedSet() {
+    try {
+      const raw = localStorage.getItem(COLLECTED_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(arr) ? arr : []);
+    } catch (_) {
+      return new Set();
+    }
+  }
+
+  function saveCollectedSet(set) {
+    try {
+      localStorage.setItem(COLLECTED_KEY, JSON.stringify(Array.from(set)));
+    } catch (_) {}
+  }
+
+  function markCollected(novelId) {
+    const s = loadCollectedSet();
+    if (!s.has(novelId)) {
+      s.add(novelId);
+      saveCollectedSet(s);
+    }
+  }
+
+  function toggleCollected(novelId) {
+    const s = loadCollectedSet();
+    if (s.has(novelId)) s.delete(novelId);
+    else s.add(novelId);
+    saveCollectedSet(s);
+  }
+
+  function resetCollected() {
+    saveCollectedSet(new Set());
+  }
+
   const SPEAKER_COLORS = {
     "doc-b": "#0f7f9f",
     "sprout": "#15803d",
@@ -74,6 +111,11 @@
     const worldEmoji = { ISS: "🛰️", Moon: "🌙", Earth: "🌍" };
     const povEmoji = { Astronaut: "👩‍🚀", Phytonaut: "🌱", "Mission Control": "📡" };
 
+    const collected = loadCollectedSet();
+    const collectedCount = collected.size;
+    const totalCount = GN_DATA.novels.length;
+    const collectedPct = Math.round((collectedCount / Math.max(1, totalCount)) * 100);
+
     const cardsHtml = filtered
       .map((n) => {
         const famBadge = n.art_style_family === "marvel" ? "💥 MARVEL" : "🗾 MANGA";
@@ -90,9 +132,10 @@
         const pdfBtnHtml = directPdf
           ? `<a class="btn-gn-pdf-quick" href="${esc(directPdf)}" target="_blank" rel="noopener" download title="Download 8-page 8.5&quot;×11&quot; Print Comic PDF (${esc(levelShort)})">📥 ${esc(levelShort)} PDF</a>`
           : "";
+        const isDone = collected.has(n.id);
 
         return `
-          <article class="gn-cover-card gn-family-${n.art_style_family}" data-open-novel="${n.id}" style="--gn-color:${n.theme_color}; --gn-accent:${n.accent_color}">
+          <article class="gn-cover-card gn-family-${n.art_style_family} ${isDone ? "gn-collected" : ""}" data-open-novel="${n.id}" style="--gn-color:${n.theme_color}; --gn-accent:${n.accent_color}">
             <div class="gn-cover-art-wrap">
               ${renderCoverVisual(n)}
               <div class="gn-cover-masthead">
@@ -111,7 +154,10 @@
               </div>
             </div>
             <div class="gn-cover-body">
-              <div class="gn-meta-chips">${worldsHtml}${povsHtml}</div>
+              <div class="gn-meta-chips">
+                ${worldsHtml}${povsHtml}
+                <button class="gn-stamp-toggle ${isDone ? "done" : ""}" type="button" data-toggle-collect="${n.id}" title="${isDone ? "Mission Completed — click to unmark" : "Mark this volume as read & collected"}">${isDone ? "🏆 Collected" : "☐ Collect"}</button>
+              </div>
               <p class="gn-tagline">${esc(n.tagline)}</p>
               <p class="gn-find-preview"><strong>Big Find:</strong> ${esc(n.big_finds[0])}</p>
               <div class="gn-cover-cta">
@@ -130,6 +176,16 @@
     const castPosterHtml = GN_DATA.cast_glossary_poster_pdf
       ? `<a class="gn-stat-pill gn-stat-link" href="${esc(GN_DATA.cast_glossary_poster_pdf)}" target="_blank" rel="noopener" download>🎭 Cast &amp; 16-Term Glossary Poster (PDF)</a>`
       : "";
+    const worksheetsHtml = GN_DATA.student_worksheets_pdf
+      ? `<a class="gn-stat-pill gn-stat-link" href="${esc(GN_DATA.student_worksheets_pdf)}" target="_blank" rel="noopener" download>📝 10-Page Student Lab Worksheets (PDF)</a>`
+      : "";
+
+    const stampPillsHtml = GN_DATA.novels
+      .map((n) => {
+        const done = collected.has(n.id);
+        return `<button class="gn-mini-stamp ${done ? "done" : ""}" type="button" data-open-novel-stamp="${n.id}" style="--stamp-col:${n.theme_color}" title="Vol. ${String(n.volume).padStart(2, "0")}: ${esc(n.title)}${done ? " (Collected!)" : ""}">V${String(n.volume).padStart(2, "0")}${done ? " ✓" : ""}</button>`;
+      })
+      .join("");
 
     root.innerHTML = `
       <section class="gn-showcase-banner">
@@ -147,8 +203,23 @@
             <span class="gn-stat-pill">🔗 92 Linked Open-Source Repos</span>
             ${teacherMapHtml}
             ${castPosterHtml}
+            ${worksheetsHtml}
           </div>
         </div>
+      </section>
+
+      <section class="gn-collector-bar" aria-label="Collector Mission Checklist Progress">
+        <div class="gn-collector-head">
+          <div>
+            <strong>🏆 Collector's Mission Log: ${collectedCount} / ${totalCount} Volumes Completed</strong>
+            <span class="gn-collector-sub">${collectedCount === totalCount ? "🎉 ALL 10 MISSIONS COMPLETE — Certified Space Biologist!" : "Reach Page 6 of any novel (or click ☐ Collect) to earn its mission stamp!"}</span>
+          </div>
+          ${collectedCount > 0 ? `<button class="gn-tool-btn gn-reset-btn" type="button" id="btn-gn-reset-collect">↺ Reset Stamps</button>` : ""}
+        </div>
+        <div class="gn-progress-track" role="progressbar" aria-valuenow="${collectedCount}" aria-valuemin="0" aria-valuemax="${totalCount}">
+          <div class="gn-progress-fill" style="width:${collectedPct}%"></div>
+        </div>
+        <div class="gn-mini-stamps-row">${stampPillsHtml}</div>
       </section>
 
       <div class="gn-filter-deck" aria-label="Filter Flagship Graphic Novels">
@@ -199,9 +270,23 @@
         render();
       })
     );
+    root.querySelectorAll("[data-toggle-collect]").forEach((btn) =>
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleCollected(btn.getAttribute("data-toggle-collect"));
+        render();
+      })
+    );
+    root.querySelectorAll("[data-open-novel-stamp]").forEach((btn) =>
+      btn.addEventListener("click", () => openNovel(btn.getAttribute("data-open-novel-stamp"), 1))
+    );
+    document.getElementById("btn-gn-reset-collect")?.addEventListener("click", () => {
+      resetCollected();
+      render();
+    });
     root.querySelectorAll("[data-open-novel]").forEach((card) =>
       card.addEventListener("click", (e) => {
-        if (e.target && e.target.closest(".btn-gn-pdf-quick")) return;
+        if (e.target && (e.target.closest(".btn-gn-pdf-quick") || e.target.closest(".gn-stamp-toggle"))) return;
         openNovel(card.getAttribute("data-open-novel"), 1);
       })
     );
@@ -337,6 +422,20 @@
       ? `<div class="gn-print-pack-bar"><span class="gn-print-pack-label">🖨️ Ready-to-Print 8.5"×11" PDFs:</span>${printPackLinks.join("")}</div>`
       : "";
 
+    // Auto-award mission stamp when reader reaches final page (Page 6) or Webtoon Scroll
+    if (activePageNum >= novel.pages.length || readerLayout === "scroll") {
+      markCollected(novel.id);
+    }
+    const collectedNow = loadCollectedSet();
+    const isThisCollected = collectedNow.has(novel.id);
+
+    const debriefStampHtml = `
+      <div class="gn-debrief-stamp-bar">
+        <span>${isThisCollected ? `🏆 <strong>Volume ${String(novel.volume).padStart(2, "0")} Stamp Earned!</strong> (${collectedNow.size} / ${GN_DATA.novels.length} Collected)` : `Read through Page 6 or click to log Volume ${String(novel.volume).padStart(2, "0")} in your Collector's Mission Log:`}</span>
+        <button class="gn-tool-btn ${isThisCollected ? "active" : ""}" type="button" id="btn-gn-reader-collect">${isThisCollected ? "🏆 Collected ✓" : "☐ Mark Mission Complete"}</button>
+      </div>
+    `;
+
     root.innerHTML = `
       <div class="gn-reader-shell ${stateClasses}" style="--gn-color:${novel.theme_color}; --gn-accent:${novel.accent_color}">
         <!-- Sticky Reader Toolbar -->
@@ -417,6 +516,7 @@
 
         <!-- Mission Debrief & Cross-Linked Source Research -->
         <section class="gn-debrief-section">
+          ${debriefStampHtml}
           <div>
             <h3 style="margin:0 0 8px;">🌟 Mission Debrief: Key Scientific Breakthroughs in Volume ${String(novel.volume).padStart(2, "0")}</h3>
             <ul class="gn-debrief-finds">
@@ -558,6 +658,11 @@
       b.addEventListener("click", () => goPage(Number(b.getAttribute("data-gn-page"))))
     );
 
+    document.getElementById("btn-gn-reader-collect")?.addEventListener("click", () => {
+      toggleCollected(novel.id);
+      render();
+    });
+
     root.querySelectorAll("[data-jump-archive]").forEach((btn) =>
       btn.addEventListener("click", () => {
         const cid = btn.getAttribute("data-jump-archive");
@@ -613,7 +718,75 @@
     }
   }
 
+  function renderPrintHub() {
+    const hub = document.getElementById("cose-print-hub");
+    if (!hub || !GN_DATA) return;
+
+    const mapUrl = GN_DATA.teacher_curriculum_map_pdf;
+    const posterUrl = GN_DATA.cast_glossary_poster_pdf;
+    const wsUrl = GN_DATA.student_worksheets_pdf;
+
+    const rowsHtml = GN_DATA.novels
+      .map((n) => {
+        const p = n.print_pdfs || {};
+        const bk = p.booklets || {};
+        const cell = (stdUrl, bkUrl) => {
+          if (!stdUrl) return `<span class="ph-pending">Finalizing plates</span>`;
+          return `<a class="ph-link" href="${esc(stdUrl)}" target="_blank" rel="noopener" download>PDF</a>${bkUrl ? ` · <a class="ph-link ph-bk" href="${esc(bkUrl)}" target="_blank" rel="noopener" download>Booklet</a>` : ""}`;
+        };
+        return `
+          <tr>
+            <td><span class="ph-vol-pill" style="background:${n.theme_color}">V${String(n.volume).padStart(2, "0")}</span></td>
+            <td>
+              <strong>${esc(n.title)}</strong><br>
+              <span class="ph-sub">${esc(n.subtitle)} · <code>${esc(n.ngss)}</code></span>
+            </td>
+            <td>${cell(p.k5, bk.k5)}</td>
+            <td>${cell(p.ms, bk.ms)}</td>
+            <td>${cell(p.hs, bk.hs)}</td>
+          </tr>
+        `;
+      })
+      .join("");
+
+    hub.innerHTML = `
+      <section class="gn-print-hub">
+        <div class="gn-print-hub-head">
+          <div>
+            <p class="gn-banner-eyebrow" style="margin-bottom:4px;">🖨️ Classroom Print &amp; Educator Resource Center</p>
+            <h2 style="margin:0 0 6px;">One-Stop 8.5" × 11" Print Comics, Folded Booklets &amp; Lab Pack</h2>
+            <p style="margin:0; font-size:0.9rem; color:var(--fg-secondary);">
+              Print full-size <strong>8-page 8.5" × 11" comics</strong> double-sided (<em>Flip on Long Edge</em>), or print <strong>2-sheet Fold-and-Staple Booklets</strong> double-sided (<em>Flip on Short Edge</em>), fold in half, and staple the spine!
+            </p>
+          </div>
+        </div>
+
+        <div class="gn-hub-companion-grid">
+          ${mapUrl ? `<a class="gn-hub-card" href="${esc(mapUrl)}" target="_blank" rel="noopener" download><span class="gn-hub-ico">📋</span><div><strong>1-Page Teacher NGSS Curriculum Map</strong><span>All 10 volumes, NGSS standards, equations &amp; clickable portal links</span></div></a>` : ""}
+          ${posterUrl ? `<a class="gn-hub-card" href="${esc(posterUrl)}" target="_blank" rel="noopener" download><span class="gn-hub-ico">🎭</span><div><strong>Cast &amp; 16-Term Glossary Wall Poster</strong><span>Meet all 6 CoSE heroes &amp; all 16 space biology concepts on 1 sheet</span></div></a>` : ""}
+          ${wsUrl ? `<a class="gn-hub-card" href="${esc(wsUrl)}" target="_blank" rel="noopener" download><span class="gn-hub-ico">📝</span><div><strong>10-Page Student Lab Worksheets Pack</strong><span>1 photocopy-ready NGSS prediction, simulator table &amp; equation sheet/vol</span></div></a>` : ""}
+        </div>
+
+        <div class="gn-hub-table-wrap">
+          <table class="gn-hub-table">
+            <thead>
+              <tr>
+                <th>Vol</th>
+                <th>Flagship Graphic Novel &amp; NGSS Standards</th>
+                <th>🌱 K–5 Explorer</th>
+                <th>🔬 6–8 Investigator</th>
+                <th>🚀 9–12+ Teacher</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      </section>
+    `;
+  }
+
   function render() {
+    renderPrintHub();
     const root = document.getElementById("graphic-novels-stage");
     if (!root || !GN_DATA) return;
     if (!activeNovelId) {

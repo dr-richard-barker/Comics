@@ -20,8 +20,8 @@
 | **06** | **THE RED ROBIN HARVEST**: *Tomatoes of the Orbital Garden* | ISS, Earth | Astronaut, Phytonaut | Botanical Iyashikei / Ghibli Watercolor Manga | 7/7 AI WebP + 0/7 Vector Art Studio |
 | **07** | **ALCHEMISTS OF MOON DUST**: *Myco & the Living Habitat* | Moon, Earth | Phytonaut, Astronaut | Marvel Solarpunk / Mythic Graphic Novel | 7/7 AI WebP + 0/7 Vector Art Studio |
 | **08** | **CREW VITAL**: *The Molecular Counterattack* | ISS, Earth | Astronaut, Mission Control | Bio-Action Medical Manga (Cells at Work! Style) | 7/7 AI WebP + 0/7 Vector Art Studio |
-| **09** | **MISSION CONTROL EVERYWHERE**: *The Citizen-Scientist Uprising* | Earth, ISS | Mission Control | Modern Marvel Pop-Art (Spider-Verse Energy) | 6/7 AI WebP + 1/7 Vector Art Studio |
-| **10** | **THE CLOSED-LOOP FRONTIER**: *Architects of Artemis City* | Earth, ISS, Moon | Astronaut, Phytonaut, Mission Control | Marvel Cinematic Crossover Event | 5/7 AI WebP + 2/7 Vector Art Studio |
+| **09** | **MISSION CONTROL EVERYWHERE**: *The Citizen-Scientist Uprising* | Earth, ISS | Mission Control | Modern Marvel Pop-Art (Spider-Verse Energy) | 7/7 AI WebP + 0/7 Vector Art Studio |
+| **10** | **THE CLOSED-LOOP FRONTIER**: *Architects of Artemis City* | Earth, ISS, Moon | Astronaut, Phytonaut, Mission Control | Marvel Cinematic Crossover Event | 7/7 AI WebP + 0/7 Vector Art Studio |
 
 ---
 
@@ -697,7 +697,7 @@
 - **Science Data HUD:** **Student Rocketry & FAIR OSDR Curricula** — `Wet-Lab Launch Phenotype + ABCD + OSDR Jupyter PCA = Discovery` (AIRI · MadWest Rockets · FAIR Open Notebooks · *madwest-astrobotany, AIRI & OSDR_jupyter_book.io*)
 
 #### Page 6 (Act III — One Planet, One Mission Control) — A Global Constellation Linked to Orbit
-- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-06.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `CONNECTED!!`
+- **Art Plate:** `assets/novels/vol-09-mission-control-everywhere/page-06.webp` (AI-Illustrated WebP) · **SFX:** `CONNECTED!!`
 - **Director's Camera & Lighting:** Uplifting orbital pop-art finale! Viewed from low Earth orbit, glowing golden-cyan arcs link hundreds of illuminated classrooms across every continent directly up to the ISS while Doc B and Pixel celebrate. Radiant orbital sapphire Earth laced with glowing gold and emerald citizen-science telemetry arcs under a sparkling starfield.
 - **Pacing & Data Story:** Heart-swelling solidarity—setting the grand stage for Volume 10's ultimate crossover finale! *Connects InfoGenius visual storytelling and CoSE open phenomics to Volume 10's Artemis City grand synthesis.*
 - **Narration (6–8):** SCIENCE FOR EVERYONE. Open tools, free calibration cards, and shared NASA data turn every curious mind into a space biologist.
@@ -764,7 +764,7 @@
 - **Science Data HUD:** **Closed-Loop Bioregenerative Life Support** — `Crew (CO₂ + Waste) → Crops + Myco → Crew (O₂ + Food + H₂O)` (Zero-Waste Multi-Species Habitat Coupling · *DeepSpaceAg & CoSE_Cloud*)
 
 #### Page 5 (Act III — Dawn Over the South Pole) — Surviving the Night, Welcoming the Sun
-- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-05.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `DAWN BREAKS!`
+- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-05.webp` (AI-Illustrated WebP) · **SFX:** `DAWN BREAKS!`
 - **Director's Camera & Lighting:** Radiant golden-hour Marvel splash! The first blinding rays of lunar sunrise ignite tall solar towers atop Shackleton Rim after 336 hours of darkness, illuminating the glowing emerald and ruby skylight domes of Artemis City. Blazing molten-gold sunlight piercing razor-black lunar shadows, catching glittering ice frost melting off tower ridges and emerald dome glow below.
 - **Pacing & Data Story:** Emotional crescendo—victory earned through science, teamwork, and persistence. *Celebrates CoSE Academy's educational impact: when learners see systems survive real constraints in simulations, curiosity turns into mastery.*
 - **Narration (6–8):** FIRST LUNAR NIGHT CONQUERED. Solar power surges back to 100%, greenhouses overflow with fresh harvest, and Earth Mission Control erupts in cheers!
@@ -773,7 +773,7 @@
 - **Science Data HUD:** **Play to Discover: Systems Mastery** — `Hypothesis → Live Simulation → Systems Insight → Flight Design` (CoSE Academy & CoSE Cloud Open Ecosystem · *dr-richard-barker & CoSE_Cloud*)
 
 #### Page 6 (Act III — To Earth, The Moon, and Beyond) — The Living Bridge to the Stars
-- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-06.webp` (Marvel/Manga Vector Art Studio) · **SFX:** `TO THE STARS!`
+- **Art Plate:** `assets/novels/vol-10-the-closed-loop-frontier/page-06.webp` (AI-Illustrated WebP) · **SFX:** `TO THE STARS!`
 - **Director's Camera & Lighting:** Unforgettable full-bleed Marvel Crossover Grand Finale! Inside a vast panoramic lunar conservatory dome blooming with tomatoes, wheat, Arabidopsis, and glowing golden mushrooms—Commander Astra, Doc B, Pixel, Sprout, Myco, and Statolith gaze out together toward bright sapphire Earth and distant crimson Mars. Golden conservatory warmth meeting endless velvet starlight, blue Earthshine, and a distant ruby glint of Mars.
 - **Pacing & Data Story:** Timeless, inspiring send-off inviting the reader to become the next explorer in the 114-issue archive and live simulators! *Directly hands the torch to the reader: explore all 114 underlying open-source projects, launch live tools, and join the open-science frontier.*
 - **Narration (6–8):** FROM ONE TINY SPROUT TO ARTEMIS CITY. Humans, plants, fungi, and open science united—carrying Earth's living circle into the cosmos.
