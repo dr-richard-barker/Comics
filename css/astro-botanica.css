@@ -607,6 +607,29 @@
   margin-right: 6px;
 }
 
+.ab-page-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ab-page-art-pill {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-line);
+  color: var(--fg-secondary);
+}
+
+.ab-page-art-pill.is-raster {
+  background: linear-gradient(135deg, #059669, #0284c7);
+  border-color: transparent;
+  color: #ffffff;
+}
+
 .ab-page-acc-badge {
   font-family: monospace;
   color: #0284c7;
@@ -619,10 +642,13 @@
   background: #09090b;
 }
 
-.ab-spread-canvas svg {
+.ab-spread-canvas svg,
+.ab-spread-canvas .ab-spread-img {
   width: 100%;
+  aspect-ratio: 1400 / 788;
   height: auto;
   display: block;
+  object-fit: cover;
 }
 
 /* Lettering Layer — Disjoint Geometry (Zero Overlap with Panel 3 Telemetry) */
@@ -684,7 +710,8 @@
 .ab-speech-balloon {
   background: rgba(255, 255, 255, 0.97);
   color: #09090b;
-  border: 2.5px solid #09090b;
+  border: 2.5px solid var(--speaker-color, #09090b);
+  border-left-width: 6px;
   border-radius: 14px;
   padding: 8px 13px;
   max-width: 100%;
@@ -693,8 +720,8 @@
 
 .ab-speaker-pill {
   display: inline-block;
-  background: #09090b;
-  color: #38bdf8;
+  background: var(--speaker-color, #09090b);
+  color: #ffffff;
   font-size: 0.64rem;
   font-weight: 800;
   font-family: 'JetBrains Mono', monospace;
@@ -723,7 +750,8 @@
   display: none !important;
 }
 
-.ab-hide-hud .ab-data-hud-bar {
+.ab-hide-hud .ab-data-hud-bar,
+.ab-hide-hud .ab-director-strip {
   display: none !important;
 }
 
@@ -742,16 +770,39 @@
 
 .ab-hud-headline {
   margin: 0 0 6px;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 800;
   color: #0284c7;
 }
 
+.ab-hud-eq-row,
 .ab-hud-detail-row {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
   margin-bottom: 6px;
+}
+
+.ab-hud-eq {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 5px;
+  background: #090d16;
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.ab-hud-metric {
+  font-size: 0.77rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 5px;
+  background: color-mix(in srgb, #059669 15%, var(--bg-card));
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: var(--fg-primary);
 }
 
 .ab-hud-pill {

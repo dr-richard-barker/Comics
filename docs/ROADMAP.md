@@ -44,3 +44,12 @@ This document records the completed engineering milestones for the **CoSE Scienc
 - **Completed Deliverables:**
   - Interactive Classroom Tankōbon Booklet Exporter ([js/astro-botanica-export.js](file:///Users/drb_laptop/Documents/Comics/js/astro-botanica-export.js)).
   - Automated HTML + US Letter ReportLab PDF Arc Curriculum Pack compiler ([scripts/astro_botanica/build_classroom_packs.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_classroom_packs.py) `--pdf --verify`), generating all **5 standalone `.html` and `.pdf` Classroom Arc Curriculum Books** under `docs/astro-botanica/classroom_packs/` with 1-click download buttons in `#view-educator`.
+
+---
+
+### TODO-6: Hybrid Flagship + Multi-Layout Interior Page Engine (`v3`) & AI Splash Plates
+- **Status:** `COMPLETED ✅ (All 2,713 Interior Pages Upgraded + First Batch of 7 Widescreen 1400×788 AI Splash Plates Live)`
+- **Completed Deliverables:**
+  - Upgraded [scripts/optimize_astro_botanica_assets.py](file:///Users/drb_laptop/Documents/Comics/scripts/optimize_astro_botanica_assets.py) (`--ingest-pages`) and [data/astro_botanica_pages_manifest.json](file:///Users/drb_laptop/Documents/Comics/data/astro_botanica_pages_manifest.json) for `1400×788` interior WebP plates (`Vol. 01` P1 & P29–30, `Vol. 45` P1, `Vol. 51` P1, `Vol. 68` P1, `Vol. 74` P1, `Vol. 79` P1; additional tentpole plates can be ingested anytime with `--ingest-pages`).
+  - Upgraded [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) and [js/astro-botanica-art-studio.js](file:///Users/drb_laptop/Documents/Comics/js/astro-botanica-art-studio.js) (`v3`) with 5 dynamic layout modes (`splash`, `split-2`, `manga-3-wide`, `manga-3-tall`, `infographic`), 14 bespoke scene archetypes (`0` identical adjacent spreads across `2,713` pages), role-colored speech balloons, rotated SFX, page-specific Science Data HUDs, and Storyboard Choreography strips.
+

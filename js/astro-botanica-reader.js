@@ -79,7 +79,25 @@
     return `<div class="ab-cover-fallback"><h3>Vol. ${volume.volume}</h3><p>${esc(volume.title)}</p></div>`;
   }
 
+  const SPEAKER_ROLE_COLORS = {
+    scientist: "#0f7f9f",
+    astronaut: "#dc2626",
+    gene: "#7c3aed",
+    plant: "#15803d"
+  };
+
+  const LAYOUT_BADGE_LABELS = {
+    splash: "🎬 Widescreen Splash",
+    "split-2": "🗾 2-Panel Duel",
+    "manga-3-wide": "🗾 3-Panel Cinema",
+    "manga-3-tall": "🗾 3-Panel Hero",
+    infographic: "📊 OSDR Infographic"
+  };
+
   function renderSpreadVisual(volume, page) {
+    if (page.art && page.art.has_raster && page.art.path) {
+      return `<img src="${esc(page.art.path)}" alt="${esc(volume.title)} — Page ${esc(page.page_label)}: ${esc(page.page_title || page.act || "")}" class="ab-spread-img" width="${page.art.width || 1400}" height="${page.art.height || 788}" loading="lazy" decoding="async">`;
+    }
     if (window.AstroBotanicaArtStudio && typeof window.AstroBotanicaArtStudio.renderMangaPageSpread === "function") {
       return window.AstroBotanicaArtStudio.renderMangaPageSpread(volume, page);
     }
@@ -135,6 +153,7 @@
   function renderShowcase(root) {
     const filtered = getFilteredVolumes();
     const rasterCount = (AB_DATA.volumes || []).filter((v) => v.cover && v.cover.has_raster).length;
+    const rasterPageCount = AB_DATA.raster_page_count || 0;
     const verifiedCount = AB_DATA.osdr_verified_count || 88;
     const totalSamples = AB_DATA.total_samples_verified || 3787;
     const masteredSet = loadMasteredSet();
@@ -221,7 +240,8 @@
           <div class="ab-banner-stats">
             <span class="ab-stat-pill ab-stat-highlight">✅ ${verifiedCount}/90 NASA OSDR API Verified</span>
             <span class="ab-stat-pill">🧪 ${totalSamples.toLocaleString()} Verified Biological Samples</span>
-            <span class="ab-stat-pill">✨ ${rasterCount} Tankōbon Covers + ${90 - rasterCount} Vector Studio</span>
+            <span class="ab-stat-pill">✨ ${rasterCount} Tankōbon Covers${rasterPageCount ? ` + ${rasterPageCount} AI Splash Plates` : ""}</span>
+            <span class="ab-stat-pill">🎬 2,713 Multi-Layout Comic Pages</span>
             <span class="ab-stat-pill">🧬 ${Object.keys(AB_DATA.gene_index || {}).length} Indexed Molecular Actors</span>
             <span class="ab-stat-pill ab-stat-mastery">🏆 ${masteredSet.size} / 90 Missions Mastered</span>
           </div>
@@ -610,14 +630,24 @@
   function renderPageArticle(volume, page) {
     const capText = page.caption || "Orbital transcriptomic recording in progress.";
     const rawDialogs = page.dialogue || [];
+    const vis = page.visual || {};
+    const hud = page.data_hud || {};
+    const hasRaster = Boolean(page.art && page.art.has_raster);
+    const layoutBadge = hasRaster
+      ? "🎨 AI Splash Plate"
+      : LAYOUT_BADGE_LABELS[vis.layout_mode] || "🗾 Multi-Panel Spread";
+    const sfxRot = typeof vis.sfx_rotate === "number" ? vis.sfx_rotate : -5;
+
     const bubblesHtml = rawDialogs
       .slice(0, 2)
       .map((d, i) => {
         const isObj = d && typeof d === "object";
         const speaker = isObj ? d.speaker || "Mission Specialist" : i === 0 ? "Mission Scientist" : "GeneLab Analyst";
         const text = isObj ? d.text : String(d || "");
+        const role = isObj && d.role ? d.role : "scientist";
+        const roleColor = SPEAKER_ROLE_COLORS[role] || "#0f7f9f";
         return `
-          <div class="ab-speech-balloon">
+          <div class="ab-speech-balloon" style="--speaker-color: ${roleColor}">
             <span class="ab-speaker-pill">${esc(speaker)}</span>
             <p class="ab-speech-text">“${esc(text)}”</p>
           </div>
@@ -625,22 +655,16 @@
       })
       .join("");
 
-    const panelsHtml = (page.panels || []).length
-      ? `
-        <div class="ab-panels-breakdown">
-          ${page.panels
-            .map(
-              (pan) => `
-              <div class="ab-panel-beat">
-                <span class="ab-panel-num">PANEL ${pan.panel_number}${pan.shot ? ` · ${esc(pan.shot)}` : ""}</span>
-                <p>${esc(pan.description)}</p>
-              </div>
-            `
-            )
-            .join("")}
-        </div>
-      `
-      : `<p class="ab-hud-desc">${esc(page.summary || "Ground vs Spaceflight validation with multi-sample biological replicates.")}</p>`;
+    const hudHeadline = hud.headline || `${volume.accession} · ${volume.study_domain || "Spaceflight Botany"}`;
+    const hudEq = hud.equation || `${volume.accession}${volume.sample_count ? ` (n=${volume.sample_count})` : ""}`;
+    const hudMetric = hud.metric || `${volume.world || "ISS"} vs. 1g Ground Control`;
+    const hudExplanation = hud.explanation || page.summary || "Ground vs. Spaceflight validation with multi-sample biological replicates.";
+    const storyboardNote =
+      hud.storyboard_note ||
+      (page.panels || [])
+        .slice(0, 3)
+        .map((pan) => `P${pan.panel_number}: ${pan.description}`)
+        .join(" | ");
 
     return `
       <article class="ab-page-article">
@@ -649,7 +673,10 @@
             <span class="ab-page-act-tag">${esc(shortActLabel(page.act, page.act_num))}</span>
             <span>Page ${esc(page.page_label)} of ${volume.pages.length}${page.page_title ? ` — ${esc(page.page_title)}` : ` · ${esc(page.act || volume.title)}`}</span>
           </div>
-          <span class="ab-page-acc-badge">NASA OSDR: ${esc(volume.accession)}${volume.sample_count ? ` · n=${volume.sample_count}` : ""}</span>
+          <div class="ab-page-topbar-right">
+            <span class="ab-page-art-pill ${hasRaster ? "is-raster" : ""}">${esc(layoutBadge)}</span>
+            <span class="ab-page-acc-badge">NASA OSDR: ${esc(volume.accession)}${volume.sample_count ? ` · n=${volume.sample_count}` : ""}</span>
+          </div>
         </div>
 
         <div class="ab-spread-canvas">
@@ -657,7 +684,7 @@
           <div class="ab-lettering-layer">
             <div class="ab-top-lettering-row">
               <div class="ab-caption-box">${esc(capText)}</div>
-              ${page.sfx ? `<div class="ab-sfx-stamp">${esc(page.sfx.split("(")[0].trim())}</div>` : ""}
+              ${page.sfx ? `<div class="ab-sfx-stamp" style="transform: rotate(${sfxRot}deg)">${esc(page.sfx.split("(")[0].trim())}</div>` : ""}
             </div>
             ${bubblesHtml ? `<div class="ab-bubbles-row">${bubblesHtml}</div>` : ""}
           </div>
@@ -665,19 +692,25 @@
 
         <div class="ab-data-hud-bar">
           <div class="ab-hud-main">
-            <p class="ab-hud-headline">🔬 NASA OSDR Space Biology Telemetry · ${esc(volume.accession)} · ${esc(volume.study_domain || "Spaceflight Botany")}</p>
-            <div class="ab-hud-detail-row">
-              <span class="ab-hud-pill">🌱 <strong>Organism:</strong> ${esc(volume.organism_short || volume.organism)}</span>
-              <span class="ab-hud-pill">🛰️ <strong>Hardware:</strong> ${esc(volume.hardware_short || volume.hardware)}</span>
-              <span class="ab-hud-pill">🌌 <strong>Environment:</strong> ${esc(volume.world)}</span>
-              ${volume.sample_count ? `<span class="ab-hud-pill">🧪 <strong>Samples:</strong> n=${volume.sample_count}</span>` : ""}
+            <p class="ab-hud-headline">🔬 Science Data HUD · ${esc(hudHeadline)}</p>
+            <div class="ab-hud-eq-row">
+              <code class="ab-hud-eq">${esc(hudEq)}</code>
+              <span class="ab-hud-metric">📊 ${esc(hudMetric)}</span>
+              <span class="ab-hud-pill">🌱 ${esc(volume.organism_short || volume.organism)}</span>
+              <span class="ab-hud-pill">🛰️ ${esc(volume.hardware_short || volume.hardware)}</span>
             </div>
-            ${panelsHtml}
+            <p class="ab-hud-desc">${esc(hudExplanation)}</p>
           </div>
           <div class="ab-hud-actions">
             <a class="btn-ab-hud-link" href="${esc(volume.osdr_url)}" target="_blank" rel="noopener">🚀 NASA OSDR Study ↗</a>
           </div>
         </div>
+
+        ${
+          storyboardNote
+            ? `<div class="ab-director-strip">🎬 <strong>Storyboard Choreography:</strong> ${esc(storyboardNote)}</div>`
+            : ""
+        }
       </article>
     `;
   }

@@ -89,15 +89,27 @@
     const pageText = `${page.act || "Act I"} · Page ${page.page_label}`;
     ctx.fillText(pageText, W - ctx.measureText(pageText).width - 22, 28);
 
-    // 2. Render SVG Spread Art to Canvas
-    const svgStr = window.AstroBotanicaArtStudio.renderMangaPageSpread(volume, page);
-    const svgBlob = new Blob([svgStr], { type: "image/svg+xml;charset=utf-8" });
-    const url = URL.createObjectURL(svgBlob);
-    try {
-      const img = await loadImage(url);
-      ctx.drawImage(img, 0, TOP_H, W, ART_H);
-    } finally {
-      URL.revokeObjectURL(url);
+    // 2. Render AI WebP Plate or SVG Spread Art to Canvas
+    let drawnRaster = false;
+    if (page.art && page.art.has_raster && page.art.path) {
+      try {
+        const rImg = await loadImage(page.art.path);
+        ctx.drawImage(rImg, 0, TOP_H, W, ART_H);
+        drawnRaster = true;
+      } catch (_) {
+        drawnRaster = false;
+      }
+    }
+    if (!drawnRaster) {
+      const svgStr = window.AstroBotanicaArtStudio.renderMangaPageSpread(volume, page);
+      const svgBlob = new Blob([svgStr], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(svgBlob);
+      try {
+        const img = await loadImage(url);
+        ctx.drawImage(img, 0, TOP_H, W, ART_H);
+      } finally {
+        URL.revokeObjectURL(url);
+      }
     }
 
     // 3. Optional Manga Lettering Layer
@@ -134,20 +146,23 @@
       const firstDlg = (page.dialogue || [])[0];
       if (firstDlg) {
         const spk = typeof firstDlg === "object" ? firstDlg.speaker || "Mission Scientist" : "Mission Scientist";
+        const role = typeof firstDlg === "object" && firstDlg.role ? firstDlg.role : "scientist";
+        const roleMap = { scientist: "#0f7f9f", astronaut: "#dc2626", gene: "#7c3aed", plant: "#15803d" };
+        const roleColor = roleMap[role] || "#0f7f9f";
         const dTxt = typeof firstDlg === "object" ? firstDlg.text : String(firstDlg);
         const bx = W - 540;
         const by = TOP_H + ART_H - 132;
         ctx.fillStyle = "#ffffff";
-        ctx.strokeStyle = "#09090b";
-        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = roleColor;
+        ctx.lineWidth = 3;
         roundRectPath(ctx, bx, by, 505, 102, 14);
         ctx.fill();
         ctx.stroke();
 
-        ctx.fillStyle = "#09090b";
+        ctx.fillStyle = roleColor;
         roundRectPath(ctx, bx + 14, by + 10, Math.min(260, spk.length * 8 + 20), 20, 4);
         ctx.fill();
-        ctx.fillStyle = "#38bdf8";
+        ctx.fillStyle = "#ffffff";
         ctx.font = "800 11px 'JetBrains Mono', monospace";
         ctx.fillText(spk.toUpperCase().slice(0, 28), bx + 22, by + 24);
 
@@ -214,7 +229,10 @@
     const spreadsHtml = (volume.pages || [])
       .slice(0, 6)
       .map((p) => {
-        const spreadSvg = window.AstroBotanicaArtStudio.renderMangaPageSpread(volume, p);
+        const spreadArt =
+          p.art && p.art.has_raster && p.art.path
+            ? `<img src="${esc(p.art.path)}" alt="Page ${esc(p.page_label)}" style="width:100%;height:100%;object-fit:cover;">`
+            : window.AstroBotanicaArtStudio.renderMangaPageSpread(volume, p);
         const firstDlg = (p.dialogue || [])[0];
         const dlgNote = firstDlg
           ? `<div class="hud-dlg"><strong>💬 ${esc(typeof firstDlg === "object" ? firstDlg.speaker : "Dialogue")}:</strong> “${esc(typeof firstDlg === "object" ? firstDlg.text : firstDlg)}”</div>`
@@ -225,7 +243,7 @@
               <span><strong>AstroBotanical GeneLab Graphical Catalogue VOL ${String(volume.volume).padStart(2, "0")} (${esc(volume.accession)})</strong> — ${esc(p.act || "Act I")}</span>
               <span>Page ${esc(p.page_label)} of ${volume.pages.length}</span>
             </header>
-            <div class="sheet-art">${spreadSvg}</div>
+            <div class="sheet-art">${spreadArt}</div>
             <footer class="sheet-hud">
               <div><strong>🔬 NASA OSDR Telemetry:</strong> ${esc(volume.accession)} · <em>${esc(volume.hardware_short || volume.hardware)}</em> · ${esc(volume.world)}${volume.sample_count ? ` · n=${volume.sample_count}` : ""}</div>
               <div class="hud-desc"><strong>Narration:</strong> ${esc(p.caption || p.summary || "")}</div>

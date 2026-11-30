@@ -212,6 +212,239 @@ def extract_key_metrics(debrief_tables: list[dict], molecular_cast: list[dict]) 
     return metrics
 
 
+def classify_speaker_role(speaker: str) -> str:
+    s = (speaker or "").lower()
+    if any(k in s for k in ["astronaut", "commander", "pilot", "crew", "flight director", "launch", "wilson", "yamazaki", "wilmore", "swanson", "mcarthur", "pesquet"]):
+        return "astronaut"
+    if any(k in s for k in ["root", "seedling", "squad", "col-0", "ws", "mutant", "spore", "callus", "mizuna", "wheat", "plant", "cell"]):
+        return "plant"
+    if any(k in s for k in ["sog1", "atm", "atr", "myb", "hsfa", "phy", "uvr8", "cop1", "pin", "lazy", "tac1", "puchi", "sweet", "apx", "hsp", "ao", "atp", "sku", "arg1", "rubisco", "smr", "rad51"]):
+        return "gene"
+    return "scientist"
+
+
+SCENE_RULES: list[tuple[str, list[str]]] = [
+    ("rocket_launch", ["falcon", "shuttle", "launchpad", "liftoff", "ascent", "dragon", "rocket", "booster", "sts-", "crs-", "long march", "jiuquan", "balloon", "mcmurdo", "splashdown", "re-entry", "dock"]),
+    ("jet_parabola", ["starfighter", "f-104", "mach", "afterburner", "parabola", "parabolic", "c-9", "skytrain", "pull-up", "free-fall", "unity", "suborbital", "ellington", "runway"]),
+    ("astronaut_kft", ["kft", "fixation tube", "rnalater", "pdfu", "melfi", "-80", "glacier", "freezer", "astronaut", "plunger", "actuat", "glove", "duvetyne", "syringe", "harvest shear"]),
+    ("centrifuge_rotor", ["emcs", "centrifuge", "rotor", "rpm", "clinostat", "magnet", "tesla", "bitter", "fractional", "0.1 g", "0.3 g", "1.8 g", "spin", "wheel"]),
+    ("atmosphere_chamber", ["kpa", "hypobar", "lpgc", "anoxia", "hypoxia", "nitrogen", "water film", "submerg", "drown", "boundary layer", "airflow", "convection", "fan", "o2", "pressure"]),
+    ("regolith_horizon", ["lunar", "apollo", "regolith", "moon", "crater", "earthrise", "simulant", "mms-1", "jsc", "mojave", "basalt", "taurus", "fra mauro", "descartes", "antarctica", "eden iss", "ice shelf"]),
+    ("dna_chromatin_repair", ["double-strand", "dsb", "gamma", "irradiat", "56fe", "hze", "gcr", "sog1", "myb3r", "rad51", "brca1", "parp", "atm", "atr", "chromatin", "methyl", "5mc", "bisulfite", "wgbs", "chip-seq", "histone", "helix", "chromosome", "translocation"]),
+    ("omics_sequencer", ["illumina", "nextseq", "rnaseq", "rna-seq", "microarray", "ath1", "affymetrix", "genepix", "catma", "agilent", "pacbio", "454", "elisa", "pca", "venn", "volcano", "heatmap", "drem", "circos", "limma", "deseq", "osdr", "fastq", "cel file"]),
+    ("root_statoliths", ["statolith", "amyloplast", "columella", "pgm", "root cap", "root tip", "zone 1", "zone 2", "root hair", "prx44", "lateral root", "primordium", "puchi", "pericycle", "90°", "90-degree", "gravistimul", "pin3", "iaa5"]),
+    ("cytoskeleton_wall", ["microtubule", "tubulin", "sku6", "spr1", "sku5", "actin", "act2", "cell wall", "xyloglucan", "xylan", "cellulose", "ccrc", "jim19", "xth", "tch4", "lignin", "pectin", "skew", "coil"]),
+    ("photobiology_leds", ["blue light", "red light", "far-red", "led", "phytochrome", "phya", "phyb", "phyd", "uv-b", "uvr8", "cop1", "hy5", "phototrop", "tac1", "lazy1", "branch angle", "spectrum", "filter"]),
+    ("organelle_metabolism", ["chloroplast", "thylakoid", "rubisco", "photosynth", "mitochondri", "aox", "atp", "ferment", "adh1", "pdc1", "hsfa2", "hsp", "apx2", "ros", "peroxidase", "thioredoxin", "putrescine", "polyamine", "sucrose", "starch", "14-3-3", "vlcfa", "glucosinolate"]),
+    ("crop_canopy_harvest", ["wheat", "apogee", "pesto", "bps", "mizuna", "lettuce", "outredgeous", "pepper", "chile", "tomato", "canopy", "ryegrass", "brachypodium", "taco", "edible", "salad", "veggie", "aph"]),
+    ("mission_control_lab", ["control room", "isses", "oes", "simulator", "stereoscope", "dissect", "scalpel", "petri", "bench", "whiteboard", "monitor", "telemetry", "rneasy", "spin column", "bead mill"]),
+]
+
+SCENE_SFX_DEFAULTS = {
+    "rocket_launch": "GOOOOO—LIFTOFF!",
+    "jet_parabola": "WHOOOSH—ZERO-G!",
+    "astronaut_kft": "KACHUNK—FIX!",
+    "centrifuge_rotor": "WHIRRR—SPIN!",
+    "atmosphere_chamber": "PSSSSSH—FLOW!",
+    "regolith_horizon": "CRUNCH—DUST!",
+    "dna_chromatin_repair": "ZAKKK—REPAIR!",
+    "omics_sequencer": "PIKA—SEQUENCE!",
+    "root_statoliths": "GORO—SENSE!",
+    "cytoskeleton_wall": "SHING—WEAVE!",
+    "photobiology_leds": "KIRA—PHOTON!",
+    "organelle_metabolism": "ZUUU—PULSE!",
+    "crop_canopy_harvest": "SHAAA—BLOOM!",
+    "mission_control_lab": "BEEP—LOCK!",
+}
+
+ALL_SCENES_ORDER = [s for s, _ in SCENE_RULES]
+
+
+def score_scene(text: str, world: str, domain: str) -> list[str]:
+    low = (text or "").lower()
+    scores: list[tuple[int, str]] = []
+    for scene_key, kws in SCENE_RULES:
+        sc = sum(2 if kw in low else 0 for kw in kws)
+        if sc > 0:
+            scores.append((sc, scene_key))
+    scores.sort(key=lambda x: -x[0])
+    ranked = [s for _, s in scores]
+
+    # Contextual fallbacks based on domain & world
+    dom_low = (domain or "").lower()
+    if "radiation" in dom_low and "dna_chromatin_repair" not in ranked:
+        ranked.append("dna_chromatin_repair")
+    if ("epigenet" in dom_low or "methyl" in dom_low) and "dna_chromatin_repair" not in ranked:
+        ranked.append("dna_chromatin_repair")
+    if world in ("Moon", "Mars", "Polar Analog") and "regolith_horizon" not in ranked:
+        ranked.append("regolith_horizon")
+    if world == "Suborbital" and "jet_parabola" not in ranked:
+        ranked.append("jet_parabola")
+    if "light" in dom_low and "photobiology_leds" not in ranked:
+        ranked.append("photobiology_leds")
+    if "atmosphere" in dom_low and "atmosphere_chamber" not in ranked:
+        ranked.append("atmosphere_chamber")
+    if "wall" in dom_low and "cytoskeleton_wall" not in ranked:
+        ranked.append("cytoskeleton_wall")
+    if "crop" in dom_low and "crop_canopy_harvest" not in ranked:
+        ranked.append("crop_canopy_harvest")
+
+    for fallback in ("root_statoliths", "organelle_metabolism", "omics_sequencer", "mission_control_lab", "astronaut_kft"):
+        if fallback not in ranked:
+            ranked.append(fallback)
+    return ranked
+
+
+def enrich_volume_visuals(vol_data: dict, pages_manifest_for_vol: dict) -> int:
+    """Attach Flagship visual layout_mode, per-panel scene archetypes, speaker colors, and dynamic HUDs to every page."""
+    pages = vol_data.get("pages") or []
+    total_p = len(pages)
+    world = vol_data.get("world", "ISS")
+    domain = vol_data.get("study_domain", "Spaceflight Botany")
+    metrics = vol_data.get("key_metrics") or []
+    cast = vol_data.get("molecular_cast") or []
+    assays = vol_data.get("assays") or []
+    factors = vol_data.get("factors") or []
+    vn = vol_data["volume"]
+
+    raster_cnt = 0
+    prev_primary = ""
+
+    for idx, p in enumerate(pages):
+        p_label = str(p.get("page_label") or (idx + 1)).strip()
+        p_title = p.get("page_title") or ""
+        panels = p.get("panels") or []
+        combined_txt = " ".join(
+            [p_title, p.get("caption") or "", p.get("summary") or ""]
+            + [f"{pan.get('shot', '')} {pan.get('description', '')}" for pan in panels]
+        )
+        low = combined_txt.lower()
+
+        # Check raster manifest match (exact page_label or zero-padded / integer match)
+        art_rec = pages_manifest_for_vol.get(p_label)
+        if not art_rec and p_label.isdigit():
+            art_rec = pages_manifest_for_vol.get(str(int(p_label))) or pages_manifest_for_vol.get(f"{int(p_label):02d}")
+
+        slug_num = f"{int(p_label):02d}" if p_label.isdigit() else re.sub(r"[^0-9a-zA-Z]+", "-", p_label).lower()
+        if art_rec and (ROOT / art_rec["path"]).exists():
+            p["art"] = {
+                "has_raster": True,
+                "path": art_rec["path"],
+                "width": art_rec.get("width", 1400),
+                "height": art_rec.get("height", 788),
+            }
+            raster_cnt += 1
+        else:
+            p["art"] = {
+                "has_raster": False,
+                "path": f"assets/astro_botanica/pages/vol-{vn:02d}/page-{slug_num}.webp",
+                "width": 1400,
+                "height": 788,
+            }
+
+        # Determine layout_mode
+        first_num_m = re.match(r"^(\d+)", p_label)
+        first_num = int(first_num_m.group(1)) if first_num_m else (idx + 1)
+        is_range_spread = bool(re.match(r"^\d+[–—-]\d+$", p_label))
+
+        if p["art"]["has_raster"]:
+            layout_mode = "splash"
+        elif first_num >= 31 or "infographic" in low or "mission debrief" in low:
+            layout_mode = "infographic"
+        elif (
+            idx == 0
+            or first_num in (1, 30)
+            or is_range_spread
+            or any(k in low for k in ["splash", "full-page", "full-bleed", "double-page spread", "climax"])
+        ):
+            layout_mode = "splash"
+        elif len(panels) == 2 or any(k in low for k in ["split", "side-by-side", "side by side", "versus", "vs.", "comparison", "left:", "right:"]):
+            layout_mode = "split-2"
+        else:
+            # Alternate cleanly between 3-panel wide-top and 3-panel tall-left + occasional split-2 for visual variety
+            cycle = (idx + vn) % 3
+            if cycle == 0:
+                layout_mode = "manga-3-wide"
+            elif cycle == 1:
+                layout_mode = "manga-3-tall"
+            else:
+                layout_mode = "split-2" if len(panels) <= 2 else "manga-3-wide"
+
+        # Assign distinct, script-grounded scene archetypes per panel
+        panel_scenes: list[str] = []
+        if panels:
+            for pi, pan in enumerate(panels[:3]):
+                candidates = score_scene(f"{pan.get('shot', '')} {pan.get('description', '')} {p_title}", world, domain)
+                chosen = next((c for c in candidates if c not in panel_scenes and (pi > 0 or c != prev_primary)), candidates[0])
+                panel_scenes.append(chosen)
+        if not panel_scenes:
+            candidates = score_scene(combined_txt, world, domain)
+            first_sc = next((c for c in candidates if c != prev_primary), candidates[0])
+            panel_scenes = [first_sc]
+
+        # Pad panel_scenes up to 3 distinct scenes for multi-panel layouts
+        if len(panel_scenes) < 3:
+            pool = score_scene(combined_txt, world, domain) + ALL_SCENES_ORDER
+            for cand in pool:
+                if cand not in panel_scenes:
+                    panel_scenes.append(cand)
+                if len(panel_scenes) >= 3:
+                    break
+
+        prev_primary = panel_scenes[0]
+
+        # Enrich dialogue with speaker roles
+        for d in p.get("dialogue") or []:
+            if isinstance(d, dict):
+                d["role"] = classify_speaker_role(d.get("speaker", ""))
+
+        # Ensure crisp tilted SFX on every page
+        sfx_raw = p.get("sfx")
+        if not sfx_raw:
+            p["sfx"] = SCENE_SFX_DEFAULTS.get(panel_scenes[0], "GOGOGO!")
+        sfx_rot_choices = [-7, -5, 5, -6, 6, -4, 4]
+        sfx_rotate = sfx_rot_choices[(idx + vn) % len(sfx_rot_choices)]
+
+        # Build page-specific Science Data HUD (rotates across real study metrics, assays, factors & molecular cast)
+        m_item = metrics[idx % len(metrics)] if metrics else None
+        c_item = cast[idx % len(cast)] if cast else None
+        assay_item = assays[idx % len(assays)] if assays else "Multi-Omics Spaceflight Assay"
+        factor_slice = " × ".join(factors[:3]) if factors else f"{world} vs. 1g Ground Control"
+
+        if m_item:
+            hud_headline = f"{m_item['label']} — {m_item['value']}"
+            hud_detail = m_item["detail"]
+        elif c_item:
+            hud_headline = f"{c_item['symbol']} ({c_item['role']})"
+            hud_detail = c_item["description"]
+        else:
+            hud_headline = f"{vol_data['accession']} · {domain}"
+            hud_detail = p.get("summary") or vol_data.get("official_title") or ""
+
+        sc_val = vol_data.get("sample_count")
+        n_tag = f" (n={sc_val})" if sc_val else ""
+        hud_eq = f"{vol_data['accession']}{n_tag} · {smart_truncate(assay_item, 52)}"
+        shot_summary = " | ".join(
+            f"P{pan['panel_number']}: {smart_truncate(pan['description'], 95)}" for pan in panels[:3]
+        ) or smart_truncate(p.get("summary") or "", 200)
+
+        p["visual"] = {
+            "layout_mode": layout_mode,
+            "primary_scene": panel_scenes[0],
+            "panel_scenes": panel_scenes[:3],
+            "sfx_rotate": sfx_rotate,
+        }
+        p["data_hud"] = {
+            "headline": smart_truncate(hud_headline, 84),
+            "equation": hud_eq,
+            "metric": smart_truncate(factor_slice, 68),
+            "explanation": smart_truncate(hud_detail, 190),
+            "storyboard_note": shot_summary,
+        }
+
+    return raster_cnt
+
+
 def classify_domain(title: str, hardware: str, organism: str, body_sample: str) -> str:
     txt = f"{title} {hardware} {organism} {body_sample}".lower()
     if any(k in txt for k in ["radiation", "gamma", "sog1", "double-strand", "atm ", "cesium", "ionizing", "myb3r"]):
@@ -700,6 +933,14 @@ def build(verify: bool) -> int:
         except Exception:
             covers_manifest = {}
 
+    pages_manifest_path = ROOT / "data" / "astro_botanica_pages_manifest.json"
+    pages_manifest = {}
+    if pages_manifest_path.exists():
+        try:
+            pages_manifest = json.loads(pages_manifest_path.read_text(encoding="utf-8"))
+        except Exception:
+            pages_manifest = {}
+
     live_meta_path = DATA_DIR / "osdr_live_metadata.json"
     live_studies = {}
     live_fetched_at = None
@@ -713,6 +954,7 @@ def build(verify: bool) -> int:
 
     compiled_volumes = []
     raster_cover_count = 0
+    raster_page_count = 0
     verified_api_count = 0
     gene_index: dict[str, list[dict]] = {}
 
@@ -801,6 +1043,12 @@ def build(verify: bool) -> int:
         # Build verified 2-question interactive quiz
         vol_data["quiz"] = build_verified_quiz(vol_data)
 
+        # Enrich every page with Flagship visual layout_mode, panel scenes, speaker roles, and dynamic Science Data HUD
+        vol_pages_man = pages_manifest.get(v_num_str, {})
+        v_raster_pages = enrich_volume_visuals(vol_data, vol_pages_man)
+        vol_data["raster_page_count"] = v_raster_pages
+        raster_page_count += v_raster_pages
+
         # Populate Cross-Volume Gene Index (clean biological symbols only)
         skip_syms = {"the", "the…", "squad", "root", "leaf", "plant", "nasa", "iss", "ksc", "uf", "ground", "flight", "wild", "control", "crew", "brandon…", "space"}
         for c in vol_data.get("molecular_cast") or []:
@@ -836,6 +1084,7 @@ def build(verify: bool) -> int:
         "total_pages_cataloged": sum(v["pages_count"] for v in compiled_volumes),
         "raster_cover_count": raster_cover_count,
         "vector_cover_count": len(compiled_volumes) - raster_cover_count,
+        "raster_page_count": raster_page_count,
         "osdr_verified_count": verified_api_count,
         "osdr_verified_at": live_fetched_at,
         "total_samples_verified": sum(v.get("sample_count", 0) for v in compiled_volumes),
