@@ -4,9 +4,11 @@ window.ASTRO_BOTANICA_DATA = {
   "anthology_subtitle": "The Complete NASA Open Science Data Repository (OSDR) Plant Biology Manga Archive",
   "total_volumes": 90,
   "total_pages_cataloged": 2713,
-  "raster_cover_count": 14,
-  "vector_cover_count": 76,
+  "raster_cover_count": 22,
+  "vector_cover_count": 68,
   "raster_page_count": 7,
+  "total_acts_cataloged": 270,
+  "raster_act_count": 0,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -4617,56 +4619,64 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Arabidopsis seedling battalions sharing the 10 cm² phytagel plates in a 60% WS / 40% Col-0 coalition (while pure WS stands watch in the whole-plant control). Col-0 struggles with reduced lateral root branching in…"
+          "description": "Arabidopsis seedling battalions sharing the 10 cm² phytagel plates in a 60% WS / 40% Col-0 coalition (while pure WS stands watch in the whole-plant control). Col-0 struggles with reduced lateral root branching in…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Commander HY5 (ELONGATED HYPOCOTYL 5) & RHL41 (Responsive to High Light 41, 3-fold up in roots)",
           "symbol": "HY5",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "Photoreceptor-linked tactical officers operating underground in the root zone, hijacking light-sensing pathways to compensate for missing gravity."
+          "description": "Photoreceptor-linked tactical officers operating underground in the root zone, hijacking light-sensing pathways to compensate for missing gravity.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Commander DREB2A (At5g05410), DDF1 (At1g12610), & WRKY48",
           "symbol": "DREB2A",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "Stress and touch/wound transcription factor commanders consistently upregulated across Runs 1B, 2A, and 2B (p ≤ 0.01) in roots."
+          "description": "Stress and touch/wound transcription factor commanders consistently upregulated across Runs 1B, 2A, and 2B (p ≤ 0.01) in roots.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Engineer TCH4 (At5g57560, Xyloglucan Endotransglycosylase)",
           "symbol": "TCH4",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Master cell-wall remodeler; heavily upregulated in roots across all three flight runs, cutting and re-ligating xyloglucan tethers to steer skewing root tips."
+          "description": "Master cell-wall remodeler; heavily upregulated in roots across all three flight runs, cutting and re-ligating xyloglucan tethers to steer skewing root tips.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Tactical Operative JAZ7 (At2g34600)",
           "symbol": "JAZ7",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "Jasmonate-signaling repressor upregulated across Runs 1B, 2A, and 2B in roots, coordinating defense/wound cross-talk."
+          "description": "Jasmonate-signaling repressor upregulated across Runs 1B, 2A, and 2B in roots, coordinating defense/wound cross-talk.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Gatekeeper PGP18 (P-Glycoprotein 18)",
           "symbol": "PGP18",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Dual-allegiance light/cell-wall transporter—highly upregulated in leaves, yet strongly repressed in roots."
+          "description": "Dual-allegiance light/cell-wall transporter—highly upregulated in leaves, yet strongly repressed in roots.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Scout ELIP1 (At3g22840, Early Light-Induced Protein 1)",
           "symbol": "ELIP1",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Chloroplast/light-stress sentinel consistently downregulated in spaceflight roots across Runs 1B, 2A, and 2B."
+          "description": "Chloroplast/light-stress sentinel consistently downregulated in spaceflight roots across Runs 1B, 2A, and 2B.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Metadata Anomaly (\"The 60/40 Chimera & Missing Clock\")",
           "symbol": "Metadata…",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "The organ-dissected microarray plates combine 60% WS and 40% Col-0 in single tubes, while the OSDR sample table records light cycle: Not Available—an archival blind spot in the orbital log."
+          "description": "The organ-dissected microarray plates combine 60% WS and 40% Col-0 in single tubes, while the OSDR sample table records light cycle: Not Available—an archival blind spot in the orbital log.",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -4772,7 +4782,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "WS (Plant / Mutant Line): Arabidopsis seedling battalions sharing the 10 cm² phytagel plates in a 60% WS / 40% Col-0 coalition (while pure WS stands watch in the whole-plant…"
         }
       ],
-      "raster_page_count": 2
+      "raster_page_count": 2,
+      "dramatis_cards": [
+        {
+          "name": "Squad WS (Wassilewskija) & Squad Col-0 (Columbia-0)",
+          "archetype": "crop_cultivar",
+          "description": "Arabidopsis seedling battalions sharing the 10 cm² phytagel plates in a 60% WS / 40% Col-0 coalition (while pure WS stands watch in the whole-plant control). Col-0 struggles with…"
+        },
+        {
+          "name": "Sentinel DR5r::GFP (Auxin Reporter)",
+          "archetype": "photoreceptor",
+          "description": "A glowing bioluminescent scout embedded in the hypocotyls. Goes eerily dim during early orbital growth (Days 3.5–7.5) compared to Ground Control, then flares past terrestrial levels…"
+        },
+        {
+          "name": "Commander HY5 (ELONGATED HYPOCOTYL 5) & RHL41…",
+          "archetype": "scientist_crew",
+          "description": "Photoreceptor-linked tactical officers operating underground in the root zone, hijacking light-sensing pathways to compensate for missing gravity."
+        },
+        {
+          "name": "Commander DREB2A (At5g05410), DDF1 (At1g12610), &…",
+          "archetype": "scientist_crew",
+          "description": "Stress and touch/wound transcription factor commanders consistently upregulated across Runs 1B, 2A, and 2B (p ≤ 0.01) in roots."
+        },
+        {
+          "name": "Engineer TCH4 (At5g57560, Xyloglucan…",
+          "archetype": "scientist_crew",
+          "description": "Master cell-wall remodeler; heavily upregulated in roots across all three flight runs, cutting and re-ligating xyloglucan tethers to steer skewing root tips."
+        },
+        {
+          "name": "Tactical Operative JAZ7 (At2g34600)",
+          "archetype": "photoreceptor",
+          "description": "Jasmonate-signaling repressor upregulated across Runs 1B, 2A, and 2B in roots, coordinating defense/wound cross-talk."
+        },
+        {
+          "name": "Gatekeeper PGP18 (P-Glycoprotein 18)",
+          "archetype": "photoreceptor",
+          "description": "Dual-allegiance light/cell-wall transporter—highly upregulated in leaves, yet strongly repressed in roots."
+        },
+        {
+          "name": "Scout ELIP1 (At3g22840, Early Light-Induced Protein 1)",
+          "archetype": "photoreceptor",
+          "description": "Chloroplast/light-stress sentinel consistently downregulated in spaceflight roots across Runs 1B, 2A, and 2B."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I — Launch & Environmental Shift",
+          "page_range": "1–8",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "WS",
+            "HY5",
+            "DREB2A"
+          ],
+          "summary": "Twelve to twenty-five days in the dark. Dormant. Waiting for a photon to break the seal.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-01/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II — The Molecular Battle",
+          "page_range": "9–24",
+          "start_page_index": 9,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "DREB2A",
+            "TCH4",
+            "JAZ7"
+          ],
+          "summary": "In the leaves, growth-hormone relays power down. ABC transporters and auxin response factors lock their gates.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-01/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Fixation & Data Epilogue",
+          "page_range": "25–32",
+          "start_page_index": 24,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "JAZ7",
+            "PGP18",
+            "ELIP1"
+          ],
+          "summary": "Return to Kennedy Space Center. Dry ice to -80°C cryo-storage. Then Gainesville.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-01/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 2,
@@ -6126,42 +6241,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "MM2d",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Undifferentiated Arabidopsis suspension-derived cells flattened into a 1–2 mm biofilm on agar. Unlike Vol. 1's seedlings, they have no roots, no leaves, and no amyloplast statoliths—meaning any gravity sensing here is…"
+          "description": "Undifferentiated Arabidopsis suspension-derived cells flattened into a 1–2 mm biofilm on agar. Unlike Vol. 1's seedlings, they have no roots, no leaves, and no amyloplast statoliths—meaning any gravity sensing here is…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Bitter Bore (16.5 T Magnet)",
           "symbol": "The Bitter…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A towering vertical superconducting/water-cooled solenoid (22°C bath) where diamagnetic water levitates at BB' = -1360 T²/m. Divided into five vertical battlegrounds: μg, 0.1 g, 1 g, 1.9 g, and 2 g."
+          "description": "A towering vertical superconducting/water-cooled solenoid (22°C bath) where diamagnetic water levitates at BB' = -1360 T²/m. Divided into five vertical battlegrounds: μg, 0.1 g, 1 g, 1.9 g, and 2 g.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Twin Mechanical Arenas (μg-RPM & 2 g-LDC)",
           "symbol": "μg-RPM",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A 3D-tumbling gyroscope (60 rpm) and a roaring centrifugal arm at ESA-ESTEC (plagued by a +1°C thermal leak in the central 1 g gondola)."
+          "description": "A 3D-tumbling gyroscope (60 rpm) and a roaring centrifugal arm at ESA-ESTEC (plagued by a +1°C thermal leak in the central 1 g gondola).",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Transferases & Peroxidases (Common Magnet Stressors)",
           "symbol": "Transferases…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Frontline enzyme engineers reacting across magnet positions to the > 10 T magnetic field."
+          "description": "Frontline enzyme engineers reacting across magnet positions to the > 10 T magnetic field.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Abiotic Stress Repressors (Downregulated in μg-RPM)",
           "symbol": "μg-RPM",
           "role": "Master Regulator",
           "direction": "down",
-          "description": "77 stress-and-stimulus genes powered down under 3D clinorotation."
+          "description": "77 stress-and-stimulus genes powered down under 3D clinorotation.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The GEDI Mosaic (20 × 16 Centroid Grid)",
           "symbol": "20 × 16",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "A glowing 320-tile bioluminescent HUD (~54 probesets/tile) that bypasses single-gene FDR blindness to reveal the inverted hypogravity vs. hypergravity genome-wide wave."
+          "description": "A glowing 320-tile bioluminescent HUD (~54 probesets/tile) that bypasses single-gene FDR blindness to reveal the inverted hypogravity vs. hypergravity genome-wide wave.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -6210,7 +6331,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Page 1 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Extreme Wide Shot / Heavy Screentone]:** Night at the **High Field Magnet Laboratory (HFML)** in Nijmegen. A massive, water-cooled **duplex-Bitter magnet** looms like a vertical reactor core, wrapped in thick coolant conduits.\n\n  - **NARRATION:** \"Spaceflight is rare. Orbital slots are scarce. So we built a gravity well on Earth—out of copper, water, and sixteen point five Tesla.\"\n\n  - **SFX:** `ズゥゥゥ... (ZUUU — deep transformer thrum)`\n\n- **Panel 2 [Medium Shot / Interior Tube]:** Five cylindrical `40.8 mm` sample tubes taped head-to-tail into a vertical column, capped with opaque black PVC to block every photon.\n\n  - **NARRATION:** \"Inside each tube: a one-to-two millimeter layer of `MM2d` *Arabidopsis* callus on MS agar. Total darkness.\"\n\n- **Panel 3 [Close-Up / Callus Cell]:** A lone undifferentiated `MM2d` cell floats in dark ink. No root cap. No statoliths.\n\n  - **DIALOGUE (MM2D CELL):** \"No leaves. No roots. No falling starch grains to tell us which way is down.\"\n\n### Page 2 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Wide Cutaway / HUD Overlay]:** Vertical profile of the magnet bore (`195 mm` to center). Five glowing altitude markers appear: **`μg*` (`10.1 T`)**, **`0.1 g*` (`14.7 T`)**, **`1 g*` (`16.5 T`, center)**, **`1.9 g*` (`14.7 T`)**, and **`2 g*` (`10.1 T`)**.\n\n  - **NARRATION:** \"Diamagnetic repulsion. Push water hard enough with a magnetic gradient—`BB' = -1360 T²/m`—and gravity vanishes.\"\n\n- **Panel 2 [Medium Shot / Top Position `μg*`]:** At `81.6 mm` above center, water molecules inside the `MM2d` callus lift gently into weightless suspension.\n\n  - **DIALOGUE (μG* CALLUS):** \"The weight's gone! We're floating!\"\n\n  - **SFX:** `フワッ (FUWA — silent levitation)`\n\n- **Panel 3 [Medium Shot / Center Position `1 g*`]:** At the bore's heart (`16.5 T`), the gradient `B'` is zero. Gravity remains `1 g`, but the magnetic field crushes down like an invisible tide.\n\n  - **DIALOGUE (1G* CALLUS):** \"Gravity's normal here... so why is everything inside us twisting?\"\n\n### Page 3 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Two-Panel Split / ESA-ESTEC Noordwijk]:** Simultaneous runs in the Netherlands:\n\n  - Left: The **Random Positioning Machine (`μg-RPM`)** spinning a `90 mm` Petri dish in chaotic 3D arcs (`60 rpm`, `6°` angle).\n\n  - Right: The **Large Diameter Centrifuge (`2 g-LDC`)** whipping its outer gondola into `2 g` hypergravity.\n\n  - **NARRATION:** \"Two hundred minutes. Five magnetic worlds. Two mechanical simulators. One external `1 g` control beyond the four-meter safety perimeter.\"\n\n  - **SFX:** `シュルルル... (SHURURURU — mechanical whirr)`\n\n- **Panel 2 [Close-Up / LDC Central Gondola]:** A subtle red thermal warning flickers on the `1 g` central gondola HUD: `+1°C OVERHEAD ENGINE HEAT`.\n\n  - **NARRATION:** \"Even on Earth, hardware leaves fingerprints. An extra degree of heat above the centrifuge motor.\"\n\n### Page 4 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / Inside `1 g*` Cell (`16.5 T`)]:** Even at `1 g` effective gravity, the `16.5 T` field torques internal **thylakoid** membranes into rigid parallel ranks.\n\n  - **NARRATION:** \"One Tesla is enough to align a chloroplast membrane. At sixteen point five Tesla, the cell's internal compass snaps to magnetic north.\"\n\n  - **SFX:** `ピシッ (PISHI — magnetic alignment snap)`\n\n- **Panel 2 [Close-Up / Thylakoid Officer]:** Thylakoid-related transcripts flare bright red in total darkness.\n\n  - **DIALOGUE (THYLAKOID OFFICER):** \"No light—yet our genes are firing! Ninety-six loci tripped by the field alone!\"\n\n### Page 5 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / Statistical Console]:** A researcher's HUD runs **RankProd FDR (`p < 0.05`)** across the `44,000` Agilent probesets. Almost the entire screen stays blank—only **14 genes** light up in `1 g*`.\n\n  - **DIALOGUE (DATA ANALYST):** \"Fourteen genes? Out of forty-four thousand? Is the whole genome ignoring this?\"\n\n  - **SFX:** `シーン... (SHIIN — flatline)`\n\n- **Panel 2 [Close-Up / Raw Limma Screen]:** Switching to raw `limma` (`p < 0.01`): `96` genes in `1 g*`, then **triple** that in the gradient zones (`283` in `μg*`, `318` in `0.1 g*`, `236` in `1.9 g*`, `251` in `2 g*`).\n\n  - **NARRATION:** \"False discovery filters are blind to whispers. When gravity and magnetism shift together, the quietest genes move in unison.\"\n\n### Page 6 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / `0.1 g*` & `1.9 g*` Intermediate Zones]:** At `40.8 mm` above and below center (`B = 14.7 T`), cells are battered by *both* a 50% stronger magnetic field than `μg*`/`2 g*` and a steep gravitational shift.\n\n  - **DIALOGUE (0.1G* CELL):** \"Moon-level weight... and fourteen point seven Tesla tearing at our membranes!\"\n\n- **Panel 2 [Close-Up / GO Enrichment Cascade]:** Dozens of BiNGO Gene Ontology categories light up simultaneously in `0.1 g*` and `1.9 g*`.\n\n  - **NARRATION:** \"The synergy of stress. Two physical forces colliding—forcing a broad cellular collapse into defensive mode.\"\n\n### Page 7 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / `μg*` vs. `2 g*` Symmetry]:** Comparing the top (`μg*`, `10.1 T`) and bottom (`2 g*`, `10.1 T`) tubes. Less than `5%` of altered genes overlap across magnet positions—except for a shared core of **transferases** and **peroxidases**.\n\n  - **DIALOGUE (PEROXIDASE ENGINEER):** \"Different gravity, same ten-Tesla hum. We're holding the oxidative line across the whole bore.\"\n\n- **Panel 2 [Close-Up / `200-Minute` Timer]:** The clock ticks past `01:40:00`—halfway through the `200-minute` exposure.\n\n### Page 8 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Full-Page Bleed / The GEDI Awakening]:** Behind the darkened `MM2d` callus, a massive **`20 × 16` GEDI Self-Organizing Map** (`320` tiles, `~54` probesets per tile, `17,419` probesets total) ignites in glowing cyan, gold, and crimson pixels.\n\n  - **NARRATION:** \"Stop hunting for a single master gene. Look at the whole mosaic.\"\n\n  - **SFX:** `ボワッ (BOWAT — full-grid illumination)`\n\n### Page 9 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / `μg*` Levitation Zone]:** Inside the levitating `MM2d` cells, **Cell Wall**, **Cytoskeleton**, and **External Encapsulating Structure** brigades clash over directionality.\n\n  - **NARRATION:** \"At `μg*`, the structural corps fractures—downregulated in raw `limma`, upregulated under `RankProd`.\"\n\n  - **DIALOGUE (CYTOSKELETON OFFICER):** \"Without weight, do we reinforce the wall or dismantle it?\"\n\n- **Panel 2 [Close-Up / `2 g*` Hypergravity Zone]:** Below center, at `2 g*`, **Catalytic Activity** and **Secondary Metabolism** furnaces roar to life in bright red.\n\n  - **DIALOGUE (METABOLIC ENGINEER):** \"Double weight! Ramp up secondary metabolites—brace the cytoplasm!\"\n\n  - **SFX:** `ゴォォ (GOOO — metabolic surge)`\n\n### Page 10 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / `μg-RPM` Arena]:** Over at ESA-ESTEC, the RPM spins in 3D chaos (`60 rpm`). `106` genes shift (`limma`), and **three-quarters (`77` genes)** plummet into blue repression.\n\n  - **DIALOGUE (RPM STRESS OFFICER):** \"Abiotic stress and stimulus genes—shutting down! Seventy-seven loci offline!\"\n\n- **Panel 2 [Close-Up / RPM vs. `μg*`]:** Two holographic readouts side by side: similar gene counts (`106` vs. `283`), totally different GO battles.\n\n  - **NARRATION:** \"Tumbling in 3D is not the same as floating in a magnet. Mechanical shear leaves its own scar.\"\n\n### Page 11 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / `2 g-LDC` Gondola]:** The Large Diameter Centrifuge roars at `2 g`. Inside the `MM2d` dish, **six times as many genes** erupt compared to magnetic `2 g*`!\n\n  - **DIALOGUE (LDC CELL):** \"Sixfold surge! Every GO pathway in the cell is screaming at once!\"\n\n  - **SFX:** `ガガガガ (GAGAGA — centrifugal vibration)`\n\n- **Panel 2 [Close-Up / Agreement Check]:** Both `limma` and `RankProd FDR` agree on the `2 g-LDC` chaos—because when hundreds of genes break rank, even strict statistics can hear them.\n\n### Page 12 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / GEDI Row 1]:** Five `20 × 16` GEDI mosaics appear in a row (`μg*`, `0.1 g*`, `1 g*`, `1.9 g*`, `2 g*` vs. external `1 g`). They look eerily similar—dominated by the `10–16.5 T` magnetic signature.\n\n  - **DIALOGUE (BIOINFORMATICIAN):** \"The magnet's shadow is drowning out gravity! How do we separate `B` from `g`?\"\n\n- **Panel 2 [Close-Up / Subtraction Operation]:** A glowing equation slashes across the panel: `xg* − 1 g* → xg`. The `1 g*` (`16.5 T`) baseline is subtracted from every gradient mosaic.\n\n  - **SFX:** `ズバッ (ZUBAT — clean signal subtraction)`\n\n### Page 13 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / GEDI Row 2]:** The subtracted mosaics emerge. Suddenly, `μg` and `0.1 g` glow in matching patterns—while `1.9 g` and `2 g` flip the colors **in reverse**!\n\n  - **NARRATION:** \"Blue repressed tiles in hypogravity turn yellow and red in hypergravity. An inverted mirror across seventeen thousand genes.\"\n\n- **Panel 2 [Close-Up / `0.1 g*` vs. `μg*`]:** `0.1 g*` (above the `10⁻³ g` statolith threshold) still shows the same fine-tuning wave—amplified by `14.7 T`.\n\n  - **DIALOGUE (MM2D CELL):** \"We don't have statoliths. We're sensing gravity—and magnetism—with the entire cell.\"\n\n### Page 14 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / RPM vs. `1.9 g - 1 g*`]:** Comparing the mechanical `μg-RPM` mosaic against the subtracted `1.9 g* − 1 g*` mosaic. Two deep blue zones in `μg-RPM` blaze yellow-red in `1.9 g`!\n\n  - **NARRATION:** \"Through all the mechanical noise and magnetic torque, the same law holds: hypogravity and hypergravity pull the transcriptome in opposite directions.\"\n\n### Page 15 (Act II — The Molecular Battle)\n\n- **Panel 1 [Close-Up / Additive vs. Subtractive Forces]:** A vector diagram over the magnet bore: at `μg*`, magnetic and microgravity effects **add** together; at `2 g*`, they partially **cancel** out.\n\n  - **NARRATION:** \"Physics dictates biology. Where forces reinforce, the cell's adaptive buffer cracks.\"\n\n### Pages 16–17 (Act II — Double-Page Spread: The `17,419`-Gene Inversion Wave)\n\n- **Panel 1 [Double-Page Spread / High-Contrast Ink + Bioluminescent GEDI Lattice]:** A monumental split-horizon inside the `MM2d` callus nucleus. On the left (`μg*` / `0.1 g*`), waves of blue-repressed abiotic stress tiles wash over levitating cytoskeleton filaments; on the right (`1.9 g*` / `2 g*`), the exact same `320-tile` GEDI grid erupts in crimson-gold hypergravity induction, while `16.5 T` magnetic field lines arc overhead like aurorae.\n\n  - **NARRATION:** \"Life evolved under constant `1 g` and `30–60 μT`. Strip both away—or twist them out of phase—and the plant doesn't panic with one gene. It retunes the entire genome.\"\n\n  - **SFX:** `ザザザザ... (ZAZAZA — genome-wide resonance)`\n\n### Page 18 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / `0.1 g*` Synergy Storm]:** Inside the `0.1 g*` (`14.7 T`) tube, metabolic, transport, and structural pathways all fire simultaneously.\n\n  - **DIALOGUE (0.1G* COMMANDER):** \"Intermediate gravity plus near-peak magnetism! Every system is compensating at once!\"\n\n- **Panel 2 [Close-Up / `200-Minute` Countdown]:** `03:19:58... 03:19:59... 03:20:00.` Time's up.\n\n### Page 19 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Magnet Extraction]:** Technicians at HFML pull the PVC-capped column from the `22°C` water bath bore in dim red/dark handling conditions.\n\n  - **SFX:** `スポッ (SUPOT — column extraction)`\n\n- **Panel 2 [Close-Up / Liquid Nitrogen Dewar]:** In less than **two minutes**, the `MM2d` callus layers are scraped and plunged straight into **liquid nitrogen**.\n\n  - **NARRATION:** \"No RNAlater soak here. Two minutes from levitation to cryogenic freeze.\"\n\n  - **SFX:** `ジュワァァ (JUWAAA — flash-freeze boil)`\n\n### Page 20 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Dry Ice Transit]:** Frozen tubes pack into dry ice shippers from Nijmegen and Noordwijk bound for Madrid (`CSIC` / `CNB`).\n\n  - **NARRATION:** \"TRIzol extraction. RNeasy purification. Cy3 and Hyper5 dye labeling.\"\n\n- **Panel 2 [Close-Up / Agilent v4 Slide]:** Two-color hybridization (`65°C`, `17 hours`) on **Agilent Arabidopsis Oligo Microarrays v4** (`44k` probesets).\n\n### Page 21 (Act III — Fixation & Data Epilogue)\n\n- **Panel 1 [Wide Shot / GenePix 4000B Scanner]:** Laser beams sweep across the Agilent slide, capturing Cy3 and Cy5 fluorescence.\n\n  - **SFX:** `ジィィ... (JIII — laser scan)`\n\n- **Panel 2 [Medium Shot / FIESTA & BiNGO]:** Loess and quantile normalization strip away array bias; `2,470` probesets pass the low-stringency filter (`GEO:GSE29787`).\n\n### Page 22 (Act III — Fixation & Data Epilogue)\n\n- **Panel 1 [Medium Shot / qPCR Verification]:** Real-time qPCR curves confirm the subtle microarray ratios—consistent in direction, hovering just below classic `2.5-fold` cutoffs.\n\n  - **DIALOGUE (RESEARCHER):** \"If we'd demanded a 2.5-fold cutoff, we would have thrown away the entire gravity signal.\"\n\n### Page 23 (Act III — Fixation & Data Epilogue)\n\n- **Panel 1 [Wide Shot / Cross-Comparison]:** Comparing `OSD-8` (`200 min`, `16.5 T` callus) against Paul et al. (2006) (`6.5 hr`, `21 T` seedlings). Both show high magnetic fields altering stress and cell-wall genes—even without a single `g` change.\n\n  - **NARRATION:** \"Magnetic levitation isn't weightlessness in a vacuum. It's a dual-force crucible.\"\n\n### Page 24 (Act III — Fixation & Data Epilogue)\n\n- **Panel 1 [Medium Shot / Moon & Mars Simulators]:** Wireframe outlines of the **Moon (`0.17 g`)** and **Mars (`0.38 g`)** appear beside the HFML magnet bore.\n\n  - **NARRATION:** \"Until we build centrifuges on the Moon or transit to Mars, high-gradient magnets are the only ground rig that can dial both hypo- and hypergravity in one stable tube.\"\n\n### Page 25 (Act III — Fixation & Data Epilogue)\n\n- **Panel 1 [Medium Shot / Continuity Bridge]:** Looking back at Vol. 1 (`OSD-7` differentiated seedlings in ABRS) versus Vol. 2 (`OSD-8` statolithless `MM2d` callus in total darkness).\n\n  - **DIALOGUE (MM2D CELL):** \"Seedlings have roots and light. We only had each other—and still, the genome knew.\"\n\n### Pages 26–28 (Act III — Epilogue & Next Volume Hook)\n\n- **Panel 1 [Page 26 / Wide Shot]:** The `17,419`-probeset GEDI mosaic fades into clean archival storage under `GEO:GSE29787` / `OSD-8`.\n\n- **Panel 2 [Page 27 / Medium Shot]:** A single `MM2d` cell silhouette floats above a magnetic field-line diagram, flanked by `μg*` (`0 g*`) and `2 g*` markers.\n\n- **Panel 3 [Page 28 / Close-Up]:** Shift to spaceflight proteomics: `Arabidopsis` organs—roots and shoots—being prepped for orbital mass spectrometry (`OSD-16`).\n\n  - **NARRATION:** \"Next: From transcripts to proteins. Organ-specific proteomes in orbit (`OSD-16`).\"\n\n### Pages 29–30 (Act III — Closing Coda)\n\n- **Panel 1 [Pages 29–30 / Double-Page Visual Coda]:** Minimalist high-contrast ink spread of the Nijmegen Bitter magnet bore glowing with the subtracted `xg* − 1 g*` GEDI symmetry wave (`μg` vs. `2 g`).\n\n  - **CAPTION:** *End of Vol. 2 — OSD-8 (HFML / RPM / LDC).*",
       "raw_script_path": "docs/astro-botanica/volumes/vol-02-osd-8.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-02.webp",
         "width": 900,
         "height": 1200
@@ -6267,7 +6388,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "MM2d (Plant / Mutant Line): Undifferentiated Arabidopsis suspension-derived cells flattened into a 1–2 mm biofilm on agar. Unlike Vol. 1's seedlings, they have no roots, no leaves…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Squad MM2d (The Statolithless Callus)",
+          "archetype": "photoreceptor",
+          "description": "Undifferentiated Arabidopsis suspension-derived cells flattened into a 1–2 mm biofilm on agar. Unlike Vol. 1's seedlings, they have no roots, no leaves, and no amyloplast…"
+        },
+        {
+          "name": "The Bitter Bore (16.5 T Magnet)",
+          "archetype": "photoreceptor",
+          "description": "A towering vertical superconducting/water-cooled solenoid (22°C bath) where diamagnetic water levitates at BB' = -1360 T²/m. Divided into five vertical battlegrounds: μg, 0.1 g, 1 g…"
+        },
+        {
+          "name": "The Twin Mechanical Arenas (μg-RPM & 2 g-LDC)",
+          "archetype": "photoreceptor",
+          "description": "A 3D-tumbling gyroscope (60 rpm) and a roaring centrifugal arm at ESA-ESTEC (plagued by a +1°C thermal leak in the central 1 g gondola)."
+        },
+        {
+          "name": "Thylakoid Alignment Corps (Upregulated in 1 g, 16.5 T)",
+          "archetype": "photoreceptor",
+          "description": "Plastid membrane units physically torqued into parallel formation by magnetic fields ≥ 1 T, firing biosynthetic signals even in total darkness."
+        },
+        {
+          "name": "Transferases & Peroxidases (Common Magnet Stressors)",
+          "archetype": "scientist_crew",
+          "description": "Frontline enzyme engineers reacting across magnet positions to the > 10 T magnetic field."
+        },
+        {
+          "name": "Cell Wall & Cytoskeleton Corps (Altered in μg)",
+          "archetype": "photoreceptor",
+          "description": "Structural remodelers and encapsulating-structure proteins responding to diamagnetic levitation."
+        },
+        {
+          "name": "Abiotic Stress Repressors (Downregulated in μg-RPM)",
+          "archetype": "photoreceptor",
+          "description": "77 stress-and-stimulus genes powered down under 3D clinorotation."
+        },
+        {
+          "name": "The GEDI Mosaic (20 × 16 Centroid Grid)",
+          "archetype": "photoreceptor",
+          "description": "A glowing 320-tile bioluminescent HUD (~54 probesets/tile) that bypasses single-gene FDR blindness to reveal the inverted hypogravity vs. hypergravity genome-wide wave."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I — Launch & Environmental Shift",
+          "page_range": "1–8",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "MM2d",
+            "μg-RPM",
+            "μg-RPM"
+          ],
+          "summary": "Spaceflight is rare. Orbital slots are scarce. So we built a gravity well on Earth—out of copper, water, and sixteen point five Tesla.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-02/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II — The Molecular Battle",
+          "page_range": "9–20",
+          "start_page_index": 9,
+          "lead_scene": "cytoskeleton_wall",
+          "cast_symbols": [
+            "μg-RPM",
+            "20 × 16",
+            "MM2d"
+          ],
+          "summary": "At μg, the structural corps fractures—downregulated in raw limma, upregulated under RankProd.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-02/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Fixation & Data Epilogue",
+          "page_range": "21–32",
+          "start_page_index": 20,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "MM2d",
+            "μg-RPM",
+            "μg-RPM"
+          ],
+          "summary": "Laser beams sweep across the Agilent slide, capturing Cy3 and Cy5 fluorescence.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-02/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 3,
@@ -7564,35 +7790,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "The RNAlater…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A strong protein denaturant meant strictly for RNA. Surviving extraction in liquid-nitrogen-chilled buffer (16 µg per sample) strips away subcellular compartments, leaving only soluble protein survivors."
+          "description": "A strong protein denaturant meant strictly for RNA. Surviving extraction in liquid-nitrogen-chilled buffer (16 µg per sample) strips away subcellular compartments, leaving only soluble protein survivors.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The iTRAQ 8-Plex Squad (Tags 113–121)",
           "symbol": "Tags 113–121",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Eight mass-tag couriers (113–115 Ground Roots, 116–118 Flight Roots, 119 Ground Leaves, 121 Flight Leaves) racing through a 14-fraction SCX-HPLC and nano-LC Orbitrap gauntlet."
+          "description": "Eight mass-tag couriers (113–115 Ground Roots, 116–118 Flight Roots, 119 Ground Leaves, 121 Flight Leaves) racing through a 14-fraction SCX-HPLC and nano-LC Orbitrap gauntlet.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The 21 Polarity Flippers",
           "symbol": "The 21…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "21 shared proteins that reverse polarity between organs (up in leaves, down in roots—or vice versa), echoing PGP18 from Vol. 1."
+          "description": "21 shared proteins that reverse polarity between organs (up in leaves, down in roots—or vice versa), echoing PGP18 from Vol. 1.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The 34 Concordant Messengers (r = 0.49)",
           "symbol": "r = 0.49",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The rare 34 genes that show matching differential shifts at both the mRNA (OSD-7) and protein (OSD-16) levels."
+          "description": "The rare 34 genes that show matching differential shifts at both the mRNA (OSD-7) and protein (OSD-16) levels.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Metadata Anomaly (\"Single-Pool Canopy & Missing Clock\")",
           "symbol": "Metadata…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "While roots have 3 biological replicates (80 mg each), leaves are represented by only 1 pooled sample (7 plants) per condition, and light cycle remains Not Available."
+          "description": "While roots have 3 biological replicates (80 mg each), leaves are represented by only 1 pooled sample (7 plants) per condition, and light cycle remains Not Available.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -7641,7 +7872,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Page 1 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Extreme Wide Shot / Heavy Screentone]:** Space Shuttle `STS-129` docking at the ISS (November 2009)—one mission *earlier* than Vol. 1's `STS-131` Run 2B, yet inside the exact same **ABRS / GIS** chamber.\n\n  - **NARRATION:** \"Before Run 2B ever left the pad, Run 1B was already on orbit. Twelve days in December 2009. Same chamber. Different fate.\"\n\n  - **SFX:** `ゴゴゴ (GOGOGO — docking thrusters)`\n\n- **Panel 2 [Medium Shot / GIS Plates]:** Inside the ABRS, `Adh::GFP`, `DR5r::GFP`, and `35s::GFP` seedlings grow on `10 cm²` solid media plates under VOC-scrubbed white LEDs.\n\n  - **DIALOGUE (RUN 1B ROOT):** \"The transcripts told half the story in Vol. 1. Now let's see who actually got built.\"\n\n### Page 2 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / KFT Submersion]:** December 15, 2009. Seedlings are harvested into **RNAlater-filled KFTs** and frozen below `-40°C`, returning aboard `STS-130` in February 2010.\n\n  - **NARRATION:** \"RNAlater is built to save RNA—by brutally denaturing proteins. Everyone assumed the proteome was lost.\"\n\n  - **SFX:** `ジュッ... (JUT — denaturing shock)`\n\n- **Panel 2 [Close-Up / Denatured Protein Chain]:** Inside a frozen `-80°C` root cell, native protein folds collapse under high-salt RNAlater assault.\n\n  - **DIALOGUE (SOLUBLE PROTEIN):** \"Our 3D shapes are gone... but our amino acid sequences are still intact!\"\n\n### Page 3 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / UF Proteomics Bench]:** Thawed seedlings are dissected into roots and leaves. `80 mg` of blotted root tissue per replicate (`n = 3`) is plunged into a **liquid-nitrogen-chilled mortar**.\n\n  - **NARRATION:** \"Four hundred microliters of phosphate extraction buffer. Protease inhibitors. Phosphatase inhibitors. Centrifuge at 13,000 rpm.\"\n\n  - **SFX:** `ゴリゴリ... (GORIGORI — mortar grinding)`\n\n- **Panel 2 [Close-Up / BCA Assay]:** `16 µg` of purified soluble protein emerges from each sample.\n\n  - **DIALOGUE (PROTEOMICS ANALYST):** \"We recovered enough. Denatured or not, the Orbitrap can read them.\"\n\n### Page 4 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / iTRAQ 8-Plex Tagging]:** Eight peptide squads receive glowing **iTRAQ 8-plex** mass badges after trypsin digestion:\n\n  - `113, 114, 115` → Ground Control Roots (`OES`)\n\n  - `116, 117, 118` → Spaceflight Roots (`ISS`)\n\n  - `119` → Ground Control Leaves (`1` pooled plate, `7` plants)\n\n  - `121` → Spaceflight Leaves (`1` pooled plate, `7` plants)\n\n  - **NARRATION:** \"Eight tags. One pooled stream. Fourteen SCX-HPLC fractions.\"\n\n  - **SFX:** `カチッ (KACHIT — iTRAQ tag lock)`\n\n### Page 5 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / LTQ Orbitrap XL]:** The **Eksigent nano-LC AS2** injects peptides at `300 nL/min` into the **LTQ Orbitrap XL** high-energy collision chamber.\n\n  - **SFX:** `ビィィィン (BIIIN — high-energy HCD fragmentation)`\n\n- **Panel 2 [Close-Up / Reporter Ion Peaks]:** Reporter ions (`113` to `121`) burst across the mass spectrum at `10 ppm` tolerance.\n\n  - **NARRATION:** \"Paragon. Sequest. Mascot. Three search engines cross-checking against 53,270 UniProt *Arabidopsis* entries.\"\n\n### Page 6 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / FDR Gate]:** Over `1,570` proteins clear the `5%` FDR gate (`> 1,300` at `1%` FDR). Of those, **`1,167` leaf proteins** and **`1,150` root proteins** carry three or more unique peptides for quantification.\n\n  - **DIALOGUE (PROTEOIQ COMMANDER):** \"Fold-change compression is real in iTRAQ—so our threshold is `> 1.2` or `< 0.8` at `p < 0.05`.\"\n\n- **Panel 2 [Close-Up / Metadata Warning]:** An archival note flashes: `LEAF REPLICATES: n = 1 (POOLED 7 PLANTS) // LIGHT CYCLE: NOT AVAILABLE`.\n\n### Page 7 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / Volcano Plot HUD]:** Two massive volcano plots materialize in the air—**Roots** on the left, **Leaves** on the right.\n\n  - **NARRATION:** \"Three hundred fifty-eight root proteins shift significantly. Two hundred fifty-six leaf proteins shift beside them.\"\n\n- **Panel 2 [Close-Up / Venn Split]:** Only **`47` proteins** move in the *same* direction in both organs (`41` under strict Venn overlap). And **`21` proteins** move in **completely opposite directions**!\n\n  - **DIALOGUE (LEAF RIBOSOME):** \"Roots and leaves aren't running the same factory.\"\n\n### Page 8 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Full-Page Bleed / The Organ Schism]:** Back-to-back silhouettes of a *Arabidopsis* **Leaf** (blazing with `200` upregulated proteins—ribosomes, photosynthesis, cell structure) and a **Root** (surging with `237` upregulated proteins—ROS detoxification, lipid metabolism, ATP binding—while its cell-structure proteins sink into `121` downregulated shadows).\n\n  - **NARRATION:** \"Transcripts are fast pulses. Proteins are the steady state. And in orbit, the canopy and the root build two different worlds.\"\n\n### Page 9 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Leaf Sector (`Tags 119 vs 121`)]:** Inside the **Leaf** proteome, **`200` proteins** surge upward (`56` drop). **Ribosomal structural proteins** and **translation** machinery lock into overdrive.\n\n  - **DIALOGUE (LEAF RIBOSOME):** \"Double the assembly lines! Stress and defense proteins, photosynthesis complexes, isomerases—build them now!\"\n\n  - **SFX:** `ガシャンガシャン (GASHAN — ribosomal assembly)`\n\n- **Panel 2 [Close-Up / Leaf Cell Structure]:** Structural proteins reinforce the leaf blade, showing *higher* abundance in spaceflight leaves.\n\n### Page 10 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Leaf Transport Gate]:** Yet across the leaf membrane, **localization**, **transport**, and **precursor metabolite/energy generation** proteins power down (`56` downregulated).\n\n  - **DIALOGUE (LEAF TRANSPORTER):** \"We're throttling bulk transport and precursor energy. Keep resources local in the blade.\"\n\n- **Panel 2 [Close-Up / Contrast Callout]:** A sharp contrast indicator points downward toward the roots.\n\n### Page 11 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Root Sector (`Tags 113–115 vs 116–118`)]:** In the **Root** proteome, **`237` proteins** rise and **`121` proteins** fall—a completely inverted tactical map.\n\n  - **NARRATION:** \"Where leaves stockpile structural proteins, roots strip them down. Cell structure categories drop into scarcity.\"\n\n- **Panel 2 [Medium Shot / Root Oxidative Bunker]:** **Oxidative stress** enzymes, **cofactor metabolism**, and **cellular lipid metabolism** crews flood the root cytoplasm.\n\n  - **DIALOGUE (ROOT OXIDATIVE OFFICER):** \"ROS levels are spiking in microgravity! Spin up cofactor and lipid repair!\"\n\n  - **SFX:** `ボォォ (BOOO — metabolic flare)`\n\n### Page 12 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Root Nucleotide Arsenal]:** **ATP-binding**, **adenyl ribonucleotide-binding**, and **purine nucleoside-binding** proteins surge in the roots.\n\n  - **DIALOGUE (ATP-BINDING OFFICER):** \"Every kinase, every chaperone, every wall-remodeling pump down here is burning ATP!\"\n\n- **Panel 2 [Close-Up / `21` Polarity Flippers]:** Twenty-one shared proteins stand on the root-shoot border, half wearing red `+` badges in leaves and green `-` badges in roots.\n\n### Page 13 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Transcriptome vs. Proteome Bridge]:** A glowing scatter plot overlays `OSD-7` (mRNA `log2FC`, x-axis) against `OSD-16` (protein `log2FC`, y-axis).\n\n  - **NARRATION:** \"Most mRNAs that spiked in `OSD-7` never appeared in the soluble proteome—and most altered proteins showed flat mRNA.\"\n\n- **Panel 2 [Close-Up / The `34` Concordant Messengers]:** Thirty-four glowing nodes align along the diagonal (`Pearson r = 0.49`, `p = 0.0003`; `Spearman rs = 0.51`, `p = 0.00016`).\n\n  - **DIALOGUE (CONCORDANT NODE):** \"Only thirty-four of us match in both worlds—but when we move together, the signal is unmistakable.\"\n\n### Page 14 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Why They Diverge]:** A dual-timeline diagram: mRNA spikes transiently and decays; proteins accumulate slowly into a new steady state.\n\n  - **NARRATION:** \"Post-transcriptional control. Turnover rates. RNAlater solubility limits. Transcriptomics and proteomics capture two different clocks.\"\n\n### Page 15 (Act II — The Molecular Battle)\n\n- **Panel 1 [Close-Up / Cell Wall Carbohydrate Hub]:** A protein-protein interaction web pulls dozens of spaceflight-altered cell-wall enzymes into a single luminous cluster.\n\n  - **NARRATION:** \"Physical interactions. Shared domains. Co-localization. Cell wall carbohydrate enzymology is wired straight into cell-cell signaling.\"\n\n### Pages 16–17 (Act II — Double-Page Spread: The Cell Wall Protein Network)\n\n- **Panel 1 [Double-Page Spread / High-Contrast Ink + Bioluminescent Web]:** Spanning both pages, the **Cell Wall Metabolism Interaction Network** glows like a constellation inside the root-leaf interface. Nodes of carbohydrate-remodeling enzymes, isomerases, oxidative-stress cofactors, and ATP-binding motors link via thick luminous edges—while on the left, Leaf `Tag 121` reinforces cell structure, and on the right, Root `Tags 116–118` sacrifice structural abundance for rapid wall remodeling and ROS defense.\n\n  - **NARRATION:** \"From `OSD-7`'s transcripts to `OSD-16`'s proteins, the same target emerges at the center of the storm: the plant cell wall.\"\n\n  - **SFX:** `キィィィン... (KIIIN — network resonance)`\n\n### Page 18 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Ground Control `113–115` & `119`]:** In the KSC OES ABRS chamber, the Ground Control proteomes maintain baseline ratios—proving the `358` root and `256` leaf protein shifts aren't caused by `RNAlater` or thawing.\n\n  - **DIALOGUE (GC TAG 113):** \"We went through the exact same KFT soak, `-80°C` freeze, and mortar grind. The only difference was orbit.\"\n\n### Page 19 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / `3` Root Replicates vs. `1` Leaf Pool]:** Statistical check: `Tags 116–118` (3 biological replicates of `80 mg` roots) lock in tight Fisher's combined `p`-values, while `Tag 121` (leaves from 7 pooled plants) holds the shoot line.\n\n  - **NARRATION:** \"Even with `n = 1` pooled leaves, Fisher's peptide-level test extracts `256` significant leaf shifts.\"\n\n### Page 20 (Act II — The Molecular Battle)\n\n- **Panel 1 [Close-Up / Denatured Solubility Caveat]:** Membrane-bound channels that refused to dissolve in the `0.1%` Triton-X100 buffer stay hidden in the pellet.\n\n  - **NARRATION:** \"Every method has a blind spot. Soluble extraction from RNAlater catches `1,570` proteins—leaving insoluble membrane titans for future detergent battles.\"\n\n### Page 21 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / AgriGO PAGE Enrichment]:** A heat-bar readout (yellow-red up, cyan-blue down) sweeps across Biological Process, Molecular Function, and Cellular Component ontologies for Leaves and Roots.\n\n  - **SFX:** `ピピピッ (PIPIPI — ontology lock)`\n\n### Page 22 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Multi-Omic Proof]:** A single **KFT tube** stands at the center of the lab bench, splitting into two glowing streams: **Affymetrix RNA (`OSD-7`)** and **iTRAQ Protein (`OSD-16`)**.\n\n  - **DIALOGUE (LAB LEAD):** \"One orbital harvest. One RNAlater tube. Two complete omes.\"\n\n### Page 23 (Act II — The Molecular Battle)\n\n- **Panel 1 [Close-Up / PRIDE & OSDR Archival Stamp]:** `PXD001179` (`DOI: 10.6019/PXD001179`) and `OSD-16` (`GLDS-16`) seal into the public repository.\n\n### Page 24 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Returning to ABRS]:** Inside the ABRS hardware, the GFP reporter plants (`Adh::GFP`, `DR5r::GFP`, `35s::GFP`) stand as proof that non-destructive imaging and destructive multi-omics can coexist in one flight.\n\n### Page 25 (Act III — Fixation & Data Epilogue)\n\n- **Panel 1 [Medium Shot / Continuity Bridge]:** Looking across Volumes 1–3:\n\n  - `Vol. 1 (OSD-7)`: Organ-specific mRNA remodeling (`480` DEGs).\n\n  - `Vol. 2 (OSD-8)`: Genome-wide GEDI fine-tuning in `16.5 T` callus.\n\n  - `Vol. 3 (OSD-16)`: Organ-specific proteome remodeling (`358` root, `256` leaf proteins) from the very same `RNAlater` KFTs.\n\n  - **NARRATION:** \"Transcripts predict the intent. Proteins execute the architecture.\"\n\n### Pages 26–28 (Act III — Epilogue & Next Volume Hook)\n\n- **Panel 1 [Page 26 / Medium Shot]:** Close-up of the `34` concordant transcript-protein pairs glowing in unison.\n\n- **Panel 2 [Page 27 / Wide Shot]:** A Mars transit greenhouse schematic highlights leaf translation/photosynthesis boosts versus root oxidative/ATP-binding demands.\n\n- **Panel 3 [Page 28 / Close-Up]:** A dark **BRIC-16** canister with **PDFUs** appears—holding etiolated `Col-0` seedlings and undifferentiated tissue-culture cells side by side (`OSD-17`).\n\n  - **NARRATION:** \"Next: Seedlings versus tissue culture cells—locked in the dark (`OSD-17`).\"\n\n### Pages 29–30 (Act III — Closing Coda)\n\n- **Panel 1 [Pages 29–30 / Double-Page Visual Coda]:** High-contrast ink spread of the `LTQ Orbitrap XL` mass spectrum (`Tags 113–121`) arcing over an *Arabidopsis* seedling split cleanly at the root-shoot junction.\n\n  - **CAPTION:** *End of Vol. 3 — OSD-16 (TAGES / ABRS Run 1B).*",
       "raw_script_path": "docs/astro-botanica/volumes/vol-03-osd-16.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-03.webp",
         "width": 900,
         "height": 1200
@@ -7698,7 +7929,109 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "The RNAlater… (Molecular Actor): A strong protein denaturant meant strictly for RNA. Surviving extraction in liquid-nitrogen-chilled buffer (16 µg per sample) strips away subcellular…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Run 1B Veterans (Adh::GFP, DR5r::GFP, 35s::GFP)",
+          "archetype": "photoreceptor",
+          "description": "Returning directly from the ABRS/GIS plates of Vol. 1 (OSD-7)—except this time, we follow the proteins extracted from their RNAlater-denatured tissues."
+        },
+        {
+          "name": "The RNAlater Salt Armor (Preservation Hazard)",
+          "archetype": "photoreceptor",
+          "description": "A strong protein denaturant meant strictly for RNA. Surviving extraction in liquid-nitrogen-chilled buffer (16 µg per sample) strips away subcellular compartments, leaving only soluble…"
+        },
+        {
+          "name": "The iTRAQ 8-Plex Squad (Tags 113–121)",
+          "archetype": "photoreceptor",
+          "description": "Eight mass-tag couriers (113–115 Ground Roots, 116–118 Flight Roots, 119 Ground Leaves, 121 Flight Leaves) racing through a 14-fraction SCX-HPLC and nano-LC Orbitrap gauntlet."
+        },
+        {
+          "name": "Root Oxidative & Energy Corps (358 Differential…",
+          "archetype": "photoreceptor",
+          "description": "Root proteome units surging in cofactor metabolism, oxidative stress responses, cellular lipid metabolism, and ATP / purine nucleoside binding—while cell structure proteins drop into…"
+        },
+        {
+          "name": "Leaf Translation & Photosynthesis Corps (256…",
+          "archetype": "photoreceptor",
+          "description": "Leaf proteome units ramping up ribosomal structural constituents, translation, photosynthesis, stress/defense, isomerase activity, and cell structure—while precursor metabolite/energy…"
+        },
+        {
+          "name": "The 21 Polarity Flippers",
+          "archetype": "photoreceptor",
+          "description": "21 shared proteins that reverse polarity between organs (up in leaves, down in roots—or vice versa), echoing PGP18 from Vol. 1."
+        },
+        {
+          "name": "The 34 Concordant Messengers (r = 0.49)",
+          "archetype": "photoreceptor",
+          "description": "The rare 34 genes that show matching differential shifts at both the mRNA (OSD-7) and protein (OSD-16) levels."
+        },
+        {
+          "name": "Metadata Anomaly (\"Single-Pool Canopy & Missing…",
+          "archetype": "photoreceptor",
+          "description": "While roots have 3 biological replicates (80 mg each), leaves are represented by only 1 pooled sample (7 plants) per condition, and light cycle remains Not Available."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I — Launch & Environmental Shift",
+          "page_range": "1–8",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Tags 113–121",
+            "r = 0.49"
+          ],
+          "summary": "Before Run 2B ever left the pad, Run 1B was already on orbit. Twelve days in December 2009. Same chamber. Different fate.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-03/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II — The Molecular Battle",
+          "page_range": "9–24",
+          "start_page_index": 9,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "Tags 113–121",
+            "r = 0.49"
+          ],
+          "summary": "Inside the Leaf proteome, 200 proteins surge upward (56 drop).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-03/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Fixation & Data Epilogue",
+          "page_range": "25–32",
+          "start_page_index": 24,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Tags 113–121",
+            "r = 0.49"
+          ],
+          "summary": "Transcripts predict the intent. Proteins execute the architecture.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-03/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 4,
@@ -8789,56 +9122,64 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "75 seeds per 60 mm dish growing pale and tall in total darkness (BRIC A & BRIC G). Armed with roots, hypocotyls, and statocytes—mounting a moderate, low-amplitude defense/stress response."
+          "description": "75 seeds per 60 mm dish growing pale and tall in total darkness (BRIC A & BRIC G). Armed with roots, hypocotyls, and statocytes—mounting a moderate, low-amplitude defense/stress response.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad Col-0 Cultured Cells (The Undifferentiated Swarm)",
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "1 g of organless Arabidopsis callus cells spread across MS agar (BRIC B & BRIC G). Lacking roots, leaves, or stomata—they respond with a massive, high-amplitude Heat Shock explosion."
+          "description": "1 g of organless Arabidopsis callus cells spread across MS agar (BRIC B & BRIC G). Lacking roots, leaves, or stomata—they respond with a massive, high-amplitude Heat Shock explosion.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Commander ATHSFA2 (At2g26150, 35.26× up in Cells)",
           "symbol": "ATHSFA2",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Supreme Heat Shock Transcription Factor leading the cultured-cell brigade—despite zero thermal spike (21.7–24.8°C)."
+          "description": "Supreme Heat Shock Transcription Factor leading the cultured-cell brigade—despite zero thermal spike (21.7–24.8°C).",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Chaperone Phalanx (HSP70 22.47×, ATHSP101 19.16×, ATHSP90.1 18.77×, Hsp70b 18.51×, ATHSP17.4 16.68×, HSP17.6A 8.57×)",
           "symbol": "HSP70",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Unfolded-protein crisis responders dominating 75% of all > 7-fold genes in cultured cells."
+          "description": "Unfolded-protein crisis responders dominating 75% of all > 7-fold genes in cultured cells.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Commander LTP6 (At3g08770, 16.80× up in Seedlings) & WRKY71 (9.85× up in Seedlings)",
           "symbol": "LTP6",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Frontline drought-lipid and pathogen-response officers leading the etiolated seedlings."
+          "description": "Frontline drought-lipid and pathogen-response officers leading the etiolated seedlings.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Returning Veteran DREB2A (At5g05410, 5.03× up in Cells)",
           "symbol": "DREB2A",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Stress commander from Vol. 1 (OSD-7 roots), reappearing here inside the undifferentiated cell swarm."
+          "description": "Stress commander from Vol. 1 (OSD-7 roots), reappearing here inside the undifferentiated cell swarm.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Lone Double Agent MT3 (At3g15353, Metallothionein 3)",
           "symbol": "MT3",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The only gene (≥ 2-fold, p < 0.01) shared between seedlings and cultured cells—and it flips sides (2.57× up in seedlings, 0.18× down in cells)."
+          "description": "The only gene (≥ 2-fold, p < 0.01) shared between seedlings and cultured cells—and it flips sides (2.57× up in seedlings, 0.18× down in cells).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Metadata / Hardware Anomaly (\"Unlit BRIC-LED\")",
           "symbol": "BRIC",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Flown in BRIC-LED canisters whose LEDs were unpowered by mission design, turning a light-capable habitat into a sealed, dark vault."
+          "description": "Flown in BRIC-LED canisters whose LEDs were unpowered by mission design, turning a light-capable habitat into a sealed, dark vault.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -8887,7 +9228,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Page 1 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Extreme Wide Shot / Heavy Screentone]:** April 5, 2010, `06:25`. Space Shuttle *Discovery* (`STS-131`) blasts off—carrying **two** *Arabidopsis* payloads in its lockers: Vol. 1's bright **ABRS/GIS** plates *and* **BRIC-16**.\n\n  - **NARRATION:** \"Same launch. Same orbiter. Two completely different worlds. While `TAGES` waits for the bright ABRS chamber, `BRIC-16` stays locked in the middeck dark.\"\n\n  - **SFX:** `ゴゴゴゴ (GOGOGOGO — SRB ignition)`\n\n- **Panel 2 [Medium Shot / Foam-Lined Tray]:** Three metallic **BRIC-LED** cylinders (`BRIC A`, `BRIC B`, `BRIC G`) sit nestled in a foam-lined middeck locker tray.\n\n  - **DIALOGUE (DATA LOGGER HOBO):** \"Unpowered payload. LEDs disconnected. Welcome to the dark vault.\"\n\n### Page 2 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Cutaway / Inside BRIC A & BRIC B]:** Inside each sealed canister sit five **PDFUs** (Petri Dish Fixation Units) plus one **HOBO** temperature logger.\n\n  - **NARRATION:** \"Each PDFU holds a single 60-millimeter Petri plate, agar trimmed to five millimeters or less. External actuator ports ready to flood the chamber on command.\"\n\n- **Panel 2 [Two-Panel Split / The Two Battalions]:**\n\n  - Top: **BRIC A** — `75` dormant `Col-0` seeds resting on `6.7 mL` MS agar (etiolated seedlings).\n\n  - Bottom: **BRIC B** — `1 g` of undifferentiated `Col-0` tissue-culture cells smeared evenly across the gel.\n\n  - **DIALOGUE (CELL CULTURE):** \"No roots. No leaves. No eyes. Can we even tell we're in space?\"\n\n### Page 3 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / KSC OES Mirror]:** Twenty-four hours behind launch, identical `BRIC A`, `B`, and `G` canisters sit inside the **Orbital Environmental Simulator (OES)** at KSC, tracking Shuttle middeck temperature, humidity, and CO₂.\n\n  - **NARRATION:** \"Six biological replicates per group—98% statistical power to catch a two-fold shift.\"\n\n- **Panel 2 [Close-Up / HOBO Thermal Graph]:** Solid flight lines and dotted ground lines trace the exact same curve between `21.7°C` and `24.8°C`.\n\n  - **NARRATION:** \"No heat spikes. No cold snaps. Remember that number: twenty-four point eight degrees Celsius maximum.\"\n\n### Page 4 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / BRIC A Germination]:** In total darkness on orbit, the `Col-0` seeds germinate into pale, **etiolated** seedlings, stretching hypocotyls without a single photon.\n\n  - **DIALOGUE (SEEDLING COL-0):** \"No light to steer by. No gravity to anchor us. Just stretch.\"\n\n  - **SFX:** `スルスル... (SURUSURU — etiolated elongation)`\n\n- **Panel 2 [Medium Shot / BRIC B Callus]:** Across the locker in `BRIC B`, the undifferentiated cell culture grows as a featureless, glistening mat.\n\n### Page 5 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Close-Up / Tensegrity Model]:** Inside a seedling root cell, actin filaments tug at stretch-sensitive plasma membrane receptors.\n\n  - **NARRATION:** \"On Earth, gravity pulls against the cytoskeleton. Remove gravity, and the membrane tension snaps out of balance—tripping the exact same alarms as a pathogen breach.\"\n\n- **Panel 2 [Medium Shot / Volcano Plot Split]:** Two `p < 0.01` volcano plots flash on the HUD: **Seedlings** (left, clustered low and tight) vs. **Cultured Cells** (right, exploding high into massive fold changes).\n\n### Page 6 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Close-Up / Expression Scatter Plot]:** Blue squares (seedlings) huddle near low intrinsic signal values; red circles (cultured cells) blaze far out at high abundance (`> 2,000` signal units).\n\n  - **DIALOGUE (CELL CULTURE):** \"Seedlings have organs to buffer the shock. Every single cell in our culture is screaming at the exact same frequency!\"\n\n### Page 7 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / The Lone Shared Gene]:** Between `~300` altered genes in seedlings and cultured cells (`≥ 2-fold`, `p < 0.01`), only **one** card stands in the intersection: **`MT3` (`At3g15353`)**.\n\n  - **DIALOGUE (MT3):** \"Two-point-five-seven-fold up in seedlings... zero-point-one-eight-fold down in cultured cells. Even the one gene we share is inverted.\"\n\n### Page 8 (Act I — Launch & Environmental Shift)\n\n- **Panel 1 [Full-Page Bleed / The Two Fronts]:** Split vertical composition: on the left, pale etiolated `Col-0` seedlings wrapped in **`LTP6` (`16.80×`)** and **`WRKY71` (`9.85×`)** defense shields; on the right, undifferentiated `Col-0` cells erupting in a blinding **`ATHSFA2` (`35.26×`)** heat-shock inferno—while the thermometer reads a calm `23°C`.\n\n  - **NARRATION:** \"No fire. No fever. Yet the cultured cells act like the world is burning.\"\n\n### Page 9 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Seedling Command (`BRIC A`)]:** Inside the etiolated seedlings, **`LTP6`** (`16.80×`, drought/lipid binding) and **`WRKY71`** (`9.85×`, pathogen transcription factor) rally the frontline.\n\n  - **DIALOGUE (LTP6):** \"Sterile agar. Plenty of moisture. Yet our drought and pathogen sirens are blaring!\"\n\n- **Panel 2 [Medium Shot / Seedling Auxin & Root Crew]:** **`ALF4`** (`5.43×`) and **`ATEXPA6`** (`5.66×`) push root and wall adjustments alongside **`PROT2`** (`6.96×`), **`GUN5`** (`6.87×`), and **`NPGR1`** (`6.77×`).\n\n### Page 10 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Seedling Repressed Wing]:** Meanwhile, **`XI-J myosin`** (`0.09×`), **`SETH1`** (`0.10×`), **`GA2OX8`** (`0.10×`, gibberellin/lignification), and **`AGD1`** (`0.12×`, root orientation) power down.\n\n  - **DIALOGUE (AGD1):** \"Root orientation and cell wall invertases (`AtcwINV5`, `0.20×`)—throttling back.\"\n\n- **Panel 2 [Close-Up / Seedling Transcript Check]:** **`MLP423`** surges up while **`MAPKKK13`** drops—later confirmed by TaqMan qPCR and SOLiD SAGE.\n\n### Page 11 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Cultured Cell Furnace (`BRIC B`)]:** Inside the undifferentiated cells, **Commander `ATHSFA2`** (`At2g26150`) detonates at **`35.26-fold`** upregulation!\n\n  - **DIALOGUE (ATHSFA2):** \"Unfolded protein threat! Every chaperone in the genome—deploy!\"\n\n  - **SFX:** `ドゴォォン (DOGON — 35x transcriptional blast)`\n\n- **Panel 2 [Medium Shot / The `> 10×` Heat Shock Elite]:** Five titans march behind `ATHSFA2`:\n\n  - **`HSP70`** (`22.47×`)\n\n  - **`ATHSP101`** (`19.16×`)\n\n  - **`ATHSP90.1`** (`18.77×`)\n\n  - **`Hsp70b`** (`18.51×`)\n\n  - **`ATHSP17.4`** (`16.68×`)\n\n  - **NARRATION:** \"Every single gene induced more than ten-fold in cultured cells belongs to one family: Heat Shock.\"\n\n### Page 12 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Co-Chaperone & Stress Wave]:** **`WRKY8`** (`10.06×`), **`AT-HSFA7A`** (`9.45×`), **`ARF9`** (`9.32×`), **`ROF1`** (`8.57×`), **`HSP17.6A`** (`8.57×`), **`ERF2`** (`7.78×`), and **`BAG6`** (`7.73×`) flood the cytoplasm.\n\n  - **DIALOGUE (HSP17.6A):** \"We're not reacting to heat—we're reacting to *multi-stress cross-talk*! Microgravity looks like everything going wrong at once!\"\n\n### Page 13 (Act II — The Molecular Battle)\n\n- **Panel 1 [Close-Up / Returning Veteran]:** **`DREB2A`** (`At5g05410`) steps onto the cell-culture deck at **`5.03×`**, nodding to **`XT2`** (`6.59×`, cell wall) and **`TGA4`** (`6.06×`, calcium).\n\n  - **DIALOGUE (DREB2A):** \"Whether in bright ABRS roots (`OSD-7`) or dark BRIC callus—stress commanders always answer the call.\"\n\n### Page 14 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Cultured Cell Repressed Wing]:** Below the fold, **`SKB1`** (`0.05×`), **`ILL1`** (`0.10×`), **`ATCLC-A`** (`0.12×`), **`cyclin`** (`0.12×`), and glucan synthases **`ATGSL03`/`ATGSL05`** (`0.19×`/`0.18×`) shut down.\n\n  - **DIALOGUE (CYCLIN):** \"Cell cycle and pathogen kinases (`BIK1`, `0.18×`)—stand down. All energy to the chaperones.\"\n\n### Page 15 (Act II — The Molecular Battle)\n\n- **Panel 1 [Two-Panel Comparison / `GO` Category Split]:**\n\n  - Seedlings show **2× more** upregulated genes in *cell organization & biogenesis*.\n\n  - Cultured cells show **2.5× more** *stress/abiotic stimulus* genes and **3× more** *transcription* regulators.\n\n### Pages 16–17 (Act II — Double-Page Spread: The Chaperone Citadel vs. The Etiolated Regiment)\n\n- **Panel 1 [Double-Page Spread / High-Contrast Ink + Bioluminescent HUD]:** A massive split-canister panorama of `BRIC A` and `BRIC B` floating side-by-side in the *Discovery* middeck. On the left, pale etiolated `Col-0` seedlings weave **`LTP6`**, **`WRKY71`**, and **`ALF4`** signals through organized roots and shoots; on the right, organless `Col-0` callus cells blaze with a towering **`ATHSFA2` (`35.26×`)** / **`HSP70`** / **`HSP101`** / **`HSP90.1`** chaperone reactor—both trapped in total darkness, yet speaking two completely different genetic languages.\n\n  - **NARRATION:** \"An organless cell can still feel spaceflight. Without roots or leaves to filter the signal, it answers with raw, unfiltered survival.\"\n\n  - **SFX:** `ゴォォォ... (GOOO — silent orbital resonance)`\n\n### Page 18 (Act II — The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Multi-Platform Verification]:** **Affymetrix ATH1** (green bars), **TaqMan RT-qPCR** (red bars), and **SOLiD 4 SAGE** (purple bars) lock into alignment for `MLP423`, `MAPKKK13`, `HSP17.6A`, and `AGP12`—plus the entire Heat Shock suite!\n\n  - **SFX:** `ピタッ (PITA — triple-platform lock)`\n\n### Page 19 (Act II — The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Day 12, Hour 21]:** April 18, 2010, `03:37:28`. Twelve days and twenty-one hours into flight. An astronaut pulls the BRIC canisters from the middeck locker and engages the **PDFU actuator**.\n\n  - **NARRATION:** \"No opening the dishes. No touching the gel. External actuators inject RNAlater straight into all thirteen PDFUs.\"\n\n  - **SFX:** `シュッ... (SHU — RNAlater injection)`\n\n### Page 20 (Act II — The Molecular Battle)\n\n- **Panel 1 [Close-Up / Petri Plate Harvest]:** April 20, 2010, `07:37:28`. *Discovery* lands; seven hours later, the plates are opened at KSC SLSL. Morphologically, flight and ground plates look nearly identical—except Ground Control roots point down with gravity.\n\n### Pages 21–24 (Act II–III — Processing & Cross-Kingdom Parallels)\n\n- **Panel 1 [Page 21 / Medium Shot]:** `60 ng` RNA amplified via Ovation Pico WTA; `1 µg` bound to Dynabeads for `35 bp` SOLiD 4 SAGE sequencing.\n\n- **Panel 2 [Page 22 / Wide Shot]:** Comparing `HSP90` induction in `Col-0` cells against mouse thymus spaceflight data—heat shock chaperones echo across kingdoms.\n\n- **Panel 3 [Page 23 / Medium Shot]:** Revisiting the core question: why did seedlings stay muted? Either organs integrate feedback properly, *or* opposing tissues (roots vs. leaves, as in Vol. 1 `OSD-7`) canceled each other out in whole-seedling grinds!\n\n- **Panel 4 [Page 24 / Close-Up]:** `BRIC-16` / `OSD-17` stamps into the GeneLab archive.\n\n### Pages 25–30 (Act III — Epilogue & Next Volume Hook)\n\n- **Panel 1 [Pages 25–26 / Continuity Bridge]:** Linking Vol. 2 (`OSD-8` `MM2d` callus in `16.5 T` magnet) and Vol. 4 (`OSD-17` `Col-0` callus in `STS-131` BRIC): both prove undifferentiated cells sense altered gravity without statoliths.\n\n- **Panel 2 [Page 27 / Medium Shot]:** `ATHSFA2` (`35.26×`) and `HSP101` (`19.16×`) stand guard as recurring series veterans.\n\n- **Panel 3 [Page 28 / Close-Up]:** Next target file opens: **`OSD-22`** — *Root transcriptome remodeling of Arabidopsis in response to high levels of magnesium sulfate*.\n\n  - **NARRATION:** \"Next: From orbital darkness to Martian-like salt stress—high magnesium sulfate in the root zone (`OSD-22`).\"\n\n- **Panel 4 [Pages 29–30 / Double-Page Visual Coda]:** A dark BRIC-PDFU silhouette split down the middle: etiolated seedling on one side, glowing `HSFA2` callus on the other.\n\n  - **CAPTION:** *End of Vol. 4 — OSD-17 (BRIC-16 / STS-131).*",
       "raw_script_path": "docs/astro-botanica/volumes/vol-04-osd-17.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-04.webp",
         "width": 900,
         "height": 1200
@@ -8944,7 +9285,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): 75 seeds per 60 mm dish growing pale and tall in total darkness (BRIC A & BRIC G). Armed with roots, hypocotyls, and statocytes—mounting a moderate…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Squad Col-0 Seedlings (The Etiolated Regiment)",
+          "archetype": "crop_cultivar",
+          "description": "75 seeds per 60 mm dish growing pale and tall in total darkness (BRIC A & BRIC G). Armed with roots, hypocotyls, and statocytes—mounting a moderate, low-amplitude defense/stress…"
+        },
+        {
+          "name": "Squad Col-0 Cultured Cells (The Undifferentiated…",
+          "archetype": "crop_cultivar",
+          "description": "1 g of organless Arabidopsis callus cells spread across MS agar (BRIC B & BRIC G). Lacking roots, leaves, or stomata—they respond with a massive, high-amplitude Heat Shock explosion."
+        },
+        {
+          "name": "Commander ATHSFA2 (At2g26150, 35.26× up in Cells)",
+          "archetype": "scientist_crew",
+          "description": "Supreme Heat Shock Transcription Factor leading the cultured-cell brigade—despite zero thermal spike (21.7–24.8°C)."
+        },
+        {
+          "name": "The Chaperone Phalanx (HSP70 22.47×, ATHSP101 19.16×…",
+          "archetype": "photoreceptor",
+          "description": "Unfolded-protein crisis responders dominating 75% of all > 7-fold genes in cultured cells."
+        },
+        {
+          "name": "Commander LTP6 (At3g08770, 16.80× up in Seedlings) &…",
+          "archetype": "scientist_crew",
+          "description": "Frontline drought-lipid and pathogen-response officers leading the etiolated seedlings."
+        },
+        {
+          "name": "Returning Veteran DREB2A (At5g05410, 5.03× up in…",
+          "archetype": "scientist_crew",
+          "description": "Stress commander from Vol. 1 (OSD-7 roots), reappearing here inside the undifferentiated cell swarm."
+        },
+        {
+          "name": "The Lone Double Agent MT3 (At3g15353, Metallothionein…",
+          "archetype": "photoreceptor",
+          "description": "The only gene (≥ 2-fold, p < 0.01) shared between seedlings and cultured cells—and it flips sides (2.57× up in seedlings, 0.18× down in cells)."
+        },
+        {
+          "name": "Metadata / Hardware Anomaly (\"Unlit BRIC-LED\")",
+          "archetype": "photoreceptor",
+          "description": "Flown in BRIC-LED canisters whose LEDs were unpowered by mission design, turning a light-capable habitat into a sealed, dark vault."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I — Launch & Environmental Shift",
+          "page_range": "1–8",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Col-0",
+            "Col-0",
+            "ATHSFA2"
+          ],
+          "summary": "Same launch. Same orbiter. Two completely different worlds. While TAGES waits for the bright ABRS chamber, BRIC-16 stays locked in the middeck dark.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-04/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II — The Molecular Battle",
+          "page_range": "9–21–24",
+          "start_page_index": 9,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "ATHSFA2",
+            "HSP70",
+            "LTP6"
+          ],
+          "summary": "Inside the etiolated seedlings, LTP6 (16.80×, drought/lipid binding) and WRKY71 (9.85×, pathogen transcription factor) rally the frontline.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-04/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Epilogue & Next Volume Hook",
+          "page_range": "25–30–32",
+          "start_page_index": 21,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "LTP6",
+            "DREB2A",
+            "MT3"
+          ],
+          "summary": "Next: From orbital darkness to Martian-like salt stress—high magnesium sulfate in the root zone (OSD-22).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-04/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 5,
@@ -10434,56 +10880,64 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0 Squad",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Veteran hydroponic root divers suspended beneath blacked-out Rockwool decks. At 2.08 mM MgSO4 (Ca:Mg = 1:15), their transcriptional alarm cascades from 325 DEGs (45 min) to 1,516 (90 min) and 3,265 (180 min)."
+          "description": "Veteran hydroponic root divers suspended beneath blacked-out Rockwool decks. At 2.08 mM MgSO4 (Ca:Mg = 1:15), their transcriptional alarm cascades from 325 DEGs (45 min) to 1,516 (90 min) and 3,265 (180 min).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "cax1-1 (The Unplugged Valve)",
           "symbol": "cax1-1",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "A Col-0 knockout mutant lacking the tonoplast Ca2+/H+ antiporter CAX1. In soil at 80–100 mM MgSO4·7H2O, cax1-1 retains +89% and +149% more shoot fresh-weight biomass than Col-0 (though still at 20% of untreated Col-0)."
+          "description": "A Col-0 knockout mutant lacking the tonoplast Ca2+/H+ antiporter CAX1. In soil at 80–100 mM MgSO4·7H2O, cax1-1 retains +89% and +149% more shoot fresh-weight biomass than Col-0 (though still at 20% of untreated Col-0).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "mrs2-10 & sel1-10 (The Failed Shields)",
           "symbol": "mrs2-10 &…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Plasma-membrane knockout recruits lacking AtMRS2-10 (Mg2+ channel) and AtSULTR1;2 (80% reduced sulfate uptake). Both fail to outlast Col-0/Ws on epsomite soil, proving Mg2+ cation toxicity—not SO4^2-—is the primary…"
+          "description": "Plasma-membrane knockout recruits lacking AtMRS2-10 (Mg2+ channel) and AtSULTR1;2 (80% reduced sulfate uptake). Both fail to outlast Col-0/Ws on epsomite soil, proving Mg2+ cation toxicity—not SO4^2-—is the primary…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "CAX1 (At2g38170, Log2FC -0.57 at 45m, -0.87 at 90m, -0.73 at 180m)",
           "symbol": "At2g38170",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Tonoplast Ca2+/H+ gatekeeper who normally drains cytosolic Ca2+ into the vacuole. Under 1:15 Ca:Mg attack, Col-0 orders CAX1 (and CAX3, -1.17 at 90m) to stand down within 45 min to hoard scarce cytosolic Ca2+."
+          "description": "Tonoplast Ca2+/H+ gatekeeper who normally drains cytosolic Ca2+ into the vacuole. Under 1:15 Ca:Mg attack, Col-0 orders CAX1 (and CAX3, -1.17 at 90m) to stand down within 45 min to hoard scarce cytosolic Ca2+.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "MHX1 (At2g47600, Log2FC +0.39 at 90m, +0.41 at 180m) & SULTR4;1 (At5g13550, Log2FC -0.55 at 180m)",
           "symbol": "At2g47600",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Vacuolar containment duo. MHX1 pumps invading Mg2+ into the vacuolar vault, while SULTR4;1 locks its efflux hatch to trap excess SO4^2- inside."
+          "description": "Vacuolar containment duo. MHX1 pumps invading Mg2+ into the vacuolar vault, while SULTR4;1 locks its efflux hatch to trap excess SO4^2- inside.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "EXP12 (At3g15370, Log2FC +3.21) & EXP17 (At4g01630, Log2FC +2.50)",
           "symbol": "At3g15370",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Hyper-charged alpha-expansin sappers loosening cell walls at 45 min, clashing against retreating EXPB1 (-1.04), AGP17 (-1.15), and XTH9 (-0.41)."
+          "description": "Hyper-charged alpha-expansin sappers loosening cell walls at 45 min, clashing against retreating EXPB1 (-1.04), AGP17 (-1.15), and XTH9 (-0.41).",
+          "archetype": "cellwall_architect"
         },
         {
           "name": "NCED (At1g78390, Log2FC +2.55) & ABRE-CE (p = 5.11E-17)",
           "symbol": "At1g78390",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "ABA biosynthesis commander and the dominant ACGCGG/CCGCGT promoter beacon (33/156 upregulated genes at 45 min), flanked by CIPK9 (+1.78), ACS (+1.86), HAK5 (+1.55), ZAT7 (+0.99), and suppressed WRKY70 (-0.95)."
+          "description": "ABA biosynthesis commander and the dominant ACGCGG/CCGCGT promoter beacon (33/156 upregulated genes at 45 min), flanked by CIPK9 (+1.78), ACS (+1.86), HAK5 (+1.55), ZAT7 (+0.99), and suppressed WRKY70 (-0.95).",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Diurnal Drift Anomaly (Metadata Hazard)",
           "symbol": "The Diurnal…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Because Time 90 and Time 180 microarrays were benchmarked against the 45 min control rather than time-matched controls, a circadian shadow creeps into the telemetry—exposed and corrected by diurnally matched Q-PCR (CAX1…"
+          "description": "Because Time 90 and Time 180 microarrays were benchmarked against the 45 min control rather than time-matched controls, a circadian shadow creeps into the telemetry—exposed and corrected by diurnally matched Q-PCR (CAX1…",
+          "archetype": "omics_sentinel"
         }
       ],
       "key_metrics": [
@@ -10590,7 +11044,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 Squad (Plant / Mutant Line): Veteran hydroponic root divers suspended beneath blacked-out Rockwool decks. At 2.08 mM MgSO4 (Ca:Mg = 1:15), their transcriptional alarm cascades from…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Col-0 Squad (Root Vanguard)",
+          "archetype": "crop_cultivar",
+          "description": "Veteran hydroponic root divers suspended beneath blacked-out Rockwool decks. At 2.08 mM MgSO4 (Ca:Mg = 1:15), their transcriptional alarm cascades from 325 DEGs (45 min) to 1,516 (90…"
+        },
+        {
+          "name": "cax1-1 (The Unplugged Valve)",
+          "archetype": "omics_sentinel",
+          "description": "A Col-0 knockout mutant lacking the tonoplast Ca2+/H+ antiporter CAX1. In soil at 80–100 mM MgSO4·7H2O, cax1-1 retains +89% and +149% more shoot fresh-weight biomass than Col-0 (though…"
+        },
+        {
+          "name": "mrs2-10 & sel1-10 (The Failed Shields)",
+          "archetype": "omics_sentinel",
+          "description": "Plasma-membrane knockout recruits lacking AtMRS2-10 (Mg2+ channel) and AtSULTR1;2 (80% reduced sulfate uptake). Both fail to outlast Col-0/Ws on epsomite soil, proving Mg2+ cation…"
+        },
+        {
+          "name": "CAX1 (At2g38170, Log2FC -0.57 at 45m, -0.87 at 90m…",
+          "archetype": "omics_sentinel",
+          "description": "Tonoplast Ca2+/H+ gatekeeper who normally drains cytosolic Ca2+ into the vacuole. Under 1:15 Ca:Mg attack, Col-0 orders CAX1 (and CAX3, -1.17 at 90m) to stand down within 45 min to…"
+        },
+        {
+          "name": "MHX1 (At2g47600, Log2FC +0.39 at 90m, +0.41 at 180m)…",
+          "archetype": "omics_sentinel",
+          "description": "Vacuolar containment duo. MHX1 pumps invading Mg2+ into the vacuolar vault, while SULTR4;1 locks its efflux hatch to trap excess SO4^2- inside."
+        },
+        {
+          "name": "EXP12 (At3g15370, Log2FC +3.21) & EXP17 (At4g01630…",
+          "archetype": "cellwall_architect",
+          "description": "Hyper-charged alpha-expansin sappers loosening cell walls at 45 min, clashing against retreating EXPB1 (-1.04), AGP17 (-1.15), and XTH9 (-0.41)."
+        },
+        {
+          "name": "NCED (At1g78390, Log2FC +2.55) & ABRE-CE (p =…",
+          "archetype": "scientist_crew",
+          "description": "ABA biosynthesis commander and the dominant ACGCGG/CCGCGT promoter beacon (33/156 upregulated genes at 45 min), flanked by CIPK9 (+1.78), ACS (+1.86), HAK5 (+1.55), ZAT7 (+0.99), and…"
+        },
+        {
+          "name": "The Diurnal Drift Anomaly (Metadata Hazard)",
+          "archetype": "omics_sentinel",
+          "description": "Because Time 90 and Time 180 microarrays were benchmarked against the 45 min control rather than time-matched controls, a circadian shadow creeps into the telemetry—exposed and…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–8",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Col-0 Squad",
+            "cax1-1",
+            "At2g38170"
+          ],
+          "summary": "Before a single boot prints Martian dust, the soil is already waiting. Up to ten percent by weight: hydrated magnesium sulfate.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-05/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II: The Molecular Battle",
+          "page_range": "9–20",
+          "start_page_index": 9,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "At2g38170",
+            "At2g47600",
+            "At3g15370"
+          ],
+          "summary": "Time 90.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-05/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "21–32",
+          "start_page_index": 20,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "At3g15370",
+            "At1g78390",
+            "Col-0 Squad"
+          ],
+          "summary": "No RNAlater soak this time. No orbital delay. Instant cryogenic arrest.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-05/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 6,
@@ -11963,56 +12522,64 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0 Squad",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Veteran central-European line; baseline orbital responder."
+          "description": "Veteran central-European line; baseline orbital responder.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Ws-2 Squad (Wassilewskija Rangers)",
           "symbol": "Ws-2 Squad",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Eastern-European line with high transcriptional plasticity."
+          "description": "Eastern-European line with high transcriptional plasticity.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Cvi-0 Squad (Cape Verde Vanguard)",
           "symbol": "Cvi-0 Squad",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Atlantic-island ecotype evolved under intense sun and drought—testing whether geographic divergence rewires spaceflight survival."
+          "description": "Atlantic-island ecotype evolved under intense sun and drought—testing whether geographic divergence rewires spaceflight survival.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "HOT1 / HSP101 (AT1G74310)",
           "symbol": "AT1G74310",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Returning molecular-chaperone titan from Vol. 4 (OSD-17). Upregulated across all four ecotypes in spaceflight to shield proteins from oxidative denaturation."
+          "description": "Returning molecular-chaperone titan from Vol. 4 (OSD-17). Upregulated across all four ecotypes in spaceflight to shield proteins from oxidative denaturation.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "PRX39 (AT4G11290)",
           "symbol": "AT4G11290",
           "role": "Enzyme / Remodeler",
           "direction": "down",
-          "description": "Cell-wall peroxidase sentinel. Part of the conserved downregulated peroxidase wave in spaceflight across ecotypes, leaving reactive oxygen species (ROS) unbuffered."
+          "description": "Cell-wall peroxidase sentinel. Part of the conserved downregulated peroxidase wave in spaceflight across ecotypes, leaving reactive oxygen species (ROS) unbuffered.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "COR78 (AT5G52310) & ABS4 (AT1G58340)",
           "symbol": "AT5G52310",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Cold-regulated stress marker (COR78) and MATE multidrug/toxic-compound extrusion transporter (ABS4), both conserved spaceflight loci shared across Col-0, Ws-2, Ler-0, and Cvi-0."
+          "description": "Cold-regulated stress marker (COR78) and MATE multidrug/toxic-compound extrusion transporter (ABS4), both conserved spaceflight loci shared across Col-0, Ws-2, Ler-0, and Cvi-0.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "AAP2 (AT5G09220) & MAGL4 (AT1G73480)",
           "symbol": "AT5G09220",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Amino acid permease and α\\alphaα-β\\betaβ hydrolase completing the 6-gene conserved BRIC-19 core (PMC10027818)."
+          "description": "Amino acid permease and α\\alphaα-β\\betaβ hydrolase completing the 6-gene conserved BRIC-19 core (PMC10027818).",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Stagnant-Air & Metadata Anomalies",
           "symbol": "The…",
           "role": "Signal / Sensor",
           "direction": "up",
-          "description": "Inside unpowered, convection-free BRIC-PDFUs, lack of buoyancy traps exhaled gases—triggering microgravity-induced hypoxia and oxidative stress. Meanwhile, archival logs carry three quirks: Ler-2 vs. Ler-0 naming, 8 of…"
+          "description": "Inside unpowered, convection-free BRIC-PDFUs, lack of buoyancy traps exhaled gases—triggering microgravity-induced hypoxia and oxidative stress. Meanwhile, archival logs carry three quirks: Ler-2 vs. Ler-0 naming, 8 of…",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -12061,7 +12628,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Page 1 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Extreme Wide Shot / High-Contrast Ink]:** Four distinct terrestrial biomes rendered in crisp stippled panels—temperate Columbia, Russian Wassilewskija, German Landsberg, and the volcanic cliffs of Cape Verde (`Cvi-0`).\n\n  - **NARRATION:** \"One species. Four continents of evolutionary memory. In `OSD-37`, four natural ecotypes of *Arabidopsis thaliana* enter the dark together.\"\n\n  - **SFX:** `ザワ… (Zawa—Seed stir)`\n\n- **Panel 2 [Medium Shot / Cleanroom]:** Sixty-four seeds per `60 mm` Petri dish rest on `1/2` Epstein's Phytagel with `10 mM` sucrose (`pH 5.7`), bathed in `12 h` of `70 μmol m-2 s-1` white fluorescent light at `22°C` to synchronize germination.\n\n  - **SFX:** `ジー… (Jii—Fluorescent hum)`\n\n- **Panel 3 [Close-Up]:** A technician seals each dish into a polycarbonate **PDFU** loaded with `13 mL` of **RNAlater**, sliding `5` PDFUs and `1` **HOBO** logger into an aluminum **BRIC-19** canister.\n\n### Page 2 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot]:** The BRIC-19 canisters are zipped into a `4°C` **Double Cold Bag** and stowed inside the **SpaceX CRS-4** Dragon capsule `48 h` before liftoff.\n\n  - **NARRATION:** \"One hundred fifty hours at four degrees Celsius. Suspended animation through pad hold, launch, and docking.\"\n\n  - **SFX:** `ゴゴゴ (Gogogo—Falcon 9 ignition)`\n\n- **Panel 2 [Interior / BRIC-19]:** On orbit (`Sep 2014`), astronauts pull the canisters from the cold bag. Over `3 h`, the temperature climbs from `4°C` to `24°C` ISS ambient—in **total, unpowered darkness**.\n\n  - **DIALOGUE (Col-0 Scout):** \"Thermal threshold crossed. Twenty-four Celsius. No light—just `0g`.\"\n\n  - **SFX:** `ピキッ (Piki—Seed coat crack)`\n\n### Page 3 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot]:** Inside four separate PDFUs, `Col-0`, `Ws-2`, `Ler-0`, and `Cvi-0` seedlings unfurl pale, etiolated hypocotyls into the pitch-black headspace.\n\n  - **DIALOGUE (Cvi-0):** \"Where's the Atlantic sun? Where's the down vector?\"\n\n  - **DIALOGUE (Ws-2):** \"Neither exists here. Spread out—feel the air.\"\n\n  - **SFX:** `スゥゥ (Suuu—Etiolation stretch)`\n\n- **Panel 2 [Close-Up]:** Around the seedlings, exhaled CO2\\text{CO}_2CO2​, ethylene, and water vapor hang motionless in spherical microgravity boundary layers.\n\n  - **NARRATION:** \"Without gravity, warm air doesn't rise. Convection dies. Every sealed PDFU becomes a stagnant lung.\"\n\n### Page 4 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / KSC Ground Control]:** Forty-eight hours behind orbit, the **ISSES** chamber at Kennedy Space Center replays the exact `HOBO` temperature telemetry for the ground-control BRICs.\n\n  - **NARRATION:** \"On Earth, `1g` convection sweeps the boundary layer clean. In orbit, the air sits heavy and thin.\"\n\n  - **SFX:** `ブーン (Buun—ISSES compressor)`\n\n- **Panel 2 [Interior / Spaceflight Root]:** Oxygen diffusion slows around the `8`-day-old seedlings. Hypoxic stress alarms flicker along the plasma membranes of all four ecotypes.\n\n  - **DIALOGUE (Ler-0):** \"Oxygen's dropping at the root surface! Reactive oxygen species are spiking inside!\"\n\n### Page 5 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot]:** Inside `Col-0` and `Ws-2` cells, superoxide and H2O2\\text{H}_2\\text{O}_2H2​O2​ sparks crackle across plastid and mitochondrial membranes.\n\n  - **SFX:** `バチッ (Bachi—ROS spark)`\n\n- **Panel 2 [Close-Up]:** A cell-wall peroxidase sentinel, `PRX39` (`AT4G11290`), flickers and powers down across **every** ecotype.\n\n  - **DIALOGUE (PRX39):** \"Peroxidase transcripts are dropping... across all four lines. We can't clear the oxidative surge at the wall!\"\n\n  - **NARRATION:** \"Across `Col-0`, `Ws-2`, `Ler-0`, and `Cvi-0`, peroxidase defenses retreat—exposing the proteome to oxidative fire.\"\n\n### Page 6 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Low-Angle Shot]:** From the nuclear chromatin, a towering silhouette steps forward—`HOT1 / HSP101` (`AT1G74310`), trailing glowing chaperone rings.\n\n  - **DIALOGUE (HSP101):** \"If the peroxidases fall back, we catch the damaged proteins ourselves. All four squads—chaperones to the front!\"\n\n  - **SFX:** `ドォォン (Doon—HSP surge)`\n\n- **Panel 2 [Four-Panel Grid]:** `Col-0`, `Ws-2`, `Ler-0`, and `Cvi-0` nuclei all ignite the same heat-shock chaperone beacon in unison.\n\n### Page 7 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot]:** Beside `HSP101`, `COR78` (`AT5G52310`)—a cold-stress veteran—activates in the `24°C` dark canister, baffling the scouts.\n\n  - **DIALOGUE (Ws-2):** \"`COR78`? It's twenty-four degrees in here! Why is a cold-regulated gene firing?\"\n\n  - **DIALOGUE (COR78):** \"Because oxidative and plastid stress share the same alarm bell.\"\n\n- **Panel 2 [Close-Up]:** Along the membrane, `ABS4` (`AT1G58340`, MATE effluxer) and `AAP2` (`AT5G09220`, amino acid permease) lock onto the shared `6`-gene core.\n\n### Page 8 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot]:** Beyond the `6`-gene core, the four ecotypes begin to diverge—four distinct transcriptional battle plans branching out across `2,084` (`2,785` GeneLab-pipeline) DEGs.\n\n  - **NARRATION:** \"Shared oxidative stress unites them. Geography divides how they fight it.\"\n\n  - **SFX:** `ザザザ (Zazaza—Transcriptome split)`\n\n### Page 9 (Act II: The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Ecotype War Room]:** Four glowing holographic networks float in the dark BRIC vault: `Col-0`, `Ws-2`, `Ler-0`, and `Cvi-0`.\n\n  - **DIALOGUE (Cvi-0):** \"Don't lump us together! My Cape Verde genome rewires oxidative and hypoxia nodes you've never touched!\"\n\n- **Panel 2 [Medium Shot]:** `Cvi-0` deploys unique ecotype-specific transcripts, while `Ws-2` and `Col-0` route stress through different transcriptional hubs.\n\n### Page 10 (Act II: The Molecular Battle)\n\n- **Panel 1 [Interior / Plastid & Membrane]:** Using `KnetMiner` and `Metascape` overlays, `HSP101`, `COR78`, `ABS4`, `PRX39`, `AAP2`, and `MAGL4` (`AT1G73480`) tether directly to plastid and membrane hubs.\n\n  - **NARRATION:** \"Even in total darkness—without a single photon of photosynthesis—the plastid sits at the eye of the spaceflight storm.\"\n\n  - **SFX:** `キィン (Kiin—Network link)`\n\n- **Panel 2 [Close-Up]:** Proteasome and ubiquitinylation clusters (`MCode` network) swarm around oxidized proteins, tagging misfolded chains for turnover.\n\n### Page 11 (Act II: The Molecular Battle)\n\n- **Panel 1 [Medium Shot]:** Inside `Ler-0`, a squad medic checks their archival dog-tag—one database file stamps `Ler-2`, while the sample manifest reads `Ler-0`.\n\n  - **DIALOGUE (Ler-0):** \"Metadata glitch in the header—`Ler-2` vs. `Ler-0`. Same Landsberg *erecta* bloodline, same dark vault.\"\n\n  - **SFX:** `カチッ (Kachi—Tag stamp)`\n\n- **Panel 2 [Close-Up]:** Across the `4` BRIC canisters, `Col-0` (`4` plates), `Ws-2` (`4` plates), `Ler-0` (`3` plates), and `Cvi-0` (`3` plates) push through Day 5 of `0g` etiolation.\n\n### Page 12–13 (Act II: The Molecular Battle — Double-Page Spread)\n\n- **Panel 1 [Double-Page Spread / The Four-Ecotype Convergence]:** Four colossal roots and hypocotyls rise side-by-side in the pitch-black BRIC-19 canisters. Around each, a swirling storm of ROS sparks (`PRX39` downregulated) collides with a golden shield of **Heat-Shock Chaperones** (`HSP101` upregulated) and **Ubiquitin-Proteasome** recyclers. At the center where all four ecotype beams intersect, six glowing runes burn bright: `HSP101`, `ABS4`, `COR78`, `PRX39`, `AAP2`, `MAGL4`.\n\n  - **NARRATION:** \"Four evolutionary histories. One orbital crucible. Whether from Columbia, Wassilewskija, Landsberg, or Cape Verde, spaceflight strikes the same nerve: hypoxia-linked oxidative stress, answered by molecular chaperones.\"\n\n  - **SFX:** `ドドドド (Dodododo—Chaperone resonance)`\n\n### Page 14 (Act II: The Molecular Battle)\n\n- **Panel 1 [Medium Shot]:** In `Col-0`, dehydration-and-salt-responsive sub-networks stir beneath the oxidative wave; `MAGL4` (`AT1G73480`) cleaves lipid intermediates along the membrane.\n\n  - **DIALOGUE (MAGL4):** \"Lipid remodeling online. Keep membrane fluidity intact.\"\n\n- **Panel 2 [Close-Up]:** `ABS4` (`AT1G58340`) pumps toxic metabolic byproducts across the membrane, relieving the stalled cytoplasm.\n\n### Page 15 (Act II: The Molecular Battle)\n\n- **Panel 1 [Wide Shot]:** Day 8 on the ISS. Outside the BRIC-19 aluminum walls, an astronaut floats toward the payload rack with the PDFU actuator tool.\n\n  - **NARRATION:** \"Eight days in continuous darkness. No photosynthesis. Pure heterotrophic survival on ten millimolar sucrose.\"\n\n  - **SFX:** `シュウウ (Shuuu—Crew approach)`\n\n- **Panel 2 [Close-Up]:** The actuator gun locks onto the PDFU piston port.\n\n### Page 16 (Act II: The Molecular Battle)\n\n- **Panel 1 [Medium Shot]:** **ACTUATION.** `13 mL` of **RNAlater** blasts into each `60 mm` Petri dish, flooding `Col-0`, `Ws-2`, `Ler-0`, and `Cvi-0` in a single, silent wave.\n\n  - **DIALOGUE (Ws-2):** \"Fixative flood! Lock every ecotype's signature in place!\"\n\n  - **SFX:** `ザブゥゥ (Zabuuu—RNAlater flood)`\n\n- **Panel 2 [Close-Up]:** Twelve hours of chemical fixation at ISS ambient, then the BRIC canisters slide into the **MELFI (`-80°C`)** freezer.\n\n### Page 17 (Act II: The Molecular Battle)\n\n- **Panel 1 [Wide Shot]:** **SpaceX CRS-4** Dragon undocks and splashes down in the Pacific (`Oct 25, 2014`), canisters packed in a `-32°C` freezer bag.\n\n  - **SFX:** `ザパーン (Zapaan—Splashdown)`\n\n- **Panel 2 [Medium Shot]:** At KSC, the BRICs are thawed at `4°C` just long enough to extract the Petri dishes, topped with `10 mL` fresh RNAlater, and shipped on dry ice to Madison, Wisconsin.\n\n### Page 18 (Act II: The Molecular Battle)\n\n- **Panel 1 [Close-Up]:** A `GeneGrinder` pulverizes frozen whole seedlings in `0.5 mL` extraction buffer. `TURBO DNase I` strips genomic DNA; `Ribo-Zero` removes plant leaf rRNA.\n\n  - **SFX:** `ガガガ (Gagaga—GeneGrinder)`\n\n- **Panel 2 [Medium Shot]:** **Illumina HiSeq 2000** lanes hum at the University of Wisconsin-Madison (`4` multiplexed TruSeq libraries per lane, `~30–64M` paired-end `101 bp` reads/sample).\n\n### Page 19 (Act II: The Molecular Battle)\n\n- **Panel 1 [Close-Up / Sequencing Anomaly]:** On the MultiQC terminal, one ground-control library—`Atha_Col-0_sl-pool_GC_Rep3_R1-GC-B1`—flashes `151 bp` while all others read `101 bp`. Beside it, `8` of `56` sample slots sit marked *pending release*.\n\n  - **DIALOGUE (Bioinformatician):** \"Trim Galore and STAR will normalize the `151 bp` read length. Archive the `48` released libraries cleanly.\"\n\n  - **SFX:** `ピッ (Pi—Pipeline pass)`\n\n### Page 20–24 (Act II–III Transition: Cross-Ecotype Synthesis)\n\n*(Pages 20–24 dramatize the computational synthesis:)*\n\n- **Page 20:** `DESeq2` (`v1.46.0`) and `RSEM` align `STAR` (`TAIR10`) counts across all four ecotypes (`2,084` original DEGs; `2,785` GeneLab-pipeline DEGs; `927` shared).\n\n- **Page 21:** The `4` ecotype transcriptomes are laid side-by-side: shared oxidative/hypoxia core vs. ecotype-specific branches—proving that *which* *Arabidopsis* ecotype you fly changes the fine-grain readout!\n\n- **Page 22:** `HOT1/HSP101` stands illuminated as the universal spaceflight shield, linking `OSD-17` (`BRIC-16`) directly to `OSD-37` (`BRIC-19`).\n\n- **Page 23:** `PRX39` and downregulated peroxidases reveal the hidden vulnerability of dark, stagnant flight canisters: ROS accumulation without convective gas exchange.\n\n- **Page 24:** `Barker et al.` (`TOAST` / `PMC10027818`) cross-links `OSD-37` to `OSD-38` and `OSD-121`, isolating the `6`-gene conserved BRIC signature.\n\n### Page 25–30 (Act III: Fixation & Data Epilogue)\n\n*(Pages 25–30 close the orbital arc:)*\n\n- **Page 25:** In a future lunar greenhouse, breeders screen natural crop varieties—inspired by `Col-0`, `Ws-2`, `Ler-0`, and `Cvi-0`—knowing ecotype genetics dictates stress resilience.\n\n- **Page 26:** Airflow fans spin across leaf canopies, breaking the microgravity boundary layer to prevent the hypoxic/oxidative trap seen in unpowered BRICs.\n\n- **Page 27:** `HSP101` and `COR78` stand as dual diagnostic biomarkers for orbital plant health.\n\n- **Page 28:** The `6` conserved runes (`HSP101`, `ABS4`, `COR78`, `PRX39`, `AAP2`, `MAGL4`) lock into the Series Bible archive.\n\n- **Page 29:** Cut to a bright white **RNAlater** vial on a bench—foreshadowing `OSD-38` (`BRIC-20`), where scientists ask: *how much of this signal was RNAlater itself?*\n\n- **Page 30:** Final silhouette of `Col-0` and `Cvi-0` side-by-side in the dark vault.\n\n### Page 31 (Mission Debrief — Biological & Molecular Summary)\n\n- **Header:** `OSD-37 MISSION DEBRIEF: FOUR ECOTYPES IN BRIC-19`\n\n- **Panel A — Conserved Orbital Signature:** Across `Col-0`, `Ws-2`, `Ler-0`, and `Cvi-0` grown `8 days` in continuous darkness (`BRIC-19`, SpaceX CRS-4), **heat-shock proteins (HSPs)** were consistently **upregulated**, while **peroxidase transcripts** were **downregulated** (Choi et al., 2019).\n\n- **Panel B — Hypoxia-Oxidative Axis:** Stagnant, convection-free air in sealed microgravity PDFUs induces **hypoxia-linked oxidative stress**, driving HSP chaperone induction and ubiquitin-proteasome protein turnover.\n\n- **Panel C — Ecotype Divergence:** Alongside shared stress networks (`2,084` original / `2,785` GeneLab DEGs), each ecotype mounted distinct transcriptional responses—demonstrating that natural genetic variation shapes spaceflight adaptation.\n\n- **Panel D — 6 Conserved BRIC Loci (PMC10027818):** `AT1G74310` (`HOT1/HSP101`), `AT1G58340` (`ABS4`), `AT5G52310` (`COR78`), `AT4G11290` (`PRX39`), `AT5G09220` (`AAP2`), and `AT1G73480` (`MAGL4`) were differentially expressed across **all 4 ecotypes** and shared with `OSD-38` and `OSD-121`.\n\n### Page 32 (Mission Debrief — BLSS Implications & Citation)\n\n- **BLSS Engineering Takeaway:**\n\n  - **Active Ventilation Is Non-Negotiable:** Passive, unpowered chambers trap boundary layers, triggering hypoxia and peroxidase suppression even in non-photosynthetic seedlings.\n\n  - **Cultivar Selection Matters:** Ecotype-level genetic variation alters spaceflight stress routing; BLSS crop breeding should screen diverse cultivars rather than relying on a single reference line.\n\n  - **Chaperone & Plastid Biomarkers:** `HSP101` and `COR78` provide reliable cross-genotype diagnostics for orbital oxidative stress.\n\n- **Primary Source:** Choi WG et al. (2019), *Am J Bot* 106(1): 123–136 (PubMed) | Barker R et al. (2023), *npj Microgravity* 9:21 (PMC10027818) | `OSD-37`.",
       "raw_script_path": "docs/astro-botanica/volumes/vol-06-osd-37.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-06.webp",
         "width": 900,
         "height": 1200
@@ -12126,7 +12693,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 Squad (Plant / Mutant Line): Veteran central-European line; baseline orbital responder."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Col-0 Squad (Columbia Standard)",
+          "archetype": "crop_cultivar",
+          "description": "Veteran central-European line; baseline orbital responder."
+        },
+        {
+          "name": "Ws-2 Squad (Wassilewskija Rangers)",
+          "archetype": "crop_cultivar",
+          "description": "Eastern-European line with high transcriptional plasticity."
+        },
+        {
+          "name": "Ler-0 Squad (Landsberg erecta Guard)",
+          "archetype": "crop_cultivar",
+          "description": "Compact-rosette line (flagged with an archival Ler-2 vs. Ler-0 label quirk in the repository description)."
+        },
+        {
+          "name": "Cvi-0 Squad (Cape Verde Vanguard)",
+          "archetype": "crop_cultivar",
+          "description": "Atlantic-island ecotype evolved under intense sun and drought—testing whether geographic divergence rewires spaceflight survival."
+        },
+        {
+          "name": "HOT1 / HSP101 (AT1G74310)",
+          "archetype": "crop_cultivar",
+          "description": "Returning molecular-chaperone titan from Vol. 4 (OSD-17). Upregulated across all four ecotypes in spaceflight to shield proteins from oxidative denaturation."
+        },
+        {
+          "name": "PRX39 (AT4G11290)",
+          "archetype": "crop_cultivar",
+          "description": "Cell-wall peroxidase sentinel. Part of the conserved downregulated peroxidase wave in spaceflight across ecotypes, leaving reactive oxygen species (ROS) unbuffered."
+        },
+        {
+          "name": "COR78 (AT5G52310) & ABS4 (AT1G58340)",
+          "archetype": "photoreceptor",
+          "description": "Cold-regulated stress marker (COR78) and MATE multidrug/toxic-compound extrusion transporter (ABS4), both conserved spaceflight loci shared across Col-0, Ws-2, Ler-0, and Cvi-0."
+        },
+        {
+          "name": "AAP2 (AT5G09220) & MAGL4 (AT1G73480)",
+          "archetype": "photoreceptor",
+          "description": "Amino acid permease and α\\alphaα-β\\betaβ hydrolase completing the 6-gene conserved BRIC-19 core (PMC10027818)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–8",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Col-0 Squad",
+            "Ws-2 Squad",
+            "Cvi-0 Squad"
+          ],
+          "summary": "One species. Four continents of evolutionary memory. In OSD-37, four natural ecotypes of Arabidopsis thaliana enter the dark together.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-06/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II: The Molecular Battle",
+          "page_range": "9–22",
+          "start_page_index": 9,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "Cvi-0 Squad",
+            "AT1G74310",
+            "AT4G11290"
+          ],
+          "summary": "Four glowing holographic networks float in the dark BRIC vault: Col-0, Ws-2, Ler-0, and Cvi-0.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-06/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "AT4G11290",
+            "AT5G52310",
+            "AT5G09220"
+          ],
+          "summary": "PRX39 and downregulated peroxidases reveal the hidden vulnerability of dark, stagnant flight canisters: ROS accumulation without convective gas exchange.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-06/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 7,
@@ -13409,49 +14081,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "800–900 densely packed seedlings per dish—younger and denser than OSD-37's 8-day, 64-seed plates—racing through 76 hours of dark germination."
+          "description": "800–900 densely packed seedlings per dish—younger and denser than OSD-37's 8-day, 64-seed plates—racing through 76 hours of dark germination.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "TIP3;2 (The Paradox Gatekeeper)",
           "symbol": "TIP3",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "Tonoplast aquaporin whose protein abundance surges in spaceflight even while its mRNA drops >4-fold—personifying post-transcriptional uncoupling (~30% of the 17 shared mRNA-protein loci show opposite signs)."
+          "description": "Tonoplast aquaporin whose protein abundance surges in spaceflight even while its mRNA drops >4-fold—personifying post-transcriptional uncoupling (~30% of the 17 shared mRNA-protein loci show opposite signs).",
+          "archetype": "photoreceptor"
         },
         {
           "name": "dPGM (AT5G04120) & DNA Pol ε\\varepsilonε (AT1G19530)",
           "symbol": "AT5G04120",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Rare concordant anchors: glycolytic cofactor-dependent phosphoglycerate mutase dPGM rises in both RNA and protein to burn 1% sucrose, while DNA polymerase epsilon subunit A falls in both."
+          "description": "Rare concordant anchors: glycolytic cofactor-dependent phosphoglycerate mutase dPGM rises in both RNA and protein to burn 1% sucrose, while DNA polymerase epsilon subunit A falls in both.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "GRP7 & GRP8 (The Splicing Phospho-Switches)",
           "symbol": "GRP7",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "Glycine-rich RNA-binding proteins differentially phosphorylated at Ser118 (L2FCphospho = -0.39 and -0.54 in space vs. Earth), triggering isoform switching across 24 genes."
+          "description": "Glycine-rich RNA-binding proteins differentially phosphorylated at Ser118 (L2FCphospho = -0.39 and -0.54 in space vs. Earth), triggering isoform switching across 24 genes.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "VILLIN 1 (AT2G29890)",
           "symbol": "AT2G29890",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Actin-binding cytoskeletal twin-blade: isoform .2 rockets to L2FCRNA > +5 in spaceflight while isoform .3 plunges to < -7.5 on Earth."
+          "description": "Actin-binding cytoskeletal twin-blade: isoform .2 rockets to L2FCRNA > +5 in spaceflight while isoform .3 plunges to < -7.5 on Earth.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "TUA4 / TUA6 / TUB1 / TUB5 & ATPIN3 / AtLAZY1",
           "symbol": "TUA4",
           "role": "Plant / Mutant Line",
           "direction": "up",
-          "description": "Cortical microtubule and auxin-polarity squadron upregulated in BRIC-20 seedlings, even as autophagy units ATG8b, ATG8e, ATG8f power down."
+          "description": "Cortical microtubule and auxin-polarity squadron upregulated in BRIC-20 seedlings, even as autophagy units ATG8b, ATG8e, ATG8f power down.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The RNAlater & Hardware Ghosts",
           "symbol": "The RNAlater…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Dedicated ground controls (rl-1..3 vs. n2-1..3, plus KSC BRIC vs. Ohio foil) that strip away chemical-fixation and polycarbonate-box artifacts before crowning true microgravity signals."
+          "description": "Dedicated ground controls (rl-1..3 vs. n2-1..3, plus KSC BRIC vs. Ohio foil) that strip away chemical-fixation and polycarbonate-box artifacts before crowning true microgravity signals.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -13500,7 +14179,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Page 1 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / High-Contrast Ink]:** Inside a sterile laminar hood, `0.016 g`—nearly **900 seeds**—rain onto a single `60 mm` Petri dish of `0.5x` MS, `1%` sucrose, `1%` agar.\n\n  - **NARRATION:** \"Vol. 6 flew four ecotypes for eight days. `OSD-38` packs nearly nine hundred `Col-0` seeds per plate for a seventy-six-hour sprint—and interrogates *both* RNA and protein.\"\n\n  - **SFX:** `パラパラ (Parapara—Seed rain)`\n\n- **Panel 2 [Two-Panel Split]:** Left: `22` plates seal into **BRIC-20** PDFUs at KSC (`4°C` hold). Right: At Ohio University, `22` identical plates are wrapped in layers of **aluminum foil** inside airtight plastic boxes—plus separate ground sets slated for **RNAlater** vs. **Liquid Nitrogen (LN2\\text{LN}_2LN2​)**.\n\n  - **DIALOGUE (PI):** \"We're not just flying `Col-0`. We're putting the hardware and RNAlater itself on trial.\"\n\n### Page 2 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot]:** **SpaceX CRS-5** roars off Pad 40 (`Jan 10, 2015`). Four BRIC canisters ride in `4°C` cold stowage.\n\n  - **SFX:** `ゴォォォ (Goooo—Falcon 9 launch)`\n\n- **Panel 2 [Interior / BRIC-20 Dark Vault]:** On orbit, canisters warm to `22°C`. Within `76 hours`, `800+` crowded `Col-0` radicles and hypocotyl hooks burst out in **continuous darkness**.\n\n  - **DIALOGUE (Col-0 Recruit):** \"No light vector. No gravity vector. Just sucrose agar and eighty-nine neighbors per square centimeter!\"\n\n  - **SFX:** `ミシミシ (Mishimishi—Dense germination)`\n\n### Page 3 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / Ground Control]:** At `76 hours`, the KSC and Ohio ground controls split into two surgical fates: `rl-1..3` flooded with **RNAlater** for `12 h`, and `n2-1..3` plunged straight into **Liquid Nitrogen**.\n\n  - **NARRATION:** \"Before claiming a single gene belongs to microgravity, `OSD-38` tests the fixative. RNAlater takes minutes to penetrate; LN2\\text{LN}_2LN2​ freezes instantaneously.\"\n\n  - **SFX:** `シュウ (Shuu—LN2 mist)`\n\n- **Panel 2 [Close-Up]:** A Venn diagram HUD separates RNAlater osmotic-shock responders from true `0g` spaceflight responders.\n\n### Page 4 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Interior / Spaceflight Cell]:** Inside the `3`-day-old orbital seedlings, **968 transcripts** (`480` up, `488` down, `L2FC >= ±1`) ignite—yet when the `LTQ-Orbitrap Velos Pro` scans the **iTRAQ 8-plex** proteome, only **107 soluble** and **103 membrane** proteins shift (`P <= 0.05`).\n\n  - **DIALOGUE (Bioinformatician):** \"Wait... nine hundred sixty-eight genes moving at the mRNA level, and the proteome is telling a *different* story?\"\n\n  - **SFX:** `ピピッ (Pipi—Orbitrap scan)`\n\n### Page 5 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / Plastid Sector]:** Inside the dark, etiolated cells, **over 25%** of all upregulated transcripts flare inside **plastids** (vs. `<1%` on Earth).\n\n  - **DIALOGUE (Plastid Etioplast):** \"There's zero light in `BRIC-20`! Why are plastid transcripts screaming at full volume?!\"\n\n  - **NARRATION:** \"Without gravity, plastid transcription uncouples from chloroplast development—yet almost none of it reaches the protein layer.\"\n\n### Page 6 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / Extracellular Matrix]:** Outside the plasma membrane, **8 extracellular soluble proteins**—regulators of oxidation and cell-wall dynamics—vanish from the spaceflight proteome (`downregulated`).\n\n  - **NARRATION:** \"Cell-wall organization genes surge as *proteins* while their *transcripts* drop. Microgravity isn't a one-way transcriptional cascade—it's a post-transcriptional traffic jam.\"\n\n### Page 7 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Close-Up / Tonoplast]:** At the vacuole membrane, **TIP3;2** (`aquaporin`) stands tall in full iTRAQ armor—while its mRNA blueprint lies shredded (`>4-fold` downregulated).\n\n  - **DIALOGUE (TIP3;2):** \"My transcript was cut four-fold, and I'm *still* stacking higher on the tonoplast than on Earth. Translation and protein stability don't obey mRNA alone.\"\n\n  - **SFX:** `ガキン (Gakin—Protein armor lock)`\n\n### Page 8 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Two-Panel Split]:** Out of **17 overlapping** mRNA-protein loci (`p = 9.7e-4`), `dPGM` (`AT5G04120`, glycolysis) charges upward in *both* layers, while `AT1G19530` (DNA Pol ε\\varepsilonε subunit A) drops in *both*—and **`~30%`** invert like `TIP3;2`.\n\n  - **NARRATION:** \"Welcome to the uncoupled proteome.\"\n\n### Page 9 (Act II: The Molecular Battle)\n\n- **Panel 1 [Low-Angle Shot / Nuclear Spliceosome]:** Deep in the nucleus, **16 differentially phosphorylated peptides** (`P <= 0.1`) glow on the Orbitrap HUD. On **GRP7** and **GRP8**, the **Ser118** phosphate tag dims in spaceflight (`L2FC_phospho = -0.39` and `-0.54`).\n\n  - **DIALOGUE (GRP7):** \"Our S118 phosphorylation switch flipped off! Alternative splicing gates are shifting across twenty-four genes!\"\n\n  - **SFX:** `カチカチ (Kachikachi—Splice switch)`\n\n### Page 10 (Act II: The Molecular Battle)\n\n- **Panel 1 [Medium Shot / Actin Cytoskeleton]:** A twin-blade actin cutter—**VILLIN 1 (`AT2G29890`)**—splits in two. Isoform **`.2`** (`L2FC_RNA > +5`) materializes in spaceflight, while isoform **`.3`** (`L2FC_RNA < -7.5`) evaporates on Earth.\n\n  - **DIALOGUE (VILLIN 1.2):** \"Same gene locus. Opposite isoforms. Spaceflight rewrites *which* version of the cytoskeleton gets built.\"\n\n  - **SFX:** `シュバッ (Shuba—Isoform cleave)`\n\n- **Panel 2 [Close-Up]:** Beside `VILLIN 1`, `PEROXIN 11E` and `NRAMP1` also swap isoforms mid-flight.\n\n### Page 11 (Act II: The Molecular Battle)\n\n- **Panel 1 [Wide Shot / Cortical Highway]:** Along the cell cortex, α- and β-tubulin engineers **`TUA4`, `TUA6`, `TUB1`, `TUB5`** surge upward alongside auxin-polarity navigators **`ATPIN3`** and **`AtLAZY1`**.\n\n  - **DIALOGUE (AtLAZY1):** \"No gravity vector to lock onto—keep `PIN3` and the cortical microtubule tracks active!\"\n\n  - **SFX:** `ズズズ (Zuzuzu—Microtubule weave)`\n\n- **Panel 2 [Corner Inset]:** Meanwhile, autophagy recyclers **`ATG8b`, `ATG8e`, `ATG8f`** power down—opposite to what ground clinostats predicted.\n\n### Page 12–13 (Act II: The Molecular Battle — Double-Page Spread)\n\n- **Panel 1 [Double-Page Spread / Multi-Omic Cross-Section]:** A towering `3`-day-old `Col-0` seedling splits into three parallel HUD strata:\n\n  - **Top Stratum (Phospho-Proteome, `16` peptides):** `GRP7`/`GRP8` (`S118` dephosphorylated) flipping the splicing dial.\n\n  - **Middle Stratum (Transcriptome, `968` DEGs):** `>25%` plastid transcripts flaring in the dark; `VILLIN 1.2` (`>+5`), `TUA4/6`, `TUB1/5`, `ATPIN3`, `AtLAZY1` surging; `TIP3;2` mRNA (`-4x`) plummeting.\n\n  - **Bottom Stratum (iTRAQ Proteome, `107` soluble / `103` membrane):** `TIP3;2` protein rising, `dPGM` (`AT5G04120`) burning `1%` sucrose, translation machinery shifting, and `8` extracellular redox/wall proteins retreating.\n\n  - **NARRATION:** \"RNA-seq, iTRAQ proteomics, and phosphopeptides each tell a different truth. Microgravity doesn't just turn genes on—it rewires splicing, translation, and protein turnover.\"\n\n  - **SFX:** `ドォォォン (Dooon—Tri-omic convergence)`\n\n### Page 14 (Act II: The Molecular Battle)\n\n- **Panel 1 [Medium Shot]:** Across the **soluble (`114–119`)** and **membrane (`100,000g` pellet)** fractions, ribosomal and translational regulators dominate protein-level GO enrichment—invisible to RNA-seq alone.\n\n  - **DIALOGUE (Ribosome Unit):** \"Transcripts can shout all they want; we decide what actually gets translated.\"\n\n### Page 15 (Act II: The Molecular Battle)\n\n- **Panel 1 [Wide Shot]:** Redox-homeostasis and ROS genes crowd the `968` DEGs, yet fail to mirror in protein abundance—while the `6` conserved BRIC loci (`HOT1/HSP101`, `ABS4`, `COR78`, `PRX39`, `AAP2`, `MAGL4`) still anchor `OSD-38` to `OSD-37` (`BRIC-19`).\n\n  - **NARRATION:** \"Between `BRIC-19` and `BRIC-20`, the core signature holds—even as post-transcriptional layers diverge.\"\n\n### Page 16 (Act II: The Molecular Battle)\n\n- **Panel 1 [Medium Shot / ISS]:** `76 hours` complete (`Jan 13, 2015`). Astronauts actuate the **BRIC-20** PDFUs, flooding all `22` plates with `6–7 mL` **RNAlater** for `12 hours` before `-80°C` stowage.\n\n  - **SFX:** `ザブッ (Zabu—RNAlater flood)`\n\n- **Panel 2 [Wide Shot]:** SpaceX CRS-5 splashes down (`Feb 11, 2015`). Five plates per replicate are crushed in liquid nitrogen, ultracentrifuged at `100,000g`, trypsinized, iTRAQ-labeled, and injected into the **LTQ-Orbitrap Velos Pro**.\n\n### Page 17–24 (Act II–III: Multi-Omic & Control Resolution)\n\n*(Pages 17–24 trace the analytical resolution:)*\n\n- **Page 17:** `HiSeq 2500` (`2×101 bp`, `3` concatenated technical runs/sample) + `Proteome Discoverer 1.4` (`12` high-pH RP fractions) assemble the dual dataset.\n\n- **Page 18:** `rl-1..3` vs. `n2-1..3` (`Kruse et al., 2017`) flags RNAlater-induced osmotic shifts so they aren't mistaken for `0g`.\n\n- **Page 19:** KSC BRIC vs. Ohio foil (`Basu et al., 2017`) separates polycarbonate enclosure stress from orbital microgravity.\n\n- **Page 20:** `dPGM` (`AT5G04120`) stands as a validated glycolytic bridge between sucrose media and `0g` energy demand.\n\n- **Page 21:** `TIP3;2` exemplifies the `~30%` discordant mRNA-protein set, proving post-transcriptional buffering in microgravity.\n\n- **Page 22:** `GRP7`/`GRP8` (`S118`) and `VILLIN 1` (`.2` vs. `.3`) establish alternative splicing as a newly discovered orbital adaptation layer.\n\n- **Page 23:** `ATPIN3` + `AtLAZY1` + `TUA4/6/TUB1/5` link auxin polarity directly to cortical microtubule remodeling in `3`-day seedlings.\n\n- **Page 24:** Later re-analyses (`Barbero Barcenilla et al.`, `2024`) even mine `OSD-38` to uncover boosted root telomerase activity and genome oxidation without telomere shortening.\n\n### Page 25–30 (Act III: Fixation & Data Epilogue)\n\n*(Pages 25–30 close the volume:)*\n\n- **Page 25:** In a future orbital farm, engineers monitor **protein and phosphopeptide** states—not just mRNA—knowing translation uncouples in `0g`.\n\n- **Page 26:** `dPGM` and glycolytic enzymes power dark-germinated seedlings until LEDs switch on.\n\n- **Page 27:** `GRP7`/`GRP8` splicing switches become targets for engineering stress-resilient space cultivars.\n\n- **Page 28:** `HOT1/HSP101` and `COR78` lock in as the shared `BRIC-19`/`BRIC-20` backbone.\n\n- **Page 29:** Cut to **BRIC-16**'s forgotten archive—where `OSD-44` awaits with `3,826` microarray DEGs and an orbital mystery from the Space Shuttle era.\n\n- **Page 30:** Final panel: `TIP3;2` standing guard at the tonoplast in crisp black-and-white ink.\n\n### Page 31 (Mission Debrief — Biological & Molecular Summary)\n\n- **Header:** `OSD-38 MISSION DEBRIEF: MULTI-OMIC UNCOUPLING IN BRIC-20`\n\n- **Panel A — Multi-Omic Scale (`76 h`, `Col-0`, SpaceX CRS-5):** `968` DEGs (`480` up, `488` down, `L2FC >= ±1`), `107` soluble proteins (`21` up, `86` down), `103` membrane proteins (`45` up, `58` down, `L2FC >= ±0.2`), and `16` differentially phosphorylated peptides (`P <= 0.1`) (PMC7251690).\n\n- **Panel B — Post-Transcriptional Uncoupling:** Only `17` loci overlapped between RNA and protein (`p = 9.7e-4`), and **`~30%` inverted direction** (e.g., `TIP3;2` protein up despite `>4-fold` mRNA drop), while `dPGM` (`AT5G04120`) rose in both and `AT1G19530` fell in both.\n\n- **Panel C — Alternative Splicing & Phospho-Switches:** `GRP7` (`-0.39`) and `GRP8` (`-0.54`) showed reduced `S118` phosphorylation in space, coinciding with isoform switching in `24` genes—notably `VILLIN 1` (`AT2G29890.2` `> +5` vs. `.3` `< -7.5`).\n\n- **Panel D — Plastids, Cytoskeleton & Rigorous Controls:** `>25%` of upregulated transcripts were plastid-localized despite total darkness; `TUA4/6`, `TUB1/5`, `ATPIN3`, and `AtLAZY1` rose while `ATG8b/e/f` fell. Ground `RNAlater` vs. LN2\\text{LN}_2LN2​ and BRIC vs. foil controls isolated true spaceflight effects.\n\n### Page 32 (Mission Debrief — BLSS Implications & Citation)\n\n- **BLSS Engineering Takeaway:**\n\n  - **Transcriptomics Alone Is Incomplete:** Because translation, protein stability, and `S118`-gated alternative splicing uncouple in microgravity, crop engineering for BLSS must validate targets at the **proteome and PTM** levels.\n\n  - **Dark-Phase Energy & Plastid Priming:** `dPGM` glycolysis and dark plastid transcription show that germinating spaceflight crops rapidly reallocate carbon and plastid readiness before light exposure.\n\n  - **Preservation & Hardware Controls:** Including `RNAlater` vs. LN2\\text{LN}_2LN2​ and hardware-enclosure controls prevents chemical-fixation artifacts from masquerading as microgravity biology.\n\n- **Primary Source:** Kruse CPS et al. (2020), *BMC Plant Biol* 20:237 (PMC7251690) | `OSD-38`.",
       "raw_script_path": "docs/astro-botanica/volumes/vol-07-osd-38.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-07.webp",
         "width": 900,
         "height": 1200
@@ -13598,7 +14277,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0… (Plant / Mutant Line): 800–900 densely packed seedlings per dish—younger and denser than OSD-37's 8-day, 64-seed plates—racing through 76 hours of dark germination."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Col-0 Etiolated Swarm (3-Day Recruits)",
+          "archetype": "crop_cultivar",
+          "description": "800–900 densely packed seedlings per dish—younger and denser than OSD-37's 8-day, 64-seed plates—racing through 76 hours of dark germination."
+        },
+        {
+          "name": "TIP3;2 (The Paradox Gatekeeper)",
+          "archetype": "photoreceptor",
+          "description": "Tonoplast aquaporin whose protein abundance surges in spaceflight even while its mRNA drops >4-fold—personifying post-transcriptional uncoupling (~30% of the 17 shared mRNA-protein…"
+        },
+        {
+          "name": "dPGM (AT5G04120) & DNA Pol ε\\varepsilonε (AT1G19530)",
+          "archetype": "photoreceptor",
+          "description": "Rare concordant anchors: glycolytic cofactor-dependent phosphoglycerate mutase dPGM rises in both RNA and protein to burn 1% sucrose, while DNA polymerase epsilon subunit A falls in…"
+        },
+        {
+          "name": "GRP7 & GRP8 (The Splicing Phospho-Switches)",
+          "archetype": "photoreceptor",
+          "description": "Glycine-rich RNA-binding proteins differentially phosphorylated at Ser118 (L2FCphospho = -0.39 and -0.54 in space vs. Earth), triggering isoform switching across 24 genes."
+        },
+        {
+          "name": "VILLIN 1 (AT2G29890)",
+          "archetype": "photoreceptor",
+          "description": "Actin-binding cytoskeletal twin-blade: isoform .2 rockets to L2FCRNA > +5 in spaceflight while isoform .3 plunges to < -7.5 on Earth."
+        },
+        {
+          "name": "TUA4 / TUA6 / TUB1 / TUB5 & ATPIN3 / AtLAZY1",
+          "archetype": "photoreceptor",
+          "description": "Cortical microtubule and auxin-polarity squadron upregulated in BRIC-20 seedlings, even as autophagy units ATG8b, ATG8e, ATG8f power down."
+        },
+        {
+          "name": "The RNAlater & Hardware Ghosts",
+          "archetype": "photoreceptor",
+          "description": "Dedicated ground controls (rl-1..3 vs. n2-1..3, plus KSC BRIC vs. Ohio foil) that strip away chemical-fixation and polycarbonate-box artifacts before crowning true microgravity signals."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–8",
+          "start_page_index": 1,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "TIP3",
+            "AT5G04120",
+            "GRP7"
+          ],
+          "summary": "Vol. 6 flew four ecotypes for eight days. OSD-38 packs nearly nine hundred Col-0 seeds per plate for a seventy-six-hour sprint—and interrogates both RNA and protein.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-07/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II: The Molecular Battle",
+          "page_range": "9–22",
+          "start_page_index": 9,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "GRP7",
+            "AT2G29890",
+            "TUA4"
+          ],
+          "summary": "Deep in the nucleus, 16 differentially phosphorylated peptides (P <= 0.1) glow on the Orbitrap HUD.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-07/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "cytoskeleton_wall",
+          "cast_symbols": [
+            "TUA4",
+            "TIP3",
+            "AT5G04120"
+          ],
+          "summary": "ATPIN3 + AtLAZY1 + TUA4/6/TUB1/5 link auxin polarity directly to cortical microtubule remodeling in 3-day seedlings.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-07/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 8,
@@ -14780,35 +15559,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "SW",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Wild-type etiolated seedlings (14 days in BRIC-16). Their primary roots maintain relatively straight trajectories in 0g—until their root-hair tip-growth genes go dark."
+          "description": "Wild-type etiolated seedlings (14 days in BRIC-16). Their primary roots maintain relatively straight trajectories in 0g—until their root-hair tip-growth genes go dark.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "act2-3 Squad (The Uncoiled Actin Mutant, SA / GA)",
           "symbol": "SA",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Vegetative ACTIN2 knockout mutants. Indistinguishable from Col-0 on Earth (1g), in microgravity their roots violently coil and skew left-handed (high FFT entropy) with severely disrupted nascent cell walls."
+          "description": "Vegetative ACTIN2 knockout mutants. Indistinguishable from Col-0 on Earth (1g), in microgravity their roots violently coil and skew left-handed (high FFT entropy) with severely disrupted nascent cell walls.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "PRX44 & PRX57 (The Tip-Growth Peroxidases)",
           "symbol": "PRX44",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Uncharacterized root-hair-enriched class III peroxidases repressed in microgravity across both Col-0 and act2-3 (actin-independent), mirroring hypoxia repression. When knocked out on Earth, their root-hair tips rupture…"
+          "description": "Uncharacterized root-hair-enriched class III peroxidases repressed in microgravity across both Col-0 and act2-3 (actin-independent), mirroring hypoxia repression. When knocked out on Earth, their root-hair tips rupture…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Phosphoinositide Signaling Unit",
           "symbol": "Phosphoinositi…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Membrane lipid-signaling relays modulating root-hair polarity in an actin-dependent branch—the sole cytoskeletal fork where act2-3 diverges from Col-0."
+          "description": "Membrane lipid-signaling relays modulating root-hair polarity in an actin-dependent branch—the sole cytoskeletal fork where act2-3 diverges from Col-0.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Plastid & Mitochondrial Organelle Choir",
           "symbol": "Plastid &…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Dark-grown organelle transcripts (GLDS-44 enrichment noted in PMC7830483) humming abnormally in total darkness alongside BRIC-16 sibling OSD-17 (Vol. 4)."
+          "description": "Dark-grown organelle transcripts (GLDS-44 enrichment noted in PMC7830483) humming abnormally in total darkness alongside BRIC-16 sibling OSD-17 (Vol. 4).",
+          "archetype": "guardian_repair"
         }
       ],
       "key_metrics": [
@@ -14857,7 +15641,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Page 1 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / High-Contrast Ink]:** April 5, 2010. **Space Shuttle *Discovery* (`STS-131`)** blasts off Kennedy Space Center, carrying **BRIC-16** inside a foam-padded middeck locker.\n\n  - **NARRATION:** \"Before SpaceX Dragon, before RNA-seq—the same `BRIC-16` flight that carried `OSD-17` also carried a second vault: `OSD-44`.\"\n\n  - **SFX:** `ドドドド (Dodododo—Shuttle SRB roar)`\n\n- **Panel 2 [Interior / BRIC-16 Middeck Locker]:** Inside light-tight aluminum canisters, `Col-0` (`SW`) and `act2-3` (`SA`) seeds sit on `60 mm` agar plates inside sealed **PDFUs**. Middeck TLDs (`DLOC1–3`) tick quietly (`3.2 mGy` over `12.88` living days).\n\n### Page 2 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / Complete Darkness]:** Germination in `0g`. `Col-0` radicles extend forward—while beside them, `act2-3` roots immediately begin to **twist left-handed**.\n\n  - **DIALOGUE (act2-3 Scout):** \"On Earth, we grew straight as arrows! Why am I spiraling?!\"\n\n  - **DIALOGUE (Col-0):** \"Your `ACTIN2` cables are missing! Without gravity to mask it, your endogenous skewing is loose!\"\n\n  - **SFX:** `ギュルル (Gyururu—Left-handed coil)`\n\n- **Panel 2 [Close-Up]:** An FFT edge-detection HUD scans `act2-3` roots, spiking high **spatial entropy** values while `Col-0` stays low.\n\n### Page 3 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / KSC OES]:** Inside the **Orbital Environmental Simulator** at Kennedy Space Center, ground controls `GW` (`Col-0`) and `GA` (`act2-3`) grow straight downward under `1g`, unaware of the orbital divergence.\n\n  - **SFX:** `ブーン (Buun—OES hum)`\n\n- **Panel 2 [Interior / Spaceflight Root Hair Zone]:** Along the epidermis of *both* `SW` and `SA` roots, delicate **root hairs**—microscopic nutrient-capture spears—begin to bud, only to stall and deform.\n\n### Page 4 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Close-Up / Root Hair Apex]:** At the growing root-hair tip, cell-wall cross-linking falters. The outer wall thins dangerously.\n\n  - **DIALOGUE (Root Hair):** \"Tip pressure's rising—where are the class III peroxidases?!\"\n\n  - **SFX:** `ミシッ (Mishi—Wall thinning)`\n\n- **Panel 2 [Medium Shot]:** Across the **ATH1 microarray** telemetry (`3,826` original DEGs), a massive blue wave of **downregulated** transcripts sweeps through root-hair-enriched loci.\n\n### Page 5 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Interior / Nucleus]:** Two class III peroxidase engineers—**`PRX44`** and **`PRX57`**—drop to offline status in spaceflight.\n\n  - **DIALOGUE (PRX44):** \"Apical ROS cross-linking is failing! Without us, the tip wall can't polymerize!\"\n\n  - **SFX:** `プツン (Putsun—Power cut)`\n\n- **Panel 2 [Corner Inset / GENEVESTIGATOR Overlay]:** The repressed root-hair peroxidase cluster is cross-matched against `274` terrestrial stress profiles: it mirrors **hypoxia** almost beat for beat.\n\n### Page 6 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Two-Panel Split]:** Left (`Col-0` WT): `PRX44` and `PRX57` down. Right (`act2-3` mutant): `PRX44` and `PRX57` *also* down at the exact same rate.\n\n  - **NARRATION:** \"Deleting `ACTIN2` didn't stop peroxidase repression—and didn't cause it. Tip-growth peroxidase loss in space is **actin-independent**.\"\n\n### Page 7 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / act2-3 Cell Wall]:** Under ultrastructural magnification, `act2-3` spaceflight (`SA`) cell walls buckle and delaminate far worse than `Col-0` (`SW`), `GW`, or `GA`.\n\n  - **DIALOGUE (act2-3):** \"My cytoskeleton's gone, my wall's tearing, and phosphoinositide signaling is scrambling!\"\n\n  - **SFX:** `バキッ (Baki—Wall delamination)`\n\n### Page 8 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot]:** Two parallel pathways split across the HUD:\n\n  - **Pathway 1 (Actin-Independent):** Microgravity / Hypoxia →\\rightarrow→ Class III Peroxidases (`PRX44`, `PRX57`) repressed →\\rightarrow→ Root hair tip-growth arrest.\n\n  - **Pathway 2 (Actin-Dependent):** `ACTIN2` loss + `0g` →\\rightarrow→ Phosphoinositide dysregulation + Severe cell-wall disruption + Left-handed root coiling.\n\n### Page 9–11 (Act II: The Molecular Battle)\n\n*(Pages 9–11 detail the Earth validation and organelle stress:)*\n\n- **Page 9:** Back on Earth, `prx44` and `prx57` single mutants are tested—and their root hairs **rupture** at the tip, proving the microgravity-repressed genes are physically essential for tip-wall integrity!\n\n- **Page 10:** Inside the `14`-day dark-grown `BRIC-16` seedlings, plastid and mitochondrial genome transcripts flare upward (`GLDS-44` organelle signature, `PMC7830483`), echoing `OSD-38`.\n\n- **Page 11:** Radiation dosimeters (`DLOC1–3`) log `3.2 mGy` total (`2.62–4.42 mGy`), reminding the crew that cosmic ionizing particles ride alongside `0g` hypoxia.\n\n### Page 12–13 (Act II: The Molecular Battle — Double-Page Spread)\n\n- **Panel 1 [Double-Page Spread / The Ruptured Spear]:** On the left, a `Col-0` (`SW`) root grows straight through the dark `BRIC-16` agar, its root hairs stunted by `PRX44`/`PRX57` silencing. On the right, an `act2-3` (`SA`) root coils into a dramatic **left-handed spiral**, its actin cables absent and nascent cell walls fractured, while phosphoinositide sparks and class III peroxidase ghosts drift through the stagnant `0g` boundary layer.\n\n  - **NARRATION:** \"Root hairs are a plant's lifeline for water and mineral capture. In `BRIC-16`, microgravity silences the peroxidases that build them—while stripping `act2-3` reveals actin as the hidden brake on helical coiling.\"\n\n  - **SFX:** `ズズズズ (Zuzuzuzu—Helical torsion)`\n\n### Page 14–24 (Act II–III: Orbital Fixation & Analysis)\n\n*(Pages 14–24 cover Day 14 fixation and ATH1 analysis:)*\n\n- **Page 14–15:** Day 14 aboard *Discovery*. STS-131 astronauts **Stephanie Wilson** and **Naoko Yamazaki** actuate the `BRIC-16` PDFU guns, flooding `SW` and `SA` plates with **RNAlater**.\n\n- **Page 16:** *Discovery* lands (`Apr 20, 2010`). Within **`4 hours`** of wheel-stop, KSC engineers extract the fixed seedlings from the BRIC-PDFUs.\n\n- **Page 17:** Total RNA is isolated from each thawed `RNAlater` BRIC-PDFU pool via `Qiagen RNeasy` and verified for purity and intactness on `NanoDrop 8000` and `Agilent Bioanalyzer 2100`.\n\n- **Page 18:** Biotin-labeled cRNA targets hybridize across **`12` Affymetrix `ATH1` GeneChips** (`GW`, `GA`, `SW`, and `SA` biological triplicates, `n = 3` per group).\n\n- **Page 19:** High-resolution GeneChip laser scans lock all `12` `.CEL` intensity matrices into `E-MTAB-3011` and NASA GeneLab `GLDS-44` (`OSD-44`).\n\n- **Page 20:** `RMA` normalization and `limma` modeling resolve `3,826` original spaceflight DEGs (`4,031` in standardized GeneLab reprocessing, with `2,597` overlapping core genes).\n\n- **Page 21:** Projecting the downregulated transcripts onto the *Arabidopsis* `eFP` developmental tissue atlas reveals razor-sharp enrichment inside **root hair epidermal cells**!\n\n- **Page 22:** `GENEVESTIGATOR` perturbation biclustering links that root-hair repression directly to microgravity boundary-layer **hypoxia** inside sealed `BRIC-16` canisters.\n\n- **Page 23:** Comparing `Col-0` (`SW`) and `act2-3` (`SA`) separates two mechanisms: class III peroxidase (`PRX44`/`PRX57`) repression is **actin-independent**, whereas **phosphoinositide** root-hair signaling is **actin-dependent**.\n\n- **Page 24:** Fast-Fourier Transform (`FFT`) root-wave entropy and TEM wall cross-sections (`Nakashima et al., 2014`) prove `act2-3` unleashes left-handed helical root coiling and wall delamination in `0g`.\n\n### Page 25–30 (Act III: Fixation & Data Epilogue)\n\n*(Pages 25–30 close the Shuttle-era arc:)*\n\n- **Page 25:** Space agronomy lesson one: safeguarding root-hair tip cell walls (`PRX44` / `PRX57` apoplastic cross-linking) is critical for water and mineral uptake in orbit.\n\n- **Page 26:** Space agronomy lesson two: active root-zone aeration prevents stagnant zero-g liquid films from triggering hypoxia-driven root-hair silencing.\n\n- **Page 27:** Space agronomy lesson three: maintaining intact vegetative `ACTIN2` cables anchors root geometry when Earth's downward gravity vector vanishes.\n\n- **Page 28:** `BRIC-16` (`OSD-17` + `OSD-44`) stands complete in the Series Bible.\n\n- **Page 29:** Foreshadowing **Vol. 9 (`OSD-45`)**—leaving *Arabidopsis* behind for a moment to enter a new species and a new orbital mission!\n\n- **Page 30:** Final panel: a single intact root hair glowing against the dark agar.\n\n### Page 31 (Mission Debrief — Biological & Molecular Summary)\n\n- **Header:** `OSD-44 MISSION DEBRIEF: ROOT HAIRS & ACTIN IN BRIC-16 (STS-131)`\n\n- **Panel A — Root Hair Peroxidase Repression:** `14`-day dark-grown *Arabidopsis* seedlings (`Col-0` and `act2-3`) repressed **oxidative stress and cell-wall remodeling** genes enriched in **root hairs**, including class III peroxidases **`PRX44`** and **`PRX57`** (Kwon et al., 2015).\n\n- **Panel B — Earth Mutant Proof:** `prx44` and `prx57` knockouts on Earth exhibit **ruptured root hairs** due to mechanically weak tip cell walls, directly linking microgravity gene repression to spaceflight root-hair defects.\n\n- **Panel C — Actin-Independent vs. Actin-Dependent:** Class III peroxidase repression in `0g` is **actin-independent** (seen in both `Col-0` and `act2-3`), whereas **phosphoinositide-mediated** root-hair modulation is **actin-dependent**.\n\n- **Panel D — Left-Handed Coiling & Cell Wall Disruption:** `act2-3` spaceflight roots coiled/skewed left-handedly with higher FFT entropy and severely disrupted cell walls (`Nakashima et al., 2014`), proving the actin cytoskeleton suppresses endogenous skewing in `0g`.\n\n### Page 32 (Mission Debrief — BLSS Implications & Citation)\n\n- **BLSS Engineering Takeaway:**\n\n  - **Protecting Nutrient Capture:** Because root hairs drive water and mineral uptake, `0g`-induced hypoxia and `PRX44`/`PRX57` repression threaten nutrient-use efficiency in space crops.\n\n  - **Cytoskeletal Architecture:** Preserving `ACTIN2` integrity prevents excessive root coiling and wall delamination when gravity's stabilizing vector is absent.\n\n- **Primary Source:** Kwon T et al. (2015), *Am J Bot* 102(1): 21–35 (PubMed) | `OSD-44`.",
       "raw_script_path": "docs/astro-botanica/volumes/vol-08-osd-44.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-08.webp",
         "width": 900,
         "height": 1200
@@ -14915,7 +15699,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "SW (Plant / Mutant Line): Wild-type etiolated seedlings (14 days in BRIC-16). Their primary roots maintain relatively straight trajectories in 0g—until their root-hair tip-growth…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Col-0 Squad (SW / GW)",
+          "archetype": "crop_cultivar",
+          "description": "Wild-type etiolated seedlings (14 days in BRIC-16). Their primary roots maintain relatively straight trajectories in 0g—until their root-hair tip-growth genes go dark."
+        },
+        {
+          "name": "act2-3 Squad (The Uncoiled Actin Mutant, SA / GA)",
+          "archetype": "guardian_repair",
+          "description": "Vegetative ACTIN2 knockout mutants. Indistinguishable from Col-0 on Earth (1g), in microgravity their roots violently coil and skew left-handed (high FFT entropy) with severely…"
+        },
+        {
+          "name": "PRX44 & PRX57 (The Tip-Growth Peroxidases)",
+          "archetype": "guardian_repair",
+          "description": "Uncharacterized root-hair-enriched class III peroxidases repressed in microgravity across both Col-0 and act2-3 (actin-independent), mirroring hypoxia repression. When knocked out on…"
+        },
+        {
+          "name": "Phosphoinositide Signaling Unit",
+          "archetype": "guardian_repair",
+          "description": "Membrane lipid-signaling relays modulating root-hair polarity in an actin-dependent branch—the sole cytoskeletal fork where act2-3 diverges from Col-0."
+        },
+        {
+          "name": "Plastid & Mitochondrial Organelle Choir",
+          "archetype": "guardian_repair",
+          "description": "Dark-grown organelle transcripts (GLDS-44 enrichment noted in PMC7830483) humming abnormally in total darkness alongside BRIC-16 sibling OSD-17 (Vol. 4)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "SW",
+            "SA",
+            "PRX44"
+          ],
+          "summary": "Before SpaceX Dragon, before RNA-seq—the same BRIC-16 flight that carried OSD-17 also carried a second vault: OSD-44.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-08/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II — The Molecular Battle",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "PRX44",
+            "SW",
+            "SA"
+          ],
+          "summary": "Inside the 14-day dark-grown BRIC-16 seedlings, plastid and mitochondrial genome transcripts flare upward (GLDS-44 organelle signature, PMC7830483), echoing OSD-38.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-08/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 21,
+          "lead_scene": "cytoskeleton_wall",
+          "cast_symbols": [
+            "SA",
+            "PRX44",
+            "SW"
+          ],
+          "summary": "Comparing Col-0 (SW) and act2-3 (SA) separates two mechanisms: class III peroxidase (PRX44/PRX57) repression is actin-independent, whereas phosphoinositide…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-08/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 9,
@@ -15958,28 +16832,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "μg",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Columbia root divers strapped to a horizontal rotating wheel—experiencing a continuously averaged gravity vector across 4, 8, and 12 days under 10% sucrose and 100% humidity."
+          "description": "Columbia root divers strapped to a horizontal rotating wheel—experiencing a continuously averaged gravity vector across 4, 8, and 12 days under 10% sucrose and 100% humidity.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Col-0 Vertical Guard (1G Clinostat)",
           "symbol": "1G",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Mirror squad spinning on a vertical clinostat—absorbing the same mechanical rotation and motor vibration while keeping Earth's 1g vector aligned down the plate."
+          "description": "Mirror squad spinning on a vertical clinostat—absorbing the same mechanical rotation and motor vibration while keeping Earth's 1g vector aligned down the plate.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Cy5 (Red) & Cy3 (Green) Dye-Swap Twins",
           "symbol": "Cy5",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "Dual-channel cDNA couriers (635 nm at 30% laser vs. 532 nm at 35% laser) who swap uniforms on every paired CATMA slide (R1/R2 dye-swaps) so print-tip and dye biases cancel out under LOESS normalization."
+          "description": "Dual-channel cDNA couriers (635 nm at 30% laser vs. 532 nm at 35% laser) who swap uniforms on every paired CATMA slide (R1/R2 dye-swaps) so print-tip and dye biases cancel out under LOESS normalization.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "The Unclaimed Archive (Metadata Quirk)",
           "symbol": "The Unclaimed…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Unlike OSD-7 through OSD-44, OSD-45 has no linked publication in OSDR—leaving raw and LOESS-normalized .gpr log-ratios (Ch1/Ch2) as an open, unmined dossier for future bioinformaticians."
+          "description": "Unlike OSD-7 through OSD-44, OSD-45 has no linked publication in OSDR—leaving raw and LOESS-normalized .gpr log-ratios (Ch1/Ch2) as an open, unmined dossier for future bioinformaticians.",
+          "archetype": "auxin_navigator"
         }
       ],
       "key_metrics": [
@@ -16028,7 +16906,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Page 1 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Wide Shot / High-Contrast Ink]:** No rocket pad this time. Inside an INRA plant growth chamber in France, two motorized **2D clinostats** face each other under `70 μE m-2 s-1` fluorescent lamps (`16 h` photoperiod, `25 ± 2°C`).\n\n  - **NARRATION:** \"Spaceflight is rare. Before returning to orbit, `OSD-45` builds a mechanical illusion on Earth: two wheels spinning side by side.\"\n\n  - **SFX:** `ウィーン (Wiin—Clinostat motor)`\n\n- **Panel 2 [Close-Up]:** One wheel stands **vertical** (`1G` control); the other lies **horizontal** (`μg` simulation). Inside both, `Col-0` roots press against solid `MS10` agar—**`10%` sucrose**, **`100%` hygrometry**.\n\n### Page 2 (Act I: Launch & Environmental Shift)\n\n- **Panel 1 [Medium Shot / Horizontal Plate]:** A `Col-0` root tip tries to sense *down*—but every few seconds, the horizontal wheel turns, sweeping the gravity vector `360°` around the root cap.\n\n  - **DIALOGUE (Col-0 Horizontal):** \"The vector won't sit still! Left, up, right, down—statoliths can't settle!\"\n\n  - **SFX:** `クルクル (Kurukuru—Continuous rotation)`\n\n- **Panel 2 [Medium Shot / Vertical Plate]:** Opposite them, the `Col-0` Vertical Guard spins on the vertical axis—feeling the exact same motor hum, yet `1g` stays locked along the plate.\n\n  - **DIALOGUE (Col-0 Vertical):** \"We take the same spin, so only the *gravity vector* separates us.\"\n\n### Page 3–8 (Act I: The Three-Checkpoint Timecourse — Days 4, 8, 12)\n\n*(Pages 3–8 establish the developmental progression:)*\n\n- **Page 3–4 (`Day 4`, `boyes` stage):** Young `4`-day roots emerge into `100%` saturated humidity and heavy `10%` sucrose media (`GSM973424–GSM973427`).\n\n- **Page 5–6 (`Day 8`):** Lateral root architecture diverges between the horizontally tumbled plates and the vertically anchored controls (`GSM973428–GSM973431`).\n\n- **Page 7–8 (`Day 12`):** Mature `12`-day root networks (`GSM973422–GSM973423`, `GSM973432–GSM973433`) reach harvest—three developmental snapshots (`4d`, `8d`, `12d`) locked in `2` biological replicates (`R1`, `R2`).\n\n### Page 9–11 (Act II: The Molecular Battle — Inside the CATMA Dye-Swap)\n\n*(Pages 9–11 dramatize the technical war against microarray bias:)*\n\n- **Page 9:** Root RNA is extracted (`Qiagen RNeasy`), amplified (`5 μg` aRNA), denatured at `70°C`, and reverse-transcribed at `42°C` for `2.5 hours` with `SuperScript II RT`.\n\n- **Page 10:** `Cy3-dCTP` (Green, `532 nm`) and `Cy5-dCTP` (Red, `635 nm`) coat the cDNA couriers, purified via `QIAquick`, and denatured `3 min` at `95°C` before racing onto `BSA/SDS/SSC`-pretreated **CATMA** glass slides (`A-GEOD-9553`).\n\n- **Page 11:** For `16 hours` at `42°C`, `μg` and `1G` cDNAs compete for every probe spot on the Corning slide, followed by four `SSC/SDS` washes and a compressed-nitrogen blow-dry.\n\n### Page 12–13 (Act II: The Molecular Battle — Double-Page Spread)\n\n- **Panel 1 [Double-Page Spread / The Mirror-Laser Arena]:** The `GenePix Pro 3.0` dual-laser scanner (`532 nm` at `480V / 35%` power; `635 nm` at `480V / 30%` power) sweeps across the `12` CATMA arrays. On the left half of the spread, `μg` wears `Cy5` crimson and `1G` wears `Cy3` emerald; on the right half, the **6 dye-swaps** flip their colors—while **LOESS** intensity curves and **metablock print-tip median subtraction** slice away systematic artifacts and `-100` flagged spots.\n\n  - **NARRATION:** \"Every timepoint—Day 4, Day 8, Day 12—is fought twice in reverse colors. No dye bias survives the mirror.\"\n\n  - **SFX:** `ビィィン (Biin—Dual laser sweep)`\n\n### Page 14–24 (Act II–III: The Unclaimed Dossier)\n\n*(Pages 14–24 explore the archival reality of `OSD-45`:)*\n\n- **Page 14:** Twelve raw `GenePix` `.gpr` files (`14286614`–`14286626`) pass `-100` bad-spot filtering across all `384` CATMA metablocks.\n\n- **Page 15:** Print-tip `LOESS` intensity normalization and metablock median subtraction balance every dye-swapped `log2(Cy5/Cy3)` ratio.\n\n- **Page 16:** In July 2012, Ludivine Soubigou-Taconnat and the URGV team deposit the complete `12`-slide series into `GEO:GSE39631`, later curated by NASA into **`OSD-45`** (`GLDS-45`).\n\n- **Page 17:** Archival twist: unlike flashy shuttle missions, `OSD-45` sits in the open vault with **no linked primary journal article**—a treasure chest of unmined `CATMA` root data!\n\n- **Page 18:** Examining the **`Day 4`** arrays (`GSM973424–GSM973427`): early post-germination `Col-0` roots adjust initial cell-wall and osmotic transcripts as horizontal rotation scrambles statolith settling.\n\n- **Page 19:** Examining the **`Day 8`** arrays (`GSM973428–GSM973431`): emerging lateral roots diverge between the horizontally tumbled `μg` wheel and the vertically spun `1G` wheel.\n\n- **Page 20:** Examining the **`Day 12`** arrays (`GSM973422–423`, `432–433`): mature root networks stabilize on `10%` sucrose media, offering a clean ground benchmark against orbital `OSD-7`, `OSD-44`, and `OSD-120`.\n\n- **Page 21:** Engineers dissect the **clinostat's physical paradox**: rotating a horizontal plate averages the gravity vector over `360°`, yet Earth's `1g` still pulls every statolith in microscopic circles!\n\n- **Page 22:** Pairing the horizontal `μg` wheel with an identical **vertical `1G` rotating wheel** cancels motor vibration and airflow shear—isolating vector randomization cleanly.\n\n- **Page 23:** Rich `MS10` + `10%` sucrose agar at `100%` hygrometry buffers carbon demand across `12` days while highlighting sugar-responsive root remodeling.\n\n- **Page 24:** Open-science triumph: by publishing every raw `.gpr` and normalized table under `DOI: 10.26030/rdt0-yx94`, `OSD-45` turns unpublished bench work into permanent public discovery infrastructure.\n\n### Page 25–30 (Act III: Fixation & Data Epilogue)\n\n*(Pages 25–30 close the ground-analog arc:)*\n\n- **Page 25:** Side-by-side timeline synthesis aligns `Day 4`, `Day 8`, and `Day 12` root profiles—proving developmental age reshapes simulated-microgravity transcripts just as strongly as orbital flight.\n\n- **Page 26:** Six `Cy3/Cy5` dye-swap mirrors (`R1` and `R2`) verify zero residual channel bias across the `CATMA` `A-GEOD-9553` platform.\n\n- **Page 27:** Ground analog pre-screening with matched vertical controls becomes standard protocol before committing experiments to rockets.\n\n- **Page 28:** The `4d -> 8d -> 12d` root time-series locks permanently into the Series Bible as the **French CATMA Clinostat Benchmark**.\n\n- **Page 29:** Foreshadowing **Vol. 10 (`OSD-46`)**—leaving Earth's clinostats behind to enter a brand-new species or orbital hardware!\n\n- **Page 30:** Final panel: the two clinostat wheels slowing to a halt in monochrome ink.\n\n### Page 31 (Mission Debrief — Biological & Technical Summary)\n\n- **Header:** `OSD-45 MISSION DEBRIEF: HORIZONTAL VS. VERTICAL CLINOSTAT ROOT TIMECOURSE`\n\n- **Panel A — Experimental Design:** *Arabidopsis* `Col-0` roots grown `4`, `8`, and `12` days on solid `MS10` + `10%` sucrose at `100%` hygrometry (`25 ± 2°C`, `16 h` light at `70 μE m-2 s-1`) on a **horizontal clinostat (`μg`)** vs. **vertical clinostat (`1G` control)** (`OSD-45`).\n\n- **Panel B — Dye-Swap Rigor:** `6` paired `Cy3/Cy5` dye-swaps (`2` biological replicates ×\\times× `3` timepoints = `12` **CATMA** arrays, `GSM973422–GSM973433`) processed with `GenePix Pro 3.0`, `-100` spot filtering, **LOESS** normalization, and metablock print-tip median subtraction.\n\n- **Panel C — Archival Status:** Submitted via `GEO:GSE39631` (2012) with **no linked primary publication** in OSDR—preserving raw `.gpr` and normalized `log2(Cy5/Cy3)` tables as an open resource for time-resolved clinostat vs. spaceflight meta-analyses.\n\n### Page 32 (Mission Debrief — BLSS Implications & Citation)\n\n- **BLSS Engineering Takeaway:**\n\n  - **Ground Analog Calibration:** Pairing horizontal and vertical clinostats controls for mechanical rotation/shear, isolating gravity-vector randomization—essential for pre-flight screening before expensive ISS runs.\n\n  - **Multi-Timepoint Root Tracking:** Capturing `4d`, `8d`, and `12d` separates early germination/establishment shifts from mature root-architecture remodeling.\n\n- **Primary Source:** `OSD-45` (`GLDS-45` / `GEO:GSE39631` / `DOI: 10.26030/rdt0-yx94`).",
       "raw_script_path": "docs/astro-botanica/volumes/vol-09-osd-45.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-09.webp",
         "width": 900,
         "height": 1200
@@ -16076,7 +16954,92 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "μg (Plant / Mutant Line): Columbia root divers strapped to a horizontal rotating wheel—experiencing a continuously averaged gravity vector across 4, 8, and 12 days under 10%…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Col-0 Horizontal Squad (μg Clinostat)",
+          "archetype": "crop_cultivar",
+          "description": "Columbia root divers strapped to a horizontal rotating wheel—experiencing a continuously averaged gravity vector across 4, 8, and 12 days under 10% sucrose and 100% humidity."
+        },
+        {
+          "name": "Col-0 Vertical Guard (1G Clinostat)",
+          "archetype": "crop_cultivar",
+          "description": "Mirror squad spinning on a vertical clinostat—absorbing the same mechanical rotation and motor vibration while keeping Earth's 1g vector aligned down the plate."
+        },
+        {
+          "name": "Cy5 (Red) & Cy3 (Green) Dye-Swap Twins",
+          "archetype": "auxin_navigator",
+          "description": "Dual-channel cDNA couriers (635 nm at 30% laser vs. 532 nm at 35% laser) who swap uniforms on every paired CATMA slide (R1/R2 dye-swaps) so print-tip and dye biases cancel out under…"
+        },
+        {
+          "name": "The Unclaimed Archive (Metadata Quirk)",
+          "archetype": "auxin_navigator",
+          "description": "Unlike OSD-7 through OSD-44, OSD-45 has no linked publication in OSDR—leaving raw and LOESS-normalized .gpr log-ratios (Ch1/Ch2) as an open, unmined dossier for future…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "μg",
+            "1G",
+            "Cy5"
+          ],
+          "summary": "Spaceflight is rare. Before returning to orbit, OSD-45 builds a mechanical illusion on Earth: two wheels spinning side by side.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-09/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II — The Molecular Battle",
+          "page_range": "10–22",
+          "start_page_index": 7,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Cy5",
+            "μg",
+            "1G"
+          ],
+          "summary": "Cy3-dCTP (Green, 532 nm) and Cy5-dCTP (Red, 635 nm) coat the cDNA couriers, purified via QIAquick, and denatured 3 min at 95°C before racing onto…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-09/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III — Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 19,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "1G",
+            "Cy5",
+            "μg"
+          ],
+          "summary": "Rich MS10 + 10% sucrose agar at 100% hygrometry buffers carbon demand across 12 days while highlighting sugar-responsive root remodeling.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-09/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 10,
@@ -17230,49 +18193,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Ws",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The compact 135 Mb vanguard—resilient enough that 100 Gy gamma leaves roughly the same DSB count as 4 Gy in a 3.2 Gb human nucleus. Holds both ATM and ATR checkpoints intact."
+          "description": "The compact 135 Mb vanguard—resilient enough that 100 Gy gamma leaves roughly the same DSB count as 4 Gy in a 3.2 Gb human nucleus. Holds both ATM and ATR checkpoints intact.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "atm-1 (The Blind Sentinel)",
           "symbol": "atm-1",
           "role": "Plant / Mutant Line",
           "direction": "up",
-          "description": "Ws mutant lacking the ATM double-strand-break kinase. Deaf to the initial alarm at 1.5 h, unable to mount the core Cluster B repair surge under 56Fe bombardment, and strangely stripped of the 24 h pathogen-defense wave."
+          "description": "Ws mutant lacking the ATM double-strand-break kinase. Deaf to the initial alarm at 1.5 h, unable to mount the core Cluster B repair surge under 56Fe bombardment, and strangely stripped of the 24 h pathogen-defense wave.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Gamma (100 Gy Photon Barrage, 0.2 keV/μ)",
           "symbol": "100 Gy",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Diffuse Compton-scattering sniper fire. Generates scattered 2–5 radical clusters across 4–5 nm spans and heavy replication-fork stalling (WEE1 up, S-phase hyperexpression at 24 h), allowing ATR to partially compensate…"
+          "description": "Diffuse Compton-scattering sniper fire. Generates scattered 2–5 radical clusters across 4–5 nm spans and heavy replication-fork stalling (WEE1 up, S-phase hyperexpression at 24 h), allowing ATR to partially compensate…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "HZE (30 Gy 1 GeV/n 56Fe, 170 keV/μ)",
           "symbol": "30 Gy",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "A relativistic iron lance punching ~65 continuous radical cylinders (9 nm core + 15 Gy secondary-electron penumbra) straight through nuclei, membranes, and chloroplasts—triggering 1,169 induced transcripts at 1.5 h…"
+          "description": "A relativistic iron lance punching ~65 continuous radical cylinders (9 nm core + 15 Gy secondary-electron penumbra) straight through nuclei, membranes, and chloroplasts—triggering 1,169 induced transcripts at 1.5 h…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The DSB Core (Cluster B, 424 transcripts)",
           "symbol": "Cluster B",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "ATM-dependent homology-repair strike team peaking at 1.5 h in both treatments: BRCA1 (log2 7.4 Gamma / 7.9 HZE in WT, collapsing to 0.6 in atm-1 HZE), XRI1 (7.0 / 7.1), RAD51 (5.3 / 5.4), SYN2 (4.8 / 5.3), RAD17 (3.6 /…"
+          "description": "ATM-dependent homology-repair strike team peaking at 1.5 h in both treatments: BRCA1 (log2 7.4 Gamma / 7.9 HZE in WT, collapsing to 0.6 in atm-1 HZE), XRI1 (7.0 / 7.1), RAD51 (5.3 / 5.4), SYN2 (4.8 / 5.3), RAD17 (3.6 /…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "HZE Collateral-Repair Unit (Table 2, 15 transcripts)",
           "symbol": "Table 2",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "XRCC1 (4.0 HZE vs. 0.57 Gamma), P-loop helicase At1g02670 (4.9 vs. 1.2), RAD23-3 (3.5 vs. 1.1), XPC (2.5 vs. 1.1), and LIG4 (2.3 vs. 1.9), summoned at 1.5 h even in atm-1."
+          "description": "XRCC1 (4.0 HZE vs. 0.57 Gamma), P-loop helicase At1g02670 (4.9 vs. 1.2), RAD23-3 (3.5 vs. 1.1), XPC (2.5 vs. 1.1), and LIG4 (2.3 vs. 1.9), summoned at 1.5 h even in atm-1.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Late Chitin Choir (Cluster C, 349 transcripts)",
           "symbol": "Cluster C",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "ATM-dependent conventional-stress / pathogen-defense wave (31 chitin-response, 50 defense, 14 programmed-cell-death genes) that erupts at 6 h under HZE and 24 h under Gamma."
+          "description": "ATM-dependent conventional-stress / pathogen-defense wave (31 chitin-response, 50 defense, 14 programmed-cell-death genes) that erupts at 6 h under HZE and 24 h under Gamma.",
+          "archetype": "guardian_repair"
         }
       ],
       "key_metrics": [
@@ -17390,7 +18360,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Ws (Plant / Mutant Line): The compact 135 Mb vanguard—resilient enough that 100 Gy gamma leaves roughly the same DSB count as 4 Gy in a 3.2 Gb human nucleus. Holds both ATM and ATR…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Ws Wild Type (WT)",
+          "archetype": "crop_cultivar",
+          "description": "The compact 135 Mb vanguard—resilient enough that 100 Gy gamma leaves roughly the same DSB count as 4 Gy in a 3.2 Gb human nucleus. Holds both ATM and ATR checkpoints intact."
+        },
+        {
+          "name": "atm-1 (The Blind Sentinel)",
+          "archetype": "guardian_repair",
+          "description": "Ws mutant lacking the ATM double-strand-break kinase. Deaf to the initial alarm at 1.5 h, unable to mount the core Cluster B repair surge under 56Fe bombardment, and strangely stripped…"
+        },
+        {
+          "name": "Gamma (100 Gy Photon Barrage, 0.2 keV/μ)",
+          "archetype": "guardian_repair",
+          "description": "Diffuse Compton-scattering sniper fire. Generates scattered 2–5 radical clusters across 4–5 nm spans and heavy replication-fork stalling (WEE1 up, S-phase hyperexpression at 24 h)…"
+        },
+        {
+          "name": "HZE (30 Gy 1 GeV/n 56Fe, 170 keV/μ)",
+          "archetype": "guardian_repair",
+          "description": "A relativistic iron lance punching ~65 continuous radical cylinders (9 nm core + 15 Gy secondary-electron penumbra) straight through nuclei, membranes, and chloroplasts—triggering…"
+        },
+        {
+          "name": "The DSB Core (Cluster B, 424 transcripts)",
+          "archetype": "guardian_repair",
+          "description": "ATM-dependent homology-repair strike team peaking at 1.5 h in both treatments: BRCA1 (log2 7.4 Gamma / 7.9 HZE in WT, collapsing to 0.6 in atm-1 HZE), XRI1 (7.0 / 7.1), RAD51 (5.3 /…"
+        },
+        {
+          "name": "HZE Collateral-Repair Unit (Table 2, 15 transcripts)",
+          "archetype": "guardian_repair",
+          "description": "XRCC1 (4.0 HZE vs. 0.57 Gamma), P-loop helicase At1g02670 (4.9 vs. 1.2), RAD23-3 (3.5 vs. 1.1), XPC (2.5 vs. 1.1), and LIG4 (2.3 vs. 1.9), summoned at 1.5 h even in atm-1."
+        },
+        {
+          "name": "The Extended-Night Phantom (Cluster A: 1,357 up /…",
+          "archetype": "guardian_repair",
+          "description": "ATM-independent starvation mirage triggered only by 56Fe at 1.5 h (174 transcripts shared with extended-night starvation): 411 chloroplast genes plummet while PEX11a/c–e, FIS1b, DRP3a…"
+        },
+        {
+          "name": "The Late Chitin Choir (Cluster C, 349 transcripts)",
+          "archetype": "guardian_repair",
+          "description": "ATM-dependent conventional-stress / pathogen-defense wave (31 chitin-response, 50 defense, 14 programmed-cell-death genes) that erupts at 6 h under HZE and 24 h under Gamma."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Ws",
+            "atm-1",
+            "100 Gy"
+          ],
+          "summary": "BNL CONTROLLED ENVIRONMENT FACILITY — 08:25 AM. GENOME SIZE: 135 Mb.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-10/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–21–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "100 Gy",
+            "30 Gy",
+            "Cluster B"
+          ],
+          "summary": "In Cluster E (1,248 transcripts), S-phase and M-phase cyclins are slammed into lockdown across both radiations—except CYCB1;1, standing alone like a glowing flare…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-10/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 19,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "Cluster B",
+            "Table 2",
+            "Cluster C"
+          ],
+          "summary": "30–40 whole seedlings per condition are plucked from 1 × MS Phytoagar and plunged into liquid nitrogen (-80°C).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-10/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 11,
@@ -18180,49 +19255,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Hn-n",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "A lone, armored single cell—our first non-flowering plant protagonist in the series—carrying neither root cap nor statolith-packed columella, yet capable of reading Earth's gravity vector within 10 hours of dawn."
+          "description": "A lone, armored single cell—our first non-flowering plant protagonist in the series—carrying neither root cap nor statolith-packed columella, yet capable of reading Earth's gravity vector within 10 hours of dawn.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Trans-Cell Ca2+ Current",
           "symbol": "Ca2+",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "An inward-at-the-bottom, outward-at-the-top calcium flux across the spore, previously known to steer rhizoid emergence downward unless silenced by nifedipine."
+          "description": "An inward-at-the-bottom, outward-at-the-top calcium flux across the spore, previously known to steer rhizoid emergence downward unless silenced by nifedipine.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Endomembrane Ca2+-ATPase Pumps",
           "symbol": "Ca2+",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Quiet intracellular custodians sequestering cytosolic Ca2+ into internal stores. When sabotaged by 2,5-di-(t-butyl)-1,4-hydroquinone (BHQ), they paradoxically weaken the trans-cell current while sharpening the spore's…"
+          "description": "Quiet intracellular custodians sequestering cytosolic Ca2+ into internal stores. When sabotaged by 2,5-di-(t-butyl)-1,4-hydroquinone (BHQ), they paradoxically weaken the trans-cell current while sharpening the spore's…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Extracellular ATP (eATP) & Purinoceptor",
           "symbol": "eATP",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "A glowing nucleotide tide pooling outside the spore during polarization; blocked by 350 μM PPADS or drowned by 150 μM ATPγS, leaving the spore blind to \"down.\""
+          "description": "A glowing nucleotide tide pooling outside the spore during polarization; blocked by 350 μM PPADS or drowned by 150 μM ATPγS, leaving the spore blind to \"down.\"",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Apyrase",
           "symbol": "Apyrase",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "The ecto-enzyme gatekeeper trimming eATP levels at the cell surface so the nucleotide gradient stays crisp rather than saturated."
+          "description": "The ecto-enzyme gatekeeper trimming eATP levels at the cell surface so the nucleotide gradient stays crisp rather than saturated.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Ethylene-Biosynthesis & Photoreceptor Transcripts",
           "symbol": "Ethylene-Biosy…",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "Supporting signalers transcribed inside the 10 h de novo Newbler assembly alongside calcium-signaling modules."
+          "description": "Supporting signalers transcribed inside the 10 h de novo Newbler assembly alongside calcium-signaling modules.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The 454 Titanium Chronicler (958,527 Reads)",
           "symbol": "958,527",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "An older, long-read pyrosequencing engine (GS FLX Titanium) stitching 266.3 Mb of fern mRNA without a sequenced Ceratopteris reference genome."
+          "description": "An older, long-read pyrosequencing engine (GS FLX Titanium) stitching 266.3 Mb of fern mRNA without a sequenced Ceratopteris reference genome.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -18271,7 +19353,7 @@ window.ASTRO_BOTANICA_DATA = {
       "script_markdown": "### Act I: Launch & Environmental Shift (Pages 1–10)\n\n**Page 1**\n\n- **Panel 1 (Splash):** Pitch darkness. Hundreds of ridged, tetrahedral *Ceratopteris richardii* `Hn-n` spores drift suspended in sterile water at `29°C`.\n\n  - *Caption:* `DAY -7 TO 0: DARK IMBIBITION (29°C). SYNCHRONIZING THE GERMINATION CLOCK.`\n\n- **Panel 2:** A blinding white lamp switches on. `100 × 15 mm` Petri dishes filled with `1/2 MS` (`0.5%` agar) catch the first photons.\n\n  - *SFX:* **カッ (KA — continuous light ignition)**\n\n- **Panel 3:** Inside a single `Hn-n` spore, the tough exine coat trembles. A solitary nucleus wakes in a cell that has no root cap, no amyloplast-filled statocytes—only one cell to decide which way is *down*.\n\n**Page 2**\n\n- **Panel 1:** `Hour 0.5 to Hour 3.` Gravity pulls across the spherical cell. Along the bottom hemisphere, `Ca2+` ions begin streaming inward while exiting at the crown—a living electrical compass.\n\n  - *Dialogue (`Trans-Cell Ca2+ Current`):* *\"Hold the vector. Ten hours until polarity locks.\"*\n\n- **Panel 2:** Flashback panel: a drop of **nifedipine** clogs the plasma-membrane `Ca2+` channels; the current flatlines, and the spore forgets which way to send its rhizoid.\n\n- **Panel 3:** `Hour 10.` The critical fixation threshold. Downward polarity is about to be engraved into the cytoskeleton—and at this exact instant, the `-80°C` freezer door slams shut.\n\n**Page 3**\n\n- **Panel 1:** **Retsch MM300 bead mill.** Steel beads slam against the frozen spore coats at maximum speed for two `2-minute` intervals.\n\n  - *SFX:* **ガガガガ (GAGAGA — bead-mill pulverization)**\n\n- **Panel 2:** Under a bright-field microscope, shattered spore walls confirm total rupture; `~29 μg` of pooled total RNA is vacuum-dried and dispatched to Purdue.\n\n- **Panel 3:** On the **454 GS FLX Titanium**, one full plate, one half plate, and one quarter plate ignite in pyrosequencing flashes—`958,527` reads totaling `266,316,412` bases, assembled *de novo* by **Newbler** with zero reference genome to lean on.\n\n**Pages 4–10 (Inside the `10 h` Transcriptome)**\n\n- **Pages 4–5:** The *de novo* map unfolds across the spore cytoplasm: light-receptive photoreceptors at the roof, **ethylene-biosynthesis** transcripts humming near the cortex, and a dense web of **calcium-signaling** transcripts around the ER.\n\n- **Pages 6–7:** Deep in the endomembrane labyrinth, **Endomembrane `Ca2+`-ATPase Pumps** hum steadily, pumping cytosolic `Ca2+` back into internal reservoirs.\n\n  - *Dialogue (`Ca2+`-ATPase Pump):* *\"Every spike has a ceiling. We keep the cytosolic tide from drowning the signal.\"*\n\n- **Pages 8–9:** Outside the plasma membrane, an unexpected luminescent tide rises from the spore cell wall into the `1/2 MS` agar: **`eATP`**—extracellular ATP—pooling asymmetrically along the lower pole as gravity fixes the downward rhizoid axis!\n\n- **Page 10:** Stationed along the outer membrane and cell wall, **Apyrase** ecto-enzymes (`CrAPY`) patrol the boundary—hydrolyzing excess extracellular ATP so the single cell can read a crisp bottom-to-top nucleotide gradient.\n\n### Act II: The Molecular Battle (Pages 11–22)\n\n**Pages 11–12 (Double-Page Spread — *The Paradox of the Pump & the Tide*)**\n\n- **Left Page (`BHQ` Challenge):** **`2,5-di-(t-butyl)-1,4-hydroquinone` (`BHQ`)** locks the endomembrane `Ca2+`-ATPase pumps in chains. Cytosolic `Ca2+` swells internally while the trans-cell `Ca2+` current *drops*—yet paradoxically, the spore's downward polar axis snaps **sharper** toward gravity than before!\n\n- **Right Page (`PPADS` & `ATPγS` Ambush):** Outside the cell wall, **`350 μM` `PPADS`** slams a shield over the purinoceptor, while **`150 μM` `ATPγS`**—an unhydrolyzable counterfeit ATP—floods the medium, overwhelming **Apyrase**. Stripped of its extracellular nucleotide gradient, the spore's rhizoid spins aimlessly, losing its gravity compass.\n\n  - *SFX:* **ザザザザ (ZAZAZA — nucleotide gradient washed out)**\n\n**Pages 13–18 (The Two Arms of Spore Polarity)**\n\n- **Pages 13–14:** Inside the `BHQ`-treated spore, the chained **Endomembrane `Ca2+`-ATPase** protests in astonishment: *\"Wait—if the trans-cell `Ca2+` current is weaker, why did downward gravity orientation *increase*?*\"\n\n- **Page 15:** Because blocking ER/endomembrane uptake retains free **`Ca2+` inside the cytosol**, amplifying intracellular second-messenger asymmetry and sharpening rhizoid alignment toward `1g`!\n\n- **Pages 16–17:** Outside the wall, **Apyrase** fights furiously to cleave excess ATP into ADP and AMP, struggling against `150 μM` **`ATPγS`**'s non-hydrolyzable thiophosphate bond while `350 μM` **`PPADS`** jams purinoceptor docking.\n\n- **Page 18:** Deprived of both receptor sensing and enzymatic `eATP` clearance, gravity-directed rhizoid polarization drops sharply—confirming extracellular nucleotides modulate single-cell gravitropism!\n\n**Pages 19–22 (Evolutionary Echoes)**\n\n- **Pages 19–20:** Side-by-side silhouette panels comparing *Arabidopsis* `Col-0` roots (with columella statocytes) against a single *Ceratopteris* `Hn-n` spore: `400 million` years apart, both rely on `Ca2+` and `eATP`/apyrase signaling to read gravity.\n\n- **Pages 21–22:** The `10 h` fixation wave freezes the pharmacological battleground in place, locking the single-cell transcriptome into the Newbler contig ledger.\n\n### Act III: Fixation & Data Epilogue (Pages 23–32)\n\n**Pages 23–26**\n\n- **Pages 23–24:** In `October 2012` (print `January 2013`), Bushart, Cannon, Clark, Porterfield, and Roux publish the *Ceratopteris* `10 h` spore atlas in *American Journal of Botany* (`100(1):161–174`).\n\n- **Pages 25–26:** In `2016`, NASA GeneLab ingests the `PRJNA168519` pyrosequencing archive as **`OSD-57`** (`GLDS-57`), later updating its ISA metadata in `August 2024` (`Version 2`)—a rare **`n = 1`** single-sample foundational transcriptome in a repository built for multi-replicate contrasts.\n\n**Pages 27–30 (Series Bridge)**\n\n- **Pages 27–28:** A decade later (`2023`), Cannon et al. return with an amperometric biosensor to prove what `OSD-57` first glimpsed: `eATP` really does pool `7`-fold higher at the bottom of the polarizing spore.\n\n- **Pages 29–30:** From a single fern spore on a KSC-funded ground plate, the signal jumps upward—to `27 days` of long-term spaceflight aboard the International Space Station...\n\n**Pages 31–32:** *(See Section 4 — Mission Debrief Infographic Layout below)*",
       "raw_script_path": "docs/astro-botanica/volumes/vol-11-osd-57.md",
       "cover": {
-        "has_raster": false,
+        "has_raster": true,
         "path": "assets/astro_botanica/covers/vol-11.webp",
         "width": 900,
         "height": 1200
@@ -18327,7 +19409,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Hn-n (Signal / Sensor): A lone, armored single cell—our first non-flowering plant protagonist in the series—carrying neither root cap nor statolith-packed columella, yet capable…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Hn-n Spore",
+          "archetype": "photoreceptor",
+          "description": "A lone, armored single cell—our first non-flowering plant protagonist in the series—carrying neither root cap nor statolith-packed columella, yet capable of reading Earth's gravity…"
+        },
+        {
+          "name": "Trans-Cell Ca2+ Current",
+          "archetype": "photoreceptor",
+          "description": "An inward-at-the-bottom, outward-at-the-top calcium flux across the spore, previously known to steer rhizoid emergence downward unless silenced by nifedipine."
+        },
+        {
+          "name": "Endomembrane Ca2+-ATPase Pumps",
+          "archetype": "photoreceptor",
+          "description": "Quiet intracellular custodians sequestering cytosolic Ca2+ into internal stores. When sabotaged by 2,5-di-(t-butyl)-1,4-hydroquinone (BHQ), they paradoxically weaken the trans-cell…"
+        },
+        {
+          "name": "Extracellular ATP (eATP) & Purinoceptor",
+          "archetype": "photoreceptor",
+          "description": "A glowing nucleotide tide pooling outside the spore during polarization; blocked by 350 μM PPADS or drowned by 150 μM ATPγS, leaving the spore blind to \"down.\""
+        },
+        {
+          "name": "Apyrase",
+          "archetype": "photoreceptor",
+          "description": "The ecto-enzyme gatekeeper trimming eATP levels at the cell surface so the nucleotide gradient stays crisp rather than saturated."
+        },
+        {
+          "name": "Ethylene-Biosynthesis & Photoreceptor Transcripts",
+          "archetype": "photoreceptor",
+          "description": "Supporting signalers transcribed inside the 10 h de novo Newbler assembly alongside calcium-signaling modules."
+        },
+        {
+          "name": "The 454 Titanium Chronicler (958,527 Reads)",
+          "archetype": "crop_cultivar",
+          "description": "An older, long-read pyrosequencing engine (GS FLX Titanium) stitching 266.3 Mb of fern mRNA without a sequenced Ceratopteris reference genome."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–8–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Hn-n",
+            "Ca2+",
+            "Ca2+"
+          ],
+          "summary": "DAY -7 TO 0: DARK IMBIBITION (29°C). SYNCHRONIZING THE GERMINATION CLOCK.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-11/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–21–22",
+          "start_page_index": 7,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Ca2+",
+            "eATP",
+            "Apyrase"
+          ],
+          "summary": "Stationed along the outer membrane and cell wall, Apyrase ecto-enzymes (CrAPY) patrol the boundary—hydrolyzing excess extracellular ATP so the single cell can read…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-11/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–24–32",
+          "start_page_index": 15,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Apyrase",
+            "958,527",
+            "Hn-n"
+          ],
+          "summary": "In October 2012 (print January 2013), Bushart, Cannon, Clark, Porterfield, and Roux publish the Ceratopteris 10 h spore atlas in American Journal of Botany…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-11/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 12,
@@ -19169,42 +20351,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Brassica rapa",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A leafy Brassicaceae cousin of Arabidopsis (37.2 M flight reads vs. 37.8 M ground reads) that looks phenotypically unbothered after 27 days in orbit—even as 22,428 of its transcripts (8,258 up, 14,170 down) rewrite…"
+          "description": "A leafy Brassicaceae cousin of Arabidopsis (37.2 M flight reads vs. 37.8 M ground reads) that looks phenotypically unbothered after 27 days in orbit—even as 22,428 of its transcripts (8,258 up, 14,170 down) rewrite…",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "The Lada Pump & 85% Sensor",
           "symbol": "Lada",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "A rogue hardware subsystem in Zvezda that locks open for 35 hours, flooding one root module with ~2 L of water and forcing human cosmonauts and astronauts into manual-watering mode."
+          "description": "A rogue hardware subsystem in Zvezda that locks open for 35 hours, flooding one root module with ~2 L of water and forcing human cosmonauts and astronauts into manual-watering mode.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "RbohD & RbohF (The NADPH Oxidase Twins)",
           "symbol": "RbohD",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Plasma-membrane ROS generators that deliberately fire superoxide bursts in orbit, turning microgravity and 8.37 mGy cosmic radiation into an internal chemical alarm."
+          "description": "Plasma-membrane ROS generators that deliberately fire superoxide bursts in orbit, turning microgravity and 8.37 mGy cosmic radiation into an internal chemical alarm.",
+          "archetype": "ros_alchemist"
         },
         {
           "name": "MEKK1–MKK4–MPK3 & OXI1 (The MAPK Relay)",
           "symbol": "MEKK1–MKK4–MPK3",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Phosphorylation couriers carrying the oxidative distress signal into the nucleus, where MEKK1–MKK4–MPK3 ignites WRKY22."
+          "description": "Phosphorylation couriers carrying the oxidative distress signal into the nucleus, where MEKK1–MKK4–MPK3 ignites WRKY22.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Zat12 (The Dual-Blade Regulator)",
           "symbol": "Zat12",
           "role": "Master Regulator",
           "direction": "dual",
-          "description": "A zinc-finger tactician that simultaneously induces WRKY25 and represses ZAT7 to keep the stress response calibrated rather than suicidal."
+          "description": "A zinc-finger tactician that simultaneously induces WRKY25 and represses ZAT7 to keep the stress response calibrated rather than suicidal.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Thioredoxin, Glutaredoxin & Alternative Oxidase (AOX)",
           "symbol": "AOX",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The ROS-scavenging vanguard and mitochondrial bypass valve soaking up excess radicals so Mizuna leaves stay lush and edible across 27 continuous days of 24 h light."
+          "description": "The ROS-scavenging vanguard and mitochondrial bypass valve soaking up excess radicals so Mizuna leaves stay lush and edible across 27 continuous days of 24 h light.",
+          "archetype": "omics_sentinel"
         }
       ],
       "key_metrics": [
@@ -19300,7 +20488,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Brassica rapa (Molecular Actor): A leafy Brassicaceae cousin of Arabidopsis (37.2 M flight reads vs. 37.8 M ground reads) that looks phenotypically unbothered after 27 days in orbit—even…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Mizuna (Brassica rapa var. nipposinica)",
+          "archetype": "crop_cultivar",
+          "description": "A leafy Brassicaceae cousin of Arabidopsis (37.2 M flight reads vs. 37.8 M ground reads) that looks phenotypically unbothered after 27 days in orbit—even as 22,428 of its transcripts…"
+        },
+        {
+          "name": "The Lada Pump & 85% Sensor",
+          "archetype": "scientist_crew",
+          "description": "A rogue hardware subsystem in Zvezda that locks open for 35 hours, flooding one root module with ~2 L of water and forcing human cosmonauts and astronauts into manual-watering mode."
+        },
+        {
+          "name": "RbohD & RbohF (The NADPH Oxidase Twins)",
+          "archetype": "ros_alchemist",
+          "description": "Plasma-membrane ROS generators that deliberately fire superoxide bursts in orbit, turning microgravity and 8.37 mGy cosmic radiation into an internal chemical alarm."
+        },
+        {
+          "name": "MEKK1–MKK4–MPK3 & OXI1 (The MAPK Relay)",
+          "archetype": "omics_sentinel",
+          "description": "Phosphorylation couriers carrying the oxidative distress signal into the nucleus, where MEKK1–MKK4–MPK3 ignites WRKY22."
+        },
+        {
+          "name": "Zat12 (The Dual-Blade Regulator)",
+          "archetype": "omics_sentinel",
+          "description": "A zinc-finger tactician that simultaneously induces WRKY25 and represses ZAT7 to keep the stress response calibrated rather than suicidal."
+        },
+        {
+          "name": "Thioredoxin, Glutaredoxin & Alternative Oxidase (AOX)",
+          "archetype": "omics_sentinel",
+          "description": "The ROS-scavenging vanguard and mitochondrial bypass valve soaking up excess radicals so Mizuna leaves stay lush and edible across 27 continuous days of 24 h light."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–8–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "Brassica rapa",
+            "Lada",
+            "RbohD"
+          ],
+          "summary": "ISS ZVEZDA MODULE // LADA-VPU-P3R. 24.3°C. 4,303 PPM CO2. CONTINUOUS LIGHT.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-12/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–22",
+          "start_page_index": 7,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "RbohD",
+            "MEKK1–MKK4–MPK3",
+            "Zat12"
+          ],
+          "summary": "Phosphorylation sparks cascade down MKK4 straight onto MPK3, arming Mizuna's leaf nuclei for 27 continuous days without night or gravity inside Zvezda.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-12/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 16,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Zat12",
+            "AOX",
+            "Brassica rapa"
+          ],
+          "summary": "SFX: ガシャン (GASHAN — MELFI vault seal)",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-12/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 13,
@@ -20103,42 +21386,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Mounts a massive 297-DEG response in dim ISS light—217 of which turn out to be completely unnecessary for surviving spaceflight."
+          "description": "Mounts a massive 297-DEG response in dim ISS light—217 of which turn out to be completely unnecessary for surviving spaceflight.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "WS (The Minimalist Veteran)",
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Naturally carries a PHYD deletion; adapts to Destiny's dim light with only 71 DEGs (and equal root length to Col-0), yet erupts into 218 DEGs when plunged into orbital darkness."
+          "description": "Naturally carries a PHYD deletion; adapts to Destiny's dim light with only 71 DEGs (and equal root length to Col-0), yet erupts into 218 DEGs when plunged into orbital darkness.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "phyD (SALK027956C)",
           "symbol": "phyD",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Col-0 stripped of a single red/far-red shade-avoidance sensor (Phytochrome D). Instantly sheds nearly two-thirds of Col-0's light-grown transcriptional baggage (297 →\\rightarrow→ 130 DEGs) without losing a millimeter of…"
+          "description": "Col-0 stripped of a single red/far-red shade-avoidance sensor (Phytochrome D). Instantly sheds nearly two-thirds of Col-0's light-grown transcriptional baggage (297 →\\rightarrow→ 130 DEGs) without losing a millimeter of…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "ATARD3 (AT2G26400, Acireductone Dioxygenase 3)",
           "symbol": "ATARD3",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The lone survivor—the single gene coordinately expressed across all 3 genotypes in both Light (18-gene core) and Dark (11-gene core)."
+          "description": "The lone survivor—the single gene coordinately expressed across all 3 genotypes in both Light (18-gene core) and Dark (11-gene core).",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "The Cell-Wall Guild (14–17% of every genotype's unique DEGs)",
           "symbol": "14–17%",
           "role": "Researcher / Crew",
           "direction": "dual",
-          "description": "Different individual genes per genotype, yet always occupying the same 14–17% architectural share of the response."
+          "description": "Different individual genes per genotype, yet always occupying the same 14–17% architectural share of the response.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Steve Swanson's iPad3 (iOS 5.1.1)",
           "symbol": "iPad3",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Improvised photon-scout bridging the Destiny module wall and KSC's ISSES chamber in the absence of a standard ISS light meter."
+          "description": "Improvised photon-scout bridging the Destiny module wall and KSC's ISSES chamber in the absence of a standard ISS light meter.",
+          "archetype": "auxin_navigator"
         }
       ],
       "key_metrics": [
@@ -20246,7 +21535,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Mounts a massive 297-DEG response in dim ISS light—217 of which turn out to be completely unnecessary for surviving spaceflight."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Col-0 (The Over-Reactive Strategist)",
+          "archetype": "crop_cultivar",
+          "description": "Mounts a massive 297-DEG response in dim ISS light—217 of which turn out to be completely unnecessary for surviving spaceflight."
+        },
+        {
+          "name": "WS (The Minimalist Veteran)",
+          "archetype": "crop_cultivar",
+          "description": "Naturally carries a PHYD deletion; adapts to Destiny's dim light with only 71 DEGs (and equal root length to Col-0), yet erupts into 218 DEGs when plunged into orbital darkness."
+        },
+        {
+          "name": "phyD (SALK027956C)",
+          "archetype": "photoreceptor",
+          "description": "Col-0 stripped of a single red/far-red shade-avoidance sensor (Phytochrome D). Instantly sheds nearly two-thirds of Col-0's light-grown transcriptional baggage (297 →\\rightarrow→ 130…"
+        },
+        {
+          "name": "ATARD3 (AT2G26400, Acireductone Dioxygenase 3)",
+          "archetype": "auxin_navigator",
+          "description": "The lone survivor—the single gene coordinately expressed across all 3 genotypes in both Light (18-gene core) and Dark (11-gene core)."
+        },
+        {
+          "name": "The Cell-Wall Guild (14–17% of every genotype's…",
+          "archetype": "auxin_navigator",
+          "description": "Different individual genes per genotype, yet always occupying the same 14–17% architectural share of the response."
+        },
+        {
+          "name": "Steve Swanson's iPad3 (iOS 5.1.1)",
+          "archetype": "auxin_navigator",
+          "description": "Improvised photon-scout bridging the Destiny module wall and KSC's ISSES chamber in the absence of a standard ISS light meter."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9–10",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Col-0",
+            "WS",
+            "phyD"
+          ],
+          "summary": "SPACEX CRS-3 // PAYLOAD: CARA (\"PETRI PLANTS\"). 18 PLATES. 3 GENOTYPES. DORMANT AT 4°C.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-13/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II: The Molecular Battle",
+          "page_range": "11–12–21–22",
+          "start_page_index": 8,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "phyD",
+            "ATARD3",
+            "14–17%"
+          ],
+          "summary": "Left Page (Col-0 Light-Grown Root Tip — 297 DEGs): A chaotic war room packed with 217 dispensable transcripts—defense sirens blaring, ROS alarms flashing…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-13/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 15,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "14–17%",
+            "iPad3",
+            "Col-0"
+          ],
+          "summary": "Day 11 harvest: seedlings are sealed into KFTs with RNAlater (12–18 h ambient perfusion), frozen in MELFI (-80°C), and returned aboard Dragon (May 18, 2014) via…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-13/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 14,
@@ -21675,42 +23059,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Ler-0 Shoot",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Etiolated Arabidopsis Ler-0 hypocotyl and cotyledon team from Canister F (PDFU 2–4). Unlike its Col-0 neighbors in BRIC-16-Reg and BRIC-16-DNA, Lans is dissected away from its roots before RNA extraction—speaking purely…"
+          "description": "Etiolated Arabidopsis Ler-0 hypocotyl and cotyledon team from Canister F (PDFU 2–4). Unlike its Col-0 neighbors in BRIC-16-Reg and BRIC-16-DNA, Lans is dissected away from its roots before RNA extraction—speaking purely…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "AGP31 (AT1G28290)",
           "symbol": "AT1G28290",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "An arabinogalactan scaffolding protein surging +22.97-fold (RMA) to +23.44-fold (MAS5) in flight shoots, frantically reinforcing a rounding, loosening cell wall."
+          "description": "An arabinogalactan scaffolding protein surging +22.97-fold (RMA) to +23.44-fold (MAS5) in flight shoots, frantically reinforcing a rounding, loosening cell wall.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Xyloglucan Cutters (XTH32, XTH9, GH9C2)",
           "symbol": "XTH32",
           "role": "Enzyme / Remodeler",
           "direction": "dual",
-          "description": "Wall-remodeling enzymes (+3.19 to +12.92-fold across normalizations) cleaving hemicellulose cross-links while Xylan-3–7 and HG/RG-I Pectic Backbones thin out in the 155-antibody ELISA screen."
+          "description": "Wall-remodeling enzymes (+3.19 to +12.92-fold across normalizations) cleaving hemicellulose cross-links while Xylan-3–7 and HG/RG-I Pectic Backbones thin out in the 155-antibody ELISA screen.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "XERO1 (AT3G50980)",
           "symbol": "AT3G50980",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "The water-stress dehydrin—downregulated a staggering -268.27-fold in BRIC-16-Cyt flight shoots (and -6.07-fold in BRIC-16-DNA), proving that in dark BRIC canisters, microgravity shoots feel less drought stress than…"
+          "description": "The water-stress dehydrin—downregulated a staggering -268.27-fold in BRIC-16-Cyt flight shoots (and -6.07-fold in BRIC-16-DNA), proving that in dark BRIC canisters, microgravity shoots feel less drought stress than…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "HSFA2 (AT2G26150) & The Adventitious Roots",
           "symbol": "AT2G26150",
           "role": "Master Regulator",
           "direction": "down",
-          "description": "The hypoxia/heat-shock factor downregulated in flight shoots while hypocotyl-sprouting adventitious roots act like emergency snorkels."
+          "description": "The hypoxia/heat-shock factor downregulated in flight shoots while hypocotyl-sprouting adventitious roots act like emergency snorkels.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Shredder-Column Ghost (CCRC 155-mAb Panel)",
           "symbol": "CCRC",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The microscopic cell-wall residue left behind after RNA extraction—rescued from the trash by Michael Hahn and Sivakumar Pattathil's zero-waste 4 M KOH ELISA."
+          "description": "The microscopic cell-wall residue left behind after RNA extraction—rescued from the trash by Michael Hahn and Sivakumar Pattathil's zero-waste 4 M KOH ELISA.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -21825,7 +23215,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Ler-0 Shoot (Plant / Mutant Line): Etiolated Arabidopsis Ler-0 hypocotyl and cotyledon team from Canister F (PDFU 2–4). Unlike its Col-0 neighbors in BRIC-16-Reg and BRIC-16-DNA, Lans is…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Ler-0 Shoot (\"Lans\")",
+          "archetype": "crop_cultivar",
+          "description": "Etiolated Arabidopsis Ler-0 hypocotyl and cotyledon team from Canister F (PDFU 2–4). Unlike its Col-0 neighbors in BRIC-16-Reg and BRIC-16-DNA, Lans is dissected away from its roots…"
+        },
+        {
+          "name": "AGP31 (AT1G28290)",
+          "archetype": "photoreceptor",
+          "description": "An arabinogalactan scaffolding protein surging +22.97-fold (RMA) to +23.44-fold (MAS5) in flight shoots, frantically reinforcing a rounding, loosening cell wall."
+        },
+        {
+          "name": "The Xyloglucan Cutters (XTH32, XTH9, GH9C2)",
+          "archetype": "photoreceptor",
+          "description": "Wall-remodeling enzymes (+3.19 to +12.92-fold across normalizations) cleaving hemicellulose cross-links while Xylan-3–7 and HG/RG-I Pectic Backbones thin out in the 155-antibody ELISA…"
+        },
+        {
+          "name": "The Four Formins (FH2 family: AT3G05470, AT2G43800…",
+          "archetype": "photoreceptor",
+          "description": "Cytoskeletal actin-nucleators (+5.45 to +18.66-fold) trying to steer cell elongation without a gravity vector."
+        },
+        {
+          "name": "XERO1 (AT3G50980)",
+          "archetype": "photoreceptor",
+          "description": "The water-stress dehydrin—downregulated a staggering -268.27-fold in BRIC-16-Cyt flight shoots (and -6.07-fold in BRIC-16-DNA), proving that in dark BRIC canisters, microgravity shoots…"
+        },
+        {
+          "name": "HSFA2 (AT2G26150) & The Adventitious Roots",
+          "archetype": "photoreceptor",
+          "description": "The hypoxia/heat-shock factor downregulated in flight shoots while hypocotyl-sprouting adventitious roots act like emergency snorkels."
+        },
+        {
+          "name": "The Shredder-Column Ghost (CCRC 155-mAb Panel)",
+          "archetype": "photoreceptor",
+          "description": "The microscopic cell-wall residue left behind after RNA extraction—rescued from the trash by Michael Hahn and Sivakumar Pattathil's zero-waste 4 M KOH ELISA."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Ler-0 Shoot",
+            "AT1G28290",
+            "XTH32"
+          ],
+          "summary": "Same shuttle. Same dark aluminum. Three teams—and zero agreement on what the genes will say.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-14/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "XTH32",
+            "AT3G50980",
+            "AT2G26150"
+          ],
+          "summary": "Act I ends at the blade. Inside the shoot—and inside the discarded wall—two separate wars are about to be read.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-14/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "AT2G26150",
+            "CCRC",
+            "Ler-0 Shoot"
+          ],
+          "summary": "Side-by-side silhouettes of Ler-0 (dissected shoot) and Col-0 (whole seedling).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-14/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 15,
@@ -23195,49 +24685,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Ten-day-old Arabidopsis WS seedlings raised vertically on 0.45% Phytagel at 97 kPa (1,100 ft elevation in Guelph, Ontario) before being sealed inside 245 L steel-and-glass LPGC cylinders (0.45 × 1.6 m) for a 24 h…"
+          "description": "Ten-day-old Arabidopsis WS seedlings raised vertically on 0.45% Phytagel at 97 kPa (1,100 ft elevation in Guelph, Ontario) before being sealed inside 245 L steel-and-glass LPGC cylinders (0.45 × 1.6 m) for a 24 h…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Oxygen Trio (PDC1, AHB1, PCO1)",
           "symbol": "PDC1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Core root hypoxia responders (AT4G33070, AT2G16060, AT5G15120) that roar to life at 50 kPa, 25 kPa, and 97 kPa/HypOx—yet fall silent the moment pO₂ is restored to 21 kPa (NormOx)."
+          "description": "Core root hypoxia responders (AT4G33070, AT2G16060, AT5G15120) that roar to life at 50 kPa, 25 kPa, and 97 kPa/HypOx—yet fall silent the moment pO₂ is restored to 21 kPa (NormOx).",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "TAD3 (AT5G24670)",
           "symbol": "AT5G24670",
           "role": "Enzyme / Remodeler",
           "direction": "down",
-          "description": "An essential tRNA-editing enzyme repressed in 50 kPa roots (but not 50 kPa/NormOx), embodying how combined hypobaria quietly brakes growth."
+          "description": "An essential tRNA-editing enzyme repressed in 50 kPa roots (but not 50 kPa/NormOx), embodying how combined hypobaria quietly brakes growth.",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "LBD41 (AT3G02550)",
           "symbol": "AT3G02550",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The sole root gene crossing all three severe treatments (25 kPa, 25 kPa/NormOx, 97 kPa/HypOx)—surging in low oxygen, yet flipping downward when pressure drops while pO₂ stays 21 kPa."
+          "description": "The sole root gene crossing all three severe treatments (25 kPa, 25 kPa/NormOx, 97 kPa/HypOx)—surging in low oxygen, yet flipping downward when pressure drops while pO₂ stays 21 kPa.",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "MYB44 (AT5G67300)",
           "symbol": "AT5G67300",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The lone ranger of 25 kPa/NormOx shoots—the only gene (|FC| ≥ 2, P < 0.01) significantly altered in 10 d shoots when severe 25 kPa hypobaria is stripped of hypoxia."
+          "description": "The lone ranger of 25 kPa/NormOx shoots—the only gene (|FC| ≥ 2, P < 0.01) significantly altered in 10 d shoots when severe 25 kPa hypobaria is stripped of hypoxia.",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "CWLP (AT3G22120) & FSD1 (AT4G25100)",
           "symbol": "AT3G22120",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "The pressure-sensitive specialists—CWLP (cell wall–plasma membrane linker) \"enhanced\" specifically in 25 kPa roots beyond either NormOx or HypOx, while oxidative-stress FSD1 is \"repressed.\""
+          "description": "The pressure-sensitive specialists—CWLP (cell wall–plasma membrane linker) \"enhanced\" specifically in 25 kPa roots beyond either NormOx or HypOx, while oxidative-stress FSD1 is \"repressed.\"",
+          "archetype": "scientist_crew"
         },
         {
           "name": "AT4G33560",
           "symbol": "AT4G33560",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "A wounding-responsive unknown protein—the sole bridge between 50 kPa roots and shoots showing a > 1.8-fold divergence from 50 kPa/NormOx."
+          "description": "A wounding-responsive unknown protein—the sole bridge between 50 kPa roots and shoots showing a > 1.8-fold divergence from 50 kPa/NormOx.",
+          "archetype": "hypoxia_channel"
         }
       ],
       "key_metrics": [
@@ -23344,7 +24841,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "WS (Plant / Mutant Line): Ten-day-old Arabidopsis WS seedlings raised vertically on 0.45% Phytagel at 97 kPa (1,100 ft elevation in Guelph, Ontario) before being sealed inside 245…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "WS-10 Root & Shoot (\"Guelph Twins\")",
+          "archetype": "crop_cultivar",
+          "description": "Ten-day-old Arabidopsis WS seedlings raised vertically on 0.45% Phytagel at 97 kPa (1,100 ft elevation in Guelph, Ontario) before being sealed inside 245 L steel-and-glass LPGC…"
+        },
+        {
+          "name": "The Oxygen Trio (PDC1, AHB1, PCO1)",
+          "archetype": "hypoxia_channel",
+          "description": "Core root hypoxia responders (AT4G33070, AT2G16060, AT5G15120) that roar to life at 50 kPa, 25 kPa, and 97 kPa/HypOx—yet fall silent the moment pO₂ is restored to 21 kPa (NormOx)."
+        },
+        {
+          "name": "TAD3 (AT5G24670)",
+          "archetype": "hypoxia_channel",
+          "description": "An essential tRNA-editing enzyme repressed in 50 kPa roots (but not 50 kPa/NormOx), embodying how combined hypobaria quietly brakes growth."
+        },
+        {
+          "name": "LBD41 (AT3G02550)",
+          "archetype": "hypoxia_channel",
+          "description": "The sole root gene crossing all three severe treatments (25 kPa, 25 kPa/NormOx, 97 kPa/HypOx)—surging in low oxygen, yet flipping downward when pressure drops while pO₂ stays 21 kPa."
+        },
+        {
+          "name": "MYB44 (AT5G67300)",
+          "archetype": "hypoxia_channel",
+          "description": "The lone ranger of 25 kPa/NormOx shoots—the only gene (|FC| ≥ 2, P < 0.01) significantly altered in 10 d shoots when severe 25 kPa hypobaria is stripped of hypoxia."
+        },
+        {
+          "name": "CWLP (AT3G22120) & FSD1 (AT4G25100)",
+          "archetype": "scientist_crew",
+          "description": "The pressure-sensitive specialists—CWLP (cell wall–plasma membrane linker) \"enhanced\" specifically in 25 kPa roots beyond either NormOx or HypOx, while oxidative-stress FSD1 is…"
+        },
+        {
+          "name": "AT4G33560",
+          "archetype": "hypoxia_channel",
+          "description": "A wounding-responsive unknown protein—the sole bridge between 50 kPa roots and shoots showing a > 1.8-fold divergence from 50 kPa/NormOx."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "WS",
+            "PDC1",
+            "AT5G24670"
+          ],
+          "summary": "On Earth, thinning air always steals oxygen. Only inside a steel chamber can you pull the sky apart.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-15/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "AT5G24670",
+            "AT3G02550",
+            "AT5G67300"
+          ],
+          "summary": "On the limma workstation, Benjamini-Hochberg FDR correction wipes the 50 kPa and NormOx comparisons completely blank (0 genes!).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-15/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "AT5G67300",
+            "AT3G22120",
+            "AT4G33560"
+          ],
+          "summary": "A Venn diagram splits hypobaria into three forces: (1) Hypoxia (the dominant driver at 25 kPa, rescued by NormOx), (2) Evapotranspiration / Water-flux sensing…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-15/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 16,
@@ -24564,35 +26161,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Five-day-old Arabidopsis WS primary root—half the age of Vol. 15's WS-10 veteran, still building its lipid membranes and sugar pipelines when the LPGC pressure drops to 50 kPa."
+          "description": "Five-day-old Arabidopsis WS primary root—half the age of Vol. 15's WS-10 veteran, still building its lipid membranes and sugar pipelines when the LPGC pressure drops to 50 kPa.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "SWEET11 (AT3G48740)",
           "symbol": "AT3G48740",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "A bidirectional sugar transporter—and the sole gene repressed in both 5 d and 10 d roots under oxygen-supplemented 50 kPa/NormOx, proving that pure 50 kPa pressure alters carbon transport regardless of age."
+          "description": "A bidirectional sugar transporter—and the sole gene repressed in both 5 d and 10 d roots under oxygen-supplemented 50 kPa/NormOx, proving that pure 50 kPa pressure alters carbon transport regardless of age.",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "EPF2 (AT1G34245)",
           "symbol": "AT1G34245",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "Epidermal Patterning Factor 2—a water-use-efficiency and stomatal-density regulator unexpectedly upregulated in 5 d roots at 50 kPa (but not 50 kPa/NormOx or 10 d roots)."
+          "description": "Epidermal Patterning Factor 2—a water-use-efficiency and stomatal-density regulator unexpectedly upregulated in 5 d roots at 50 kPa (but not 50 kPa/NormOx or 10 d roots).",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "CWLP (AT3G22120)",
           "symbol": "AT3G22120",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Cell wall–plasma membrane linker protein—protecting water content in 5 d roots at 50 kPa, echoing its 25 kPa role in 10 d roots (Vol. 15)."
+          "description": "Cell wall–plasma membrane linker protein—protecting water content in 5 d roots at 50 kPa, echoing its 25 kPa role in 10 d roots (Vol. 15).",
+          "archetype": "cellwall_architect"
         },
         {
           "name": "The Age-Independent Nine (PDC1, AHB1, PCO1 + 6 allies)",
           "symbol": "PDC1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The nine hypoxia and wound-responsive genes that show a > 1.8-fold 50 kPa vs. 50 kPa/NormOx gap in both 5 d and 10 d roots."
+          "description": "The nine hypoxia and wound-responsive genes that show a > 1.8-fold 50 kPa vs. 50 kPa/NormOx gap in both 5 d and 10 d roots.",
+          "archetype": "hypoxia_channel"
         }
       ],
       "key_metrics": [
@@ -24697,7 +26299,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "WS (Plant / Mutant Line): Five-day-old Arabidopsis WS primary root—half the age of Vol. 15's WS-10 veteran, still building its lipid membranes and sugar pipelines when the LPGC…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "WS-5 Root (\"Young Sprout\")",
+          "archetype": "crop_cultivar",
+          "description": "Five-day-old Arabidopsis WS primary root—half the age of Vol. 15's WS-10 veteran, still building its lipid membranes and sugar pipelines when the LPGC pressure drops to 50 kPa."
+        },
+        {
+          "name": "SWEET11 (AT3G48740)",
+          "archetype": "hypoxia_channel",
+          "description": "A bidirectional sugar transporter—and the sole gene repressed in both 5 d and 10 d roots under oxygen-supplemented 50 kPa/NormOx, proving that pure 50 kPa pressure alters carbon…"
+        },
+        {
+          "name": "EPF2 (AT1G34245)",
+          "archetype": "hypoxia_channel",
+          "description": "Epidermal Patterning Factor 2—a water-use-efficiency and stomatal-density regulator unexpectedly upregulated in 5 d roots at 50 kPa (but not 50 kPa/NormOx or 10 d roots)."
+        },
+        {
+          "name": "CWLP (AT3G22120)",
+          "archetype": "cellwall_architect",
+          "description": "Cell wall–plasma membrane linker protein—protecting water content in 5 d roots at 50 kPa, echoing its 25 kPa role in 10 d roots (Vol. 15)."
+        },
+        {
+          "name": "The Age-Independent Nine (PDC1, AHB1, PCO1 + 6 allies)",
+          "archetype": "hypoxia_channel",
+          "description": "The nine hypoxia and wound-responsive genes that show a > 1.8-fold 50 kPa vs. 50 kPa/NormOx gap in both 5 d and 10 d roots."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "WS",
+            "AT3G48740",
+            "AT1G34245"
+          ],
+          "summary": "Experiment 1 tested ten-day-old veterans at 50 and 25 kPa. Experiment 2 (OSD-136) asks a sharper question: does a five-day-old root hear the same sky?",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-16/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–21–22",
+          "start_page_index": 11,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "AT1G34245",
+            "AT3G22120",
+            "PDC1"
+          ],
+          "summary": "The two columns look like strangers.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-16/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "PDC1",
+            "WS",
+            "AT3G48740"
+          ],
+          "summary": "Nine .CEL.gz files (12671Ferl5d-101-A through 12682Ferl5d-OX1-C) enter GEO (GSE87868) and NASA OSDR as OSD-136 (DOI: 10.26030/byyr-sh46).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-16/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 17,
@@ -25909,35 +27601,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "MM2D",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Arabidopsis Landsberg erecta suspension cells—stripped of roots, shoots, and statoliths, yet still feeling gravity's pull while locked inside 1% low-melting agarose."
+          "description": "Arabidopsis Landsberg erecta suspension cells—stripped of roots, shoots, and statoliths, yet still feeling gravity's pull while locked inside 1% low-melting agarose.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Aphidicolin (\"The Starting Pistol\")",
           "symbol": "Aphidicolin",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The G1/S DNA-replication blocker that halts every MM2D cell at the exact T0 starting line before releasing them in lockstep."
+          "description": "The G1/S DNA-replication blocker that halts every MM2D cell at the exact T0 starting line before releasing them in lockstep.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Staggered Clocks (T7/T10 & T14/T16)",
           "symbol": "T7/T10",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Twin timekeepers. Under RPM simulated microgravity, MM2D sprints into mitosis—forcing researchers to harvest RPM G2/M at 7 h (1 g at 10 h) and RPM G1 at 14 h (1 g at 16 h) just to catch the cells in the same phase."
+          "description": "Twin timekeepers. Under RPM simulated microgravity, MM2D sprints into mitosis—forcing researchers to harvest RPM G2/M at 7 h (1 g at 10 h) and RPM G1 at 14 h (1 g at 16 h) just to catch the cells in the same phase.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Nucleolus (\"The Ribosome Forge\")",
           "symbol": "The Nucleolus",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The nuclear factory where ribosome biogenesis slows down under simulated microgravity—especially at G2/M—even as the cell cycle accelerates."
+          "description": "The nuclear factory where ribosome biogenesis slows down under simulated microgravity—especially at G2/M—even as the cell cycle accelerates.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Chromatin Sentinel",
           "symbol": "Chromatin…",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "The epigenetic gatekeeper packing DNA tighter in RPM—raising DNA methylation, dropping histone acetylation, and driving overall transcriptional inhibition."
+          "description": "The epigenetic gatekeeper packing DNA tighter in RPM—raising DNA methylation, dropping histone acetylation, and driving overall transcriptional inhibition.",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -26051,7 +27748,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "MM2D (Plant / Mutant Line): Arabidopsis Landsberg erecta suspension cells—stripped of roots, shoots, and statoliths, yet still feeling gravity's pull while locked inside 1%…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "MM2D (\"The Synchronized Squad\")",
+          "archetype": "auxin_navigator",
+          "description": "Arabidopsis Landsberg erecta suspension cells—stripped of roots, shoots, and statoliths, yet still feeling gravity's pull while locked inside 1% low-melting agarose."
+        },
+        {
+          "name": "Aphidicolin (\"The Starting Pistol\")",
+          "archetype": "auxin_navigator",
+          "description": "The G1/S DNA-replication blocker that halts every MM2D cell at the exact T0 starting line before releasing them in lockstep."
+        },
+        {
+          "name": "The Staggered Clocks (T7/T10 & T14/T16)",
+          "archetype": "scientist_crew",
+          "description": "Twin timekeepers. Under RPM simulated microgravity, MM2D sprints into mitosis—forcing researchers to harvest RPM G2/M at 7 h (1 g at 10 h) and RPM G1 at 14 h (1 g at 16 h) just to…"
+        },
+        {
+          "name": "The Nucleolus (\"The Ribosome Forge\")",
+          "archetype": "auxin_navigator",
+          "description": "The nuclear factory where ribosome biogenesis slows down under simulated microgravity—especially at G2/M—even as the cell cycle accelerates."
+        },
+        {
+          "name": "Chromatin Sentinel",
+          "archetype": "epigenome_weaver",
+          "description": "The epigenetic gatekeeper packing DNA tighter in RPM—raising DNA methylation, dropping histone acetylation, and driving overall transcriptional inhibition."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "MM2D",
+            "Aphidicolin",
+            "T7/T10"
+          ],
+          "summary": "Whole seedlings mix dividing meristems with mature leaves. To catch microgravity red-handed inside the cell cycle, you have to freeze the whole army at T0.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-17/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–21–22",
+          "start_page_index": 10,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "T7/T10",
+            "The Nucleolus",
+            "MM2D"
+          ],
+          "summary": "Mapix lasers (532 nm & 635 nm) scan the slides; loess normalization flattens the log₂ ratios.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-17/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "MM2D",
+            "Aphidicolin",
+            "T7/T10"
+          ],
+          "summary": "Au13-11Gravity lands in GEO (GSE60473), ArrayExpress (E-GEOD-60473), and NASA OSDR (OSD-144 / GLDS-144, DOI: 10.26030/x0c3-9p86).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-17/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 18,
@@ -27418,49 +29205,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "WT",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Undifferentiated Col-0 hypocotyl cells—no roots, no statoliths, no amyloplasts—yet adapting cleanly to orbit by tuning 78 genes."
+          "description": "Undifferentiated Col-0 hypocotyl cells—no roots, no statoliths, no amyloplasts—yet adapting cleanly to orbit by tuning 78 genes.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "ARG1 (Altered Response to Gravity 1)",
           "symbol": "Altered Response to Gravity 1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A J-domain, coiled-coil peripheral membrane protein cycling between the plasma membrane, endomembrane system, and actin cytoskeleton. Its own transcript level stays flat (307 vs. 313 raw units in WT), yet removing it…"
+          "description": "A J-domain, coiled-coil peripheral membrane protein cycling between the plasma membrane, endomembrane system, and actin cytoskeleton. Its own transcript level stays flat (307 vs. 313 raw units in WT), yet removing it…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "ARG1 KO (arg1-3 / SALK024542C)",
           "symbol": "arg1-3",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The knockout twin—thriving in orbit despite missing ARG1, but forced to rewrite 130 genes (and compensate across 107 more) to get there."
+          "description": "The knockout twin—thriving in orbit despite missing ARG1, but forced to rewrite 130 genes (and compensate across 107 more) to get there.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "WRKY2 (AT5G56270)",
           "symbol": "AT5G56270",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Leader of the tiny Independent Trio (3 genes total)—the only genes that shift identically in both WT and ARG1 KO spaceflight cells."
+          "description": "Leader of the tiny Independent Trio (3 genes total)—the only genes that shift identically in both WT and ARG1 KO spaceflight cells.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "PEN2 (AT2G44490) & Subtilase (AT1G30600)",
           "symbol": "AT2G44490",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Two of the 12 Required genes—already pre-elevated on Earth in ARG1 KO to match WT's spaceflight level!"
+          "description": "Two of the 12 Required genes—already pre-elevated on Earth in ARG1 KO to match WT's spaceflight level!",
+          "archetype": "photoreceptor"
         },
         {
           "name": "TIP1;1 (AT2G36830) & MATE (AT2G38330)",
           "symbol": "AT2G36830",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Champions of the 102 Corrected genes—silent in WT spaceflight comparisons, yet exposed when ARG1 KO scrambles to pull their expression back to WT orbital levels."
+          "description": "Champions of the 102 Corrected genes—silent in WT spaceflight comparisons, yet exposed when ARG1 KO scrambles to pull their expression back to WT orbital levels.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "XTH9 (AT4G03210), XTH4 (AT2G06850), & XYL1 (AT1G68560)",
           "symbol": "AT4G03210",
           "role": "Enzyme / Remodeler",
           "direction": "down",
-          "description": "Xyloglucan-remodeling enzymes suppressed in ARG1 KO spaceflight cells (-1.2 to -2.0 log₂ FC), defining the Compensated cell-wall divergence."
+          "description": "Xyloglucan-remodeling enzymes suppressed in ARG1 KO spaceflight cells (-1.2 to -2.0 log₂ FC), defining the Compensated cell-wall divergence.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -27574,7 +29368,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "WT (Plant / Mutant Line): Undifferentiated Col-0 hypocotyl cells—no roots, no statoliths, no amyloplasts—yet adapting cleanly to orbit by tuning 78 genes."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "WT Callus (\"Wild-Type Squad\")",
+          "archetype": "photoreceptor",
+          "description": "Undifferentiated Col-0 hypocotyl cells—no roots, no statoliths, no amyloplasts—yet adapting cleanly to orbit by tuning 78 genes."
+        },
+        {
+          "name": "ARG1 (Altered Response to Gravity 1)",
+          "archetype": "photoreceptor",
+          "description": "A J-domain, coiled-coil peripheral membrane protein cycling between the plasma membrane, endomembrane system, and actin cytoskeleton. Its own transcript level stays flat (307 vs. 313…"
+        },
+        {
+          "name": "ARG1 KO (arg1-3 / SALK024542C)",
+          "archetype": "photoreceptor",
+          "description": "The knockout twin—thriving in orbit despite missing ARG1, but forced to rewrite 130 genes (and compensate across 107 more) to get there."
+        },
+        {
+          "name": "WRKY2 (AT5G56270)",
+          "archetype": "photoreceptor",
+          "description": "Leader of the tiny Independent Trio (3 genes total)—the only genes that shift identically in both WT and ARG1 KO spaceflight cells."
+        },
+        {
+          "name": "PEN2 (AT2G44490) & Subtilase (AT1G30600)",
+          "archetype": "photoreceptor",
+          "description": "Two of the 12 Required genes—already pre-elevated on Earth in ARG1 KO to match WT's spaceflight level!"
+        },
+        {
+          "name": "TIP1;1 (AT2G36830) & MATE (AT2G38330)",
+          "archetype": "photoreceptor",
+          "description": "Champions of the 102 Corrected genes—silent in WT spaceflight comparisons, yet exposed when ARG1 KO scrambles to pull their expression back to WT orbital levels."
+        },
+        {
+          "name": "XTH9 (AT4G03210), XTH4 (AT2G06850), & XYL1 (AT1G68560)",
+          "archetype": "photoreceptor",
+          "description": "Xyloglucan-remodeling enzymes suppressed in ARG1 KO spaceflight cells (-1.2 to -2.0 log₂ FC), defining the Compensated cell-wall divergence."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "WT",
+            "arg1-3",
+            "AT5G56270"
+          ],
+          "summary": "No root cap. No statoliths. Just undifferentiated Col-0 callus—and a single missing J-domain protein called ARG1.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-18/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–22",
+          "start_page_index": 11,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "AT5G56270",
+            "AT2G44490",
+            "AT2G36830"
+          ],
+          "summary": "Caption: \"Don't just ask what changes in WT.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-18/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 26,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "AT2G36830",
+            "AT4G03210",
+            "WT"
+          ],
+          "summary": "Figure 6 maps the full 180-gene Important landscape (78 WT + 102 Corrected) alongside the 107 Compensated genes.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-18/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 19,
@@ -28718,35 +30612,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "Five flight and five ground replicates of undifferentiated hypocotyl cells—the same WT baseline from OSD-147—carrying an intact HSFA2 (AT2G26150) master switch (4171 raw ground signal) and adapting to orbit with a lean…"
+          "description": "Five flight and five ground replicates of undifferentiated hypocotyl cells—the same WT baseline from OSD-147—carrying an intact HSFA2 (AT2G26150) master switch (4171 raw ground signal) and adapting to orbit with a lean…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The HSFA2 KO Vanguard (SALK008978C, GHsf / FHsf)",
           "symbol": "HSFA2 KO",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Three flight and three ground replicates crippled by a -7.27 log2 FC (39 vs. 4171, P = 2.9 × 10^-9) loss of HSFA2. They launch into space already carrying 349 baseline transcriptional scars and chronic endoplasmic…"
+          "description": "Three flight and three ground replicates crippled by a -7.27 log2 FC (39 vs. 4171, P = 2.9 × 10^-9) loss of HSFA2. They launch into space already carrying 349 baseline transcriptional scars and chronic endoplasmic…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The ER Folding & UPR/ERAD Corps (PDIL1-2, PDIL2-3, AERO1, HRD3A, CUL2)",
           "symbol": "PDIL1-2",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "Disulfide isomerases, oxidoreductins, and ubiquitin-ligase/ER-associated degradation sentinels. HSFA2 KO keeps PDIL1-2 and AERO1 blazing on Earth and recruits PDIL2-3 and HRD3A in orbit to clear misfolded protein…"
+          "description": "Disulfide isomerases, oxidoreductins, and ubiquitin-ligase/ER-associated degradation sentinels. HSFA2 KO keeps PDIL1-2 and AERO1 blazing on Earth and recruits PDIL2-3 and HRD3A in orbit to clear misfolded protein…",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "The Cell Wall & Membrane Architects (ATCSLC12, SRF5, XTH4, EXPL1, QUA1, TBL45)",
           "symbol": "ATCSLC12",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "In orbit, WT upregulates ATCSLC12 (+1.9 log2 FC) and PEN2 (+1.4) to reinforce its wall, while HSFA2 KO drops XTH4 (-2.4), EXPL1 (-1.4), QUA1 (-2.0), and TBL45 (-2.4), risking cell-wall thinning."
+          "description": "In orbit, WT upregulates ATCSLC12 (+1.9 log2 FC) and PEN2 (+1.4) to reinforce its wall, while HSFA2 KO drops XTH4 (-2.4), EXPL1 (-1.4), QUA1 (-2.0), and TBL45 (-2.4), risking cell-wall thinning.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Soloist & The Reversed Trio (SOT12/ST1, AT3G10400, AT4G03570, PMS1)",
           "symbol": "SOT12",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "The only four genes shared by both genotypes' flight-vs-ground responses—led by SOT12 (AT2G03760), the sole gene upregulated in both (+1.1 in WT, +1.0 in HSFA2 KO)."
+          "description": "The only four genes shared by both genotypes' flight-vs-ground responses—led by SOT12 (AT2G03760), the sole gene upregulated in both (+1.1 in WT, +1.0 in HSFA2 KO).",
+          "archetype": "auxin_navigator"
         }
       ],
       "key_metrics": [
@@ -28852,7 +30751,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Five flight and five ground replicates of undifferentiated hypocotyl cells—the same WT baseline from OSD-147—carrying an intact HSFA2 (AT2G26150) master…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Col-0 Wild-Type Callus Collective (WT, GWt / FWt)",
+          "archetype": "crop_cultivar",
+          "description": "Five flight and five ground replicates of undifferentiated hypocotyl cells—the same WT baseline from OSD-147—carrying an intact HSFA2 (AT2G26150) master switch (4171 raw ground signal)…"
+        },
+        {
+          "name": "The HSFA2 KO Vanguard (SALK008978C, GHsf / FHsf)",
+          "archetype": "auxin_navigator",
+          "description": "Three flight and three ground replicates crippled by a -7.27 log2 FC (39 vs. 4171, P = 2.9 × 10^-9) loss of HSFA2. They launch into space already carrying 349 baseline transcriptional…"
+        },
+        {
+          "name": "The ER Folding & UPR/ERAD Corps (PDIL1-2, PDIL2-3…",
+          "archetype": "auxin_navigator",
+          "description": "Disulfide isomerases, oxidoreductins, and ubiquitin-ligase/ER-associated degradation sentinels. HSFA2 KO keeps PDIL1-2 and AERO1 blazing on Earth and recruits PDIL2-3 and HRD3A in…"
+        },
+        {
+          "name": "The Cell Wall & Membrane Architects (ATCSLC12, SRF5…",
+          "archetype": "auxin_navigator",
+          "description": "In orbit, WT upregulates ATCSLC12 (+1.9 log2 FC) and PEN2 (+1.4) to reinforce its wall, while HSFA2 KO drops XTH4 (-2.4), EXPL1 (-1.4), QUA1 (-2.0), and TBL45 (-2.4), risking cell-wall…"
+        },
+        {
+          "name": "The Soloist & The Reversed Trio (SOT12/ST1…",
+          "archetype": "auxin_navigator",
+          "description": "The only four genes shared by both genotypes' flight-vs-ground responses—led by SOT12 (AT2G03760), the sole gene upregulated in both (+1.1 in WT, +1.0 in HSFA2 KO)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "Col-0",
+            "HSFA2 KO",
+            "PDIL1-2"
+          ],
+          "summary": "Splash page.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-19/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "PDIL1-2",
+            "ATCSLC12",
+            "SOT12"
+          ],
+          "summary": "Split-panel contrast: WT (78 DEGs) glides through a surgical adjustment; HSFA2 KO (221 DEGs) thrashes across defense, starvation, and morphogenesis networks just to…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-19/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "SOT12",
+            "Col-0",
+            "HSFA2 KO"
+          ],
+          "summary": "Day 10 on orbit.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-19/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 20,
@@ -29996,28 +31985,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "0.5 mm",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The \"diffuse brain-like organ\" Darwin described—packed with dividing cells, chromatin assemblers (HTA8), cell-cycle coactivators (AN3, CDC20.1), gravitropic transducers (NPY4), and mechanosensitive channels (MSL9)."
+          "description": "The \"diffuse brain-like organ\" Darwin described—packed with dividing cells, chromatin assemblers (HTA8), cell-cycle coactivators (AN3, CDC20.1), gravitropic transducers (NPY4), and mechanosensitive channels (MSL9).",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "Zone 2 — The 1.5 mm Elongation & Differentiation Engine",
           "symbol": "1.5 mm",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Immediately behind Zone 1, where cells stretch, sprout root hairs, and build secondary walls using arabinogalactan proteins (AGP3, FLA13), extensins (LRX1), peroxidases (PER73), lipid transfer proteins (LTPs), and RALF1…"
+          "description": "Immediately behind Zone 1, where cells stretch, sprout root hairs, and build secondary walls using arabinogalactan proteins (AGP3, FLA13), extensins (LRX1), peroxidases (PER73), lipid transfer proteins (LTPs), and RALF1…",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "The ATH1 Microarray Scanner (~22,700 Probes)",
           "symbol": "ATH1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The veteran spaceflight workhorse (Vol. 1–Vol. 19). Though fluorescence saturation caps its dynamic range, its targeted probes still catch > 50 low-abundance, spaceflight-relevant genes that RNA-Seq misses at 40 M reads."
+          "description": "The veteran spaceflight workhorse (Vol. 1–Vol. 19). Though fluorescence saturation caps its dynamic range, its targeted probes still catch > 50 low-abundance, spaceflight-relevant genes that RNA-Seq misses at 40 M reads.",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "The NextSeq 500 Deep Sequencer (~33,500 Genes + 107 Novel TARs)",
           "symbol": "NextSeq 500",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "The high-dynamic-range newcomer, reading 5 ng ultra-low-input cDNA to uncover 771 unique DEGs (TED7, ATPT1, MIR779A), isoform switches (AT5G05960, AT4G02270), and 19 significantly altered novel TARs."
+          "description": "The high-dynamic-range newcomer, reading 5 ng ultra-low-input cDNA to uncover 771 unique DEGs (TED7, ATPT1, MIR779A), isoform switches (AT5G05960, AT4G02270), and 19 significantly altered novel TARs.",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -30123,7 +32116,92 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "0.5 mm (Molecular Actor): The \"diffuse brain-like organ\" Darwin described—packed with dividing cells, chromatin assemblers (HTA8), cell-cycle coactivators (AN3, CDC20.1)…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Zone 1 — The 0.5 mm Sensory Tip (Root Cap & Meristem)",
+          "archetype": "epigenome_weaver",
+          "description": "The \"diffuse brain-like organ\" Darwin described—packed with dividing cells, chromatin assemblers (HTA8), cell-cycle coactivators (AN3, CDC20.1), gravitropic transducers (NPY4), and…"
+        },
+        {
+          "name": "Zone 2 — The 1.5 mm Elongation & Differentiation…",
+          "archetype": "epigenome_weaver",
+          "description": "Immediately behind Zone 1, where cells stretch, sprout root hairs, and build secondary walls using arabinogalactan proteins (AGP3, FLA13), extensins (LRX1), peroxidases (PER73), lipid…"
+        },
+        {
+          "name": "The ATH1 Microarray Scanner (~22,700 Probes)",
+          "archetype": "epigenome_weaver",
+          "description": "The veteran spaceflight workhorse (Vol. 1–Vol. 19). Though fluorescence saturation caps its dynamic range, its targeted probes still catch > 50 low-abundance, spaceflight-relevant…"
+        },
+        {
+          "name": "The NextSeq 500 Deep Sequencer (~33,500 Genes + 107…",
+          "archetype": "epigenome_weaver",
+          "description": "The high-dynamic-range newcomer, reading 5 ng ultra-low-input cDNA to uncover 771 unique DEGs (TED7, ATPT1, MIR779A), isoform switches (AT5G05960, AT4G02270), and 19 significantly…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "0.5 mm",
+            "1.5 mm",
+            "ATH1"
+          ],
+          "summary": "Splash page.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-20/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Launch & Environmental Shift",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "ATH1",
+            "NextSeq 500",
+            "0.5 mm"
+          ],
+          "summary": "At the very tip of Zone 1, gravity and touch sensors stand watch: NPY4 (-5.40 / -6.26) routes auxin-gravitropism cues while mechanosensitive ion channel MSL9 (-4.39…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-20/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Fixation & Data Epilogue",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "0.5 mm",
+            "1.5 mm",
+            "ATH1"
+          ],
+          "summary": "Archival upload: raw CEL files and NextSeq 500 FASTQs enter GEO (GSE115555) and NASA GeneLab (GLDS-208 / OSD-208) as a permanent cross-platform Rosetta Stone.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-20/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 21,
@@ -31467,28 +33545,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. J.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Returning from Vol. 20's root-apex microdissection (OSD-208), they pivot from orbital transcriptomics to a cosmic radiation question: how do you catch single High-Z and Energy (HZE) particle hits across half a million…"
+          "description": "Returning from Vol. 20's root-apex microdissection (OSD-208), they pivot from orbital transcriptomics to a cosmic radiation question: how do you catch single High-Z and Energy (HZE) particle hits across half a million…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Brandon Califar (Lead Author, University of Florida)",
           "symbol": "Brandon…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Geneticist spearheading the CRESS post-flight screen, mutant tracking nomenclature (180812M0ANTF3-2L128D), modified LeFrois gDNA extraction, and PacBio Sequel structural-variant (SV) pipeline."
+          "description": "Geneticist spearheading the CRESS post-flight screen, mutant tracking nomenclature (180812M0ANTF3-2L128D), modified LeFrois gDNA extraction, and PacBio Sequel structural-variant (SV) pipeline.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Rachel Tucker, Juliana Cromie, Natasha Haveman (Sng), R. Austin Schmitz, Jordan A. Callaham & Bradley Barbazuk (UF Research Team)",
           "symbol": "UF",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Co-authors executing seed de-integration, gridded Phytagel plating (18 bins per group), stereomicroscopy, and sequencing bioinformatics, alongside UF ICBR (Dr. David Moraga, Dr. Yanping Zhang) and NASA sponsors (Dr.…"
+          "description": "Co-authors executing seed de-integration, gridded Phytagel plating (18 bins per group), stereomicroscopy, and sequencing bioinformatics, alongside UF ICBR (Dr. David Moraga, Dr. Yanping Zhang) and NASA sponsors (Dr.…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The CRESS CubeSat & CR-39 Track Witnesses",
           "symbol": "CRESS",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The VeroClear 1U vessel riding piggyback on BACCUS, whose 12 polyallyl diglycol carbonate (CR-39) sheets record microscopic conical entry/exit pits wherever a cosmic ray punches through."
+          "description": "The VeroClear 1U vessel riding piggyback on BACCUS, whose 12 polyallyl diglycol carbonate (CR-39) sheets record microscopic conical entry/exit pits wherever a cosmic ray punches through.",
+          "archetype": "guardian_repair"
         }
       ],
       "key_metrics": [
@@ -31594,7 +33676,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. J. (Researcher / Crew): Returning from Vol. 20's root-apex microdissection (OSD-208), they pivot from orbital transcriptomics to a cosmic radiation question: how do you catch…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Robert J. Ferl & Dr. Anna-Lisa Paul (Principal…",
+          "archetype": "scientist_crew",
+          "description": "Returning from Vol. 20's root-apex microdissection (OSD-208), they pivot from orbital transcriptomics to a cosmic radiation question: how do you catch single High-Z and Energy (HZE)…"
+        },
+        {
+          "name": "Brandon Califar (Lead Author, University of Florida)",
+          "archetype": "guardian_repair",
+          "description": "Geneticist spearheading the CRESS post-flight screen, mutant tracking nomenclature (180812M0ANTF3-2L128D), modified LeFrois gDNA extraction, and PacBio Sequel structural-variant (SV)…"
+        },
+        {
+          "name": "Rachel Tucker, Juliana Cromie, Natasha Haveman (Sng)…",
+          "archetype": "scientist_crew",
+          "description": "Co-authors executing seed de-integration, gridded Phytagel plating (18 bins per group), stereomicroscopy, and sequencing bioinformatics, alongside UF ICBR (Dr. David Moraga, Dr.…"
+        },
+        {
+          "name": "The CRESS CubeSat & CR-39 Track Witnesses",
+          "archetype": "guardian_repair",
+          "description": "The VeroClear 1U vessel riding piggyback on BACCUS, whose 12 polyallyl diglycol carbonate (CR-39) sheets record microscopic conical entry/exit pits wherever a cosmic ray punches…"
+        },
+        {
+          "name": "The Sequenced Five (GSM3426324–GSM3426328)",
+          "archetype": "guardian_repair",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Polar Balloon & Particle Beam",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Dr. J.",
+            "UF",
+            "CRESS"
+          ],
+          "summary": "Beyond Low Earth Orbit, Galactic Cosmic Rays don't negotiate. One percent of them are HZE ions—stripped nuclei from lithium to iron—tearing straight through…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-21/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Polar Balloon & Particle Beam",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "CRESS",
+            "Dr. J.",
+            "UF"
+          ],
+          "summary": "Liquid nitrogen vapor erupts as stunted mutants (10–20 mg fresh weight) are flash-frozen in tubes and stored at -80 °C.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-21/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: From Antarctica to Deep Space",
+          "page_range": "23–32",
+          "start_page_index": 21,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "UF",
+            "CRESS",
+            "Dr. J."
+          ],
+          "summary": "OSDR curation terminal (20-Dec-2018): GSE121111 and GLDS-210 (OSD-210, 1.93 GB) go live with PacBio BAM/FASTQ runs SRR8003570–SRR8003574.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-21/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 22,
@@ -32810,35 +34982,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Svenja…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Lead author and principal investigator behind Experiment #16. Having spent years studying Arabidopsis cell cultures on TEXUS 47 sounding rockets and DLR parabolic flights—where Ca^2+ and H2O2 fire within seconds—they…"
+          "description": "Lead author and principal investigator behind Experiment #16. Having spent years studying Arabidopsis cell cultures on TEXUS 47 sounding rockets and DLR parabolic flights—where Ca^2+ and H2O2 fire within seconds—they…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Ina Spirer, Maren Neef, Margret Ecke & Prof. Kay Nieselt (University of Tübingen)",
           "symbol": "Ina Spirer…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Co-authors who cultured the Col-0 calli (8 months ahead of launch), maintained stocks across the Tübingen–Shanghai–Beijing–Jiuquan logistics chain, and ran the Mayday RMA + GSEA bioinformatics pipeline."
+          "description": "Co-authors who cultured the Col-0 calli (8 months ahead of launch), maintained stocks across the Tübingen–Shanghai–Beijing–Jiuquan logistics chain, and ran the Mayday RMA + GSEA bioinformatics pipeline.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Prof. Zheng & PITC / CMSE Ground Crew (Shanghai & Beijing) + Dr. Markus Braun & EADS Astrium Team (DLR / Friedrichshafen)",
           "symbol": "PITC",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "International partners who kept Simbox powered, transported the duplicate ground incubator to PITC Beijing after launch, and recovered the capsule on the Amghulang Steppe in Inner Mongolia."
+          "description": "International partners who kept Simbox powered, transported the duplicate ground incubator to PITC Beijing after launch, and recovered the capsule on the Amghulang Steppe in Inner Mongolia.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Microgravity Quieting (FS vs. FC)",
           "symbol": "FS",
           "role": "Enzyme / Remodeler",
           "direction": "up",
-          "description": "298 genes ≥ 2-fold (0 FDR-significant), led by upregulated plastid ribosomal proteins (ATCG00065, ATCG00660, ATCG00770) and mitochondrial NADH dehydrogenase / ATP synthase subunits (ATMG00650, ATCG00120), alongside…"
+          "description": "298 genes ≥ 2-fold (0 FDR-significant), led by upregulated plastid ribosomal proteins (ATCG00065, ATCG00660, ATCG00770) and mitochondrial NADH dehydrogenase / ATP synthase subunits (ATMG00650, ATCG00120), alongside…",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "The Spaceflight Storm (FS & FC vs. GS, 573 shared significant DEGs)",
           "symbol": "FS",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "MAPK cascades (MPK11, MKK9), WRKY38/54/70, NAC3, Ca^2+ EF-hand sensors, flagellin receptor-like kinases, and ROS scavengers (Peroxidases 4, 21, 25, 52, Catalase 3, GSTU19)."
+          "description": "MAPK cascades (MPK11, MKK9), WRKY38/54/70, NAC3, Ca^2+ EF-hand sensors, flagellin receptor-like kinases, and ROS scavengers (Peroxidases 4, 21, 25, 52, Catalase 3, GSTU19).",
+          "archetype": "auxin_navigator"
         }
       ],
       "key_metrics": [
@@ -32928,7 +35105,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Svenja… (Molecular Actor): Lead author and principal investigator behind Experiment #16. Having spent years studying Arabidopsis cell cultures on TEXUS 47 sounding rockets and DLR…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Svenja Fengler & Prof. Rüdiger Hampp (University of…",
+          "archetype": "scientist_crew",
+          "description": "Lead author and principal investigator behind Experiment #16. Having spent years studying Arabidopsis cell cultures on TEXUS 47 sounding rockets and DLR parabolic flights—where Ca^2+…"
+        },
+        {
+          "name": "Ina Spirer, Maren Neef, Margret Ecke & Prof. Kay…",
+          "archetype": "auxin_navigator",
+          "description": "Co-authors who cultured the Col-0 calli (8 months ahead of launch), maintained stocks across the Tübingen–Shanghai–Beijing–Jiuquan logistics chain, and ran the Mayday RMA + GSEA…"
+        },
+        {
+          "name": "Prof. Zheng & PITC / CMSE Ground Crew (Shanghai &…",
+          "archetype": "scientist_crew",
+          "description": "International partners who kept Simbox powered, transported the duplicate ground incubator to PITC Beijing after launch, and recovered the capsule on the Amghulang Steppe in Inner…"
+        },
+        {
+          "name": "The Three Modules (FM 16002 [FS], FM 16001 [FC], FM…",
+          "archetype": "auxin_navigator",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "The Molecular Suspects",
+          "archetype": "auxin_navigator",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "The Microgravity Quieting (FS vs. FC)",
+          "archetype": "auxin_navigator",
+          "description": "298 genes ≥ 2-fold (0 FDR-significant), led by upregulated plastid ribosomal proteins (ATCG00065, ATCG00660, ATCG00770) and mitochondrial NADH dehydrogenase / ATP synthase subunits…"
+        },
+        {
+          "name": "The Spaceflight Storm (FS & FC vs. GS, 573 shared…",
+          "archetype": "auxin_navigator",
+          "description": "MAPK cascades (MPK11, MKK9), WRKY38/54/70, NAC3, Ca^2+ EF-hand sensors, flagellin receptor-like kinases, and ROS scavengers (Peroxidases 4, 21, 25, 52, Catalase 3, GSTU19)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: From Tübingen to Jiuquan",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "PITC",
+            "FS",
+            "FS"
+          ],
+          "summary": "In parabolic flights and sounding rockets, Arabidopsis cells panic within seconds—calcium spikes, hydrogen peroxide surges, transcription factors flare.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-22/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: From Tübingen to Jiuquan",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "FS",
+            "PITC",
+            "FS"
+          ],
+          "summary": "Then the neighbour-joining clustering tree (Figure 8) renders—and the Tübingen team freezes.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-22/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Mandatory Rule",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "FS",
+            "FS",
+            "PITC"
+          ],
+          "summary": "Lesson 1 — Energy Demand: Even when microgravity stops stressing the genome by Day 5, plastid translation and mitochondrial ATP synthesis stay elevated.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-22/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 23,
@@ -34150,49 +36427,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Zhou",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Epigeneticist and plant molecular biologist leading the first gene-expression-correlated, organ-specific, whole-genome DNA methylation survey of plants germinated and grown entirely in orbit."
+          "description": "Epigeneticist and plant molecular biologist leading the first gene-expression-correlated, organ-specific, whole-genome DNA methylation survey of plants germinated and grown entirely in orbit.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Natasha J. Sng & Collin E. LeFrois (University of Florida)",
           "symbol": "Natasha J.…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Co-authors who engineered the dormant Duvetyne-wrapped seed-plate stowage protocol and the modified phenol/chloroform gDNA extraction that rescued RNAlater-fixed WS tissues from spin-column interference."
+          "description": "Co-authors who engineered the dormant Duvetyne-wrapped seed-plate stowage protocol and the modified phenol/chloroform gDNA extraction that rescued RNAlater-fixed WS tissues from spin-column interference.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Anna-Lisa Paul & Dr. Robert J. Ferl (Principal Investigators, University of Florida)",
           "symbol": "Dr. Paul",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Returning from OSD-208 (Vol. 20) and OSD-210 (Vol. 21), they test a deeper question aboard SpaceX-5: when ISS seedlings look morphologically normal yet alter hundreds of genes, is the epigenome rewriting their…"
+          "description": "Returning from OSD-208 (Vol. 20) and OSD-210 (Vol. 21), they test a deeper question aboard SpaceX-5: when ISS seedlings look morphologically normal yet alter hundreds of genes, is the epigenome rewriting their…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "CDR Barry \"Butch\" Wilmore (NASA Astronaut, ISS Expedition 42)",
           "symbol": "CDR",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Station commander who unwrapped the dormant APEX03-2 plates inside Veggie on the Columbus Module and harvested 11-day-old seedlings into triple-contained KFTs."
+          "description": "Station commander who unwrapped the dormant APEX03-2 plates inside Veggie on the Columbus Module and harvested 11-day-old seedlings into triple-contained KFTs.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "CG (MET1 / DDM1 / VIMs)",
           "symbol": "CG",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Symmetric maintenance methylation—shows sharper < 10% and > 90% extremes in spaceflight leaves."
+          "description": "Symmetric maintenance methylation—shows sharper < 10% and > 90% extremes in spaceflight leaves.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "CHG (CMT3 / SUVH4)",
           "symbol": "CHG",
           "role": "Enzyme / Remodeler",
           "direction": "up",
-          "description": "Plant-specific symmetric methylation—elevated across protein-coding gene bodies and ±2 kb flanks in spaceflight leaves, while roots remain flat."
+          "description": "Plant-specific symmetric methylation—elevated across protein-coding gene bodies and ±2 kb flanks in spaceflight leaves, while roots remain flat.",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "CHH (CMT2 / RdDM)",
           "symbol": "CHH",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Asymmetric de novo methylation—rising alongside CHG in orbital leaves and anchoring 46%+ of methylation-linked DEGs to Reactive Oxygen Species (ROS) signaling."
+          "description": "Asymmetric de novo methylation—rising alongside CHG in orbital leaves and anchoring 46%+ of methylation-linked DEGs to Reactive Oxygen Species (ROS) signaling.",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -34299,7 +36583,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Zhou (Researcher / Crew): Epigeneticist and plant molecular biologist leading the first gene-expression-correlated, organ-specific, whole-genome DNA methylation survey of plants…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Mingqi Zhou (Lead Author, University of Florida)",
+          "archetype": "scientist_crew",
+          "description": "Epigeneticist and plant molecular biologist leading the first gene-expression-correlated, organ-specific, whole-genome DNA methylation survey of plants germinated and grown entirely in…"
+        },
+        {
+          "name": "Natasha J. Sng & Collin E. LeFrois (University of…",
+          "archetype": "scientist_crew",
+          "description": "Co-authors who engineered the dormant Duvetyne-wrapped seed-plate stowage protocol and the modified phenol/chloroform gDNA extraction that rescued RNAlater-fixed WS tissues from…"
+        },
+        {
+          "name": "Dr. Anna-Lisa Paul & Dr. Robert J. Ferl (Principal…",
+          "archetype": "scientist_crew",
+          "description": "Returning from OSD-208 (Vol. 20) and OSD-210 (Vol. 21), they test a deeper question aboard SpaceX-5: when ISS seedlings look morphologically normal yet alter hundreds of genes, is the…"
+        },
+        {
+          "name": "CDR Barry \"Butch\" Wilmore (NASA Astronaut, ISS…",
+          "archetype": "scientist_crew",
+          "description": "Station commander who unwrapped the dormant APEX03-2 plates inside Veggie on the Columbus Module and harvested 11-day-old seedlings into triple-contained KFTs."
+        },
+        {
+          "name": "The Three Epigenetic Contexts (5mC)",
+          "archetype": "epigenome_weaver",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "CG (MET1 / DDM1 / VIMs)",
+          "archetype": "epigenome_weaver",
+          "description": "Symmetric maintenance methylation—shows sharper < 10% and > 90% extremes in spaceflight leaves."
+        },
+        {
+          "name": "CHG (CMT3 / SUVH4)",
+          "archetype": "epigenome_weaver",
+          "description": "Plant-specific symmetric methylation—elevated across protein-coding gene bodies and ±2 kb flanks in spaceflight leaves, while roots remain flat."
+        },
+        {
+          "name": "CHH (CMT2 / RdDM)",
+          "archetype": "epigenome_weaver",
+          "description": "Asymmetric de novo methylation—rising alongside CHG in orbital leaves and anchoring 46%+ of methylation-linked DEGs to Reactive Oxygen Species (ROS) signaling."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Black Cloth & Red-Blue LEDs",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Dr. Zhou",
+            "Dr. Paul",
+            "CDR"
+          ],
+          "summary": "On Earth, plants rewrite their DNA methylation when drought, salt, or pathogens strike—leaving epigenetic bookmarks for the next cell division.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-23/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Black Cloth & Red-Blue LEDs",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "CDR",
+            "CG",
+            "CHG"
+          ],
+          "summary": "Quality check: Trimmomatic drops < 0.01% low-quality reads (22.45M–39.07M reads/sample), cscall removes 0.05–0.08% incomplete conversions, chloroplast DNA shows…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-23/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Epigenomic Blueprint",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "CHG",
+            "CHH",
+            "Dr. Zhou"
+          ],
+          "summary": "March 2, 2017 — GSE95646 and OSD-217 (GLDS-217, 429.19 GB) are submitted; March 20, 2019 — public release alongside Zhou et al.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-23/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 24,
@@ -35463,49 +37852,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Brandon…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Returning from OSD-210 (Vol. 21), OSD-217 (Vol. 23), and OSD-205 (Vol. 19), they dissect how two opposite root-skewing mutations—spr1 and sku5—reshape Arabidopsis root navigation and transcriptomic cost in microgravity."
+          "description": "Returning from OSD-210 (Vol. 21), OSD-217 (Vol. 23), and OSD-205 (Vol. 19), they dissect how two opposite root-skewing mutations—spr1 and sku5—reshape Arabidopsis root navigation and transcriptomic cost in microgravity.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Anna-Lisa Paul & Dr. Robert J. Ferl (Principal Investigators, University of Florida)",
           "symbol": "Dr. Paul",
           "role": "Researcher / Crew",
           "direction": "dual",
-          "description": "Architects of APEX03-2 / TAGES-ISA, testing whether root skewing—once assumed to require gravity—acts as an active cell-wall remodeling strategy in space."
+          "description": "Architects of APEX03-2 / TAGES-ISA, testing whether root skewing—once assumed to require gravity—acts as an active cell-wall remodeling strategy in space.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "CDR Butch Wilmore (ISS Astronaut) & KSC ISSES Crew",
           "symbol": "ISSES",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Performing synchronized 4-day and 8-day harvests (KFT actuation verified via over-the-shoulder ISS video logs so no extra drought stress creeps in)."
+          "description": "Performing synchronized 4-day and 8-day harvests (KFT actuation verified via over-the-shoulder ISS video logs so no extra drought stress creeps in).",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Col-0 (CS70000)",
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Shows a 4d deficit in wax and suberin production in orbit relative to 8d (absent on ground) and 533 \"high light early\" ROS wheel genes at 4d (TOAST analysis, PMC7076552)."
+          "description": "Shows a 4d deficit in wax and suberin production in orbit relative to 8d (absent on ground) and 533 \"high light early\" ROS wheel genes at 4d (TOAST analysis, PMC7076552).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "WS (CS915)",
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Uniquely overexpresses photosynthesis-related genes in 4d orbital roots vs. 8d, and shortens primary roots by 8d in flight (p = 0.000209)."
+          "description": "Uniquely overexpresses photosynthesis-related genes in 4d orbital roots vs. 8d, and shortens primary roots by 8d in flight (p = 0.000209).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "SPIRAL1 (spr1, CS6547, Col-0)",
           "symbol": "SPIRAL1",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Microtubule plus-end tracking linker (EB1b partner). Loses SPR1 → skews sharply leftward in spaceflight (p = 0.00385), yet acclimates with fewer DEGs than Col-0!"
+          "description": "Microtubule plus-end tracking linker (EB1b partner). Loses SPR1 → skews sharply leftward in spaceflight (p = 0.00385), yet acclimates with fewer DEGs than Col-0!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "SKU5 (sku5, CS16268, WS)",
           "symbol": "SKU5",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "GPI-anchored cell-wall/plasma-membrane lipid-raft protein (ABP1–TOR link). Loses SKU5 → germination plunges to 48% (p = 0.00181), skewing collapses, and 4d roots erupt with 5× more DEGs than WS, flooding LEAs (30–1000×)…"
+          "description": "GPI-anchored cell-wall/plasma-membrane lipid-raft protein (ABP1–TOR link). Loses SKU5 → germination plunges to 48% (p = 0.00181), skewing collapses, and 4d roots erupt with 5× more DEGs than WS, flooding LEAs (30–1000×)…",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -35603,7 +37999,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Brandon… (Researcher / Crew): Returning from OSD-210 (Vol. 21), OSD-217 (Vol. 23), and OSD-205 (Vol. 19), they dissect how two opposite root-skewing mutations—spr1 and sku5—reshape…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Brandon Califar, Natasha J. Sng & Dr. Agata Zupanska…",
+          "archetype": "scientist_crew",
+          "description": "Returning from OSD-210 (Vol. 21), OSD-217 (Vol. 23), and OSD-205 (Vol. 19), they dissect how two opposite root-skewing mutations—spr1 and sku5—reshape Arabidopsis root navigation and…"
+        },
+        {
+          "name": "Dr. Anna-Lisa Paul & Dr. Robert J. Ferl (Principal…",
+          "archetype": "scientist_crew",
+          "description": "Architects of APEX03-2 / TAGES-ISA, testing whether root skewing—once assumed to require gravity—acts as an active cell-wall remodeling strategy in space."
+        },
+        {
+          "name": "CDR Butch Wilmore (ISS Astronaut) & KSC ISSES Crew",
+          "archetype": "scientist_crew",
+          "description": "Performing synchronized 4-day and 8-day harvests (KFT actuation verified via over-the-shoulder ISS video logs so no extra drought stress creeps in)."
+        },
+        {
+          "name": "The Two Wild-Type Compass Bearers (Col-0 vs. WS)",
+          "archetype": "crop_cultivar",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "Col-0 (CS70000)",
+          "archetype": "crop_cultivar",
+          "description": "Shows a 4d deficit in wax and suberin production in orbit relative to 8d (absent on ground) and 533 \"high light early\" ROS wheel genes at 4d (TOAST analysis, PMC7076552)."
+        },
+        {
+          "name": "WS (CS915)",
+          "archetype": "crop_cultivar",
+          "description": "Uniquely overexpresses photosynthesis-related genes in 4d orbital roots vs. 8d, and shortens primary roots by 8d in flight (p = 0.000209)."
+        },
+        {
+          "name": "The Two Skewing Mutants (spr1 vs. sku5)",
+          "archetype": "auxin_navigator",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "SPIRAL1 (spr1, CS6547, Col-0)",
+          "archetype": "crop_cultivar",
+          "description": "Microtubule plus-end tracking linker (EB1b partner). Loses SPR1 → skews sharply leftward in spaceflight (p = 0.00385), yet acclimates with fewer DEGs than Col-0!"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Gravity's Missing Compass",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "cytoskeleton_wall",
+          "cast_symbols": [
+            "Dr. Paul",
+            "ISSES",
+            "Col-0"
+          ],
+          "summary": "For decades, textbooks taught that root skewing—that helical, sideways drift across an agar plate—needed gravity to exist.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-24/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Gravity's Missing Compass",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Col-0",
+            "WS",
+            "SPIRAL1"
+          ],
+          "summary": "TOAST (PMC7076552) cross-examines GLDS-218 Col-0: 533 4d root DEGs (and 295 at 8d) belong to the \"high light early\" ROS clade—even though roots sit on agar in…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-24/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Developmental Clock in Orbit",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "SPIRAL1",
+            "SKU5",
+            "Dr. Paul"
+          ],
+          "summary": "OSD-217 (Vol.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-24/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 25,
@@ -37198,42 +39699,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Cai",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Lead scientist at the Shanghai Institute of Plant Physiology and Ecology (CAS), who designed the SJ-10 plant epigenetics investigation to test whether microgravity rewrites cytosine methylation at single-base resolution…"
+          "description": "Lead scientist at the Shanghai Institute of Plant Physiology and Ecology (CAS), who designed the SJ-10 plant epigenetics investigation to test whether microgravity rewrites cytosine methylation at single-base resolution…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Peipei Xu & Haiying Chen (Co-First Authors)",
           "symbol": "Peipei Xu &…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Experimentalists who pre-cultured Col-0 seedlings three days before launch, processed the RNAlater®-fixed orbital samples 4 h after capsule recovery, and built the bisulfite-converted libraries."
+          "description": "Experimentalists who pre-cultured Col-0 seedlings three days before launch, processed the RNAlater®-fixed orbital samples 4 h after capsule recovery, and built the bisulfite-converted libraries.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Jing Jin (Co-Author)",
           "symbol": "Jing Jin",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Bioinformatic collaborator who mapped WGBS reads with Bismark and called differentially methylated regions (DMRs) via swDMR across all five Arabidopsis chromosomes."
+          "description": "Bioinformatic collaborator who mapped WGBS reads with Bismark and called differentially methylated regions (DMRs) via swDMR across all five Arabidopsis chromosomes.",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "Cultivation Unit 1 (S1–S3)",
           "symbol": "S1–S3",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Three independent polysulfone chambers, each housing 49 Col-0 seedlings on half-strength MS (1% phytagel) under 16 h light (8000 lx) / 8 h dark at 22 ± 1 °C, chemically arrested in orbit with RNAlater® at 60 hours of…"
+          "description": "Three independent polysulfone chambers, each housing 49 Col-0 seedlings on half-strength MS (1% phytagel) under 16 h light (8000 lx) / 8 h dark at 22 ± 1 °C, chemically arrested in orbit with RNAlater® at 60 hours of…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Cultivation Unit 2 (The Survivors)",
           "symbol": "Cultivation…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Four Col-0 seedlings grown continuously for 11 days in orbit and returned alive inside the SJ-10 reentry capsule, revealing expanded true leaves (0.179 ± 0.023 cm² vs. 0.145 ± 0.020 cm² on Earth, p < 0.05)."
+          "description": "Four Col-0 seedlings grown continuously for 11 days in orbit and returned alive inside the SJ-10 reentry capsule, revealing expanded true leaves (0.179 ± 0.023 cm² vs. 0.145 ± 0.020 cm² on Earth, p < 0.05).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Launch Simulator (330 s Hypergravity)",
           "symbol": "330 s",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Ground control rig reproducing SJ-10's two-stage ascent overload (4.8g for 150 s + 6.0g for 180 s) to prove that ARF1 hypermethylation during launch moves opposite to the 60 h microgravity signature."
+          "description": "Ground control rig reproducing SJ-10's two-stage ascent overload (4.8g for 150 s + 6.0g for 180 s) to prove that ARF1 hypermethylation during launch moves opposite to the 60 h microgravity signature.",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -37323,7 +39830,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Cai (Researcher / Crew): Lead scientist at the Shanghai Institute of Plant Physiology and Ecology (CAS), who designed the SJ-10 plant epigenetics investigation to test whether…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Weiming Cai (Principal Investigator)",
+          "archetype": "scientist_crew",
+          "description": "Lead scientist at the Shanghai Institute of Plant Physiology and Ecology (CAS), who designed the SJ-10 plant epigenetics investigation to test whether microgravity rewrites cytosine…"
+        },
+        {
+          "name": "Peipei Xu & Haiying Chen (Co-First Authors)",
+          "archetype": "epigenome_weaver",
+          "description": "Experimentalists who pre-cultured Col-0 seedlings three days before launch, processed the RNAlater®-fixed orbital samples 4 h after capsule recovery, and built the bisulfite-converted…"
+        },
+        {
+          "name": "Jing Jin (Co-Author)",
+          "archetype": "epigenome_weaver",
+          "description": "Bioinformatic collaborator who mapped WGBS reads with Bismark and called differentially methylated regions (DMRs) via swDMR across all five Arabidopsis chromosomes."
+        },
+        {
+          "name": "Cultivation Unit 1 (S1–S3)",
+          "archetype": "epigenome_weaver",
+          "description": "Three independent polysulfone chambers, each housing 49 Col-0 seedlings on half-strength MS (1% phytagel) under 16 h light (8000 lx) / 8 h dark at 22 ± 1 °C, chemically arrested in…"
+        },
+        {
+          "name": "Cultivation Unit 2 (The Survivors)",
+          "archetype": "epigenome_weaver",
+          "description": "Four Col-0 seedlings grown continuously for 11 days in orbit and returned alive inside the SJ-10 reentry capsule, revealing expanded true leaves (0.179 ± 0.023 cm² vs. 0.145 ± 0.020…"
+        },
+        {
+          "name": "The Launch Simulator (330 s Hypergravity)",
+          "archetype": "epigenome_weaver",
+          "description": "Ground control rig reproducing SJ-10's two-stage ascent overload (4.8g for 150 s + 6.0g for 180 s) to prove that ARF1 hypermethylation during launch moves opposite to the 60 h…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Capsule and the Clock",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Dr. Cai",
+            "Jing Jin",
+            "S1–S3"
+          ],
+          "summary": "(Splash Page): Full-bleed orbital view of China's Shijian-10 (SJ-10) recoverable satellite gliding over the Gobi Desert at 01:38 on April 6, 2016 (PMC6043569).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-25/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Capsule and the Clock",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "S1–S3",
+            "330 s",
+            "Dr. Cai"
+          ],
+          "summary": "Split-screen silhouette of a Col-0 seedling root and expanding leaf against orbital starlight.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-25/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Synthesis & Mission Debrief",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Dr. Cai",
+            "Jing Jin",
+            "S1–S3"
+          ],
+          "summary": "Summary of the three-tier cytosine architecture (CpG in gene bodies/TEs, CHG in promoters/5'UTR/TEs, CHH in UTRs/TEs).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-25/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 26,
@@ -38918,35 +41520,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Y.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Research Professor at North Carolina State University (with Co-Is Christopher Brown & Heike Winter-Sederoff), investigating how lipid-derived InsP₃ second-messenger signaling and altered gravity reshape Arabidopsis…"
+          "description": "Research Professor at North Carolina State University (with Co-Is Christopher Brown & Heike Winter-Sederoff), investigating how lipid-derived InsP₃ second-messenger signaling and altered gravity reshape Arabidopsis…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "James Sheppard & Eric S. Land (Lead Analysts)",
           "symbol": "James…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "NCSU researchers who mapped the root fractional-gravity continuum (0g to 0.88g) in PMC8539686 and paired Plant Signaling (PS, OSD-223) with Plant RNA Regulation (PRR, OSD-437) shoots in PMC10800490."
+          "description": "NCSU researchers who mapped the root fractional-gravity continuum (0g to 0.88g) in PMC8539686 and paired Plant Signaling (PS, OSD-223) with Plant RNA Regulation (PRR, OSD-437) shoots in PMC10800490.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Colleen J. Doherty & Tiffany A. Toennisson (Co-Investigators)",
           "symbol": "Dr. J.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "NCSU molecular biochemists who co-led motif/network analysis and hypergravity (6.5× g) validation of heat-shock targets."
+          "description": "NCSU molecular biochemists who co-led motif/network analysis and hypergravity (6.5× g) validation of heat-shock targets.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The EMCS Twin Rotors",
           "symbol": "EMCS",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Hardware inside the ISS Columbus module that spun 4 Experimental Containers (ECs, 5 seed cassettes each) at a radial gradient (0.53g, 0.65g, 0.76g, 0.88g, 1.0g) while holding the second rotor stationary at μg."
+          "description": "Hardware inside the ISS Columbus module that spun 4 Experimental Containers (ECs, 5 seed cassettes each) at a radial gradient (0.53g, 0.65g, 0.76g, 0.88g, 1.0g) while holding the second rotor stationary at μg.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "InsP 5-ptase Transgenics",
           "symbol": "InsP 5-ptase",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Arabidopsis plants constitutively expressing mammalian type I inositol polyphosphate 5-phosphatase, hydrolyzing InsP₃ to probe gravity-to-Ca²⁺ signal transduction."
+          "description": "Arabidopsis plants constitutively expressing mammalian type I inositol polyphosphate 5-phosphatase, hydrolyzing InsP₃ to probe gravity-to-Ca²⁺ signal transduction.",
+          "archetype": "auxin_navigator"
         }
       ],
       "key_metrics": [
@@ -39062,7 +41669,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Y. (Researcher / Crew): Research Professor at North Carolina State University (with Co-Is Christopher Brown & Heike Winter-Sederoff), investigating how lipid-derived InsP₃…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Imara Y. Perera (Principal Investigator)",
+          "archetype": "scientist_crew",
+          "description": "Research Professor at North Carolina State University (with Co-Is Christopher Brown & Heike Winter-Sederoff), investigating how lipid-derived InsP₃ second-messenger signaling and…"
+        },
+        {
+          "name": "James Sheppard & Eric S. Land (Lead Analysts)",
+          "archetype": "scientist_crew",
+          "description": "NCSU researchers who mapped the root fractional-gravity continuum (0g to 0.88g) in PMC8539686 and paired Plant Signaling (PS, OSD-223) with Plant RNA Regulation (PRR, OSD-437) shoots…"
+        },
+        {
+          "name": "Dr. Colleen J. Doherty & Tiffany A. Toennisson…",
+          "archetype": "scientist_crew",
+          "description": "NCSU molecular biochemists who co-led motif/network analysis and hypergravity (6.5× g) validation of heat-shock targets."
+        },
+        {
+          "name": "The EMCS Twin Rotors",
+          "archetype": "auxin_navigator",
+          "description": "Hardware inside the ISS Columbus module that spun 4 Experimental Containers (ECs, 5 seed cassettes each) at a radial gradient (0.53g, 0.65g, 0.76g, 0.88g, 1.0g) while holding the…"
+        },
+        {
+          "name": "InsP 5-ptase Transgenics",
+          "archetype": "auxin_navigator",
+          "description": "Arabidopsis plants constitutively expressing mammalian type I inositol polyphosphate 5-phosphatase, hydrolyzing InsP₃ to probe gravity-to-Ca²⁺ signal transduction."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Last Shuttle and the Twin Rotors",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Dr. Y.",
+            "Dr. J.",
+            "EMCS"
+          ],
+          "summary": "(Splash Page): Full-bleed dawn liftoff of STS-135 (Atlantis)—the final Space Shuttle launch in July 2011—carrying 80 dry-mounted TROPI-like seed cassettes toward…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-26/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Last Shuttle and the Twin Rotors",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "EMCS",
+            "InsP 5-ptase",
+            "Dr. Y."
+          ],
+          "summary": "Split-frame: root cassettes on the left, shoot tissues from PS (OSD-223) and its successor PRR (OSD-437) on the right.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-26/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Synthesis & Mission Debrief",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "cytoskeleton_wall",
+          "cast_symbols": [
+            "Dr. Y.",
+            "Dr. J.",
+            "EMCS"
+          ],
+          "summary": "Root vs.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-26/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 27,
@@ -40657,35 +43354,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Herranz",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Researchers at the Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC, Madrid), who designed the partial-gravity experiment within the ESA–NASA Seedling Growth series (PMC6889863)."
+          "description": "Researchers at the Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC, Madrid), who designed the partial-gravity experiment within the ESA–NASA Seedling Growth series (PMC6889863).",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Joshua P. Vandenbrink & Dr. John Z. Kiss (US Co-Leads)",
           "symbol": "US",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Biologists at UNC Greensboro and Louisiana Tech University who discovered root blue-light phototropism in microgravity and led the RNA-Seq campaign."
+          "description": "Biologists at UNC Greensboro and Louisiana Tech University who discovered root blue-light phototropism in microgravity and led the RNA-Seq campaign.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Alicia Villacampa & Aránzazu Manzano (CSIC Analysts)",
           "symbol": "CSIC",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Pre-doctoral fellows who executed GEDI self-organizing map mosaics and BinGO/PANTHER Gene Ontology analyses."
+          "description": "Pre-doctoral fellows who executed GEDI self-organizing map mosaics and BinGO/PANTHER Gene Ontology analyses.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "William L. Poehlman & Dr. Frank Alex Feltus (Clemson Bioinformaticians)",
           "symbol": "William L.…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Processed 125 bp paired-end reads through HISAT2–StringTie–DESeq2 on the Clemson University Palmetto Cluster."
+          "description": "Processed 125 bp paired-end reads through HISAT2–StringTie–DESeq2 on the Clemson University Palmetto Cluster.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Six Gravity Bins (Ler)",
           "symbol": "Ler",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Seedlings grown 4 days under white light (30–40 μmol m⁻² s⁻¹) plus 48 hours under lateral blue LEDs across microgravity (μg, n = 4), low gravity (0.09 ± 0.02g, n = 3), Moon gravity (0.18 ± 0.04g, n = 3), Mars gravity…"
+          "description": "Seedlings grown 4 days under white light (30–40 μmol m⁻² s⁻¹) plus 48 hours under lateral blue LEDs across microgravity (μg, n = 4), low gravity (0.09 ± 0.02g, n = 3), Moon gravity (0.18 ± 0.04g, n = 3), Mars gravity…",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -40801,7 +43503,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Herranz (Researcher / Crew): Researchers at the Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC, Madrid), who designed the partial-gravity experiment within the…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Raúl Herranz & Dr. Francisco Javier Medina…",
+          "archetype": "scientist_crew",
+          "description": "Researchers at the Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC, Madrid), who designed the partial-gravity experiment within the ESA–NASA Seedling Growth series…"
+        },
+        {
+          "name": "Dr. Joshua P. Vandenbrink & Dr. John Z. Kiss (US…",
+          "archetype": "scientist_crew",
+          "description": "Biologists at UNC Greensboro and Louisiana Tech University who discovered root blue-light phototropism in microgravity and led the RNA-Seq campaign."
+        },
+        {
+          "name": "Alicia Villacampa & Aránzazu Manzano (CSIC Analysts)",
+          "archetype": "scientist_crew",
+          "description": "Pre-doctoral fellows who executed GEDI self-organizing map mosaics and BinGO/PANTHER Gene Ontology analyses."
+        },
+        {
+          "name": "William L. Poehlman & Dr. Frank Alex Feltus (Clemson…",
+          "archetype": "scientist_crew",
+          "description": "Processed 125 bp paired-end reads through HISAT2–StringTie–DESeq2 on the Clemson University Palmetto Cluster."
+        },
+        {
+          "name": "The Six Gravity Bins (Ler)",
+          "archetype": "crop_cultivar",
+          "description": "Seedlings grown 4 days under white light (30–40 μmol m⁻² s⁻¹) plus 48 hours under lateral blue LEDs across microgravity (μg, n = 4), low gravity (0.09 ± 0.02g, n = 3), Moon gravity…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Six Gravities and a Blue Beam",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "Dr. Herranz",
+            "US",
+            "CSIC"
+          ],
+          "summary": "(Splash Page): Split-orbit view of SpaceX Dragon capsules (CRS-2 through CRS-5) docking with the ISS while inside the Columbus Module, EMCS twin rotors spin at…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-27/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Six Gravities and a Blue Beam",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "CSIC",
+            "Ler",
+            "Dr. Herranz"
+          ],
+          "summary": "A lone Arabidopsis Ler seedling suspended between a lateral blue-light beam and a faint 0.09g vector arrow.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-27/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Synthesis & Mission Debrief",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Dr. Herranz",
+            "US",
+            "CSIC"
+          ],
+          "summary": "Three Thresholds of Gravity: (1) < 0.1g (0.09g) = tropism conflict & 568-gene stress spike; (2) Moon (0.18g) = cell-wall/membrane graviresistance (123 DEGs); (3)…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-27/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 28,
@@ -42305,35 +45097,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "NASA",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "NASA Kennedy Space Center plant physiologists (with Matthew W. Romeyn & Trent M. Smith) who validated Veggie on orbit and led the food-safety and nutritional assessment of ISS salad crops (PMC7067979)."
+          "description": "NASA Kennedy Space Center plant physiologists (with Matthew W. Romeyn & Trent M. Smith) who validated Veggie on orbit and led the food-safety and nutritional assessment of ISS salad crops (PMC7067979).",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Christina L. M. Khodadad & Mary E. Hummerick (Lead Microbiologists)",
           "symbol": "Christina L.…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "KSC LASSO/AECOM researchers who ran heterotrophic plate counts, pathogen screens, Biolog/MicroSEQ isolate IDs, and 16S/ITS MiSeq community profiling."
+          "description": "KSC LASSO/AECOM researchers who ran heterotrophic plate counts, pathogen screens, Biolog/MicroSEQ isolate IDs, and 16S/ITS MiSeq community profiling.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "LaShelle E. Spencer, Anirudha R. Dixit & Jeffrey T. Richards (Chemistry & Data Team)",
           "symbol": "LaShelle E.…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "KSC researchers who quantified leaf elements (ICP-OES), anthocyanins, total phenolics, and ORAC-FL antioxidant capacity."
+          "description": "KSC researchers who quantified leaf elements (ICP-OES), anthocyanins, total phenolics, and ORAC-FL antioxidant capacity.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "ISS Astronaut Farmers (Steve Swanson, Scott Kelly, Kjell Lindgren, Shane Kimbrough)",
           "symbol": "ISS",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Crew members who hydrated plant pillows, manually syringed water during dry spells, and harvested—and tasted—the first NASA space-grown salad (VEG-01B, August 10, 2015)."
+          "description": "Crew members who hydrated plant pillows, manually syringed water during dry spells, and harvested—and tasted—the first NASA space-grown salad (VEG-01B, August 10, 2015).",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Outredgeous Red Romaine & Its Microbiome",
           "symbol": "Outredgeous",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Leafy crop hosting Proteobacteria (Burkholderia, Ralstonia, Janthinobacterium), Chitinophaga, and Ascomycota (Microidium, Alternaria, Phaeoacremonium) across leaves and roots."
+          "description": "Leafy crop hosting Proteobacteria (Burkholderia, Ralstonia, Janthinobacterium), Chitinophaga, and Ascomycota (Microidium, Alternaria, Phaeoacremonium) across leaves and roots.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -42440,7 +45237,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "NASA (Researcher / Crew): NASA Kennedy Space Center plant physiologists (with Matthew W. Romeyn & Trent M. Smith) who validated Veggie on orbit and led the food-safety and…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Gioia D. Massa & Dr. Raymond M. Wheeler (NASA KSC…",
+          "archetype": "scientist_crew",
+          "description": "NASA Kennedy Space Center plant physiologists (with Matthew W. Romeyn & Trent M. Smith) who validated Veggie on orbit and led the food-safety and nutritional assessment of ISS salad…"
+        },
+        {
+          "name": "Christina L. M. Khodadad & Mary E. Hummerick (Lead…",
+          "archetype": "scientist_crew",
+          "description": "KSC LASSO/AECOM researchers who ran heterotrophic plate counts, pathogen screens, Biolog/MicroSEQ isolate IDs, and 16S/ITS MiSeq community profiling."
+        },
+        {
+          "name": "LaShelle E. Spencer, Anirudha R. Dixit & Jeffrey T.…",
+          "archetype": "scientist_crew",
+          "description": "KSC researchers who quantified leaf elements (ICP-OES), anthocyanins, total phenolics, and ORAC-FL antioxidant capacity."
+        },
+        {
+          "name": "ISS Astronaut Farmers (Steve Swanson, Scott Kelly…",
+          "archetype": "scientist_crew",
+          "description": "Crew members who hydrated plant pillows, manually syringed water during dry spells, and harvested—and tasted—the first NASA space-grown salad (VEG-01B, August 10, 2015)."
+        },
+        {
+          "name": "Outredgeous Red Romaine & Its Microbiome",
+          "archetype": "photoreceptor",
+          "description": "Leafy crop hosting Proteobacteria (Burkholderia, Ralstonia, Janthinobacterium), Chitinophaga, and Ascomycota (Microidium, Alternaria, Phaeoacremonium) across leaves and roots."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Six Pillows and a Red-Blue Glow",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "NASA",
+            "ISS",
+            "Outredgeous"
+          ],
+          "summary": "(Splash Page): Full-bleed interior of the International Space Station (ISS), where Veggie glows vivid magenta (12 red 630 nm : 3 blue 455 nm : 1 green 530 nm LEDs)…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-28/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Six Pillows and a Red-Blue Glow",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Outredgeous",
+            "NASA",
+            "ISS"
+          ],
+          "summary": "Split-frame: microscopic Burkholderia and Alternaria filaments clinging to a red romaine leaf vein.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-28/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Synthesis & Mission Debrief",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "ISS",
+            "Outredgeous",
+            "NASA"
+          ],
+          "summary": "Food Safety Verdict: Zero E.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-28/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 29,
@@ -43146,35 +46033,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Paul",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(University of Florida, Principal Investigators): Architects of APEX-03-2 (TAGES-ISA), testing whether root-skewing genes actively govern spaceflight physiological adaptation rather than merely bending roots on agar."
+          "description": "(University of Florida, Principal Investigators): Architects of APEX-03-2 (TAGES-ISA), testing whether root-skewing genes actively govern spaceflight physiological adaptation rather than merely bending roots on agar.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Brandon Califar, Natasha J. Sng, & Dr. Agata Zupanska",
           "symbol": "Brandon…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(University of Florida, Lead Analysts & Co-Authors): Dissected the RNAlater-preserved 4d and 8d roots under stereoscopes, quantified root angles with JFilament, and mapped the sku5 vs. spr1 transcriptomic divergence."
+          "description": "(University of Florida, Lead Analysts & Co-Authors): Dissected the RNAlater-preserved 4d and 8d roots under stereoscopes, quantified root angles with JFilament, and mapped the sku5 vs. spr1 transcriptomic divergence.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Astronaut Barry \"Butch\" Wilmore",
           "symbol": "Astronaut…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(ISS Expedition 42): Unwrapped the cold-stowed Duvetyne plates on January 26, 2015, photographed the Veggie racks at 4d and 8d, and actuated the KFT tubes to lock in the orbital transcriptomes."
+          "description": "(ISS Expedition 42): Unwrapped the cold-stowed Duvetyne plates on January 26, 2015, photographed the Veggie racks at 4d and 8d, and actuated the KFT tubes to lock in the orbital transcriptomes.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "SKU5 (AT4G12420)",
           "symbol": "SKU5",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "A glycosylphosphatidylinositol-anchored (GPI-AP) multi-copper oxidase-like protein seated in plasma membrane \"lipid raft\" nanodomains and the cell wall—a molecular sentinel linking membrane stress signaling and…"
+          "description": "A glycosylphosphatidylinositol-anchored (GPI-AP) multi-copper oxidase-like protein seated in plasma membrane \"lipid raft\" nanodomains and the cell wall—a molecular sentinel linking membrane stress signaling and…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "SPIRAL1 (SPR1)",
           "symbol": "SPIRAL1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A cortical microtubule plus-end tracking protein (partnering with EB1b) that regulates anisotropic cell expansion; its loss (spr1) acts as an unexpected foil to sku5 in microgravity."
+          "description": "A cortical microtubule plus-end tracking protein (partnering with EB1b) that regulates anisotropic cell expansion; its loss (spr1) acts as an unexpected foil to sku5 in microgravity.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -43281,7 +46173,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Paul (Researcher / Crew): (University of Florida, Principal Investigators): Architects of APEX-03-2 (TAGES-ISA), testing whether root-skewing genes actively govern spaceflight…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Anna-Lisa Paul & Dr. Robert J. Ferl",
+          "archetype": "scientist_crew",
+          "description": "(University of Florida, Principal Investigators): Architects of APEX-03-2 (TAGES-ISA), testing whether root-skewing genes actively govern spaceflight physiological adaptation rather…"
+        },
+        {
+          "name": "Brandon Califar, Natasha J. Sng, & Dr. Agata Zupanska",
+          "archetype": "scientist_crew",
+          "description": "(University of Florida, Lead Analysts & Co-Authors): Dissected the RNAlater-preserved 4d and 8d roots under stereoscopes, quantified root angles with JFilament, and mapped the sku5 vs.…"
+        },
+        {
+          "name": "Astronaut Barry \"Butch\" Wilmore",
+          "archetype": "scientist_crew",
+          "description": "(ISS Expedition 42): Unwrapped the cold-stowed Duvetyne plates on January 26, 2015, photographed the Veggie racks at 4d and 8d, and actuated the KFT tubes to lock in the orbital…"
+        },
+        {
+          "name": "SKU5 (AT4G12420)",
+          "archetype": "photoreceptor",
+          "description": "A glycosylphosphatidylinositol-anchored (GPI-AP) multi-copper oxidase-like protein seated in plasma membrane \"lipid raft\" nanodomains and the cell wall—a molecular sentinel linking…"
+        },
+        {
+          "name": "SPIRAL1 (SPR1)",
+          "archetype": "photoreceptor",
+          "description": "A cortical microtubule plus-end tracking protein (partnering with EB1b) that regulates anisotropic cell expansion; its loss (spr1) acts as an unexpected foil to sku5 in microgravity."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Dormancy in the Dark",
+          "page_range": "1–9–10",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Dr. Paul",
+            "SKU5",
+            "SPIRAL1"
+          ],
+          "summary": "For decades, botanists swore roots skewed because gravity dragged them against the agar. Then spaceflight proved roots curve even when weightless.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-29/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act II: The Lipid-Raft Alarm",
+          "page_range": "11–21–22",
+          "start_page_index": 7,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "SPIRAL1",
+            "Dr. Paul",
+            "SKU5"
+          ],
+          "summary": "The UF ICBR NextSeq500 sequencing core.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-29/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Two Roads Through Weightlessness",
+          "page_range": "23–24–32",
+          "start_page_index": 14,
+          "lead_scene": "cytoskeleton_wall",
+          "cast_symbols": [
+            "SKU5",
+            "SPIRAL1",
+            "Dr. Paul"
+          ],
+          "summary": "Side-by-side comparison of the 70.3% context-unique sku5 DEGs against the 63 core DEGs shared across Col-0/spr1.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-29/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 30,
@@ -43976,35 +46958,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Ulm",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(University of Freiburg & Biological Research Center, Szeged): Senior investigators who drove the ProHY5:Luc+ genetic screen to uncover how plants tell low-dose UV-B signals apart from lethal radiation damage."
+          "description": "(University of Freiburg & Biological Research Center, Szeged): Senior investigators who drove the ProHY5:Luc+ genetic screen to uncover how plants tell low-dose UV-B signals apart from lethal radiation damage.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Jean-Jacques Favory, Agnieszka Stec, Henriette Gruber, Luca Rizzini, Attila Oravecz, & Markus Funk",
           "symbol": "Jean-Jacques…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(University of Freiburg, Co-First & Lead Researchers): Mapped the cop1 and uvr8 alleles, ran the 1 h/6 h/96 h ATH1 microarray time course, and captured the 5-minute UVR8–COP1 nuclear handshake."
+          "description": "(University of Freiburg, Co-First & Lead Researchers): Mapped the cop1 and uvr8 alleles, ran the 1 h/6 h/96 h ATH1 microarray time course, and captured the 5-minute UVR8–COP1 nuclear handshake.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Catherine Cloix & Dr. Gareth I. Jenkins",
           "symbol": "Catherine…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(University of Glasgow): Provided UVR8 chromatin and molecular tools showing UVR8 sits constitutively on the HY5 promoter."
+          "description": "(University of Glasgow): Provided UVR8 chromatin and molecular tools showing UVR8 sits constitutively on the HY5 promoter.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Andreas Albert & Harald K. Seidlitz",
           "symbol": "Andreas…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(Helmholtz Zentrum München): Operated the full-spectrum sun simulators testing whether UVR8–COP1 acclimation actually saves plants in realistic sunlight."
+          "description": "(Helmholtz Zentrum München): Operated the full-spectrum sun simulators testing whether UVR8–COP1 acclimation actually saves plants in realistic sunlight.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "UVR8 (47 kDa, 440 aa) & COP1 (E3 Ubiquitin Ligase)",
           "symbol": "UVR8",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "The seven-bladed β-propeller UV-B sensor and its multifunctional partner—normally a repressor that degrades HY5 in visible light, but flipped into a UV-B survival ally the instant UVR8 locks onto COP1's WD40 domain."
+          "description": "The seven-bladed β-propeller UV-B sensor and its multifunctional partner—normally a repressor that degrades HY5 in visible light, but flipped into a UV-B survival ally the instant UVR8 locks onto COP1's WD40 domain.",
+          "archetype": "guardian_repair"
         }
       ],
       "key_metrics": [
@@ -44112,7 +47099,94 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Ulm (Researcher / Crew): (University of Freiburg & Biological Research Center, Szeged): Senior investigators who drove the ProHY5:Luc+ genetic screen to uncover how plants tell…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Roman Ulm & Dr. Ferenc Nagy",
+          "archetype": "scientist_crew",
+          "description": "(University of Freiburg & Biological Research Center, Szeged): Senior investigators who drove the ProHY5:Luc+ genetic screen to uncover how plants tell low-dose UV-B signals apart from…"
+        },
+        {
+          "name": "Jean-Jacques Favory, Agnieszka Stec, Henriette…",
+          "archetype": "scientist_crew",
+          "description": "(University of Freiburg, Co-First & Lead Researchers): Mapped the cop1 and uvr8 alleles, ran the 1 h/6 h/96 h ATH1 microarray time course, and captured the 5-minute UVR8–COP1 nuclear…"
+        },
+        {
+          "name": "Catherine Cloix & Dr. Gareth I. Jenkins",
+          "archetype": "scientist_crew",
+          "description": "(University of Glasgow): Provided UVR8 chromatin and molecular tools showing UVR8 sits constitutively on the HY5 promoter."
+        },
+        {
+          "name": "Andreas Albert & Harald K. Seidlitz",
+          "archetype": "guardian_repair",
+          "description": "(Helmholtz Zentrum München): Operated the full-spectrum sun simulators testing whether UVR8–COP1 acclimation actually saves plants in realistic sunlight."
+        },
+        {
+          "name": "UVR8 (47 kDa, 440 aa) & COP1 (E3 Ubiquitin Ligase)",
+          "archetype": "guardian_repair",
+          "description": "The seven-bladed β-propeller UV-B sensor and its multifunctional partner—normally a repressor that degrades HY5 in visible light, but flipped into a UV-B survival ally the instant UVR8…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Filtering the Invisible Spectrum",
+          "page_range": "1–8–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Dr. Ulm",
+            "UVR8"
+          ],
+          "summary": "Orbit strips away Earth's atmosphere—and its ozone shield. Before plants can survive beyond it, we have to know how they read a single sliver of ultraviolet light.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-30/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Filtering the Invisible Spectrum",
+          "page_range": "10–21–22",
+          "start_page_index": 7,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Dr. Ulm",
+            "UVR8"
+          ],
+          "summary": "Western blot (Figure 3C) confirms 47 kDa UVR8 protein levels are unchanged in cop1-4 and hy5-215.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-30/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Armor for Harsh Light",
+          "page_range": "23–24–32",
+          "start_page_index": 14,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Dr. Ulm",
+            "UVR8"
+          ],
+          "summary": "Catherine Cloix and Gareth Jenkins review the UVR8 chromatin-association data (Supplementary Figure S3): UVR8 binds the HY5 locus even in cop1-4, proving COP1 isn't…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-30/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 31,
@@ -44807,35 +47881,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Leubner-Metzger",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Royal Holloway, University of London): Seed physiologists leading the scientific arm of 'Rocket Science', testing whether six months of dry cabin stowage silently ages seeds before they ever taste water."
+          "description": "(Royal Holloway, University of London): Seed physiologists leading the scientific arm of 'Rocket Science', testing whether six months of dry cabin stowage silently ages seeds before they ever taste water.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Fabian B. Haas & Dr. Stefan A. Rensing",
           "symbol": "Fabian B.…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(University of Marburg): Bioinformaticians who built the de novo Eruca sativa reference transcriptome (26,234 transcripts) and traced the 73% overlap between spaceflight and accelerated ageing."
+          "description": "(University of Marburg): Bioinformaticians who built the de novo Eruca sativa reference transcriptome (26,234 transcripts) and traced the 73% overlap between spaceflight and accelerated ageing.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Safina Khan, Laura Bowden, Michael Ignatz, Eugenia M. A. Enfissi, & Paul D. Fraser",
           "symbol": "Safina Khan…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "(Royal Holloway & University of London): Measured germination kinetics (TR/ER), solute leakage (EC), and seedling carotenoids, tocopherols, and chlorophyll."
+          "description": "(Royal Holloway & University of London): Measured germination kinetics (TR/ER), solute leakage (EC), and seedling carotenoids, tocopherols, and chlorophyll.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Frances Gawthrop & Alistair Griffiths",
           "symbol": "Frances…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(Tozer Seeds Ltd. & Royal Horticultural Society): Supplied TZ 5007 rocket seed and coordinated the >5,000-school UK citizen-science germination rollout."
+          "description": "(Tozer Seeds Ltd. & Royal Horticultural Society): Supplied TZ 5007 rocket seed and coordinated the >5,000-school UK citizen-science germination rollout.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Astronaut Tim Peake",
           "symbol": "Astronaut Tim…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(ESA / UK Space Agency, Principia Mission): Custodied the 2 kg blue-packet seed payload aboard the ISS during its six-month orbital stay."
+          "description": "(ESA / UK Space Agency, Principia Mission): Custodied the 2 kg blue-packet seed payload aboard the ISS during its six-month orbital stay.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -44941,7 +48020,94 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Leubner-Metzger (Researcher / Crew): (Royal Holloway, University of London): Seed physiologists leading the scientific arm of 'Rocket Science', testing whether six months of dry cabin stowage…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Gerhard Leubner-Metzger & Jake O. Chandler",
+          "archetype": "scientist_crew",
+          "description": "(Royal Holloway, University of London): Seed physiologists leading the scientific arm of 'Rocket Science', testing whether six months of dry cabin stowage silently ages seeds before…"
+        },
+        {
+          "name": "Fabian B. Haas & Dr. Stefan A. Rensing",
+          "archetype": "scientist_crew",
+          "description": "(University of Marburg): Bioinformaticians who built the de novo Eruca sativa reference transcriptome (26,234 transcripts) and traced the 73% overlap between spaceflight and…"
+        },
+        {
+          "name": "Safina Khan, Laura Bowden, Michael Ignatz, Eugenia M.…",
+          "archetype": "photoreceptor",
+          "description": "(Royal Holloway & University of London): Measured germination kinetics (TR/ER), solute leakage (EC), and seedling carotenoids, tocopherols, and chlorophyll."
+        },
+        {
+          "name": "Frances Gawthrop & Alistair Griffiths",
+          "archetype": "photoreceptor",
+          "description": "(Tozer Seeds Ltd. & Royal Horticultural Society): Supplied TZ 5007 rocket seed and coordinated the >5,000-school UK citizen-science germination rollout."
+        },
+        {
+          "name": "Astronaut Tim Peake",
+          "archetype": "scientist_crew",
+          "description": "(ESA / UK Space Agency, Principia Mission): Custodied the 2 kg blue-packet seed payload aboard the ISS during its six-month orbital stay."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Two Kilograms in Blue Foil",
+          "page_range": "1–8–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "OSD-301",
+            "ISS"
+          ],
+          "summary": "Not every plant experiment needs LEDs or hydroponics. Sometimes the hardest question in space biology is simpler: what happens to a seed while it's just waiting to…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-31/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Two Kilograms in Blue Foil",
+          "page_range": "10–21–22",
+          "start_page_index": 7,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "OSD-301",
+            "ISS"
+          ],
+          "summary": "The dose-response curve (Figure 2B) splits apart.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-31/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Protecting the Seed Vaults of Orbit",
+          "page_range": "23–24–32",
+          "start_page_index": 14,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "OSD-301",
+            "ISS"
+          ],
+          "summary": "Leubner-Metzger and Fraser trace the mission takeaway for future Moon and Mars voyages: six months in LEO barely dents total viability, but multi-year deep-space…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-31/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 32,
@@ -45636,35 +48802,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Herranz",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Centro de Investigaciones Biológicas Margarita Salas [CIB-CSIC], Madrid): Principal investigators of the Spanish Seedling Growth team, testing how ribosome biogenesis—the cell's most energy-intensive factory—responds…"
+          "description": "(Centro de Investigaciones Biológicas Margarita Salas [CIB-CSIC], Madrid): Principal investigators of the Spanish Seedling Growth team, testing how ribosome biogenesis—the cell's most energy-intensive factory—responds…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Aránzazu Manzano & Alicia Villacampa",
           "symbol": "Aránzazu…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(CIB-CSIC, Co-First Authors): Executed the Tropi cassette ground runs, dissected the 18 RNA-seq transcriptomes, and built the nuc1-2 protein–protein interaction networks."
+          "description": "(CIB-CSIC, Co-First Authors): Executed the Tropi cassette ground runs, dissected the 18 RNA-seq transcriptomes, and built the nuc1-2 protein–protein interaction networks.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Julio Sáez-Vásquez",
           "symbol": "Dr. Sáez-Vásquez",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(CNRS / Université de Perpignan): Nucleolin specialist who decoded the antagonistic balance between NUC1 and NUC2 in 45S rDNA chromatin and pre-rRNA processing."
+          "description": "(CNRS / Université de Perpignan): Nucleolin specialist who decoded the antagonistic balance between NUC1 and NUC2 in 45S rDNA chromatin and pre-rRNA processing.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. John Z. Kiss",
           "symbol": "Dr. Z.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(University of North Carolina–Greensboro): U.S. Seedling Growth PI linking red-light photostimulation to meristematic competence."
+          "description": "(University of North Carolina–Greensboro): U.S. Seedling Growth PI linking red-light photostimulation to meristematic competence.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "NUC1 & NUC2",
           "symbol": "NUC1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Arabidopsis's duplicated nucleolin proteins—unlike animals and yeast, which have only one. NUC1 drives everyday ribosome synthesis and suppresses NUC2; NUC2 steps in as a stress-responsive backup when NUC1 fails or the…"
+          "description": "Arabidopsis's duplicated nucleolin proteins—unlike animals and yeast, which have only one. NUC1 drives everyday ribosome synthesis and suppresses NUC2; NUC2 steps in as a stress-responsive backup when NUC1 fails or the…",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -45770,7 +48941,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Herranz (Researcher / Crew): (Centro de Investigaciones Biológicas Margarita Salas [CIB-CSIC], Madrid): Principal investigators of the Spanish Seedling Growth team, testing how…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Raúl Herranz & Dr. F. Javier Medina",
+          "archetype": "scientist_crew",
+          "description": "(Centro de Investigaciones Biológicas Margarita Salas [CIB-CSIC], Madrid): Principal investigators of the Spanish Seedling Growth team, testing how ribosome biogenesis—the cell's most…"
+        },
+        {
+          "name": "Aránzazu Manzano & Alicia Villacampa",
+          "archetype": "scientist_crew",
+          "description": "(CIB-CSIC, Co-First Authors): Executed the Tropi cassette ground runs, dissected the 18 RNA-seq transcriptomes, and built the nuc1-2 protein–protein interaction networks."
+        },
+        {
+          "name": "Dr. Julio Sáez-Vásquez",
+          "archetype": "scientist_crew",
+          "description": "(CNRS / Université de Perpignan): Nucleolin specialist who decoded the antagonistic balance between NUC1 and NUC2 in 45S rDNA chromatin and pre-rRNA processing."
+        },
+        {
+          "name": "Dr. John Z. Kiss",
+          "archetype": "scientist_crew",
+          "description": "(University of North Carolina–Greensboro): U.S. Seedling Growth PI linking red-light photostimulation to meristematic competence."
+        },
+        {
+          "name": "NUC1 & NUC2",
+          "archetype": "photoreceptor",
+          "description": "Arabidopsis's duplicated nucleolin proteins—unlike animals and yeast, which have only one. NUC1 drives everyday ribosome synthesis and suppresses NUC2; NUC2 steps in as a…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Before the Centrifuge Spins",
+          "page_range": "1–8–9",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "Dr. Herranz",
+            "Dr. Sáez-Vásquez",
+            "Dr. Z."
+          ],
+          "summary": "In orbit, every mutant slot on a centrifuge is precious. Before you fly nucleolin mutants to the Space Station, you have to know what Earth's gravity and a simple…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-32/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Before the Centrifuge Spins",
+          "page_range": "10–21–22",
+          "start_page_index": 7,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Dr. Z.",
+            "NUC1",
+            "Dr. Herranz"
+          ],
+          "summary": "When nuc2-2 knocks out NUC2, seedlings look normal on the outside—until red light asks the ribosome factory to accelerate.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-32/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Baseline That Saves Orbit",
+          "page_range": "23–24–32",
+          "start_page_index": 14,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Dr. Herranz",
+            "Dr. Sáez-Vásquez",
+            "Dr. Z."
+          ],
+          "summary": "Team roundtable in Madrid.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-32/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 33,
@@ -46465,35 +49726,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Alicia…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(CIB-CSIC, Madrid, Co-First Authors): Dissected the FixBox-preserved root meristems under confocal and electron microscopes and mapped the hormonal and organellar split between μg and 0.34 g."
+          "description": "(CIB-CSIC, Madrid, Co-First Authors): Dissected the FixBox-preserved root meristems under confocal and electron microscopes and mapped the hormonal and organellar split between μg and 0.34 g.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Aránzazu Manzano, Dr. Raúl Herranz, & Dr. F. Javier Medina",
           "symbol": "Aránzazu…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(CIB-CSIC, Madrid): Led the Seedling Growth (SG2/SG3) flight architecture, FixBox deployment, and nucleolar-activity analysis."
+          "description": "(CIB-CSIC, Madrid): Led the Seedling Growth (SG2/SG3) flight architecture, FixBox deployment, and nucleolar-activity analysis.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Joshua P. Vandenbrink & Dr. John Z. Kiss",
           "symbol": "Dr. P.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Louisiana Tech University & UNC–Greensboro): U.S. Seedling Growth collaborators who cross-compared OSD-314 red-light data against OSD-251 (GLDS-251) blue-light fractional gravity runs."
+          "description": "(Louisiana Tech University & UNC–Greensboro): U.S. Seedling Growth collaborators who cross-compared OSD-314 red-light data against OSD-251 (GLDS-251) blue-light fractional gravity runs.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "FixBox",
           "symbol": "FixBox",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The orbital aldehyde-fixation device built for EMCS cassettes, preserving intact root meristems and nucleoli at 4°C until Dragon return."
+          "description": "The orbital aldehyde-fixation device built for EMCS cassettes, preserving intact root meristems and nucleoli at 4°C until Dragon return.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "AtWRKY Family (13 Upregulated TFs)",
           "symbol": "AtWRKY",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "The multifunctional transcription-factor switches (WRKY38 through WRKY75) that wake up at Mars 0.34 g to steer stress acclimation."
+          "description": "The multifunctional transcription-factor switches (WRKY38 through WRKY75) that wake up at Mars 0.34 g to steer stress acclimation.",
+          "archetype": "omics_sentinel"
         }
       ],
       "key_metrics": [
@@ -46601,7 +49867,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Alicia… (Researcher / Crew): (CIB-CSIC, Madrid, Co-First Authors): Dissected the FixBox-preserved root meristems under confocal and electron microscopes and mapped the hormonal and…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Alicia Villacampa & Dr. Malgorzata Ciska",
+          "archetype": "scientist_crew",
+          "description": "(CIB-CSIC, Madrid, Co-First Authors): Dissected the FixBox-preserved root meristems under confocal and electron microscopes and mapped the hormonal and organellar split between μg and…"
+        },
+        {
+          "name": "Aránzazu Manzano, Dr. Raúl Herranz, & Dr. F. Javier…",
+          "archetype": "scientist_crew",
+          "description": "(CIB-CSIC, Madrid): Led the Seedling Growth (SG2/SG3) flight architecture, FixBox deployment, and nucleolar-activity analysis."
+        },
+        {
+          "name": "Dr. Joshua P. Vandenbrink & Dr. John Z. Kiss",
+          "archetype": "scientist_crew",
+          "description": "(Louisiana Tech University & UNC–Greensboro): U.S. Seedling Growth collaborators who cross-compared OSD-314 red-light data against OSD-251 (GLDS-251) blue-light fractional gravity runs."
+        },
+        {
+          "name": "FixBox",
+          "archetype": "omics_sentinel",
+          "description": "The orbital aldehyde-fixation device built for EMCS cassettes, preserving intact root meristems and nucleoli at 4°C until Dragon return."
+        },
+        {
+          "name": "AtWRKY Family (13 Upregulated TFs)",
+          "archetype": "omics_sentinel",
+          "description": "The multifunctional transcription-factor switches (WRKY38 through WRKY75) that wake up at Mars 0.34 g to steer stress acclimation."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Two Gravities in One Centrifuge",
+          "page_range": "1–8–9",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "Dr. P.",
+            "FixBox",
+            "AtWRKY"
+          ],
+          "summary": "We know what weightlessness does to a root. We know what Earth's 1g does. Between them lies 0.34 g—and no one knew if Mars gravity is just 'mild microgravity' or a…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-33/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Two Gravities in One Centrifuge",
+          "page_range": "10–21–22",
+          "start_page_index": 7,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "AtWRKY",
+            "Dr. P.",
+            "FixBox"
+          ],
+          "summary": "Venn diagrams (Figure 2B) reveal the shock: across all four FLT vs.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-33/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Farming on the Red Planet",
+          "page_range": "23–24–32",
+          "start_page_index": 14,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "FixBox",
+            "AtWRKY",
+            "Dr. P."
+          ],
+          "summary": "Herranz and Medina synthesize the blueprint for Martian greenhouses: 0.34 g provides enough gravity vector for roots to orient (Figure 6B) and keeps organelles…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-33/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 34,
@@ -48053,42 +51409,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. B.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Principal Investigator, UC Davis) — Veteran DNA repair geneticist who designed the experiment and framed the central question: when a relativistic iron nucleus tears through a seedling, does the plant only hear broken…"
+          "description": "(Principal Investigator, UC Davis) — Veteran DNA repair geneticist who designed the experiment and framed the central question: when a relativistic iron nucleus tears through a seedling, does the plant only hear broken…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Victor Missirian & Phillip A. Conklin",
           "symbol": "Victor…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(Co-First Authors, UC Davis) — Bioinformaticians and experimentalists who filtered out circadian noise (586 circadian + 685 diurnal transcripts), clustered the 44-array time course, and uncovered the shock overlap…"
+          "description": "(Co-First Authors, UC Davis) — Bioinformaticians and experimentalists who filtered out circadian noise (586 circadian + 685 diurnal transcripts), clustered the 44-array time course, and uncovered the shock overlap…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Dr. Kevin M. Culligan & Neil D. Huefner",
           "symbol": "Dr. M.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(University of New Hampshire & UC Davis) — The beamline hands at BNL who executed the 100 Gy gamma and 30 Gy 56Fe irradiations, waited out the 30-minute post-beam deactivation in the lighted hood, and extracted the…"
+          "description": "(University of New Hampshire & UC Davis) — The beamline hands at BNL who executed the 100 Gy gamma and 30 Gy 56Fe irradiations, waited out the 30-minute post-beam deactivation in the lighted hood, and extracted the…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Adam Rusek, Richard Sautkaulis & Dr. Betsy Sutherland",
           "symbol": "Dr. Rusek",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(BNL / NSRL Staff) — Accelerator physicists and radiation biologists at Brookhaven who steered the 1 GeV/n 56Fe beam onto vertical agar plates."
+          "description": "(BNL / NSRL Staff) — Accelerator physicists and radiation biologists at Brookhaven who steered the 1 GeV/n 56Fe beam onto vertical agar plates.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "ATM (Ataxia Telangiectasia Mutated)",
           "symbol": "Ataxia Telangiectasia Mutated",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "— The nuclear sentinel kinase that sounds the alarm on DNA double-strand breaks (DSBs), driving Cluster B (424 DNA-metabolism transcripts) and Cluster C (349 late defense/chitin-response transcripts)."
+          "description": "— The nuclear sentinel kinase that sounds the alarm on DNA double-strand breaks (DSBs), driving Cluster B (424 DNA-metabolism transcripts) and Cluster C (349 late defense/chitin-response transcripts).",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Peroxisome & Proteasome Crew (PEX11c–e, FIS1b, DRP3a, Beta-Oxidation & Leucine Catabolism Enzymes)",
           "symbol": "PEX11c–e",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "— The ATM-independent emergency scavengers of Cluster A (1,357 transcripts) who wake up 1.5 h after 56Fe impact believing dawn never came."
+          "description": "— The ATM-independent emergency scavengers of Cluster A (1,357 transcripts) who wake up 1.5 h after 56Fe impact believing dawn never came.",
+          "archetype": "guardian_repair"
         }
       ],
       "key_metrics": [
@@ -48195,7 +51557,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. B. (Researcher / Crew): (Principal Investigator, UC Davis) — Veteran DNA repair geneticist who designed the experiment and framed the central question: when a relativistic iron…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Anne B. Britt",
+          "archetype": "scientist_crew",
+          "description": "(Principal Investigator, UC Davis) — Veteran DNA repair geneticist who designed the experiment and framed the central question: when a relativistic iron nucleus tears through a…"
+        },
+        {
+          "name": "Victor Missirian & Phillip A. Conklin",
+          "archetype": "guardian_repair",
+          "description": "(Co-First Authors, UC Davis) — Bioinformaticians and experimentalists who filtered out circadian noise (586 circadian + 685 diurnal transcripts), clustered the 44-array time course…"
+        },
+        {
+          "name": "Dr. Kevin M. Culligan & Neil D. Huefner",
+          "archetype": "scientist_crew",
+          "description": "(University of New Hampshire & UC Davis) — The beamline hands at BNL who executed the 100 Gy gamma and 30 Gy 56Fe irradiations, waited out the 30-minute post-beam deactivation in the…"
+        },
+        {
+          "name": "Dr. Adam Rusek, Richard Sautkaulis & Dr. Betsy…",
+          "archetype": "scientist_crew",
+          "description": "(BNL / NSRL Staff) — Accelerator physicists and radiation biologists at Brookhaven who steered the 1 GeV/n 56Fe beam onto vertical agar plates."
+        },
+        {
+          "name": "ATM (Ataxia Telangiectasia Mutated)",
+          "archetype": "guardian_repair",
+          "description": "The nuclear sentinel kinase that sounds the alarm on DNA double-strand breaks (DSBs), driving Cluster B (424 DNA-metabolism transcripts) and Cluster C (349 late defense/chitin-response…"
+        },
+        {
+          "name": "The Peroxisome & Proteasome Crew (PEX11c–e, FIS1b…",
+          "archetype": "scientist_crew",
+          "description": "The ATM-independent emergency scavengers of Cluster A (1,357 transcripts) who wake up 1.5 h after 56Fe impact believing dawn never came."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Two Kinds of Lightless Fire",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Dr. B.",
+            "Dr. M.",
+            "Dr. Rusek"
+          ],
+          "summary": "Brookhaven National Laboratory. To understand what cosmic rays do to a living plant beyond Earth's magnetosphere, you first have to split the radiation in two.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-34/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Two Kinds of Lightless Fire",
+          "page_range": "10–20",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Dr. Rusek",
+            "PEX11c–e",
+            "Dr. B."
+          ],
+          "summary": "Yet 15 additional DNA-metabolism genes—including LIG4 (NHEJ), XRCC1 (BER), XPC (NER), RAD23-3, and DRM2—ignite at 1.5 h only under HZE, many still firing even in…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-34/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Signal in the Wreckage",
+          "page_range": "21–32",
+          "start_page_index": 21,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Dr. B.",
+            "Dr. M.",
+            "Dr. Rusek"
+          ],
+          "summary": "Britt sketches an evolutionary timeline: plants never evolved in 30 Gy 56Fe beams, yet they carry ancient, modular stress programs—one for broken chromosomes, one…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-34/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 35,
@@ -49618,42 +53075,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Brandizzi",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Principal Investigator, Michigan State University) — ER-stress pioneer who designed the experiment to test whether the unfolded protein response (UPR) is required for plants to reprogram their transcriptomes in…"
+          "description": "(Principal Investigator, Michigan State University) — ER-stress pioneer who designed the experiment to test whether the unfolded protein response (UPR) is required for plants to reprogram their transcriptomes in…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Evan Angelos",
           "symbol": "Evan Angelos",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(First Author, Michigan State University) — Executed the SpaceX CRS-12 BRIC-PDFU launch preparations, tissue harvesting, and molecular characterization."
+          "description": "(First Author, Michigan State University) — Executed the SpaceX CRS-12 BRIC-PDFU launch preparations, tissue harvesting, and molecular characterization.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Dr. Dae Kwan Ko",
           "symbol": "Dr. Kwan",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Bioinformatician, Michigan State University) — Led the RNA-seq alignment, DESeq2 differential expression, and K-means clustering that uncovered the unexpected ground-versus-flight reversal."
+          "description": "(Bioinformatician, Michigan State University) — Led the RNA-seq alignment, DESeq2 differential expression, and K-means clustering that uncovered the unexpected ground-versus-flight reversal.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Starla Zemelis-Durfee",
           "symbol": "Starla…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(Researcher, Michigan State University) — Co-led the pre-launch sterilization, grid plating, and BRIC-PDFU integration at KSC."
+          "description": "(Researcher, Michigan State University) — Co-led the pre-launch sterilization, grid plating, and BRIC-PDFU integration at KSC.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "AtIRE1 (IRE1a/IRE1b) & bZIP60",
           "symbol": "IRE1a",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "— The ER-resident kinase/ribonuclease and its unconventionally spliced transcription factor (TF) partner, canonically tasked with resolving unfolded-protein buildup in the endoplasmic reticulum."
+          "description": "— The ER-resident kinase/ribonuclease and its unconventionally spliced transcription factor (TF) partner, canonically tasked with resolving unfolded-protein buildup in the endoplasmic reticulum.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "bZIP28",
           "symbol": "bZIP28",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "— The ER membrane-tethered transcription factor (plant homolog of mammalian ATF6) that teams up with bZIP60 during chemical ER stress—yet turns out to play an antagonistic tug-of-war with bZIP60 inside sealed BRIC-PDFU…"
+          "description": "— The ER membrane-tethered transcription factor (plant homolog of mammalian ATF6) that teams up with bZIP60 during chemical ER stress—yet turns out to play an antagonistic tug-of-war with bZIP60 inside sealed BRIC-PDFU…",
+          "archetype": "auxin_navigator"
         }
       ],
       "key_metrics": [
@@ -49759,7 +53222,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Brandizzi (Researcher / Crew): (Principal Investigator, Michigan State University) — ER-stress pioneer who designed the experiment to test whether the unfolded protein response (UPR) is…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Federica Brandizzi",
+          "archetype": "scientist_crew",
+          "description": "(Principal Investigator, Michigan State University) — ER-stress pioneer who designed the experiment to test whether the unfolded protein response (UPR) is required for plants to…"
+        },
+        {
+          "name": "Evan Angelos",
+          "archetype": "auxin_navigator",
+          "description": "(First Author, Michigan State University) — Executed the SpaceX CRS-12 BRIC-PDFU launch preparations, tissue harvesting, and molecular characterization."
+        },
+        {
+          "name": "Dr. Dae Kwan Ko",
+          "archetype": "scientist_crew",
+          "description": "(Bioinformatician, Michigan State University) — Led the RNA-seq alignment, DESeq2 differential expression, and K-means clustering that uncovered the unexpected ground-versus-flight…"
+        },
+        {
+          "name": "Starla Zemelis-Durfee",
+          "archetype": "scientist_crew",
+          "description": "(Researcher, Michigan State University) — Co-led the pre-launch sterilization, grid plating, and BRIC-PDFU integration at KSC."
+        },
+        {
+          "name": "AtIRE1 (IRE1a/IRE1b) & bZIP60",
+          "archetype": "auxin_navigator",
+          "description": "The ER-resident kinase/ribonuclease and its unconventionally spliced transcription factor (TF) partner, canonically tasked with resolving unfolded-protein buildup in the endoplasmic…"
+        },
+        {
+          "name": "bZIP28",
+          "archetype": "auxin_navigator",
+          "description": "The ER membrane-tethered transcription factor (plant homolog of mammalian ATF6) that teams up with bZIP60 during chemical ER stress—yet turns out to play an antagonistic tug-of-war…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Sealed in Aluminum Foil",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "Dr. Brandizzi",
+            "Evan Angelos",
+            "Dr. Kwan"
+          ],
+          "summary": "August 2017. Four black canisters ride SpaceX CRS-12 into orbit, carrying five genetic lines stripped of their cellular ER-stress alarms.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-35/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Sealed in Aluminum Foil",
+          "page_range": "10–20",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Dr. Kwan",
+            "IRE1a",
+            "bZIP28"
+          ],
+          "summary": "DESeq2 (adj.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-35/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Compensatory Pathways in Orbit",
+          "page_range": "21–32",
+          "start_page_index": 21,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "bZIP28",
+            "Dr. Brandizzi",
+            "Evan Angelos"
+          ],
+          "summary": "In microgravity, surface tension and random orientation press hypocotyls and petioles directly onto the sucrose-rich Phytagel, erasing the ground…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-35/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 36,
@@ -51184,42 +54742,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Su",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(First Author, University of Wisconsin–Madison) — Plant geneticist who engineered the APEX Growth Unit workflow, dissected the frozen RNAlater-fixed shoots and roots, and mapped the accession-specific monocot networks."
+          "description": "(First Author, University of Wisconsin–Madison) — Plant geneticist who engineered the APEX Growth Unit workflow, dissected the frozen RNAlater-fixed shoots and roots, and mapped the accession-specific monocot networks.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Patrick H. Masson",
           "symbol": "Dr. H.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Principal Investigator, University of Wisconsin–Madison) — Tropism and space-biology veteran leading APEX-06 to test whether conclusions from dicot Arabidopsis hold true in monocot grasses."
+          "description": "(Principal Investigator, University of Wisconsin–Madison) — Tropism and space-biology veteran leading APEX-06 to test whether conclusions from dicot Arabidopsis hold true in monocot grasses.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Howard G. Levine",
           "symbol": "Dr. G.",
           "role": "Researcher / Crew",
           "direction": "dual",
-          "description": "(Co-Author, NASA Kennedy Space Center) — Veteran spaceflight hardware and plant physiology specialist who helped bridge KSC ISSES ground controls and Veggie operations."
+          "description": "(Co-Author, NASA Kennedy Space Center) — Veteran spaceflight hardware and plant physiology specialist who helped bridge KSC ISSES ground controls and Veggie operations.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Scott Tingle",
           "symbol": "Scott Tingle",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(NASA Astronaut, ISS Expedition 55) — Unpacked the 12 APEX Growth Units on April 12, 2018, injected 90 mL of ½ MS medium into each showerhead port, and arranged them under Veggie LEDs."
+          "description": "(NASA Astronaut, ISS Expedition 55) — Unpacked the 12 APEX Growth Units on April 12, 2018, injected 90 mL of ½ MS medium into each showerhead port, and arranged them under Veggie LEDs.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Drs. Daniel Wood & Richard Amasino",
           "symbol": "Drs. Daniel…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(University of Wisconsin–Madison) — Provided the three Mediterranean-origin Brachypodium accessions (Bd21, Bd21-3, and Gaz8)."
+          "description": "(University of Wisconsin–Madison) — Provided the three Mediterranean-origin Brachypodium accessions (Bd21, Bd21-3, and Gaz8).",
+          "archetype": "photoreceptor"
         },
         {
           "name": "PHYA (Bradi1g10520) & PIF1 (Bradi5g21950)",
           "symbol": "PHYA",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "— The phytochrome/bHLH pair upregulated 5-fold and 7-fold in Bd21 flight shoots, driving down photosynthesis genes—while Gaz8 ignores them and fires 102 completely different transcription factors."
+          "description": "— The phytochrome/bHLH pair upregulated 5-fold and 7-fold in Bd21 flight shoots, driving down photosynthesis genes—while Gaz8 ignores them and fires 102 completely different transcription factors.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -51317,7 +54881,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Su (Researcher / Crew): (First Author, University of Wisconsin–Madison) — Plant geneticist who engineered the APEX Growth Unit workflow, dissected the frozen RNAlater-fixed…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Shih-Heng Su",
+          "archetype": "scientist_crew",
+          "description": "(First Author, University of Wisconsin–Madison) — Plant geneticist who engineered the APEX Growth Unit workflow, dissected the frozen RNAlater-fixed shoots and roots, and mapped the…"
+        },
+        {
+          "name": "Dr. Patrick H. Masson",
+          "archetype": "scientist_crew",
+          "description": "(Principal Investigator, University of Wisconsin–Madison) — Tropism and space-biology veteran leading APEX-06 to test whether conclusions from dicot Arabidopsis hold true in monocot…"
+        },
+        {
+          "name": "Dr. Howard G. Levine",
+          "archetype": "scientist_crew",
+          "description": "(Co-Author, NASA Kennedy Space Center) — Veteran spaceflight hardware and plant physiology specialist who helped bridge KSC ISSES ground controls and Veggie operations."
+        },
+        {
+          "name": "Scott Tingle",
+          "archetype": "scientist_crew",
+          "description": "(NASA Astronaut, ISS Expedition 55) — Unpacked the 12 APEX Growth Units on April 12, 2018, injected 90 mL of ½ MS medium into each showerhead port, and arranged them under Veggie LEDs."
+        },
+        {
+          "name": "Drs. Daniel Wood & Richard Amasino",
+          "archetype": "photoreceptor",
+          "description": "(University of Wisconsin–Madison) — Provided the three Mediterranean-origin Brachypodium accessions (Bd21, Bd21-3, and Gaz8)."
+        },
+        {
+          "name": "PHYA (Bradi1g10520) & PIF1 (Bradi5g21950)",
+          "archetype": "photoreceptor",
+          "description": "The phytochrome/bHLH pair upregulated 5-fold and 7-fold in Bd21 flight shoots, driving down photosynthesis genes—while Gaz8 ignores them and fires 102 completely different…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Teaching a Grass to Wait for Orbit",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "Dr. Su",
+            "Dr. H.",
+            "Dr. G."
+          ],
+          "summary": "April 2018. Almost every spaceflight transcriptome in history belonged to one dicot weed: Arabidopsis. Now, a monocot grass—cousin to wheat, barley, oats, and…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-36/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Teaching a Grass to Wait for Orbit",
+          "page_range": "10–20",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "Dr. G.",
+            "Scott Tingle",
+            "PHYA"
+          ],
+          "summary": "Venn diagrams (Fig.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-36/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Designing Crops for Beyond Low Earth Orbit",
+          "page_range": "21–32",
+          "start_page_index": 21,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "PHYA",
+            "Dr. Su",
+            "Dr. H."
+          ],
+          "summary": "Su compares APEX-06 (Veggie, continuous light, foam + Nitex mesh) with Kwon et al.'s BRIC Arabidopsis study (total darkness, agar): root-hair length flips from…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-36/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 37,
@@ -52721,35 +56380,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. R.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(First Author, AMENTUM Services Inc. / LASSO, KSC) — Microbial ecologist who led the harvesting, qPCR tracking, 16S bioinformatics, and discovery that stripping native seed microbes can backfire against pathogen…"
+          "description": "(First Author, AMENTUM Services Inc. / LASSO, KSC) — Microbial ecologist who led the harvesting, qPCR tracking, 16S bioinformatics, and discovery that stripping native seed microbes can backfire against pathogen…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Christina L. M. Khodadad & Mary E. Hummerick",
           "symbol": "Dr. L.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(Co-Authors, AMENTUM / LASSO, KSC) — Space-crop food-safety specialists who designed the E. coli challenge and Veggie-linked microbiome comparisons."
+          "description": "(Co-Authors, AMENTUM / LASSO, KSC) — Space-crop food-safety specialists who designed the E. coli challenge and Veggie-linked microbiome comparisons.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Matthew W. Romeyn, Dr. Gioia D. Massa & Dr. Raymond M. Wheeler",
           "symbol": "Dr. W.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "(NASA KSC) — Space-agriculture leads overseeing the Outredgeous red Romaine lettuce crop-safety program for ISS crews."
+          "description": "(NASA KSC) — Space-agriculture leads overseeing the Outredgeous red Romaine lettuce crop-safety program for ISS crews.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Cory J. Spern, LaShelle E. Spencer, Jason A. Fischer, Aaron B. Curry, Jennifer L. Gooden & Gretchen J. Maldonado Vazquez",
           "symbol": "Cory J.…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "(KSC LASSO Team) — Executed horticulture, vapor sanitization, BeadRupter tissue disruption, and MiSeq library prep."
+          "description": "(KSC LASSO Team) — Executed horticulture, vapor sanitization, BeadRupter tissue disruption, and MiSeq library prep.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Native Seed Epiphytes (Bacillus, Massilia, Sphingomonas, Pantoea)",
           "symbol": "Bacillus",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "— The microscopic gatekeepers living on unsanitized seed coats—wiped out by chlorine gas before launch, or left intact to crowd out invaders."
+          "description": "— The microscopic gatekeepers living on unsanitized seed coats—wiped out by chlorine gas before launch, or left intact to crowd out invaders.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -52856,7 +56520,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. R. (Researcher / Crew): (First Author, AMENTUM Services Inc. / LASSO, KSC) — Microbial ecologist who led the harvesting, qPCR tracking, 16S bioinformatics, and discovery that…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Anirudha R. Dixit",
+          "archetype": "scientist_crew",
+          "description": "(First Author, AMENTUM Services Inc. / LASSO, KSC) — Microbial ecologist who led the harvesting, qPCR tracking, 16S bioinformatics, and discovery that stripping native seed microbes…"
+        },
+        {
+          "name": "Dr. Christina L. M. Khodadad & Mary E. Hummerick",
+          "archetype": "scientist_crew",
+          "description": "(Co-Authors, AMENTUM / LASSO, KSC) — Space-crop food-safety specialists who designed the E. coli challenge and Veggie-linked microbiome comparisons."
+        },
+        {
+          "name": "Dr. Matthew W. Romeyn, Dr. Gioia D. Massa & Dr.…",
+          "archetype": "scientist_crew",
+          "description": "(NASA KSC) — Space-agriculture leads overseeing the Outredgeous red Romaine lettuce crop-safety program for ISS crews."
+        },
+        {
+          "name": "Cory J. Spern, LaShelle E. Spencer, Jason A. Fischer…",
+          "archetype": "photoreceptor",
+          "description": "(KSC LASSO Team) — Executed horticulture, vapor sanitization, BeadRupter tissue disruption, and MiSeq library prep."
+        },
+        {
+          "name": "Escherichia coli ATCC 11775 (tracked via ycfR)",
+          "archetype": "photoreceptor",
+          "description": "The non-pathogenic surrogate for enterohemorrhagic O157:H7 testing whether a stray human bacterium can survive 28 days from seed to salad harvest."
+        },
+        {
+          "name": "The Native Seed Epiphytes (Bacillus, Massilia…",
+          "archetype": "photoreceptor",
+          "description": "The microscopic gatekeepers living on unsanitized seed coats—wiped out by chlorine gas before launch, or left intact to crowd out invaders."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Chlorine Requirement",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "Dr. R.",
+            "Dr. L.",
+            "Dr. W."
+          ],
+          "summary": "Every seed bound for the International Space Station must first pass through a cloud of chlorine gas. The goal is simple: keep hitchhiking pathogens off the crew's…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-37/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Chlorine Requirement",
+          "page_range": "10–20",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Dr. W.",
+            "Bacillus",
+            "Dr. R."
+          ],
+          "summary": "The team loads 100 16S V4 libraries (250-bp paired-end) onto the Illumina MiSeq, harvesting 16,518,574 raw reads—filtered through DADA2 and SILVA 132 to 3,713,493…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-37/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Smarter Sanitation for Space Farms",
+          "page_range": "21–32",
+          "start_page_index": 21,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "Dr. R.",
+            "Dr. L.",
+            "Dr. W."
+          ],
+          "summary": "Dixit sketches a new paradigm for NASA's Veggie and Advanced Plant Habitat teams: instead of scorched-earth sterilization alone, pair seed sanitization with…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-37/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 38,
@@ -54283,7 +58042,8 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "The…",
           "role": "Signal / Sensor",
           "direction": "dual",
-          "description": "0.5 mL concentrated HCl mixed with 30 mL 5% sodium hypochlorite bleach inside a 500 mL jar for 1 h, followed by 24 h laminar-hood off-gassing (75–100 seeds/batch). Reduces native surface load on mizuna from 1.0 CFU/seed…"
+          "description": "0.5 mL concentrated HCl mixed with 30 mL 5% sodium hypochlorite bleach inside a 500 mL jar for 1 h, followed by 24 h laminar-hood off-gassing (75–100 seeds/batch). Reduces native surface load on mizuna from 1.0 CFU/seed…",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -54491,7 +58251,99 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "The… (Signal / Sensor): 0.5 mL concentrated HCl mixed with 30 mL 5% sodium hypochlorite bleach inside a 500 mL jar for 1 h, followed by 24 h laminar-hood off-gassing (75–100…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Mizuna Mustard (Brassica rapa var. japonica)",
+          "archetype": "crop_cultivar",
+          "description": "A serrated-leaf brassica whose phyllosphere and rhizosphere host a 24.5% core microbiome (Fig. S3B) and a far steadier leaf community than red Romaine lettuce—yet one that allows E.…"
+        },
+        {
+          "name": "The Vapor-Phase Sanitization Protocol",
+          "archetype": "photoreceptor",
+          "description": "0.5 mL concentrated HCl mixed with 30 mL 5% sodium hypochlorite bleach inside a 500 mL jar for 1 h, followed by 24 h laminar-hood off-gassing (75–100 seeds/batch). Reduces native…"
+        },
+        {
+          "name": "E. coli ATCC 11775 (The Persistent Guest)",
+          "archetype": "photoreceptor",
+          "description": "Tracked via ycfR qPCR from T = 0 (4.3 × 10⁴ cells/seed on sanitized mizuna vs. 2.5 × 10⁴ cells/seed on unsanitized mizuna). Surges to 44% relative 16S abundance in both leaves and…"
+        },
+        {
+          "name": "The Unsanitized Leaf Watchers (Dyella & Rhodanobacter)",
+          "archetype": "photoreceptor",
+          "description": "Genera exclusive to unsanitized mizuna leaves, holding ground alongside >78% shared leaf taxa (PMC8532290)."
+        },
+        {
+          "name": "The Sanitized Leaf Colonists (Pandoraea & Sphingobium)",
+          "archetype": "photoreceptor",
+          "description": "Opportunistic genera exclusive to sanitized mizuna leaves after chlorine fuming clears the seed coat (PMC8532290)."
+        },
+        {
+          "name": "The Root Symbionts (Patescibacteria, Massilia…",
+          "archetype": "photoreceptor",
+          "description": "Belowground inhabitants of the Turface arcillite matrix where ~73% of root taxa are shared (13% exclusive to each sanitization state), and where unsanitized non-treated roots nearly…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Second Seed Jar",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "OSD-386",
+            "Ground Analog"
+          ],
+          "summary": "Same chamber. Same chlorine jar. Different host.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-38/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Second Seed Jar",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "OSD-386",
+            "Ground Analog"
+          ],
+          "summary": "A ghosted panel recalls Volume 37 (OSD-385): unsanitized red Romaine lettuce leaves clearing E.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-38/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Aftermath & Orbital Consequence",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "OSD-386",
+            "Ground Analog"
+          ],
+          "summary": "On the lab whiteboard, two columns compare 1.0 CFU/seed (unsanitized) vs.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-38/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 39,
@@ -55888,35 +59740,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Ten-day-old (VG VP-03) and eleven-day-old (BO NS-12) Arabidopsis seedlings riding inside dark Duvetyne-wrapped Petri plates Velcro-mounted to the inner wall of the FLEX payload (OSD-406)."
+          "description": "Ten-day-old (VG VP-03) and eleven-day-old (BO NS-12) Arabidopsis seedlings riding inside dark Duvetyne-wrapped Petri plates Velcro-mounted to the inner wall of the FLEX payload (OSD-406).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The sku5 Mutant",
           "symbol": "sku5",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "A root-skewing mutant in the WS background flown aboard Blue Origin NS-12, revealing altered intra-platform transcriptomic responses compared to wild-type WS (OSD-406)."
+          "description": "A root-skewing mutant in the WS background flown aboard Blue Origin NS-12, revealing altered intra-platform transcriptomic responses compared to wild-type WS (OSD-406).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Virgin Galactic VSS Unity (VP-03)",
           "symbol": "VSS Unity",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Air-launched suborbital spaceplane reaching 82.7 km on Dec 13, 2018—delivering a 4.5g ascent, 3 min microgravity, 3.5g descent, and a 9 min runway glide before rear-bay vehicle harvest (OSD-406)."
+          "description": "Air-launched suborbital spaceplane reaching 82.7 km on Dec 13, 2018—delivering a 4.5g ascent, 3 min microgravity, 3.5g descent, and a 9 min runway glide before rear-bay vehicle harvest (OSD-406).",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Blue Origin New Shepard (NS-12)",
           "symbol": "New Shepard",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Vertical-takeoff, vertical-landing rocket launching Dec 11, 2019—delivering a 3g ascent, 3 min microgravity, a sharp 5.7g re-entry spike, and 3g–3.5g parachute jolts before capsule recovery (33 min to RNAlater fixation)…"
+          "description": "Vertical-takeoff, vertical-landing rocket launching Dec 11, 2019—delivering a 3g ascent, 3 min microgravity, a sharp 5.7g re-entry spike, and 3g–3.5g parachute jolts before capsule recovery (33 min to RNAlater fixation)…",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "The Conserved Metabolic Core",
           "symbol": "The Conserved…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Carbon/nitrogen metabolism, branched-chain amino acid degradation (valine, leucine, isoleucine), and hypoxic response pathways—shared across suborbital rockets and atmospheric parabolic flights (PF2013, PF2015, F-104…"
+          "description": "Carbon/nitrogen metabolism, branched-chain amino acid degradation (valine, leucine, isoleucine), and hypoxic response pathways—shared across suborbital rockets and atmospheric parabolic flights (PF2013, PF2015, F-104…",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -56037,7 +59894,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "WS (Plant / Mutant Line): Ten-day-old (VG VP-03) and eleven-day-old (BO NS-12) Arabidopsis seedlings riding inside dark Duvetyne-wrapped Petri plates Velcro-mounted to the inner…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Wassilewskija (WS) & Col-0 Roots",
+          "archetype": "crop_cultivar",
+          "description": "Ten-day-old (VG VP-03) and eleven-day-old (BO NS-12) Arabidopsis seedlings riding inside dark Duvetyne-wrapped Petri plates Velcro-mounted to the inner wall of the FLEX payload…"
+        },
+        {
+          "name": "The sku5 Mutant",
+          "archetype": "auxin_navigator",
+          "description": "A root-skewing mutant in the WS background flown aboard Blue Origin NS-12, revealing altered intra-platform transcriptomic responses compared to wild-type WS (OSD-406)."
+        },
+        {
+          "name": "Virgin Galactic VSS Unity (VP-03)",
+          "archetype": "auxin_navigator",
+          "description": "Air-launched suborbital spaceplane reaching 82.7 km on Dec 13, 2018—delivering a 4.5g ascent, 3 min microgravity, 3.5g descent, and a 9 min runway glide before rear-bay vehicle harvest…"
+        },
+        {
+          "name": "Blue Origin New Shepard (NS-12)",
+          "archetype": "auxin_navigator",
+          "description": "Vertical-takeoff, vertical-landing rocket launching Dec 11, 2019—delivering a 3g ascent, 3 min microgravity, a sharp 5.7g re-entry spike, and 3g–3.5g parachute jolts before capsule…"
+        },
+        {
+          "name": "The Conserved Metabolic Core",
+          "archetype": "auxin_navigator",
+          "description": "Carbon/nitrogen metabolism, branched-chain amino acid degradation (valine, leucine, isoleucine), and hypoxic response pathways—shared across suborbital rockets and atmospheric…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Two Launchpads, One Question",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "WS",
+            "sku5",
+            "VSS Unity"
+          ],
+          "summary": "Three minutes of weightlessness. Two completely different ways to get there—and come back.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-39/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Two Launchpads, One Question",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "VSS Unity",
+            "New Shepard",
+            "WS"
+          ],
+          "summary": "Thawed overnight at 4°C, RNAlater-fixed seedlings are disentangled and roots are dissected cleanly from shoots.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-39/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Legacy & Next Orbit",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "WS",
+            "sku5",
+            "VSS Unity"
+          ],
+          "summary": "Three bulleted truths etched onto the mission slate:",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-39/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 40,
@@ -57406,21 +61353,24 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "VEG-03D",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "Mizuna mustard (91.6% overall emergence; fast-growing canopy that shaded neighbors and drank slightly more water), 'Outredgeous' red Romaine lettuce (83.3% overall emergence; late tip burn after Day 30–31), and…"
+          "description": "Mizuna mustard (91.6% overall emergence; fast-growing canopy that shaded neighbors and drank slightly more water), 'Outredgeous' red Romaine lettuce (83.3% overall emergence; late tip burn after Day 30–31), and…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Veggie SN 002 & the 25-Day Fan Anomaly",
           "symbol": "Veggie SN 002",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The veteran ORBITEC growth chamber (16 h / 8 h LEDs, Kevlar/Nomex pillows with 250 mL autoclaved arcillite + 7.5 g/L 18-6-8 100-day Nutricote). A fan malfunction pushed internal humidity to 100% for ~25 days, fogging…"
+          "description": "The veteran ORBITEC growth chamber (16 h / 8 h LEDs, Kevlar/Nomex pillows with 250 mL autoclaved arcillite + 7.5 g/L 18-6-8 100-day Nutricote). A fan malfunction pushed internal humidity to 100% for ~25 days, fogging…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "ISS Crew Cultivators (Joseph M. Acaba, Mark T. Vande Hei, Scott D. Tingle)",
           "symbol": "ISS",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "Tended the mixed pillows, wiped visible pillow-thread mold and harvested leaves with Pro-San organic-acid wipes, ate Harvests 1 and 3, and froze Harvests 2 and 4 plus 8 chamber swabs at -80°C in MELFI (OSD-412…"
+          "description": "Tended the mixed pillows, wiped visible pillow-thread mold and harvested leaves with Pro-San organic-acid wipes, ate Harvests 1 and 3, and froze Harvests 2 and 4 plus 8 chamber swabs at -80°C in MELFI (OSD-412…",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -57587,7 +61537,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "VEG-03D (Molecular Actor): Mizuna mustard (91.6% overall emergence; fast-growing canopy that shaded neighbors and drank slightly more water), 'Outredgeous' red Romaine lettuce…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Mixed-Crop Trio (VEG-03D)",
+          "archetype": "photoreceptor",
+          "description": "Mizuna mustard (91.6% overall emergence; fast-growing canopy that shaded neighbors and drank slightly more water), 'Outredgeous' red Romaine lettuce (83.3% overall emergence; late tip…"
+        },
+        {
+          "name": "Veggie SN 002 & the 25-Day Fan Anomaly",
+          "archetype": "photoreceptor",
+          "description": "The veteran ORBITEC growth chamber (16 h / 8 h LEDs, Kevlar/Nomex pillows with 250 mL autoclaved arcillite + 7.5 g/L 18-6-8 100-day Nutricote). A fan malfunction pushed internal…"
+        },
+        {
+          "name": "ISS Crew Cultivators (Joseph M. Acaba, Mark T. Vande…",
+          "archetype": "scientist_crew",
+          "description": "Tended the mixed pillows, wiped visible pillow-thread mold and harvested leaves with Pro-San organic-acid wipes, ate Harvests 1 and 3, and froze Harvests 2 and 4 plus 8 chamber swabs…"
+        },
+        {
+          "name": "The Water- & Wick-Borne Colonists (Burkholderia…",
+          "archetype": "photoreceptor",
+          "description": "Dominant 16S genera in VEG-03D wicks, arcillite substrate, and roots—seeded from ISS potable water, endophytes, or cabin air rather than soil (PMC8537831)."
+        },
+        {
+          "name": "The Persistent Four (Aspergillus spp., Fusarium…",
+          "archetype": "photoreceptor",
+          "description": "Culturable fungi recovered across swabs, wicks, substrates, leaves, and roots of VEG-03D, E, and F (PMC8537831)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Mixed Canopy",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "VEG-03D",
+            "Veggie SN 002",
+            "ISS"
+          ],
+          "summary": "Six pillows. Three species. One closed loop of air, water, and microbes.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-40/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Mixed Canopy",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "ISS",
+            "VEG-03D",
+            "Veggie SN 002"
+          ],
+          "summary": "3M Petrifilm (E.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-40/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Continuous Harvest Ahead",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Veggie SN 002",
+            "ISS",
+            "VEG-03D"
+          ],
+          "summary": "Mixed cropping works in Veggie, crops are microbiologically safe (E.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-40/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 41,
@@ -58931,21 +62971,24 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Veggie SN 001",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Newly installed on ISS and never previously operated—resulting in below-detection microbial counts on all interior bellows and fan outlet swabs (5/8 sites <DL) (PMC8537831)."
+          "description": "Newly installed on ISS and never previously operated—resulting in below-detection microbial counts on all interior bellows and fan outlet swabs (5/8 sites <DL) (PMC8537831).",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Mizuna Pillows SN01 & SN08",
           "symbol": "SN01",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The two VEG-03E pillows returned to Earth for full 16S spatial profiling (n = 12 samples on OSD-413), yielding 8.7 × 10⁷ and 2.5 × 10⁸ CFU/g root bacteria and the study's highest unique wick genus count (19 genera)…"
+          "description": "The two VEG-03E pillows returned to Earth for full 16S spatial profiling (n = 12 samples on OSD-413), yielding 8.7 × 10⁷ and 2.5 × 10⁸ CFU/g root bacteria and the study's highest unique wick genus count (19 genera)…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Red Romaine (OL) & \"Waldmann's Green\" (WG) Neighbors",
           "symbol": "OL",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Grown in the redesigned, grouped VEG-03E layout; OL leaves dropped to 5.7 × 10³ CFU/g (p ≤ 0.05 lower than D and F), while WG struggled with 62.5% germination and yielded only 1 harvest (2/4 healthy pillows)…"
+          "description": "Grown in the redesigned, grouped VEG-03E layout; OL leaves dropped to 5.7 × 10³ CFU/g (p ≤ 0.05 lower than D and F), while WG struggled with 62.5% germination and yielded only 1 harvest (2/4 healthy pillows)…",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -59106,7 +63149,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Veggie SN 001 (Plant / Mutant Line): Newly installed on ISS and never previously operated—resulting in below-detection microbial counts on all interior bellows and fan outlet swabs (5/8 sites…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Veggie SN 001 (The Unused Chamber)",
+          "archetype": "photoreceptor",
+          "description": "Newly installed on ISS and never previously operated—resulting in below-detection microbial counts on all interior bellows and fan outlet swabs (5/8 sites <DL) (PMC8537831)."
+        },
+        {
+          "name": "Mizuna Pillows SN01 & SN08",
+          "archetype": "crop_cultivar",
+          "description": "The two VEG-03E pillows returned to Earth for full 16S spatial profiling (n = 12 samples on OSD-413), yielding 8.7 × 10⁷ and 2.5 × 10⁸ CFU/g root bacteria and the study's highest…"
+        },
+        {
+          "name": "Red Romaine (OL) & \"Waldmann's Green\" (WG) Neighbors",
+          "archetype": "photoreceptor",
+          "description": "Grown in the redesigned, grouped VEG-03E layout; OL leaves dropped to 5.7 × 10³ CFU/g (p ≤ 0.05 lower than D and F), while WG struggled with 62.5% germination and yielded only 1…"
+        },
+        {
+          "name": "Novosphingobium, Staphylococcus, Nevskia & Spirosoma",
+          "archetype": "scientist_crew",
+          "description": "Signature bacterial genera in VEG-03E—including crew-linked Staphylococcus surging on one mizuna leaf and Nevskia/Spirosoma appearing in E while absent in F (PMC8537831)."
+        },
+        {
+          "name": "Exophiala spp. & Purpureocillium lilacinum",
+          "archetype": "photoreceptor",
+          "description": "Rare fungal finds in VEG-03E—Exophiala isolated exclusively from VEG-03E substrate, and Purpureocillium lilacinum recovered from E and F chamber swabs (PMC8537831)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: A Fresh Chamber",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "Veggie SN 001",
+            "SN01",
+            "OL"
+          ],
+          "summary": "Same seeds. Same ISS air and water. Brand-new walls.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-41/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: A Fresh Chamber",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "OL",
+            "Veggie SN 001",
+            "SN01"
+          ],
+          "summary": "3M Petrifilm (E.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-41/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Staggered Harvests & Next Door",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "SN01",
+            "OL",
+            "Veggie SN 001"
+          ],
+          "summary": "By staggering VEG-03E (2/6/18) and VEG-03F (2/9/18) across two Veggie units, astronauts enjoyed overlapping fresh harvests without waiting 59 days between trays.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-41/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 42,
@@ -60434,14 +64567,16 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "OL",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The centerpiece of OSD-414. Its leaves carried 6.1 × 10⁶ CFU/g bacteria (matching VEG-03D in SN 002, far above VEG-03E in SN 001), yet its roots yielded the lowest root bacterial counts of the entire trilogy (9.3 × 10⁶…"
+          "description": "The centerpiece of OSD-414. Its leaves carried 6.1 × 10⁶ CFU/g bacteria (matching VEG-03D in SN 002, far above VEG-03E in SN 001), yet its roots yielded the lowest root bacterial counts of the entire trilogy (9.3 × 10⁶…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Veteran Veggie SN 002",
           "symbol": "Veggie SN 002",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "On its second tour in this trilogy after VEG-03D. Its pillow surfaces recorded the highest bacterial (4.0 × 10⁶ CFU/swab) and fungal (4.0 × 10⁶ CFU/swab) surface loads of all three tech demos, with 7/8 sites positive…"
+          "description": "On its second tour in this trilogy after VEG-03D. Its pillow surfaces recorded the highest bacterial (4.0 × 10⁶ CFU/swab) and fungal (4.0 × 10⁶ CFU/swab) surface loads of all three tech demos, with 7/8 sites positive…",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -60602,7 +64737,89 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "OL (Molecular Actor): The centerpiece of OSD-414. Its leaves carried 6.1 × 10⁶ CFU/g bacteria (matching VEG-03D in SN 002, far above VEG-03E in SN 001), yet its roots yielded…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "'Outredgeous' Red Romaine (OL) in SN 002",
+          "archetype": "photoreceptor",
+          "description": "The centerpiece of OSD-414. Its leaves carried 6.1 × 10⁶ CFU/g bacteria (matching VEG-03D in SN 002, far above VEG-03E in SN 001), yet its roots yielded the lowest root bacterial…"
+        },
+        {
+          "name": "Veteran Veggie SN 002",
+          "archetype": "photoreceptor",
+          "description": "On its second tour in this trilogy after VEG-03D. Its pillow surfaces recorded the highest bacterial (4.0 × 10⁶ CFU/swab) and fungal (4.0 × 10⁶ CFU/swab) surface loads of all three…"
+        },
+        {
+          "name": "The SN 002 Chamber Residents (Enterobacter…",
+          "archetype": "photoreceptor",
+          "description": "Detected in both VEG-03D and VEG-03F (SN 002) yet absent from VEG-03E (SN 001), marking the persistent microbial signature of the older chamber (PMC8537831)."
+        },
+        {
+          "name": "The VEG-03F Cultured Specialists (Acidovorax…",
+          "archetype": "scientist_crew",
+          "description": "Bacterial genera isolated on TSA uniquely from VEG-03F wicks, substrates, and swabs (Table 3) (PMC8537831)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Three Days Behind SN 001",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "OL",
+            "Veggie SN 002"
+          ],
+          "summary": "Same crew. Same ISS air and water. Three days offset—and four years of chamber history.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-42/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Three Days Behind SN 001",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "OL",
+            "Veggie SN 002"
+          ],
+          "summary": "Red Romaine (OL) leaf APC in VEG-03F averages 6.1 × 10⁶ CFU/g—virtually identical to VEG-03D (6.9 × 10⁶ CFU/g, also in SN 002) and three orders of magnitude higher…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-42/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Beyond the Leafy Greens",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "OL",
+            "Veggie SN 002"
+          ],
+          "summary": "- Simultaneous multi-species cropping and staggered dual-unit harvests work on ISS.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-42/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 43,
@@ -61711,35 +65928,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Wild-type Arabidopsis (TAIR CS70000). Keeps its genome-wide cytosine methylation averages steady between Earth and orbit while selectively tuning 659 leaf and 765 root DMRs—guiding healthy green rosettes and negatively…"
+          "description": "Wild-type Arabidopsis (TAIR CS70000). Keeps its genome-wide cytosine methylation averages steady between Earth and orbit while selectively tuning 659 leaf and 765 root DMRs—guiding healthy green rosettes and negatively…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "elp2-5 (The Lost Compass)",
           "symbol": "elp2-5",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Mutant lacking Elongator Complex Subunit 2, an RNA Pol II co-factor linked to siRNA-directed CHH methylation, root development, and NPR1-mediated immunity. In microgravity, its roots coil randomly within 1 cm of the…"
+          "description": "Mutant lacking Elongator Complex Subunit 2, an RNA Pol II co-factor linked to siRNA-directed CHH methylation, root development, and NPR1-mediated immunity. In microgravity, its roots coil randomly within 1 cm of the…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "met1-7 (The Silent Rewriter)",
           "symbol": "met1-7",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Mutant lacking METHYLTRANSFERASE 1 (MET1), the direct CG maintenance enzyme. Visually, it mimics Col-0 in orbit—healthy leaves, extended roots, normal biomass—yet beneath the surface it rewires 226 leaf DEGs and 6,114…"
+          "description": "Mutant lacking METHYLTRANSFERASE 1 (MET1), the direct CG maintenance enzyme. Visually, it mimics Col-0 in orbit—healthy leaves, extended roots, normal biomass—yet beneath the surface it rewires 226 leaf DEGs and 6,114…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Astronauts Peggy Whitson & Shane Kimbrough",
           "symbol": "Astronauts…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Expedition 49/50 crew who unswaddled the light-tight Duvetyne-wrapped plates from 4°C stowage, slotted them vertically into ISS-Columbus Veggie, photographed them daily, and fixed the 11-day-old seedlings into…"
+          "description": "Expedition 49/50 crew who unswaddled the light-tight Duvetyne-wrapped plates from 4°C stowage, slotted them vertically into ISS-Columbus Veggie, photographed them daily, and fixed the 11-day-old seedlings into…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The UF Space Plants Team (Anna-Lisa Paul, Natasha Haveman, Brandon Califar, Robert J. Ferl)",
           "symbol": "UF",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Dissected leaves from roots under stereo-microscopes and co-sequenced 60% RNA-Seq with 40% bisulfite-converted DNA on 12 HiSeq 3000 lanes so the transcriptome's base diversity would stabilize the methylome reads."
+          "description": "Dissected leaves from roots under stereo-microscopes and co-sequenced 60% RNA-Seq with 40% bisulfite-converted DNA on 12 HiSeq 3000 lanes so the transcriptome's base diversity would stabilize the methylome reads.",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -61923,7 +66145,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Wild-type Arabidopsis (TAIR CS70000). Keeps its genome-wide cytosine methylation averages steady between Earth and orbit while selectively tuning 659 leaf…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Col-0 (The Balanced Navigator)",
+          "archetype": "crop_cultivar",
+          "description": "Wild-type Arabidopsis (TAIR CS70000). Keeps its genome-wide cytosine methylation averages steady between Earth and orbit while selectively tuning 659 leaf and 765 root DMRs—guiding…"
+        },
+        {
+          "name": "elp2-5 (The Lost Compass)",
+          "archetype": "epigenome_weaver",
+          "description": "Mutant lacking Elongator Complex Subunit 2, an RNA Pol II co-factor linked to siRNA-directed CHH methylation, root development, and NPR1-mediated immunity. In microgravity, its roots…"
+        },
+        {
+          "name": "met1-7 (The Silent Rewriter)",
+          "archetype": "epigenome_weaver",
+          "description": "Mutant lacking METHYLTRANSFERASE 1 (MET1), the direct CG maintenance enzyme. Visually, it mimics Col-0 in orbit—healthy leaves, extended roots, normal biomass—yet beneath the surface…"
+        },
+        {
+          "name": "Astronauts Peggy Whitson & Shane Kimbrough",
+          "archetype": "scientist_crew",
+          "description": "Expedition 49/50 crew who unswaddled the light-tight Duvetyne-wrapped plates from 4°C stowage, slotted them vertically into ISS-Columbus Veggie, photographed them daily, and fixed the…"
+        },
+        {
+          "name": "The UF Space Plants Team (Anna-Lisa Paul, Natasha…",
+          "archetype": "epigenome_weaver",
+          "description": "Dissected leaves from roots under stereo-microscopes and co-sequenced 60% RNA-Seq with 40% bisulfite-converted DNA on 12 HiSeq 3000 lanes so the transcriptome's base diversity would…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Swaddled Plates",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "Col-0",
+            "elp2-5",
+            "met1-7"
+          ],
+          "summary": "Cold dark (4°C).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-43/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Swaddled Plates",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "met1-7",
+            "UF",
+            "Col-0"
+          ],
+          "summary": "Return via Dragon splashdown to Long Beach, JSC, KSC, and Gainesville.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-43/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Two Pillars of Epigenetic Flight",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Col-0",
+            "elp2-5",
+            "met1-7"
+          ],
+          "summary": "Split-screen revelation: MET1 guards the leaf spaceflight transcriptome (226 DEGs, 6,114 DMRs), yet losing MET1 does not break root navigation or rosette vigor.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-43/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 44,
@@ -63032,35 +67344,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "EMCS",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Two centrifuge wheels spinning inside a single ISS-Columbus chamber. Sharing the exact same ~3,000 ppm CO₂ cabin air, radiation, and launch history, one rotor spins at 1g while the other rests in μg—isolating pure…"
+          "description": "Two centrifuge wheels spinning inside a single ISS-Columbus chamber. Sharing the exact same ~3,000 ppm CO₂ cabin air, radiation, and launch history, one rotor spins at 1g while the other rests in μg—isolating pure…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Col-0 Shoots (The Dual-Clock Seedlings)",
           "symbol": "Col-0 Shoots",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "27 seeds per gridded black PES membrane, hydrated in two staggered waves (4-day and 6-day harvests). Under 1g, their Day 4 and Day 6 transcriptomes march cleanly apart; in μg, that developmental separation flattens."
+          "description": "27 seeds per gridded black PES membrane, hydrated in two staggered waves (4-day and 6-day harvests). Under 1g, their Day 4 and Day 6 transcriptomes march cleanly apart; in μg, that developmental separation flattens.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "miR319c, miR398b-3p, and miR863-5p (The Plastid Silencers)",
           "symbol": "miR319c",
           "role": "Enzyme / Remodeler",
           "direction": "up",
-          "description": "Three microRNAs upregulated in microgravity whose predicted target genes drop in lockstep—38% of them encoding chloroplast- and plastid-localized enzymes and proteins."
+          "description": "Three microRNAs upregulated in microgravity whose predicted target genes drop in lockstep—38% of them encoding chloroplast- and plastid-localized enzymes and proteins.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Imara Y. Perera & Eric S. Land (NC State)",
           "symbol": "NC",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Paired PRR (OSD-437) with their earlier PS flight (OSD-223), proving that 577 genes (178 up, 399 down) respond reproducibly to microgravity across two separate missions—and revealing why comparing μg to Earth ground…"
+          "description": "Paired PRR (OSD-437) with their earlier PS flight (OSD-223), proving that 577 genes (178 up, 399 down) respond reproducibly to microgravity across two separate missions—and revealing why comparing μg to Earth ground…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Astronauts Mike Fossum & Kate Rubins / ARC & N-USOC Teams",
           "symbol": "ARC",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Crew and ground-control engineers (ERM-1 in Trondheim, ERM-2 at Ames) who ran the staggered remote hydrations and transferred 1g cassettes first into MELFI at -80°C."
+          "description": "Crew and ground-control engineers (ERM-1 in Trondheim, ERM-2 at Ames) who ran the staggered remote hydrations and transferred 1g cassettes first into MELFI at -80°C.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -63257,7 +67574,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "EMCS (Molecular Actor): Two centrifuge wheels spinning inside a single ISS-Columbus chamber. Sharing the exact same ~3,000 ppm CO₂ cabin air, radiation, and launch history, one…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The EMCS Twin Rotors (μg vs. Onboard 1g)",
+          "archetype": "guardian_repair",
+          "description": "Two centrifuge wheels spinning inside a single ISS-Columbus chamber. Sharing the exact same ~3,000 ppm CO₂ cabin air, radiation, and launch history, one rotor spins at 1g while the…"
+        },
+        {
+          "name": "Col-0 Shoots (The Dual-Clock Seedlings)",
+          "archetype": "crop_cultivar",
+          "description": "27 seeds per gridded black PES membrane, hydrated in two staggered waves (4-day and 6-day harvests). Under 1g, their Day 4 and Day 6 transcriptomes march cleanly apart; in μg, that…"
+        },
+        {
+          "name": "miR319c, miR398b-3p, and miR863-5p (The Plastid…",
+          "archetype": "guardian_repair",
+          "description": "Three microRNAs upregulated in microgravity whose predicted target genes drop in lockstep—38% of them encoding chloroplast- and plastid-localized enzymes and proteins."
+        },
+        {
+          "name": "Imara Y. Perera & Eric S. Land (NC State)",
+          "archetype": "guardian_repair",
+          "description": "Paired PRR (OSD-437) with their earlier PS flight (OSD-223), proving that 577 genes (178 up, 399 down) respond reproducibly to microgravity across two separate missions—and revealing…"
+        },
+        {
+          "name": "Astronauts Mike Fossum & Kate Rubins / ARC & N-USOC…",
+          "archetype": "scientist_crew",
+          "description": "Crew and ground-control engineers (ERM-1 in Trondheim, ERM-2 at Ames) who ran the staggered remote hydrations and transferred 1g cassettes first into MELFI at -80°C."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Twin-Rotor Chamber",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "EMCS",
+            "Col-0 Shoots",
+            "miR319c"
+          ],
+          "summary": "NASA Ames Research Center.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-44/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Twin-Rotor Chamber",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "miR319c",
+            "NC",
+            "ARC"
+          ],
+          "summary": "Novogene sequences 150 bp paired-end mRNA (17.42M–34.29M reads, 0.29%–1.37% rRNA) alongside a dedicated small-RNA (sRNA) fraction retained by the modified RNAqueous…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-44/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Flattened Clock",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "ARC",
+            "EMCS",
+            "Col-0 Shoots"
+          ],
+          "summary": "Day 4 vs.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-44/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 45,
@@ -64366,35 +68773,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "10084",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "High-titanium (5–7 wt.% TiO₂), heavily space-weathered regolith rich in micrometeorite agglutinates (30–52 vol.% across lunar samples) and nanophase metallic iron (Fe⁰). Hydrophobic at first touch, it triggered the…"
+          "description": "High-titanium (5–7 wt.% TiO₂), heavily space-weathered regolith rich in micrometeorite agglutinates (30–52 vol.% across lunar samples) and nanophase metallic iron (Fe⁰). Hydrophobic at first touch, it triggered the…",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Apollo 12 (12070, The Submature Dust)",
           "symbol": "12070",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Also hydrophobic until actively stirred with 0.125× MS nutrient solution; yielded an intermediate 265 DEGs."
+          "description": "Also hydrophobic until actively stirred with 0.125× MS nutrient solution; yielded an intermediate 265 DEGs.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Apollo 17 (70051, The Immature Dust)",
           "symbol": "70051",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Shorter lunar surface exposure, high-Ti (5–7 wt.% TiO₂), yet wetted cleanly by capillary action like JSC-1A—producing the mildest site-level transcriptome (113 DEGs)."
+          "description": "Shorter lunar surface exposure, high-Ti (5–7 wt.% TiO₂), yet wetted cleanly by capillary action like JSC-1A—producing the mildest site-level transcriptome (113 DEGs).",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "JSC-1A (The Terrestrial Mirror)",
           "symbol": "JSC-1A",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Volcanic-glass lunar simulant (1.85 wt.% TiO₂, containing Fe³⁺ magnetite/chromite rather than lunar Fe⁰ nanophase iron). Sixteen uniform, fast-growing rosettes set the baseline."
+          "description": "Volcanic-glass lunar simulant (1.85 wt.% TiO₂, containing Fe³⁺ magnetite/chromite rather than lunar Fe⁰ nanophase iron). Sixteen uniform, fast-growing rosettes set the baseline.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Anna-Lisa Paul, Stephen M. Elardo, & Robert Ferl (UF)",
           "symbol": "UF",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Plant molecular biologists teamed with a planetary geologist to design 900 mg Rockwool-wicked micro-pots, winning 12 × 1 g Apollo allocations from NASA's curator after fifty years of lunar quarantine."
+          "description": "Plant molecular biologists teamed with a planetary geologist to design 900 mg Rockwool-wicked micro-pots, winning 12 × 1 g Apollo allocations from NASA's curator after fifty years of lunar quarantine.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -64580,7 +68992,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "10084 (Molecular Actor): High-titanium (5–7 wt.% TiO₂), heavily space-weathered regolith rich in micrometeorite agglutinates (30–52 vol.% across lunar samples) and nanophase…"
         }
       ],
-      "raster_page_count": 1
+      "raster_page_count": 1,
+      "dramatis_cards": [
+        {
+          "name": "Apollo 11 (10084, The Mature Mare Dust)",
+          "archetype": "omics_sentinel",
+          "description": "High-titanium (5–7 wt.% TiO₂), heavily space-weathered regolith rich in micrometeorite agglutinates (30–52 vol.% across lunar samples) and nanophase metallic iron (Fe⁰). Hydrophobic at…"
+        },
+        {
+          "name": "Apollo 12 (12070, The Submature Dust)",
+          "archetype": "omics_sentinel",
+          "description": "Also hydrophobic until actively stirred with 0.125× MS nutrient solution; yielded an intermediate 265 DEGs."
+        },
+        {
+          "name": "Apollo 17 (70051, The Immature Dust)",
+          "archetype": "omics_sentinel",
+          "description": "Shorter lunar surface exposure, high-Ti (5–7 wt.% TiO₂), yet wetted cleanly by capillary action like JSC-1A—producing the mildest site-level transcriptome (113 DEGs)."
+        },
+        {
+          "name": "JSC-1A (The Terrestrial Mirror)",
+          "archetype": "omics_sentinel",
+          "description": "Volcanic-glass lunar simulant (1.85 wt.% TiO₂, containing Fe³⁺ magnetite/chromite rather than lunar Fe⁰ nanophase iron). Sixteen uniform, fast-growing rosettes set the baseline."
+        },
+        {
+          "name": "Anna-Lisa Paul, Stephen M. Elardo, & Robert Ferl (UF)",
+          "archetype": "omics_sentinel",
+          "description": "Plant molecular biologists teamed with a planetary geologist to design 900 mg Rockwool-wicked micro-pots, winning 12 × 1 g Apollo allocations from NASA's curator after fifty years of…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Nine Hundred Milligrams of the Moon",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "10084",
+            "12070",
+            "70051"
+          ],
+          "summary": "1969–1972 archival flashback: Apollo astronauts in quarantine, Lunar Receiving Laboratory gloveboxes, and Walkinshaw's early tests sprinkling lunar fines onto…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-45/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Nine Hundred Milligrams of the Moon",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "70051",
+            "JSC-1A",
+            "UF"
+          ],
+          "summary": "50 ng RNA libraries (NEBNext Ultra II Directional + FAB blocking) run on one Illumina NovaSeq 6000 S4 lane (2 × 151 PE, 57.67M–65.47M reads/sample).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-45/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Before We Plant on the Moon",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "UF",
+            "10084",
+            "12070"
+          ],
+          "summary": "Blueprint for Artemis lunar greenhouses: lunar regolith works as a physical matrix—no pathogen, no toxin blocks germination—but it is not a benign substrate.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-45/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 46,
@@ -65962,28 +70464,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "S₁-Spike",
           "role": "Plant / Mutant Line",
           "direction": "up",
-          "description": "Harvested from irradiated P0 parents and re-exposed at the same dose rate. S1 shows the sharpest global 5mdC surge on UPLC-MS/MS at γ110 and γ430, alongside the first wave of CG-context DMRs at γ30 (69 hypermethylated…"
+          "description": "Harvested from irradiated P0 parents and re-exposed at the same dose rate. S1 shows the sharpest global 5mdC surge on UPLC-MS/MS at γ110 and γ430, alongside the first wave of CG-context DMRs at γ30 (69 hypermethylated…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "S₂-Sentinel (Second Offspring Generation)",
           "symbol": "S₂-Sentinel",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Plants whose lineage has endured two prior generations of matching gamma exposure. Under 30 mGy/h, S2 erupts with 473 hypermethylated and 316 hypomethylated CG DMRs vs. S2γ0—and 1,057 hyper / 833 hypo CG DMRs relative…"
+          "description": "Plants whose lineage has endured two prior generations of matching gamma exposure. Under 30 mGy/h, S2 erupts with 473 hypermethylated and 316 hypomethylated CG DMRs vs. S2γ0—and 1,057 hyper / 833 hypo CG DMRs relative…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Panoramic 137Cs Source",
           "symbol": "137Cs",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "SCK CEN's chronic low-LET gamma emitter (0.662 MeV, 30.1-year half-life), bathing 7-day-old seedlings for 14 continuous days while leaving γ110 plants phenotypically normal in growth and biomass."
+          "description": "SCK CEN's chronic low-LET gamma emitter (0.662 MeV, 30.1-year half-life), bathing 7-day-old seedlings for 14 continuous days while leaving γ110 plants phenotypically normal in growth and biomass.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "CG-Anchor (MET1 Pathway)",
           "symbol": "MET1",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "The symmetrical cytosine methylation context (~30% genome-wide baseline in controls) that absorbs nearly all heritable radiation remodeling, while CHG barely flickers (≤2 DMRs) and CHH stays completely flat (0 DMRs)."
+          "description": "The symmetrical cytosine methylation context (~30% genome-wide baseline in controls) that absorbs nearly all heritable radiation remodeling, while CHG barely flickers (≤2 DMRs) and CHH stays completely flat (0 DMRs).",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -66218,7 +70724,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "S₁-Spike (Plant / Mutant Line): Harvested from irradiated P0 parents and re-exposed at the same dose rate. S1 shows the sharpest global 5mdC surge on UPLC-MS/MS at γ110 and γ430…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "P₀-Primed (Arabidopsis thaliana Col-0, Parent…",
+          "archetype": "crop_cultivar",
+          "description": "Grown from naive, never-irradiated laboratory seed stock. Even after 14 days under 30 or 110 mGy/h gamma rays, P0 registers zero >20% differentially methylated regions (DMRs)—acting…"
+        },
+        {
+          "name": "S₁-Spike (First Offspring Generation)",
+          "archetype": "guardian_repair",
+          "description": "Harvested from irradiated P0 parents and re-exposed at the same dose rate. S1 shows the sharpest global 5mdC surge on UPLC-MS/MS at γ110 and γ430, alongside the first wave of…"
+        },
+        {
+          "name": "S₂-Sentinel (Second Offspring Generation)",
+          "archetype": "guardian_repair",
+          "description": "Plants whose lineage has endured two prior generations of matching gamma exposure. Under 30 mGy/h, S2 erupts with 473 hypermethylated and 316 hypomethylated CG DMRs vs. S2γ0—and 1,057…"
+        },
+        {
+          "name": "The Panoramic 137Cs Source",
+          "archetype": "guardian_repair",
+          "description": "SCK CEN's chronic low-LET gamma emitter (0.662 MeV, 30.1-year half-life), bathing 7-day-old seedlings for 14 continuous days while leaving γ110 plants phenotypically normal in growth…"
+        },
+        {
+          "name": "CG-Anchor (MET1 Pathway)",
+          "archetype": "guardian_repair",
+          "description": "The symmetrical cytosine methylation context (~30% genome-wide baseline in controls) that absorbs nearly all heritable radiation remodeling, while CHG barely flickers (≤2 DMRs) and CHH…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Quiet Priming",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "S₁-Spike",
+            "S₂-Sentinel",
+            "137Cs"
+          ],
+          "summary": "Mol, Belgium. Three generations of seed—one never touched by radiation, one born of a single exposed spring, one carrying two winters of gamma memory.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-46/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Quiet Priming",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "137Cs",
+            "MET1",
+            "S₁-Spike"
+          ],
+          "summary": "The baseline is rock-solid. Every mark in S2γ30 belongs to radiation and inheritance.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-46/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Open Ledger",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "S₁-Spike",
+            "S₂-Sentinel",
+            "137Cs"
+          ],
+          "summary": "Looking back across the SCK CEN greenhouses and out toward spaceflight: Arabidopsis in OSD-427 (APEX-04-EpEx) used MET1 and ELP2 to steer roots in microgravity…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-46/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 47,
@@ -67561,35 +72157,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "RNA-Seq",
           "role": "Signal / Sensor",
           "direction": "up",
-          "description": "Speaks loudly in the nucleus (25% of upregulated and 28.5% of downregulated transcripts target the nucleus), shouting for photosystem construction and hormone signaling—yet its correlation with actual protein abundance…"
+          "description": "Speaks loudly in the nucleus (25% of upregulated and 28.5% of downregulated transcripts target the nucleus), shouting for photosystem construction and hormone signaling—yet its correlation with actual protein abundance…",
+          "archetype": "hormone_herald"
         },
         {
           "name": "Membrane-Worker (Root & Shoot Membrane Proteome)",
           "symbol": "Membrane-Worke…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The largest and most perturbed protein fraction (2,187 significant proteins in root; 1,856 in shoot at adj. p ≤ 0.05). Unlike the mRNA chorus, root and shoot proteomes march together (r = 0.878) while splitting 52…"
+          "description": "The largest and most perturbed protein fraction (2,187 significant proteins in root; 1,856 in shoot at adj. p ≤ 0.05). Unlike the mRNA chorus, root and shoot proteomes march together (r = 0.878) while splitting 52…",
+          "archetype": "hormone_herald"
         },
         {
           "name": "PSBA & The Dimmed Antennae",
           "symbol": "PSBA",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "Photosystem II repair protein PSBA (L2FC +0.56 root, +1.02 shoot) and PPL1 (+0.61 / +1.60) step forward to protect oxygen evolution, even as PSBE (-1.37 / -1.81), PSBB, PSBC, PETA, PETH, and F-ATPase subunits…"
+          "description": "Photosystem II repair protein PSBA (L2FC +0.56 root, +1.02 shoot) and PPL1 (+0.61 / +1.60) step forward to protect oxygen evolution, even as PSBE (-1.37 / -1.81), PSBB, PSBC, PETA, PETH, and F-ATPase subunits…",
+          "archetype": "hormone_herald"
         },
         {
           "name": "Villin & The Falling Synthases",
           "symbol": "Villin & The…",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "In microgravity, root cellulose synthases (CESA1/3/5/7, with CESA7 at L2FC -2.37) and TFCB (-0.40) retreat, while Endoglucanase 20 (+0.86 / +1.13), RGP1/2, FLA7/9, PCAP1/2, and actin-bundling VILLINs (VLN2/3/4)…"
+          "description": "In microgravity, root cellulose synthases (CESA1/3/5/7, with CESA7 at L2FC -2.37) and TFCB (-0.40) retreat, while Endoglucanase 20 (+0.86 / +1.13), RGP1/2, FLA7/9, PCAP1/2, and actin-bundling VILLINs (VLN2/3/4)…",
+          "archetype": "cellwall_architect"
         },
         {
           "name": "BRIC-LED-001 (Closed Canister)",
           "symbol": "BRIC",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "NASA's LED-equipped canister that brings 85% red / 15% blue light into microgravity—while trapping ethylene, O₂, and volatile organic compounds (VOCs) inside a sealed headspace."
+          "description": "NASA's LED-equipped canister that brings 85% red / 15% blue light into microgravity—while trapping ethylene, O₂, and volatile organic compounds (VOCs) inside a sealed headspace.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -67790,7 +72391,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "RNA-Seq (Signal / Sensor): Speaks loudly in the nucleus (25% of upregulated and 28.5% of downregulated transcripts target the nucleus), shouting for photosystem construction and…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Transcript-Chorus (Shoot RNA-Seq, 15,505 Mapped…",
+          "archetype": "auxin_navigator",
+          "description": "Speaks loudly in the nucleus (25% of upregulated and 28.5% of downregulated transcripts target the nucleus), shouting for photosystem construction and hormone signaling—yet its…"
+        },
+        {
+          "name": "Membrane-Worker (Root & Shoot Membrane Proteome)",
+          "archetype": "hormone_herald",
+          "description": "The largest and most perturbed protein fraction (2,187 significant proteins in root; 1,856 in shoot at adj. p ≤ 0.05). Unlike the mRNA chorus, root and shoot proteomes march together…"
+        },
+        {
+          "name": "PSBA & The Dimmed Antennae",
+          "archetype": "hormone_herald",
+          "description": "Photosystem II repair protein PSBA (L2FC +0.56 root, +1.02 shoot) and PPL1 (+0.61 / +1.60) step forward to protect oxygen evolution, even as PSBE (-1.37 / -1.81), PSBB, PSBC, PETA…"
+        },
+        {
+          "name": "Villin & The Falling Synthases",
+          "archetype": "cellwall_architect",
+          "description": "In microgravity, root cellulose synthases (CESA1/3/5/7, with CESA7 at L2FC -2.37) and TFCB (-0.40) retreat, while Endoglucanase 20 (+0.86 / +1.13), RGP1/2, FLA7/9, PCAP1/2, and…"
+        },
+        {
+          "name": "BRIC-LED-001 (Closed Canister)",
+          "archetype": "photoreceptor",
+          "description": "NASA's LED-equipped canister that brings 85% red / 15% blue light into microgravity—while trapping ethylene, O₂, and volatile organic compounds (VOCs) inside a sealed headspace."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Light in a Sealed Canister",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "RNA-Seq",
+            "PSBA",
+            "BRIC"
+          ],
+          "summary": "Until now, BRIC canisters were dark tombs. BRIC-LED-001 brings 85% red and 15% blue diodes into microgravity.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-47/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Light in a Sealed Canister",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "BRIC",
+            "RNA-Seq",
+            "PSBA"
+          ],
+          "summary": "Inside the 52 organ-divergent membrane proteins (Table 1): 34 rise in shoot and fall in root (chlorophyll a–b binding AT2G34420 at +3.04 shoot vs.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-47/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Reading Between the Two Ledgers",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "PSBA",
+            "BRIC",
+            "RNA-Seq"
+          ],
+          "summary": "Comparison wall linking BRIC-LED (Col-0) to EMCS (Ler, Vandenbrink et al., 2019): identical photosystem genes (petE/F/H/J) went down at the RNA level in EMCS yet up…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-47/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 48,
@@ -69098,35 +73789,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Kennedy Space Center Fixation Tube",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "For over a decade, KFTs were passive orbital fixative tubes—astronauts moved plants into them only at harvest. Here, KFT transforms into a triple-contained suborbital habitat-plus-plunger: holding two wire-mesh coupons…"
+          "description": "For over a decade, KFTs were passive orbital fixative tubes—astronauts moved plants into them only at harvest. Here, KFT transforms into a triple-contained suborbital habitat-plus-plunger: holding two wire-mesh coupons…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Mesh-Coupon (22 × 62 mm)",
           "symbol": "22 × 62 mm",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A 0.425 mm stainless-steel wire-mesh strip bent at one end and embedded in 1% Phytagel / 0.5× MS medium. Cut cleanly from a 100 mm square Petri dish, it slides into the KFT with an exact press-fit so roots stay anchored…"
+          "description": "A 0.425 mm stainless-steel wire-mesh strip bent at one end and embedded in 1% Phytagel / 0.5× MS medium. Cut cleanly from a 100 mm square Petri dish, it slides into the KFT with an exact press-fit so roots stay anchored…",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Q-Roots (Q1–Q4 Quiescent Timecourse)",
           "symbol": "Q1",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "Sealed inside the gas-tight KFT for 3 h 50 min (Q1) through T+18 min (Q4), roots register the lack of air exchange first—triggering an ethylene response vs. open Petri plates and a rising hypoxia wave (123 → 183 → 240…"
+          "description": "Sealed inside the gas-tight KFT for 3 h 50 min (Q1) through T+18 min (Q4), roots register the lack of air exchange first—triggering an ethylene response vs. open Petri plates and a rising hypoxia wave (123 → 183 → 240…",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "Q-Leaves",
           "symbol": "Q-Leaves",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Calmer inside the tube (114 → 36 → 38 DEGs over time), leaves adjust rapidly to the slightly opaque KFT walls via fructose, light, and photosynthesis gene clusters."
+          "description": "Calmer inside the tube (114 → 36 → 38 DEGs over time), leaves adjust rapidly to the slightly opaque KFT walls via fructose, light, and photosynthesis gene clusters.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Clinostat-4 (C)",
           "symbol": "C",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A KFT rotated at 1 rpm for 4 minutes (Q2 → Q3) on a 2D clinostat (150 mm radius) to mimic the ~3-minute suborbital microgravity coast of Blue Origin New Shepard or Virgin Galactic SpaceShipTwo—provoking defense, cell…"
+          "description": "A KFT rotated at 1 rpm for 4 minutes (Q2 → Q3) on a 2D clinostat (150 mm radius) to mimic the ~3-minute suborbital microgravity coast of Blue Origin New Shepard or Virgin Galactic SpaceShipTwo—provoking defense, cell…",
+          "archetype": "omics_sentinel"
         }
       ],
       "key_metrics": [
@@ -69317,7 +74013,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Kennedy Space Center Fixation Tube (Researcher / Crew): For over a decade, KFTs were passive orbital fixative tubes—astronauts moved plants into them only at harvest. Here, KFT transforms into a…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "KFT-Vessel (Kennedy Space Center Fixation Tube)",
+          "archetype": "scientist_crew",
+          "description": "For over a decade, KFTs were passive orbital fixative tubes—astronauts moved plants into them only at harvest. Here, KFT transforms into a triple-contained suborbital…"
+        },
+        {
+          "name": "Mesh-Coupon (22 × 62 mm)",
+          "archetype": "omics_sentinel",
+          "description": "A 0.425 mm stainless-steel wire-mesh strip bent at one end and embedded in 1% Phytagel / 0.5× MS medium. Cut cleanly from a 100 mm square Petri dish, it slides into the KFT with an…"
+        },
+        {
+          "name": "Q-Roots (Q1–Q4 Quiescent Timecourse)",
+          "archetype": "hypoxia_channel",
+          "description": "Sealed inside the gas-tight KFT for 3 h 50 min (Q1) through T+18 min (Q4), roots register the lack of air exchange first—triggering an ethylene response vs. open Petri plates and a…"
+        },
+        {
+          "name": "Q-Leaves",
+          "archetype": "omics_sentinel",
+          "description": "Calmer inside the tube (114 → 36 → 38 DEGs over time), leaves adjust rapidly to the slightly opaque KFT walls via fructose, light, and photosynthesis gene clusters."
+        },
+        {
+          "name": "Clinostat-4 (C)",
+          "archetype": "cellwall_architect",
+          "description": "A KFT rotated at 1 rpm for 4 minutes (Q2 → Q3) on a 2D clinostat (150 mm radius) to mimic the ~3-minute suborbital microgravity coast of Blue Origin New Shepard or Virgin Galactic…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: From Petri Dish to Plunger",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "22 × 62 mm",
+            "Q1",
+            "Q-Leaves"
+          ],
+          "summary": "High-g boost. Three minutes of clean microgravity. High-g re-entry. In suborbital flight, there is no time for a glovebox.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-48/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: From Petri Dish to Plunger",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "Q-Leaves",
+            "C",
+            "22 × 62 mm"
+          ],
+          "summary": "Q2 arrives (T+4 min).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-48/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Cleared for Suborbital Flight",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "22 × 62 mm",
+            "Q1",
+            "Q-Leaves"
+          ],
+          "summary": "Connecting the hardware lineage: from KFT fixations on Shuttle and ISS (Paul et al., 2005; Ferl et al., 2011) to KFT as a living suborbital incubator.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-48/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 49,
@@ -70671,42 +75457,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "PGM",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Lolium multiflorum (Italian ryegrass) battalions. The terrestrial soil cohort (PGS) flourishes with vibrant green blades and delicate fibrous root nets. The Martian pioneer squad (PGM) battles harsh basaltic grit…"
+          "description": "Lolium multiflorum (Italian ryegrass) battalions. The terrestrial soil cohort (PGS) flourishes with vibrant green blades and delicate fibrous root nets. The Martian pioneer squad (PGM) battles harsh basaltic grit…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Iron Sentinel (YSL13 & Perls-Positive Lacunae)",
           "symbol": "YSL13",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Heavy metal and nicotianamine gatekeeper. Down in the regolith roots, YSL13 rallies alongside aerenchyma engineers to compartmentalize excessive insoluble iron deposits revealed by Prussian blue staining."
+          "description": "Heavy metal and nicotianamine gatekeeper. Down in the regolith roots, YSL13 rallies alongside aerenchyma engineers to compartmentalize excessive insoluble iron deposits revealed by Prussian blue staining.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Lacuna Architect (Cortical Aerenchyma)",
           "symbol": "The Lacuna…",
           "role": "Researcher / Crew",
           "direction": "dual",
-          "description": "Specialized cell wall remodeling program triggered in PGM roots. By hollowing out cortical cells into gas-filled lacunae, it prevents asphyxiation and creates metabolic shelters within compacted simulant."
+          "description": "Specialized cell wall remodeling program triggered in PGM roots. By hollowing out cortical cells into gas-filled lacunae, it prevents asphyxiation and creates metabolic shelters within compacted simulant.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Commander SuSy1 & ASNS1 (Carbon-Nitrogen Mobilizers)",
           "symbol": "SuSy1",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "Sucrose synthase and asparagine synthetase officers intensely upregulated in PGM leaves to reroute sugars and amino reserves as photosynthetic efficiency drops."
+          "description": "Sucrose synthase and asparagine synthetase officers intensely upregulated in PGM leaves to reroute sugars and amino reserves as photosynthetic efficiency drops.",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "The Phenylpropanoid Shield (PAL1-5 & CAD1)",
           "symbol": "PAL1-5",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Phenylalanine ammonia-lyase and cinnamyl alcohol dehydrogenase vanguard reinforcing cell walls with lignin and polyphenols against abrasive basalt grains and oxidative stress."
+          "description": "Phenylalanine ammonia-lyase and cinnamyl alcohol dehydrogenase vanguard reinforcing cell walls with lignin and polyphenols against abrasive basalt grains and oxidative stress.",
+          "archetype": "cellwall_architect"
         },
         {
           "name": "C1-Methylase Vanguard (Cluster 5 Epigenetic Guard)",
           "symbol": "C1",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "S-adenosylmethionine (SAM) cycle and histone/DNA methylation enzymes enriched in PGM roots (FC ≥ 2), locking chromatin against geochemical toxicity."
+          "description": "S-adenosylmethionine (SAM) cycle and histone/DNA methylation enzymes enriched in PGM roots (FC ≥ 2), locking chromatin against geochemical toxicity.",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -70877,7 +75669,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "PGM (Plant / Mutant Line): Lolium multiflorum (Italian ryegrass) battalions. The terrestrial soil cohort (PGS) flourishes with vibrant green blades and delicate fibrous root nets.…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Squad Lolium (PGM vs. PGS)",
+          "archetype": "crop_cultivar",
+          "description": "Lolium multiflorum (Italian ryegrass) battalions. The terrestrial soil cohort (PGS) flourishes with vibrant green blades and delicate fibrous root nets. The Martian pioneer squad (PGM)…"
+        },
+        {
+          "name": "The Iron Sentinel (YSL13 & Perls-Positive Lacunae)",
+          "archetype": "scientist_crew",
+          "description": "Heavy metal and nicotianamine gatekeeper. Down in the regolith roots, YSL13 rallies alongside aerenchyma engineers to compartmentalize excessive insoluble iron deposits revealed by…"
+        },
+        {
+          "name": "The Lacuna Architect (Cortical Aerenchyma)",
+          "archetype": "cellwall_architect",
+          "description": "Specialized cell wall remodeling program triggered in PGM roots. By hollowing out cortical cells into gas-filled lacunae, it prevents asphyxiation and creates metabolic shelters within…"
+        },
+        {
+          "name": "Commander SuSy1 & ASNS1 (Carbon-Nitrogen Mobilizers)",
+          "archetype": "scientist_crew",
+          "description": "Sucrose synthase and asparagine synthetase officers intensely upregulated in PGM leaves to reroute sugars and amino reserves as photosynthetic efficiency drops."
+        },
+        {
+          "name": "The Phenylpropanoid Shield (PAL1-5 & CAD1)",
+          "archetype": "cellwall_architect",
+          "description": "Phenylalanine ammonia-lyase and cinnamyl alcohol dehydrogenase vanguard reinforcing cell walls with lignin and polyphenols against abrasive basalt grains and oxidative stress."
+        },
+        {
+          "name": "C1-Methylase Vanguard (Cluster 5 Epigenetic Guard)",
+          "archetype": "epigenome_weaver",
+          "description": "S-adenosylmethionine (SAM) cycle and histone/DNA methylation enzymes enriched in PGM roots (FC ≥ 2), locking chromatin against geochemical toxicity."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Mojave Basalt Pit",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "PGM",
+            "YSL13",
+            "SuSy1"
+          ],
+          "summary": "Mars is not soil. It is crushed volcanic fire, devoid of organics, saturated with iron, silicates, and sharp basalt crystals.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-49/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Mojave Basalt Pit",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "SuSy1",
+            "PAL1-5",
+            "C1"
+          ],
+          "summary": "Lysigenous aerenchyma—normally formed under flooding hypoxia—spontaneously opens inside Martian simulant to shed suffocated cells and store trapped oxygen.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-49/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Agronomy of Ares",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "C1",
+            "PGM",
+            "YSL13"
+          ],
+          "summary": "Day 21 harvest overview.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-49/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 50,
@@ -72059,35 +76946,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "microHomogenizer™",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A compact, battery-driven disposable lysis cartridge built for SimplePrep® automation. Unlike its OmniLyse®-X sibling, its geometry compresses diced 6–8 mm leaf fragments into the bottom third of the tube, keeping 1.1 g…"
+          "description": "A compact, battery-driven disposable lysis cartridge built for SimplePrep® automation. Unlike its OmniLyse®-X sibling, its geometry compresses diced 6–8 mm leaf fragments into the bottom third of the tube, keeping 1.1 g…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "TES Buffer (The Non-Toxic Lysis Pact)",
           "symbol": "TES",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A spaceflight-safe cocktail (0.2 M Tris-HCl pH 8, 10 mM EDTA pH 8, 0.5 M NaCl, 1% SDS plus 20 µL Proteinase K). Where CTAB/PVP buffers foamed too violently to draw through a syringe filter, TES cuts cleanly through…"
+          "description": "A spaceflight-safe cocktail (0.2 M Tris-HCl pH 8, 10 mM EDTA pH 8, 0.5 M NaCl, 1% SDS plus 20 µL Proteinase K). Where CTAB/PVP buffers foamed too violently to draw through a syringe filter, TES cuts cleanly through…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Red Robin (FOL Pathosystem #2)",
           "symbol": "FOL",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "A 21-day-old dwarf tomato seedling wounded at the crown with a 5 mm plug of Fusarium oxysporum f. sp. lycopersici Race 2. Within 7 days, fungal mycelium carpets its roots and stems, while silent vascular hyphae race…"
+          "description": "A 21-day-old dwarf tomato seedling wounded at the crown with a 5 mm plug of Fusarium oxysporum f. sp. lycopersici Race 2. Within 7 days, fungal mycelium carpets its roots and stems, while silent vascular hyphae race…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Outredgeous Red (Pythium Pathosystem #1)",
           "symbol": "Pythium",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "A 21-day-old romaine lettuce plant in autoclaved silica sand attacked by the oomycete Pythium aphanidermatum (P1717). Its roots rot dark and moribund (656 bp PCR positive), yet when its MinION reads (BC08) hit standard…"
+          "description": "A 21-day-old romaine lettuce plant in autoclaved silica sand attacked by the oomycete Pythium aphanidermatum (P1717). Its roots rot dark and moribund (656 bp PCR positive), yet when its MinION reads (BC08) hit standard…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Chablis & ToMV (Pathosystem #3)",
           "symbol": "Chablis",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A 28–32 day sweet pepper plant (28°C ± 1°C) infected with Tomato Mosaic Virus (ToMV). Tested both fresh and frozen at 5 dpi (local lesions) and 14 dpi (systemic canopy leaves), it proves DTT-modified TES extraction…"
+          "description": "A 28–32 day sweet pepper plant (28°C ± 1°C) infected with Tomato Mosaic Virus (ToMV). Tested both fresh and frozen at 5 dpi (local lesions) and 14 dpi (systemic canopy leaves), it proves DTT-modified TES extraction…",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -72258,7 +77150,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "microHomogenizer™ (Molecular Actor): A compact, battery-driven disposable lysis cartridge built for SimplePrep® automation. Unlike its OmniLyse®-X sibling, its geometry compresses diced 6–8…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The microHomogenizer™ (CBIO 2 mL Rotor-Bead Chamber)",
+          "archetype": "photoreceptor",
+          "description": "A compact, battery-driven disposable lysis cartridge built for SimplePrep® automation. Unlike its OmniLyse®-X sibling, its geometry compresses diced 6–8 mm leaf fragments into the…"
+        },
+        {
+          "name": "TES Buffer (The Non-Toxic Lysis Pact)",
+          "archetype": "photoreceptor",
+          "description": "A spaceflight-safe cocktail (0.2 M Tris-HCl pH 8, 10 mM EDTA pH 8, 0.5 M NaCl, 1% SDS plus 20 µL Proteinase K). Where CTAB/PVP buffers foamed too violently to draw through a syringe…"
+        },
+        {
+          "name": "Red Robin (FOL Pathosystem #2)",
+          "archetype": "photoreceptor",
+          "description": "A 21-day-old dwarf tomato seedling wounded at the crown with a 5 mm plug of Fusarium oxysporum f. sp. lycopersici Race 2. Within 7 days, fungal mycelium carpets its roots and stems…"
+        },
+        {
+          "name": "Outredgeous Red (Pythium Pathosystem #1)",
+          "archetype": "photoreceptor",
+          "description": "A 21-day-old romaine lettuce plant in autoclaved silica sand attacked by the oomycete Pythium aphanidermatum (P1717). Its roots rot dark and moribund (656 bp PCR positive), yet when…"
+        },
+        {
+          "name": "Chablis & ToMV (Pathosystem #3)",
+          "archetype": "scientist_crew",
+          "description": "A 28–32 day sweet pepper plant (28°C ± 1°C) infected with Tomato Mosaic Virus (ToMV). Tested both fresh and frozen at 5 dpi (local lesions) and 14 dpi (systemic canopy leaves), it…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Containment Problem",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "microHomogenizer™",
+            "TES",
+            "FOL"
+          ],
+          "summary": "In microgravity, you cannot swing a liquid-nitrogen mortar or vent phenol-chloroform fumes. If a crop sickens in orbit, the extraction lab has to fit inside a…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-50/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Containment Problem",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "FOL",
+            "Pythium",
+            "Chablis"
+          ],
+          "summary": "PCR lights up the 656 bp P.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-50/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Ready for Orbit",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "Chablis",
+            "microHomogenizer™",
+            "TES"
+          ],
+          "summary": "The 12.22 GB metagenomic archive (GLDS-582 / OSD-594) is scrubbed of human contaminant reads (GRCh38.p13, 7.9%–24.51% per barcode) and uploaded to NASA OSDR.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-50/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 51,
@@ -73429,35 +78411,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Wild-type Arabidopsis thaliana seedlings awakened from far-red dormancy inside the ISS Veggie unit. At 6 days, their roots skew sharply rightward across the 90 × 90 mm agar grid; by 11 days, some lateral roots climb all…"
+          "description": "Wild-type Arabidopsis thaliana seedlings awakened from far-red dormancy inside the ISS Veggie unit. At 6 days, their roots skew sharply rightward across the 90 × 90 mm agar grid; by 11 days, some lateral roots climb all…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The 2-mg Salvage (RNeasy Column Pellet)",
           "symbol": "2-mg",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A tiny, usually discarded pellet of root cell-wall debris trapped inside QIAGEN RNeasy shredder spin columns after RNA extraction. Subjected to a single 4 M KOH + 1% NaBH4 extraction, it yields enough non-cellulosic…"
+          "description": "A tiny, usually discarded pellet of root cell-wall debris trapped inside QIAGEN RNeasy shredder spin columns after RNA extraction. Subjected to a single 4 M KOH + 1% NaBH4 extraction, it yields enough non-cellulosic…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "CCRC-M140 & the Xylan Trio (M138, M139, M140)",
           "symbol": "CCRC-M140",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Monoclonal antibodies (mAbs) targeting unsubstituted xylan backbones (DP 5–8). Silent in the dividing root tip, they flare brilliantly in the xylem vessels of 11-day spaceflight root cross-sections—proving microgravity…"
+          "description": "Monoclonal antibodies (mAbs) targeting unsubstituted xylan backbones (DP 5–8). Silent in the dividing root tip, they flare brilliantly in the xylem vessels of 11-day spaceflight root cross-sections—proving microgravity…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "CCRC-M1 (The Post-Golgi Tracker)",
           "symbol": "CCRC-M1",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "A fucosylated xyloglucan (Fuc-XG) antibody (α-fucose-(1,2)-β-galactose). Beyond the cell wall, it lights up bright punctate endomembrane bodies inside space- and Earth-grown root cells—verified by XEG enzyme digestion…"
+          "description": "A fucosylated xyloglucan (Fuc-XG) antibody (α-fucose-(1,2)-β-galactose). Beyond the cell wall, it lights up bright punctate endomembrane bodies inside space- and Earth-grown root cells—verified by XEG enzyme digestion…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "JIM19 (The AG-2 Surveyor)",
           "symbol": "JIM19",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "An arabinogalactan-2 (AG-2) antibody whose fluorescence drops and fragments into uneven gaps across spaceflight root cross-sections (p < 0.001), revealing that microgravity does not simply thicken every wall polymer—it…"
+          "description": "An arabinogalactan-2 (AG-2) antibody whose fluorescence drops and fragments into uneven gaps across spaceflight root cross-sections (p < 0.001), revealing that microgravity does not simply thicken every wall polymer—it…",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -73628,7 +78615,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Wild-type Arabidopsis thaliana seedlings awakened from far-red dormancy inside the ISS Veggie unit. At 6 days, their roots skew sharply rightward across…"
         }
       ],
-      "raster_page_count": 1
+      "raster_page_count": 1,
+      "dramatis_cards": [
+        {
+          "name": "The Col-0 Scrapbook (APEX-03-1 Roots)",
+          "archetype": "crop_cultivar",
+          "description": "Wild-type Arabidopsis thaliana seedlings awakened from far-red dormancy inside the ISS Veggie unit. At 6 days, their roots skew sharply rightward across the 90 × 90 mm agar grid; by 11…"
+        },
+        {
+          "name": "The 2-mg Salvage (RNeasy Column Pellet)",
+          "archetype": "photoreceptor",
+          "description": "A tiny, usually discarded pellet of root cell-wall debris trapped inside QIAGEN RNeasy shredder spin columns after RNA extraction. Subjected to a single 4 M KOH + 1% NaBH4 extraction…"
+        },
+        {
+          "name": "CCRC-M140 & the Xylan Trio (M138, M139, M140)",
+          "archetype": "photoreceptor",
+          "description": "Monoclonal antibodies (mAbs) targeting unsubstituted xylan backbones (DP 5–8). Silent in the dividing root tip, they flare brilliantly in the xylem vessels of 11-day spaceflight root…"
+        },
+        {
+          "name": "CCRC-M1 (The Post-Golgi Tracker)",
+          "archetype": "photoreceptor",
+          "description": "A fucosylated xyloglucan (Fuc-XG) antibody (α-fucose-(1,2)-β-galactose). Beyond the cell wall, it lights up bright punctate endomembrane bodies inside space- and Earth-grown root…"
+        },
+        {
+          "name": "JIM19 (The AG-2 Surveyor)",
+          "archetype": "photoreceptor",
+          "description": "An arabinogalactan-2 (AG-2) antibody whose fluorescence drops and fragments into uneven gaps across spaceflight root cross-sections (p < 0.001), revealing that microgravity does not…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Far-Red Lock & The Column Salvage",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "Col-0",
+            "2-mg",
+            "CCRC-M140"
+          ],
+          "summary": "Transcriptomes told us spaceflight scrambles cell-wall genes. Now we ask the wall itself what actually changed.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-51/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Far-Red Lock & The Column Salvage",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "cytoskeleton_wall",
+          "cast_symbols": [
+            "CCRC-M140",
+            "CCRC-M1",
+            "JIM19"
+          ],
+          "summary": "A second ground control compares unfixed whole seedlings against RNAlater-fixed column debris—revealing minor depletion of loosely bound xylans/xyloglucans in 2 of…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-51/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: From Twelve Days to Three Minutes",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "JIM19",
+            "Col-0",
+            "2-mg"
+          ],
+          "summary": "Wide shot of the ISS Veggie module fading into the CRS-5 timeline: 6 days and 11 days of orbital growth captured steady-state cell-wall remodeling.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-51/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 52,
@@ -74799,35 +79876,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "F1",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Three sealed RNAlater fixation tubes strapped to astronaut Sirisha Bandla's calf aboard VSS Unity. Each holds 6 seven-day-old Col-0 seedlings on stainless-steel gel coupons, waiting for a gloved thumb to snap the…"
+          "description": "Three sealed RNAlater fixation tubes strapped to astronaut Sirisha Bandla's calf aboard VSS Unity. Each holds 6 seven-day-old Col-0 seedlings on stainless-steel gel coupons, waiting for a gloved thumb to snap the…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "ROS Core III (The Rapid-Stress Vanguard)",
           "symbol": "ROS",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The high-light and peroxisomal oxidative-stress cluster from the ROS Wheel that fires across all six tissue-and-phase comparisons—proving plants register the transition into space within minutes, long before orbital…"
+          "description": "The high-light and peroxisomal oxidative-stress cluster from the ROS Wheel that fires across all six tissue-and-phase comparisons—proving plants register the transition into space within minutes, long before orbital…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "HSP20 vs. HSP70/HSP90 (The Split Chaperones)",
           "symbol": "HSP20",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "In long-term orbital flights (APEX03-2, APEX04), heat-shock families march in unison. During Unity 22, small HSP20s surge across roots and leaves, while HSP70s, HSP90s, and heat-shock factors (HSFA2, HSFA7, HSFB2) crash…"
+          "description": "In long-term orbital flights (APEX03-2, APEX04), heat-shock families march in unison. During Unity 22, small HSP20s surge across roots and leaves, while HSP70s, HSP90s, and heat-shock factors (HSFA2, HSFA7, HSFB2) crash…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The F3 Root Wave (714 DEGs)",
           "symbol": "F3",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "The massive transcriptional surge captured at the end of ~3 minutes of microgravity—activating light-harvesting LHC genes and GUN-linked ROS Core I retrograde signals while silencing GST scavengers and cytochrome P450s."
+          "description": "The massive transcriptional surge captured at the end of ~3 minutes of microgravity—activating light-harvesting LHC genes and GUN-linked ROS Core I retrograde signals while silencing GST scavengers and cytochrome P450s.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Transient Repressors (bHLH & Histones)",
           "symbol": "bHLH",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Suborbital-exclusive responders absent from APEX03/04—bHLH transcription factors (split up in leaves, down in roots) and S-phase histone genes (H4 in roots; H2A, H2B, H3 in leaves) transiently silenced at F3 as the cell…"
+          "description": "Suborbital-exclusive responders absent from APEX03/04—bHLH transcription factors (split up in leaves, down in roots) and S-phase histone genes (H4 in roots; H2A, H2B, H3 in leaves) transiently silenced at F3 as the cell…",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -75001,7 +80083,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "F1 (Researcher / Crew): Three sealed RNAlater fixation tubes strapped to astronaut Sirisha Bandla's calf aboard VSS Unity. Each holds 6 seven-day-old Col-0 seedlings on…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Leg-Pouch Trio (F1, F2, F3 KFTs)",
+          "archetype": "scientist_crew",
+          "description": "Three sealed RNAlater fixation tubes strapped to astronaut Sirisha Bandla's calf aboard VSS Unity. Each holds 6 seven-day-old Col-0 seedlings on stainless-steel gel coupons, waiting…"
+        },
+        {
+          "name": "ROS Core III (The Rapid-Stress Vanguard)",
+          "archetype": "photoreceptor",
+          "description": "The high-light and peroxisomal oxidative-stress cluster from the ROS Wheel that fires across all six tissue-and-phase comparisons—proving plants register the transition into space…"
+        },
+        {
+          "name": "HSP20 vs. HSP70/HSP90 (The Split Chaperones)",
+          "archetype": "photoreceptor",
+          "description": "In long-term orbital flights (APEX03-2, APEX04), heat-shock families march in unison. During Unity 22, small HSP20s surge across roots and leaves, while HSP70s, HSP90s, and heat-shock…"
+        },
+        {
+          "name": "The F3 Root Wave (714 DEGs)",
+          "archetype": "photoreceptor",
+          "description": "The massive transcriptional surge captured at the end of ~3 minutes of microgravity—activating light-harvesting LHC genes and GUN-linked ROS Core I retrograde signals while silencing…"
+        },
+        {
+          "name": "The Transient Repressors (bHLH & Histones)",
+          "archetype": "epigenome_weaver",
+          "description": "Suborbital-exclusive responders absent from APEX03/04—bHLH transcription factors (split up in leaves, down in roots) and S-phase histone genes (H4 in roots; H2A, H2B, H3 in leaves)…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Calf-Pouch Countdown",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "F1",
+            "ROS",
+            "HSP20"
+          ],
+          "summary": "Orbital experiments tell us how plants live in space after weeks. To catch the very first spark of adaptation, someone has to flip the fixative switch mid-flight.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-52/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Calf-Pouch Countdown",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "HSP20",
+            "F3",
+            "bHLH"
+          ],
+          "summary": "Because radio lag prevented exact second-by-second sync on the ground, G1, G2, and G3 (n = 9 per organ) are pooled as a robust baseline—revealing 1,401 total DEGs…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-52/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: From Transient Histones to Single-Molecule Methylation",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "bHLH",
+            "F1",
+            "ROS"
+          ],
+          "summary": "If three minutes of microgravity can silence histone transcripts, what happens when Arabidopsis roots spend days in spaceflight?",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-52/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 53,
@@ -76464,35 +81636,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "ELP2",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "The epigenetic architect of root navigation and defense. Without ELP2, orbital roots lose both phototropic light-cueing and inherent coiling, clumping tightly around their germinated seeds."
+          "description": "The epigenetic architect of root navigation and defense. Without ELP2, orbital roots lose both phototropic light-cueing and inherent coiling, clumping tightly around their germinated seeds.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Flap Endonuclease 1 (FEN1) & FOLD Panel",
           "symbol": "FEN1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The single-tube molecular scalpel. Guided by 18 nM sequence-specific oligos designed by FENGC Oligonucleotide Designer (FOLD), thermostable FEN1 cleaves 5' flaps at exact user-defined coordinates prior to…"
+          "description": "The single-tube molecular scalpel. Guided by 18 nM sequence-specific oligos designed by FENGC Oligonucleotide Designer (FOLD), thermostable FEN1 cleaves 5' flaps at exact user-defined coordinates prior to…",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "EMO1 (AT1G27565) & EMO2 (AT5G52710)",
           "symbol": "EMO1",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "ELP2-regulated Methylation in Orbit 1 and 2—two previously unannotated loci pulled from the dark by single-molecule DmPPM screening. EMO1 harbors an anaerobic-responsive element (ARE) beside its TSS; EMO2 belongs to the…"
+          "description": "ELP2-regulated Methylation in Orbit 1 and 2—two previously unannotated loci pulled from the dark by single-molecule DmPPM screening. EMO1 harbors an anaerobic-responsive element (ARE) beside its TSS; EMO2 belongs to the…",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "PDF1.1 (AT1G75830) & Defense Triumvirate (CML46, ABCB17, DEFL)",
           "symbol": "PDF1.1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Four stress and immune loci whose subpopulation epialleles vanish in population-averaged short-read WGBS but crystallize along FENGC single molecules."
+          "description": "Four stress and immune loci whose subpopulation epialleles vanish in population-averaged short-read WGBS but crystallize along FENGC single molecules.",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "PacBio Sequel IIe SMRT & MethylMapper",
           "symbol": "Sequel IIe",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "The long-read chronicler. By sequencing 509–704 nt full-length HiFi amplicons (93–100% full-length coverage, filtering out reads with >3 consecutive methylated CHH sites) and plotting them via MethylMapper, it reveals…"
+          "description": "The long-read chronicler. By sequencing 509–704 nt full-length HiFi amplicons (93–100% full-length coverage, filtering out reads with >3 consecutive methylated CHH sites) and plotting them via MethylMapper, it reveals…",
+          "archetype": "epigenome_weaver"
         }
       ],
       "key_metrics": [
@@ -76676,7 +81853,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "ELP2 (Researcher / Crew): The epigenetic architect of root navigation and defense. Without ELP2, orbital roots lose both phototropic light-cueing and inherent coiling, clumping…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Elongator Complex Subunit 2 (ELP2) / elp2-5",
+          "archetype": "epigenome_weaver",
+          "description": "The epigenetic architect of root navigation and defense. Without ELP2, orbital roots lose both phototropic light-cueing and inherent coiling, clumping tightly around their germinated…"
+        },
+        {
+          "name": "Flap Endonuclease 1 (FEN1) & FOLD Panel",
+          "archetype": "epigenome_weaver",
+          "description": "The single-tube molecular scalpel. Guided by 18 nM sequence-specific oligos designed by FENGC Oligonucleotide Designer (FOLD), thermostable FEN1 cleaves 5' flaps at exact user-defined…"
+        },
+        {
+          "name": "EMO1 (AT1G27565) & EMO2 (AT5G52710)",
+          "archetype": "epigenome_weaver",
+          "description": "ELP2-regulated Methylation in Orbit 1 and 2—two previously unannotated loci pulled from the dark by single-molecule DmPPM screening. EMO1 harbors an anaerobic-responsive element (ARE)…"
+        },
+        {
+          "name": "PDF1.1 (AT1G75830) & Defense Triumvirate (CML46…",
+          "archetype": "epigenome_weaver",
+          "description": "Four stress and immune loci whose subpopulation epialleles vanish in population-averaged short-read WGBS but crystallize along FENGC single molecules."
+        },
+        {
+          "name": "PacBio Sequel IIe SMRT & MethylMapper",
+          "archetype": "epigenome_weaver",
+          "description": "The long-read chronicler. By sequencing 509–704 nt full-length HiFi amplicons (93–100% full-length coverage, filtering out reads with >3 consecutive methylated CHH sites) and plotting…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Averaging Illusion",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "ELP2",
+            "FEN1",
+            "EMO1"
+          ],
+          "summary": "SpaceX CRS-10. APEX-04-EpEx. Short-read whole-genome bisulfite sequencing (WGBS) had already mapped the methylome—yet something critical remained smeared across the…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-53/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Averaging Illusion",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "EMO1",
+            "PDF1.1",
+            "Sequel IIe"
+          ],
+          "summary": "In Col-0, 8 targets show CG DmPPM, 2 show CHG, and 7 show CHH.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-53/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Negative Regulators & The Beamline Ahead",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "Sequel IIe",
+            "ELP2",
+            "FEN1"
+          ],
+          "summary": "Day 4 and Day 7 photographs (n = 33–55 seedlings per line).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-53/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 54,
@@ -78070,35 +83337,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "NSRL GCRSim",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A 20-minute sequential particle barrage—35% 1000 MeV/n H1, 39% 250 MeV/n H1, 18% 250 MeV/n He4, 6% 350 MeV/n O16, 1% 600 MeV/n Si, and 1% 600 MeV/n Fe56—delivering 40 cGy (modeling a 3.5-year / 1,278-day Mars transit at…"
+          "description": "A 20-minute sequential particle barrage—35% 1000 MeV/n H1, 39% 250 MeV/n H1, 18% 250 MeV/n He4, 6% 350 MeV/n O16, 1% 600 MeV/n Si, and 1% 600 MeV/n Fe56—delivering 40 cGy (modeling a 3.5-year / 1,278-day Mars transit at…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Dose-Dependent DNA Repair Core (RAD51, PARP2, TK1A, TSO2, SIP4, XRI1)",
           "symbol": "RAD51",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Six DNA damage sensing and repair genes (alongside defense gene CP1) shared across both 40 and 80 cGy (FDR ≤ 0.1) whose transcript levels scale sharply upward with radiation dose (Kruskal-Wallis p ≤ 0.05)."
+          "description": "Six DNA damage sensing and repair genes (alongside defense gene CP1) shared across both 40 and 80 cGy (FDR ≤ 0.1) whose transcript levels scale sharply upward with radiation dose (Kruskal-Wallis p ≤ 0.05).",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The 80 cGy Heavy-Ion Checkpoint Vanguard (BRCA1, PARP1, RAD17, SYN2, TIL1, AT1G49980, At4G19130/RPA)",
           "symbol": "80 cGy",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Homologous recombination, base excision repair, error-prone bypass (DinB-homolog), and S/mitosis cell-cycle checkpoint regulators (CDC6, CDC25, CYCB2;3, EB1C, EMB2773) recruited specifically when exposure doubles to 80…"
+          "description": "Homologous recombination, base excision repair, error-prone bypass (DinB-homolog), and S/mitosis cell-cycle checkpoint regulators (CDC6, CDC25, CYCB2;3, EB1C, EMB2773) recruited specifically when exposure doubles to 80…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Methionine-Derived Glucosinolate Pathway (CYP79F2, BCAT4, MAM3/IMS2, IMD1, FMO GS-OX1, BAT5, DJ1F, MYB29)",
           "symbol": "CYP79F2",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "Sulfur-rich secondary metabolites (isothiocyanate precursors) that defend brassicas against pathogens and give radishes their spicy bite—sharply suppressed at 40 cGy (pathway FDR = 5.5e-10), potentially conserving…"
+          "description": "Sulfur-rich secondary metabolites (isothiocyanate precursors) that defend brassicas against pathogens and give radishes their spicy bite—sharply suppressed at 40 cGy (pathway FDR = 5.5e-10), potentially conserving…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Four-Layer Black Tissue Shield (T25 Dark-Adapted Seedlings)",
           "symbol": "T25",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Keeping seedlings in total darkness for 48 hours strips away light-driven photoreactivation and circadian variance, isolating the raw cellular response to ionizing particles."
+          "description": "Keeping seedlings in total darkness for 48 hours strips away light-driven photoreactivation and circadian variance, isolating the raw cellular response to ionizing particles.",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -78267,7 +83539,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "NSRL GCRSim (Molecular Actor): A 20-minute sequential particle barrage—35% 1000 MeV/n H1, 39% 250 MeV/n H1, 18% 250 MeV/n He4, 6% 350 MeV/n O16, 1% 600 MeV/n Si, and 1% 600 MeV/n…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Six-Beam Simplified GCR Spectrum (NSRL GCRSim)",
+          "archetype": "guardian_repair",
+          "description": "A 20-minute sequential particle barrage—35% 1000 MeV/n H1, 39% 250 MeV/n H1, 18% 250 MeV/n He4, 6% 350 MeV/n O16, 1% 600 MeV/n Si, and 1% 600 MeV/n Fe56—delivering 40 cGy (modeling a…"
+        },
+        {
+          "name": "The Dose-Dependent DNA Repair Core (RAD51, PARP2…",
+          "archetype": "guardian_repair",
+          "description": "Six DNA damage sensing and repair genes (alongside defense gene CP1) shared across both 40 and 80 cGy (FDR ≤ 0.1) whose transcript levels scale sharply upward with radiation dose…"
+        },
+        {
+          "name": "The 80 cGy Heavy-Ion Checkpoint Vanguard (BRCA1…",
+          "archetype": "guardian_repair",
+          "description": "Homologous recombination, base excision repair, error-prone bypass (DinB-homolog), and S/mitosis cell-cycle checkpoint regulators (CDC6, CDC25, CYCB2;3, EB1C, EMB2773) recruited…"
+        },
+        {
+          "name": "The Methionine-Derived Glucosinolate Pathway…",
+          "archetype": "guardian_repair",
+          "description": "Sulfur-rich secondary metabolites (isothiocyanate precursors) that defend brassicas against pathogens and give radishes their spicy bite—sharply suppressed at 40 cGy (pathway FDR =…"
+        },
+        {
+          "name": "The Four-Layer Black Tissue Shield (T25 Dark-Adapted…",
+          "archetype": "guardian_repair",
+          "description": "Keeping seedlings in total darkness for 48 hours strips away light-driven photoreactivation and circadian variance, isolating the raw cellular response to ionizing particles."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Beyond the Magnetosphere",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "NSRL GCRSim",
+            "RAD51",
+            "80 cGy"
+          ],
+          "summary": "A 3.5-year round-trip Mars mission accumulates ~42.7 cGy (~1.47 Sv). A six-year surface-and-transit campaign climbs toward 73.2 cGy.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-54/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Beyond the Magnetosphere",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "80 cGy",
+            "CYP79F2",
+            "T25"
+          ],
+          "summary": "Venn diagrams split the transcriptomic storm at p ≤ 0.01: 472 genes of interest at 40 cGy vs.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-54/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Regolith on the Horizon",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "T25",
+            "NSRL GCRSim",
+            "RAD51"
+          ],
+          "summary": "At 80 cGy, exclusive down-DEGs also hit MSRB5 (AT4G04830, methionine sulfoxide reductase B5), MOS9 (AT1G12530), and NP2 (AT1G54960), hinting at oxidative…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-54/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 55,
@@ -79630,7 +84992,8 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "CLASS Exolith Lab",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "A primordial carbonaceous chondrite analog (48.0 wt% Mg-serpentine, 13.5% magnetite, 9.0% vermiculite, 7.5% olivine, 6.5% pyrite, 6.0% epsomite, 5.0% sub-bituminous coal, 5.0% attapulgite). Classified as a silt-based…"
+          "description": "A primordial carbonaceous chondrite analog (48.0 wt% Mg-serpentine, 13.5% magnetite, 9.0% vermiculite, 7.5% olivine, 6.5% pyrite, 6.0% epsomite, 5.0% sub-bituminous coal, 5.0% attapulgite). Classified as a silt-based…",
+          "archetype": "crop_cultivar"
         }
       ],
       "key_metrics": [
@@ -79835,7 +85198,91 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "CLASS Exolith Lab (Plant / Mutant Line): A primordial carbonaceous chondrite analog (48.0 wt% Mg-serpentine, 13.5% magnetite, 9.0% vermiculite, 7.5% olivine, 6.5% pyrite, 6.0% epsomite, 5.0%…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Orgueil CI Asteroid Regolith Simulant (CLASS…",
+          "archetype": "omics_sentinel",
+          "description": "A primordial carbonaceous chondrite analog (48.0 wt% Mg-serpentine, 13.5% magnetite, 9.0% vermiculite, 7.5% olivine, 6.5% pyrite, 6.0% epsomite, 5.0% sub-bituminous coal, 5.0%…"
+        },
+        {
+          "name": "SunShine Sphagnum Peat Moss (100:0 Amendment)",
+          "archetype": "epigenome_weaver",
+          "description": "Acidic organic matter (pH 4.7, CEC 43.98 meq/100 g, 87.6% organic matter) that buffers the simulant's alkalinity, boosts nitrogen (NO3 82.4 / NH4 129.5 mg/kg), and physically prevents…"
+        },
+        {
+          "name": "Radish (Raphanus sativus cv. \"Pink Celebration\")",
+          "archetype": "crop_cultivar",
+          "description": "The taproot canary in the asteroid mine. Achieving 78% overall germination, it is the only crop whose height (4.1 cm → 0.65 cm) and biomass (95.0 mg → 15.4 mg) collapse linearly as…"
+        },
+        {
+          "name": "Romaine Lettuce (Lactuca sativa cv. \"Outredgeous\")",
+          "archetype": "crop_cultivar",
+          "description": "The ISS Veggie veteran (53% average germination). Its height and biomass hold steady across surviving treatments, yet its leaf area shrinks linearly from 2.2 cm² (100:0) to 0.35 cm²…"
+        },
+        {
+          "name": "Pepper (Capsicum annuum cv. \"Chimayo\")",
+          "archetype": "crop_cultivar",
+          "description": "The resilient opposite-leaved fruit crop (55% germination, 3.8 cm mean height, 16.4 mg biomass), showing no statistically significant drop in height, leaf area, or biomass across…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Grounding the Asteroid",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "CLASS Exolith Lab"
+          ],
+          "summary": "Resupplying prepackaged food from Earth won't scale to Mars or the asteroid belt. If crews want fresh crops off-world, they have to test the dirt already floating…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-55/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Grounding the Asteroid",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "CLASS Exolith Lab"
+          ],
+          "summary": "Species germination averages: Radish leads at 78%, followed by Pepper (55%) and Lettuce (53%).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-55/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Returning to Orbit's First Signal",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "CLASS Exolith Lab"
+          ],
+          "summary": "High-resolution iPhone SE morphometric images (3024 × 4032 px) and sOSD-670 soil tables archive into LSDS-73 / OSD-670 (34.12 MB), giving future ISRU teams exact…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-55/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 56,
@@ -81203,35 +86650,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "4–6 µmol/m²/s",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The minimalist stage of CARA. With no directional Veggie or ABRS LEDs, half the plates absorb weak, diffuse cabin light while their twin plates sit wrapped in blackout cloth right beside them."
+          "description": "The minimalist stage of CARA. With no directional Veggie or ABRS LEDs, half the plates absorb weak, diffuse cabin light while their twin plates sit wrapped in blackout cloth right beside them.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Col-0 & Ws Wild-Types",
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Two Arabidopsis ecotypes with a hidden genetic divide—Col-0 carries an intact red/far-red photoreceptor PHYD, whereas Ws is naturally PHYD-deficient."
+          "description": "Two Arabidopsis ecotypes with a hidden genetic divide—Col-0 carries an intact red/far-red photoreceptor PHYD, whereas Ws is naturally PHYD-deficient.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Phytochrome D (phyD, SALK027956C)",
           "symbol": "phyD",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The red/far-red sensor whose loss in Col-0 previously slashed spaceflight DEGs in root tips (OSD-120), yet in leaves leaves total DEG counts nearly unchanged while rewiring which genes fire."
+          "description": "The red/far-red sensor whose loss in Col-0 previously slashed spaceflight DEGs in root tips (OSD-120), yet in leaves leaves total DEG counts nearly unchanged while rewiring which genes fire.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The LHC Light-Harvesting Family (25 Genes)",
           "symbol": "LHC",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Photosynthetic antenna proteins that serve as the chapter's barometer of inversion—repressed in orbital light, induced in orbital darkness across all three genotypes (0/25 genes aligned between light and dark)."
+          "description": "Photosynthetic antenna proteins that serve as the chapter's barometer of inversion—repressed in orbital light, induced in orbital darkness across all three genotypes (0/25 genes aligned between light and dark).",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The GST, WRKY, and AP2/EREBP Stress Guilds",
           "symbol": "GST",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Oxidative, defense, and hormone-response transcription factors and transferases (GSTU12, GSTU24, LOX2, JAZ8, RAP2.1) whose orbital polarity flips depending on whether photons hit the leaf."
+          "description": "Oxidative, defense, and hormone-response transcription factors and transferases (GSTU12, GSTU24, LOX2, JAZ8, RAP2.1) whose orbital polarity flips depending on whether photons hit the leaf.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -81411,7 +86863,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "4–6 µmol/m²/s (Molecular Actor): The minimalist stage of CARA. With no directional Veggie or ABRS LEDs, half the plates absorb weak, diffuse cabin light while their twin plates sit…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The US Lab Bulkhead & Blackout Cloth (4–6 µmol/m²/s…",
+          "archetype": "photoreceptor",
+          "description": "The minimalist stage of CARA. With no directional Veggie or ABRS LEDs, half the plates absorb weak, diffuse cabin light while their twin plates sit wrapped in blackout cloth right…"
+        },
+        {
+          "name": "Col-0 & Ws Wild-Types",
+          "archetype": "crop_cultivar",
+          "description": "Two Arabidopsis ecotypes with a hidden genetic divide—Col-0 carries an intact red/far-red photoreceptor PHYD, whereas Ws is naturally PHYD-deficient."
+        },
+        {
+          "name": "Phytochrome D (phyD, SALK027956C)",
+          "archetype": "photoreceptor",
+          "description": "The red/far-red sensor whose loss in Col-0 previously slashed spaceflight DEGs in root tips (OSD-120), yet in leaves leaves total DEG counts nearly unchanged while rewiring which genes…"
+        },
+        {
+          "name": "The LHC Light-Harvesting Family (25 Genes)",
+          "archetype": "photoreceptor",
+          "description": "Photosynthetic antenna proteins that serve as the chapter's barometer of inversion—repressed in orbital light, induced in orbital darkness across all three genotypes (0/25 genes…"
+        },
+        {
+          "name": "The GST, WRKY, and AP2/EREBP Stress Guilds",
+          "archetype": "photoreceptor",
+          "description": "Oxidative, defense, and hormone-response transcription factors and transferases (GSTU12, GSTU24, LOX2, JAZ8, RAP2.1) whose orbital polarity flips depending on whether photons hit the…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Wall-Mounted Leaves",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "4–6 µmol/m²/s",
+            "Col-0",
+            "phyD"
+          ],
+          "summary": "SpaceX CRS-3. CARA (\"Petri Plants\"). For eleven days, light and darkness share the exact same orbital bulkhead.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-56/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Wall-Mounted Leaves",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "phyD",
+            "LHC",
+            "GST"
+          ],
+          "summary": "Over 90% of GST, AP2/EREBP, and WRKY DEGs in leaves (and GST in root tips) follow distinct light/dark trajectories.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-56/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Silver in the Water",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "GST",
+            "4–6 µmol/m²/s",
+            "Col-0"
+          ],
+          "summary": "Transition to NASA Kennedy Space Center's Space Station Processing Facility (SSPF) (Percival PGW-48 growth chambers).",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-56/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 57,
@@ -82811,42 +88353,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "KSC",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Principal corresponding author at NASA Kennedy Space Center's Exploration Research and Technology Division; designs the AgFoam-to-lettuce crossover to test whether future spacecraft potable water (200–500 ppb Ag⁺) can…"
+          "description": "Principal corresponding author at NASA Kennedy Space Center's Exploration Research and Technology Division; designs the AgFoam-to-lettuce crossover to test whether future spacecraft potable water (200–500 ppb Ag⁺) can…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "LaShelle Spencer (LASSO II / Noetic Strategies Crop Lead)",
           "symbol": "LASSO",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "First author and experimental supervisor inside the SSPF Percival PGW-48 chambers; oversees the 28-day arcillite vs. Crop King NFT grow-outs, daily pH 5.7–5.8 / EC 1.2 mS/cm adjustments, and LI-3100C / SPAD-502DL /…"
+          "description": "First author and experimental supervisor inside the SSPF Percival PGW-48 chambers; oversees the 28-day arcillite vs. Crop King NFT grow-outs, daily pH 5.7–5.8 / EC 1.2 mS/cm adjustments, and LI-3100C / SPAD-502DL /…",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "Dr. Raymond Wheeler (KSC Senior Plant Physiologist)",
           "symbol": "KSC",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Co-conceptualizer and supervisor bridging Veggie/APH arcillite heritage with next-generation substrate-free hydroponics (PWM, XROOTS)."
+          "description": "Co-conceptualizer and supervisor bridging Veggie/APH arcillite heritage with next-generation substrate-free hydroponics (PWM, XROOTS).",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Ag⁺ Ion Stream (0 / 31 / 125 / 500 ppb)",
           "symbol": "Ag⁺",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Unbound silver cations leached from the 290 mL AgFoam (AgClNP) cartridge—benign to crew at potable doses, yet fiercely reactive in solution against plastocyanin Cu⁺ binding, essential nutrient uptake, and bacterial…"
+          "description": "Unbound silver cations leached from the 290 mL AgFoam (AgClNP) cartridge—benign to crew at potable doses, yet fiercely reactive in solution against plastocyanin Cu⁺ binding, essential nutrient uptake, and bacterial…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Cation-Exchange Shield (Arcillite vs. Rockwool/NFT)",
           "symbol": "NFT",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Negatively charged calcined clay particles (Turface) that adsorb and immobilize Ag⁺ before it reaches the root cortex, contrasted against bare Grodan rockwool and recirculating NFT channels with near-zero…"
+          "description": "Negatively charged calcined clay particles (Turface) that adsorb and immobilize Ag⁺ before it reaches the root cortex, contrasted against bare Grodan rockwool and recirculating NFT channels with near-zero…",
+          "archetype": "hypoxia_channel"
         },
         {
           "name": "The Surviving Rhizosphere Guild (Cupriavidus, Sphingomonas, Sphingobium, Ralstonia, Novosphingobium)",
           "symbol": "Cupriavidus",
           "role": "Molecular Actor",
           "direction": "down",
-          "description": "Waterborne genera selected under 125 and 500 ppb Ag⁺ stress—rewiring their metabolism toward fatty-acid membrane repair, the glyoxylate bypass, phytol degradation, and the ppGpp stringent response alarmone while feeding…"
+          "description": "Waterborne genera selected under 125 and 500 ppb Ag⁺ stress—rewiring their metabolism toward fatty-acid membrane repair, the glyoxylate bypass, phytol degradation, and the ppGpp stringent response alarmone while feeding…",
+          "archetype": "hypoxia_channel"
         }
       ],
       "key_metrics": [
@@ -83043,7 +88591,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "KSC (Researcher / Crew): Principal corresponding author at NASA Kennedy Space Center's Exploration Research and Technology Division; designs the AgFoam-to-lettuce crossover to…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Aubrie O'Rourke (KSC ER&T Lead Investigator)",
+          "archetype": "scientist_crew",
+          "description": "Principal corresponding author at NASA Kennedy Space Center's Exploration Research and Technology Division; designs the AgFoam-to-lettuce crossover to test whether future spacecraft…"
+        },
+        {
+          "name": "LaShelle Spencer (LASSO II / Noetic Strategies Crop…",
+          "archetype": "hypoxia_channel",
+          "description": "First author and experimental supervisor inside the SSPF Percival PGW-48 chambers; oversees the 28-day arcillite vs. Crop King NFT grow-outs, daily pH 5.7–5.8 / EC 1.2 mS/cm…"
+        },
+        {
+          "name": "Dr. Raymond Wheeler (KSC Senior Plant Physiologist)",
+          "archetype": "scientist_crew",
+          "description": "Co-conceptualizer and supervisor bridging Veggie/APH arcillite heritage with next-generation substrate-free hydroponics (PWM, XROOTS)."
+        },
+        {
+          "name": "The Ag⁺ Ion Stream (0 / 31 / 125 / 500 ppb)",
+          "archetype": "scientist_crew",
+          "description": "Unbound silver cations leached from the 290 mL AgFoam (AgClNP) cartridge—benign to crew at potable doses, yet fiercely reactive in solution against plastocyanin Cu⁺ binding, essential…"
+        },
+        {
+          "name": "The Cation-Exchange Shield (Arcillite vs.…",
+          "archetype": "ros_alchemist",
+          "description": "Negatively charged calcined clay particles (Turface) that adsorb and immobilize Ag⁺ before it reaches the root cortex, contrasted against bare Grodan rockwool and recirculating NFT…"
+        },
+        {
+          "name": "The Surviving Rhizosphere Guild (Cupriavidus…",
+          "archetype": "hypoxia_channel",
+          "description": "Waterborne genera selected under 125 and 500 ppb Ag⁺ stress—rewiring their metabolism toward fatty-acid membrane repair, the glyoxylate bypass, phytol degradation, and the ppGpp…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Potable Paradox",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "KSC",
+            "LASSO",
+            "KSC"
+          ],
+          "summary": "On the International Space Station, iodine (I₂) keeps potable water clean—until you have to strip it out before the crew drinks, lest it wreck their thyroids.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-57/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Potable Paradox",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "KSC",
+            "Ag⁺",
+            "NFT"
+          ],
+          "summary": "Blake Costine and Angie Diaz flash-freeze harvested shoots, roots, and 50 mL weekly NFT water aliquots (0, 7, 14, 21, 28 DAP) into liquid nitrogen for -80°C storage.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-57/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Clean-Water Mandate & The Orbital Salad",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "NFT",
+            "Cupriavidus",
+            "KSC"
+          ],
+          "summary": "The AgFoam cartridge is uncoupled from the NFT manifold and set beside a clean ion-exchange resin column.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-57/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 58,
@@ -84408,42 +90051,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "KSC",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Conceptualization lead for Veggie hardware validation (VEG-01A, VEG-01B, VEG-03A); orchestrates the transition from Earth-bound plant-pillow engineering to the first astronaut-consumed salad in orbit."
+          "description": "Conceptualization lead for Veggie hardware validation (VEG-01A, VEG-01B, VEG-03A); orchestrates the transition from Earth-bound plant-pillow engineering to the first astronaut-consumed salad in orbit.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Christina L. M. Khodadad (KSC / LASSO Microbiologist)",
           "symbol": "KSC",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "First author of the Frontiers in Plant Science synthesis (PMC7067979); leads the microbiological food-safety clearance and nutritional/antioxidant profiling across all three Veggie harvests."
+          "description": "First author of the Frontiers in Plant Science synthesis (PMC7067979); leads the microbiological food-safety clearance and nutritional/antioxidant profiling across all three Veggie harvests.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Mary Hummerick, LaShelle Spencer & Anirudha Dixit (KSC Crop & Bioinformatics Team)",
           "symbol": "KSC",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Co-authors driving heterotrophic plating, Illumina MiSeq 16S/ITS community sequencing, iCAP 7000 ICP-OES elemental digestion, and ASE 350 phytochemical extractions alongside Jeffrey Richards, Matthew Romeyn, Trent…"
+          "description": "Co-authors driving heterotrophic plating, Illumina MiSeq 16S/ITS community sequencing, iCAP 7000 ICP-OES elemental digestion, and ASE 350 phytochemical extractions alongside Jeffrey Richards, Matthew Romeyn, Trent…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Orbital Harvesters (Steve Swanson, Scott Kelly, Kjell Lindgren, Shane Kimbrough)",
           "symbol": "The Orbital…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "ISS crew members who tend the 6 rooting pillows, thin seedlings at Day 7, execute sterile scissor harvests, consume half of VEG-01B and VEG-03A's sequential cuts, and pack the foil-wrapped return leaves at -80°C."
+          "description": "ISS crew members who tend the 6 rooting pillows, thin seedlings at Day 7, execute sterile scissor harvests, consume half of VEG-01B and VEG-03A's sequential cuts, and pack the foil-wrapped return leaves at -80°C.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The 'Outredgeous' Red Romaine Canopy",
           "symbol": "'Outredgeous'",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Lactuca sativa cv. 'Outredgeous'—carrying anthocyanins, phenolics, and mineral nutrients across VEG-01A, VEG-01B, and the multi-week \"cut-and-come-again\" ordeal of VEG-03A."
+          "description": "Lactuca sativa cv. 'Outredgeous'—carrying anthocyanins, phenolics, and mineral nutrients across VEG-01A, VEG-01B, and the multi-week \"cut-and-come-again\" ordeal of VEG-03A.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Phyllosphere & Rhizosphere Consortia",
           "symbol": "The…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Non-pathogenic leaf-surface bacteria (2.14–4.86 log₁₀ CFU/g, zero E. coli, Salmonella, or S. aureus) and root-pillow Proteobacteria (Burkholderia, Ralstonia, Janthinobacterium) and Ascomycota (Microidium, Alternaria…"
+          "description": "Non-pathogenic leaf-surface bacteria (2.14–4.86 log₁₀ CFU/g, zero E. coli, Salmonella, or S. aureus) and root-pillow Proteobacteria (Burkholderia, Ralstonia, Janthinobacterium) and Ascomycota (Microidium, Alternaria…",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -84623,7 +90272,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "KSC (Researcher / Crew): Conceptualization lead for Veggie hardware validation (VEG-01A, VEG-01B, VEG-03A); orchestrates the transition from Earth-bound plant-pillow engineering…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Gioia Massa (KSC Veggie Project Lead)",
+          "archetype": "scientist_crew",
+          "description": "Conceptualization lead for Veggie hardware validation (VEG-01A, VEG-01B, VEG-03A); orchestrates the transition from Earth-bound plant-pillow engineering to the first astronaut-consumed…"
+        },
+        {
+          "name": "Dr. Christina L. M. Khodadad (KSC / LASSO…",
+          "archetype": "scientist_crew",
+          "description": "First author of the Frontiers in Plant Science synthesis (PMC7067979); leads the microbiological food-safety clearance and nutritional/antioxidant profiling across all three Veggie…"
+        },
+        {
+          "name": "Mary Hummerick, LaShelle Spencer & Anirudha Dixit…",
+          "archetype": "photoreceptor",
+          "description": "Co-authors driving heterotrophic plating, Illumina MiSeq 16S/ITS community sequencing, iCAP 7000 ICP-OES elemental digestion, and ASE 350 phytochemical extractions alongside Jeffrey…"
+        },
+        {
+          "name": "The Orbital Harvesters (Steve Swanson, Scott Kelly…",
+          "archetype": "scientist_crew",
+          "description": "ISS crew members who tend the 6 rooting pillows, thin seedlings at Day 7, execute sterile scissor harvests, consume half of VEG-01B and VEG-03A's sequential cuts, and pack the…"
+        },
+        {
+          "name": "The 'Outredgeous' Red Romaine Canopy",
+          "archetype": "photoreceptor",
+          "description": "Lactuca sativa cv. 'Outredgeous'—carrying anthocyanins, phenolics, and mineral nutrients across VEG-01A, VEG-01B, and the multi-week \"cut-and-come-again\" ordeal of VEG-03A."
+        },
+        {
+          "name": "The Phyllosphere & Rhizosphere Consortia",
+          "archetype": "photoreceptor",
+          "description": "Non-pathogenic leaf-surface bacteria (2.14–4.86 log₁₀ CFU/g, zero E. coli, Salmonella, or S. aureus) and root-pillow Proteobacteria (Burkholderia, Ralstonia, Janthinobacterium) and…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Before the First Bite",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "KSC",
+            "KSC",
+            "KSC"
+          ],
+          "summary": "May 8, 2014. SpaceX-3 has docked. Before an astronaut can legally swallow a single leaf grown in microgravity, NASA has to prove the salad won't make them sick.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-58/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Before the First Bite",
+          "page_range": "10–18",
+          "start_page_index": 9,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "KSC",
+            "'Outredgeous'",
+            "KSC"
+          ],
+          "summary": "On the BioTek Synergy Hybrid reader (37°C, 2 h decay), 20 µL of 1/50-diluted AWA extract meets 200 µL fluorescein and 20 µL AAPH peroxyl radical generator in a…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-58/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: From Orbital Salad to Lunar Dust",
+          "page_range": "19–32",
+          "start_page_index": 18,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "KSC",
+            "KSC",
+            "KSC"
+          ],
+          "summary": "Lettuce proved that spaceflight crops can be safe and nutritious. Now the frontier shifts from microgravity greenhouses to planetary surfaces—and to the staple crop…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-58/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 59,
@@ -85938,35 +91682,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Dr. Goyer",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Conceptualizer of OS-927; tests whether potato—a high-harvest-index staple tuber crop—can survive and yield in lunar mare and highland regolith simulants amended with worm castings."
+          "description": "Conceptualizer of OS-927; tests whether potato—a high-harvest-index staple tuber crop—can survive and yield in lunar mare and highland regolith simulants amended with worm castings.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "David Handy (Oregon State University Investigation Lead)",
           "symbol": "David Handy",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Oversees the two greenhouse trials (2024 compost-ratio screen and 2025 five-simulant comparison), PlantEye F600 3D point-cloud scans, MultispeQ leaf-clamp physiology, and 74-/59-day tuber harvests."
+          "description": "Oversees the two greenhouse trials (2024 compost-ratio screen and 2025 five-simulant comparison), PlantEye F600 3D point-cloud scans, MultispeQ leaf-clamp physiology, and 74-/59-day tuber harvests.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Anika Loeffler, Sydney Campbell & Medora Knudson (OSU Undergraduate & Beginning Researchers)",
           "symbol": "OSU",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Support plant care, Virtis freeze-drying, mortar-and-pestle grinding, and soil/metabolite sample preparation."
+          "description": "Support plant care, Virtis freeze-drying, mortar-and-pestle grinding, and soil/metabolite sample preparation.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "The Five Lunar Simulants (LMS-1E, JSC-1A, LHS-1E, NUW-LHT-5M, OPRH4W30)",
           "symbol": "LMS-1E",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Two dark basaltic mare simulants and three pale anorthositic highland simulants—low in organic carbon (CO₂ burst 1–2 µg/g/day unamended), alkaline at start (pH 7.9), and prone to releasing excess bio-available copper…"
+          "description": "Two dark basaltic mare simulants and three pale anorthositic highland simulants—low in organic carbon (CO₂ burst 1–2 µg/g/day unamended), alkaline at start (pH 7.9), and prone to releasing excess bio-available copper…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Vermicompost Microbiome (5% Non-Autoclaved + 0–25% Autoclaved)",
           "symbol": "5%",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Worm castings blended at 0%, 5%, 15%, or 30% (v/v) to equalize the starting microbial inoculum while buffering pH, raising CO₂ respiration (25 µg/g/day at 30%), and supplying organic structure."
+          "description": "Worm castings blended at 0%, 5%, 15%, or 30% (v/v) to equalize the starting microbial inoculum while buffering pH, raising CO₂ respiration (25 µg/g/day at 30%), and supplying organic structure.",
+          "archetype": "omics_sentinel"
         }
       ],
       "key_metrics": [
@@ -86134,7 +91883,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Dr. Goyer (Researcher / Crew): Conceptualizer of OS-927; tests whether potato—a high-harvest-index staple tuber crop—can survive and yield in lunar mare and highland regolith simulants…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Aymeric Goyer (Oregon State University Principal…",
+          "archetype": "scientist_crew",
+          "description": "Conceptualizer of OS-927; tests whether potato—a high-harvest-index staple tuber crop—can survive and yield in lunar mare and highland regolith simulants amended with worm castings."
+        },
+        {
+          "name": "David Handy (Oregon State University Investigation…",
+          "archetype": "omics_sentinel",
+          "description": "Oversees the two greenhouse trials (2024 compost-ratio screen and 2025 five-simulant comparison), PlantEye F600 3D point-cloud scans, MultispeQ leaf-clamp physiology, and 74-/59-day…"
+        },
+        {
+          "name": "Anika Loeffler, Sydney Campbell & Medora Knudson (OSU…",
+          "archetype": "scientist_crew",
+          "description": "Support plant care, Virtis freeze-drying, mortar-and-pestle grinding, and soil/metabolite sample preparation."
+        },
+        {
+          "name": "The 'Modoc' Mini-Tubers (Solanum tuberosum)",
+          "archetype": "cellwall_architect",
+          "description": "Sprouted to 2 cm and planted into 300 mL pots—forced to push stolons and swell daughter tubers inside crushed silicate rock rather than Earth loam."
+        },
+        {
+          "name": "The Five Lunar Simulants (LMS-1E, JSC-1A, LHS-1E…",
+          "archetype": "omics_sentinel",
+          "description": "Two dark basaltic mare simulants and three pale anorthositic highland simulants—low in organic carbon (CO₂ burst 1–2 µg/g/day unamended), alkaline at start (pH 7.9), and prone to…"
+        },
+        {
+          "name": "The Vermicompost Microbiome (5% Non-Autoclaved +…",
+          "archetype": "omics_sentinel",
+          "description": "Worm castings blended at 0%, 5%, 15%, or 30% (v/v) to equalize the starting microbial inoculum while buffering pH, raising CO₂ respiration (25 µg/g/day at 30%), and supplying organic…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Planting the Moon",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Dr. Goyer",
+            "David Handy",
+            "OSU"
+          ],
+          "summary": "Lettuce in orbit gave astronauts fresh vitamins. To live on the Moon, they need calories—and nothing packs starch per square meter like potato.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-59/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Planting the Moon",
+          "page_range": "10–18",
+          "start_page_index": 9,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "OSU",
+            "LMS-1E",
+            "5%"
+          ],
+          "summary": "Final tuber weights are logged across the five simulants and Adkins control, and post-growth substrates from four replicates per treatment head to Mehlich-3…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-59/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: From Lunar Dust to the 137-Day Pepper",
+          "page_range": "19–32",
+          "start_page_index": 18,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "5%",
+            "Dr. Goyer",
+            "David Handy"
+          ],
+          "summary": "June 3, 2021. SpaceX CRS-22 carries PH-04 to orbit—not a 28-day salad, not a 74-day greenhouse tuber, but a 137-day fruiting marathon.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-59/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 60,
@@ -87444,42 +93288,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "AETOS",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Lead the microbial food-safety clearance and QIIME2/DADA2 16S community dissection across Q1–Q4 tissues, swabs, foam, wicks, and water."
+          "description": "Lead the microbial food-safety clearance and QIIME2/DADA2 16S community dissection across Q1–Q4 tissues, swabs, foam, wicks, and water.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Gioia D. Massa, Matthew W. Romeyn & Jacob J. Torres (KSC & NMSU PH-04 Architects)",
           "symbol": "PH-04",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Conceptualize PH-04 and down-select 'NuMex Española Improved' (a Hatch Big Jim × Española cross) from over two dozen pepper cultivars—guided by Torres, an Española, New Mexico native."
+          "description": "Conceptualize PH-04 and down-select 'NuMex Española Improved' (a Hatch Big Jim × Española cross) from over two dozen pepper cultivars—guided by Torres, an Española, New Mexico native.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Mary Hummerick, LaShelle Spencer, Oscar Monje, Lucie Poulet, Nicole DuFour, Jeffrey Richards, Cory Spern, Jennifer Gooden, Aaron Curry & Raymond Wheeler",
           "symbol": "Mary…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The KSC/Redwire/Sierra Space tele-operations, horticulture, and analytical team tuning 40% blue light, 550 ppm CO₂, and APH moisture for 137 days from Earth."
+          "description": "The KSC/Redwire/Sierra Space tele-operations, horticulture, and analytical team tuning 40% blue light, 550 ppm CO₂, and APH moisture for 137 days from Earth.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Orbital Pollination & Harvest Crew (Megan McArthur, Mark Vande Hei, Shane Kimbrough, Kayla Barron, Thomas Pesquet)",
           "symbol": "The Orbital…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Tend the 4 pepper plants in Kibo—thinning at Day 28, installing support stands at Day 50, hand-pollinating blossoms, and turning half the 26-fruit harvest into orbital space tacos."
+          "description": "Tend the 4 pepper plants in Kibo—thinning at Day 28, installing support stands at Day 50, hand-pollinating blossoms, and turning half the 26-fruit harvest into orbital space tacos.",
+          "archetype": "hormone_herald"
         },
         {
           "name": "The 'NuMex Española Improved' Plants (Q1–Q4)",
           "symbol": "'NuMex Española Improved'",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Four independently watered root zones (990 g arcillite each) kept compact (< 40 cm) by 40% blue light while enduring 137 days of closed-loop microgravity."
+          "description": "Four independently watered root zones (990 g arcillite each) kept compact (< 40 cm) by 40% blue light while enduring 137 days of closed-loop microgravity.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The 14-Taxon Core & ISS Water Guild (Sphingomonas, Novosphingobium, Pseudomonas, Puia, Cupriavidus, Burkholderia)",
           "symbol": "14",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Microbes traced across sanitized seeds, Q1–Q4 roots, stems, fruits, and SC hardware—proving vertical/horizontal niche exchange while leaving the edible peppers pathogen-free."
+          "description": "Microbes traced across sanitized seeds, Q1–Q4 roots, stems, fruits, and SC hardware—proving vertical/horizontal niche exchange while leaving the edible peppers pathogen-free.",
+          "archetype": "hormone_herald"
         }
       ],
       "key_metrics": [
@@ -87649,7 +93499,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "AETOS (Researcher / Crew): Lead the microbial food-safety clearance and QIIME2/DADA2 16S community dissection across Q1–Q4 tissues, swabs, foam, wicks, and water."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Christina L. M. Khodadad & Dr. Anirudha R. Dixit…",
+          "archetype": "scientist_crew",
+          "description": "Lead the microbial food-safety clearance and QIIME2/DADA2 16S community dissection across Q1–Q4 tissues, swabs, foam, wicks, and water."
+        },
+        {
+          "name": "Dr. Gioia D. Massa, Matthew W. Romeyn & Jacob J.…",
+          "archetype": "scientist_crew",
+          "description": "Conceptualize PH-04 and down-select 'NuMex Española Improved' (a Hatch Big Jim × Española cross) from over two dozen pepper cultivars—guided by Torres, an Española, New Mexico native."
+        },
+        {
+          "name": "Mary Hummerick, LaShelle Spencer, Oscar Monje, Lucie…",
+          "archetype": "crop_cultivar",
+          "description": "The KSC/Redwire/Sierra Space tele-operations, horticulture, and analytical team tuning 40% blue light, 550 ppm CO₂, and APH moisture for 137 days from Earth."
+        },
+        {
+          "name": "The Orbital Pollination & Harvest Crew (Megan…",
+          "archetype": "scientist_crew",
+          "description": "Tend the 4 pepper plants in Kibo—thinning at Day 28, installing support stands at Day 50, hand-pollinating blossoms, and turning half the 26-fruit harvest into orbital space tacos."
+        },
+        {
+          "name": "The 'NuMex Española Improved' Plants (Q1–Q4)",
+          "archetype": "photoreceptor",
+          "description": "Four independently watered root zones (990 g arcillite each) kept compact (< 40 cm) by 40% blue light while enduring 137 days of closed-loop microgravity."
+        },
+        {
+          "name": "The 14-Taxon Core & ISS Water Guild (Sphingomonas…",
+          "archetype": "hormone_herald",
+          "description": "Microbes traced across sanitized seeds, Q1–Q4 roots, stems, fruits, and SC hardware—proving vertical/horizontal niche exchange while leaving the edible peppers pathogen-free."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Forty Percent Blue",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "AETOS",
+            "PH-04",
+            "14"
+          ],
+          "summary": "Leafy greens were sprints. Chile peppers—germination, flowering, pollination, fruit set, ripening—are a four-and-a-half-month endurance test.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-60/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Forty Percent Blue",
+          "page_range": "10–18",
+          "start_page_index": 9,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "14",
+            "AETOS",
+            "PH-04"
+          ],
+          "summary": "Beneath the canopy, the hardware tells a busier story: SC surface swabs average 3.2 × 10⁵ to 4.0 × 10⁴ CFU/swab (bacteria) and 1.2 × 10⁵ to 4.9 × 10⁴ CFU/swab…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-60/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Cutting the Clay Loose",
+          "page_range": "19–32",
+          "start_page_index": 18,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "PH-04",
+            "14",
+            "AETOS"
+          ],
+          "summary": "The Exposed Root On Orbit Test System (XROOTS), integrated directly into the ISS Veggie hardware—an aeroponic and hydroponic technology demonstration using an…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-60/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 61,
@@ -88954,35 +94899,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "NASA",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Principal investigator guiding XROOTS biological validation—bridging microgravity fluid physics with edible multi-crop food safety."
+          "description": "Principal investigator guiding XROOTS biological validation—bridging microgravity fluid physics with edible multi-crop food safety.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Dr. Christina L. M. Khodadad (Noetic Strategies Microbiologist)",
           "symbol": "Dr. L.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Lead author of the Frontiers in Microbiomes analysis; compares XROOTS's un-sanitized, substrate-free multi-crop microbiome against historical Veggie pillow baselines."
+          "description": "Lead author of the Frontiers in Microbiomes analysis; compares XROOTS's un-sanitized, substrate-free multi-crop microbiome against historical Veggie pillow baselines.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Cory Spern, Mary Hummerick, Jennifer Gooden, Cristiana Morales, Orlando Melendez & Raymond Wheeler",
           "symbol": "Cory Spern…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "KSC science and microbiology team running 70 µm filtration, OMNI bead-ruptor extractions, TSA/IMA plating, and 16S/ITS MiSeq libraries."
+          "description": "KSC science and microbiology team running 70 µm filtration, OMNI bead-ruptor extractions, TSA/IMA plating, and 16S/ITS MiSeq libraries.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Robert Morrow & John Wetzel (Sierra Space XROOTS Hardware Leads)",
           "symbol": "XROOTS",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Engineers behind the capillary root modules, mist nozzles, and ebb-and-flow recovery loops—supported by Dan Barta, Marlin Cox, Douglas White, Guillermo Tellez, and Daniel Wyman."
+          "description": "Engineers behind the capillary root modules, mist nozzles, and ebb-and-flow recovery loops—supported by Dan Barta, Marlin Cox, Douglas White, Guillermo Tellez, and Daniel Wyman.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Exposed-Root Canopy (6 Crops Across 4 Grow-Outs)",
           "symbol": "6",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "'Cherry Belle' radish, 'Little Gem' lettuce, mizuna mustard, dwarf wheat, and 84-day fruiting dwarf pea and tomato—their bare roots suspended in 0 g air and mist."
+          "description": "'Cherry Belle' radish, 'Little Gem' lettuce, mizuna mustard, dwarf wheat, and 84-day fruiting dwarf pea and tomato—their bare roots suspended in 0 g air and mist.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -89159,7 +95109,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "NASA (Researcher / Crew): Principal investigator guiding XROOTS biological validation—bridging microgravity fluid physics with edible multi-crop food safety."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Dr. Ye Zhang (NASA KSC Conceptualization Lead)",
+          "archetype": "scientist_crew",
+          "description": "Principal investigator guiding XROOTS biological validation—bridging microgravity fluid physics with edible multi-crop food safety."
+        },
+        {
+          "name": "Dr. Christina L. M. Khodadad (Noetic Strategies…",
+          "archetype": "scientist_crew",
+          "description": "Lead author of the Frontiers in Microbiomes analysis; compares XROOTS's un-sanitized, substrate-free multi-crop microbiome against historical Veggie pillow baselines."
+        },
+        {
+          "name": "Cory Spern, Mary Hummerick, Jennifer Gooden…",
+          "archetype": "crop_cultivar",
+          "description": "KSC science and microbiology team running 70 µm filtration, OMNI bead-ruptor extractions, TSA/IMA plating, and 16S/ITS MiSeq libraries."
+        },
+        {
+          "name": "Robert Morrow & John Wetzel (Sierra Space XROOTS…",
+          "archetype": "scientist_crew",
+          "description": "Engineers behind the capillary root modules, mist nozzles, and ebb-and-flow recovery loops—supported by Dan Barta, Marlin Cox, Douglas White, Guillermo Tellez, and Daniel Wyman."
+        },
+        {
+          "name": "The Exposed-Root Canopy (6 Crops Across 4 Grow-Outs)",
+          "archetype": "photoreceptor",
+          "description": "'Cherry Belle' radish, 'Little Gem' lettuce, mizuna mustard, dwarf wheat, and 84-day fruiting dwarf pea and tomato—their bare roots suspended in 0 g air and mist."
+        },
+        {
+          "name": "The Un-Sanitized Multi-Crop Microbiome (Pseudomonas…",
+          "archetype": "photoreceptor",
+          "description": "High-diversity communities seeded without surface sterilization (65 unique leaf and 87 unique root bacterial genera vs. earlier Veggie tests), where Pseudomonas and Trichoderma keep…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Unbolting the Baseplate",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "NASA",
+            "Dr. L.",
+            "XROOTS"
+          ],
+          "summary": "For eight years, NASA grew space crops inside clay pillows. XROOTS rips the pillows away—leaving roots naked in microgravity.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-61/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Unbolting the Baseplate",
+          "page_range": "10–18",
+          "start_page_index": 9,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "XROOTS",
+            "6",
+            "NASA"
+          ],
+          "summary": "Every screen for E.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-61/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Spectrum of Flavor (OSD-780)",
+          "page_range": "19–32",
+          "start_page_index": 18,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "NASA",
+            "Dr. L.",
+            "XROOTS"
+          ],
+          "summary": "Two ISS Veggie units (VEG-04A and VEG-04B, 2019) glow side by side with contrasting red-to-blue-to-green LED formulations, growing mizuna mustard (Brassica rapa var.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-61/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 62,
@@ -90439,35 +96484,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "SURA",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Botanist and agronomist leading the VEG-04A/VEG-04B synthesis—tracking how light spectrum, fertilizer salt stress, and cut-and-come-again harvests reshape mizuna yield, flavor, and microbial load."
+          "description": "Botanist and agronomist leading the VEG-04A/VEG-04B synthesis—tracking how light spectrum, fertilizer salt stress, and cut-and-come-again harvests reshape mizuna yield, flavor, and microbial load.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Dr. Gioia D. Massa, Matthew W. Romeyn & Raymond M. Wheeler (NASA KSC Veggie Science Team)",
           "symbol": "NASA",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Principal investigator and co-leads; down-selected mizuna after 'Tokyo Bekana' Chinese cabbage showed CO₂ stress, and redesigned VEG-04B watering and T70 fertilizer after VEG-04A plant losses."
+          "description": "Principal investigator and co-leads; down-selected mizuna after 'Tokyo Bekana' Chinese cabbage showed CO₂ stress, and redesigned VEG-04B watering and T70 fertilizer after VEG-04A plant losses.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Mary E. Hummerick & LaShelle E. Spencer (Noetic Strategies Microbiology & Horticulture)",
           "symbol": "Mary E.…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Lead the 203 TSA/IMA plate-count assays, ProSan wipe validation, and WGS confirmation of microbial isolates from leaves, pillows, and Veggie bellows."
+          "description": "Lead the 203 TSA/IMA plate-count assays, ProSan wipe validation, and WGS confirmation of microbial isolates from leaves, pillows, and Veggie bellows.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Grace L. Douglas, Millennia Young, Robert C. Morrow & Cary A. Mitchell",
           "symbol": "Grace L.…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "JSC Space Food Systems & biostatistics leads (n = 14 flight vs. n = 79 ground sensory panels), Sierra Space hardware architect, and Purdue LED photobiology pioneer."
+          "description": "JSC Space Food Systems & biostatistics leads (n = 14 flight vs. n = 79 ground sensory panels), Sierra Space hardware architect, and Purdue LED photobiology pioneer.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Phyllosphere & Surface Microbiota (Ralstonia, Fusarium, Staphylococcus aureus)",
           "symbol": "Ralstonia",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Bacterial and fungal communities shaped by 89.8–91.9% chamber RH, repeated cutting exudates, and crew handling (gloves in orbit vs. lab coats + hair/beard caps + gloves on Earth)."
+          "description": "Bacterial and fungal communities shaped by 89.8–91.9% chamber RH, repeated cutting exudates, and crew handling (gloves in orbit vs. lab coats + hair/beard caps + gloves on Earth).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -90656,7 +96706,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "SURA (Molecular Actor): Botanist and agronomist leading the VEG-04A/VEG-04B synthesis—tracking how light spectrum, fertilizer salt stress, and cut-and-come-again harvests reshape…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Jess M. Bunchek (SURA / KSC & University of Bremen…",
+          "archetype": "omics_sentinel",
+          "description": "Botanist and agronomist leading the VEG-04A/VEG-04B synthesis—tracking how light spectrum, fertilizer salt stress, and cut-and-come-again harvests reshape mizuna yield, flavor, and…"
+        },
+        {
+          "name": "Dr. Gioia D. Massa, Matthew W. Romeyn & Raymond M.…",
+          "archetype": "scientist_crew",
+          "description": "Principal investigator and co-leads; down-selected mizuna after 'Tokyo Bekana' Chinese cabbage showed CO₂ stress, and redesigned VEG-04B watering and T70 fertilizer after VEG-04A plant…"
+        },
+        {
+          "name": "Mary E. Hummerick & LaShelle E. Spencer (Noetic…",
+          "archetype": "omics_sentinel",
+          "description": "Lead the 203 TSA/IMA plate-count assays, ProSan wipe validation, and WGS confirmation of microbial isolates from leaves, pillows, and Veggie bellows."
+        },
+        {
+          "name": "Grace L. Douglas, Millennia Young, Robert C. Morrow &…",
+          "archetype": "omics_sentinel",
+          "description": "JSC Space Food Systems & biostatistics leads (n = 14 flight vs. n = 79 ground sensory panels), Sierra Space hardware architect, and Purdue LED photobiology pioneer."
+        },
+        {
+          "name": "The Dual Mizuna Canopies (90%R:10%B vs. 50%R:50%B)",
+          "archetype": "crop_cultivar",
+          "description": "Brassica rapa var. japonica growing under white Beta Cloth shades—balancing glucosinolate spice, mineral accumulation, and > 80% Veggie chamber humidity."
+        },
+        {
+          "name": "The Phyllosphere & Surface Microbiota (Ralstonia…",
+          "archetype": "scientist_crew",
+          "description": "Bacterial and fungal communities shaped by 89.8–91.9% chamber RH, repeated cutting exudates, and crew handling (gloves in orbit vs. lab coats + hair/beard caps + gloves on Earth)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Ninety-Ten vs. Fifty-Fifty",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "SURA",
+            "NASA",
+            "Ralstonia"
+          ],
+          "summary": "Equal photon counts don't carry equal heat. Blue-rich LEDs dump 15% more energy into black pillow fabric than red-rich LEDs—until white Beta Cloth blocks 62% of the…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-62/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Ninety-Ten vs. Fifty-Fifty",
+          "page_range": "10–18",
+          "start_page_index": 9,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Ralstonia",
+            "SURA",
+            "NASA"
+          ],
+          "summary": "Mary Hummerick compares the HOBO humidity traces inside the Veggie bellows: while Earth chambers sit at 70–77% day RH, flight Veggie chambers stay above 80%…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-62/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Back to the Lunar Receiving Lab (OSD-855)",
+          "page_range": "19–32",
+          "start_page_index": 18,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "NASA",
+            "Ralstonia",
+            "SURA"
+          ],
+          "summary": "Inside the Lunar Receiving Laboratory at Lyndon B.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-62/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 63,
@@ -92015,35 +98160,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Brassicaceae",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Raphanus sativus and Brassica oleracea. The shock troops of the plant quarantine trials. Rapid germinators with thick hypocotyls, equipped with strong seed coats and glucosinolate defensive reserves."
+          "description": "Raphanus sativus and Brassica oleracea. The shock troops of the plant quarantine trials. Rapid germinators with thick hypocotyls, equipped with strong seed coats and glucosinolate defensive reserves.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad Asteraceae (Lettuce Cadets)",
           "symbol": "Asteraceae",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Lactuca sativa. Highly sensitive bio-indicators. Their delicate radicles and translucent root hairs serve as living canaries in the coal mine for potential lunar phytotoxins or exotic bio-hazards."
+          "description": "Lactuca sativa. Highly sensitive bio-indicators. Their delicate radicles and translucent root hairs serve as living canaries in the coal mine for potential lunar phytotoxins or exotic bio-hazards.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Quarantine Custodian (Lunar Receiving Laboratory Glovebox 4)",
           "symbol": "The…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A heavy, hermetically sealed glovebox of cold stainless steel and thick leaded glass. It represents humanity's first strict planetary protection barrier, built to ensure no pathogen from the Moon escapes to Earth, and…"
+          "description": "A heavy, hermetically sealed glovebox of cold stainless steel and thick leaded glass. It represents humanity's first strict planetary protection barrier, built to ensure no pathogen from the Moon escapes to Earth, and…",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "The Lunar Fines (Apollo 17 Sample 72501)",
           "symbol": "The Lunar…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Unweathered, pristine sub-millimeter dust scooped from the Valley of Taurus-Littrow. Jagged, razor-sharp glassy impact beads, titanium-rich ilmenite shards, and agglutinates completely untouched by water or oxygen."
+          "description": "Unweathered, pristine sub-millimeter dust scooped from the Valley of Taurus-Littrow. Jagged, razor-sharp glassy impact beads, titanium-rich ilmenite shards, and agglutinates completely untouched by water or oxygen.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Enzyme Vanguard (Amylase & Expansin Mobilizers)",
           "symbol": "Enzyme…",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Alpha/beta-amylases breaking down endosperm starch reserves and expansin enzymes loosening embryonic cell walls to drive radicle emergence through harsh, jagged mineral beds."
+          "description": "Alpha/beta-amylases breaking down endosperm starch reserves and expansin enzymes loosening embryonic cell walls to drive radicle emergence through harsh, jagged mineral beds.",
+          "archetype": "cellwall_architect"
         }
       ],
       "key_metrics": [
@@ -92209,7 +98359,94 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Brassicaceae (Plant / Mutant Line): Raphanus sativus and Brassica oleracea. The shock troops of the plant quarantine trials. Rapid germinators with thick hypocotyls, equipped with strong…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Squad Brassicaceae (Radish & Cabbage Vanguard)",
+          "archetype": "chaperone_shield",
+          "description": "Raphanus sativus and Brassica oleracea. The shock troops of the plant quarantine trials. Rapid germinators with thick hypocotyls, equipped with strong seed coats and glucosinolate…"
+        },
+        {
+          "name": "Squad Asteraceae (Lettuce Cadets)",
+          "archetype": "omics_sentinel",
+          "description": "Lactuca sativa. Highly sensitive bio-indicators. Their delicate radicles and translucent root hairs serve as living canaries in the coal mine for potential lunar phytotoxins or exotic…"
+        },
+        {
+          "name": "The Quarantine Custodian (Lunar Receiving Laboratory…",
+          "archetype": "omics_sentinel",
+          "description": "A heavy, hermetically sealed glovebox of cold stainless steel and thick leaded glass. It represents humanity's first strict planetary protection barrier, built to ensure no pathogen…"
+        },
+        {
+          "name": "The Lunar Fines (Apollo 17 Sample 72501)",
+          "archetype": "omics_sentinel",
+          "description": "Unweathered, pristine sub-millimeter dust scooped from the Valley of Taurus-Littrow. Jagged, razor-sharp glassy impact beads, titanium-rich ilmenite shards, and agglutinates completely…"
+        },
+        {
+          "name": "Enzyme Vanguard (Amylase & Expansin Mobilizers)",
+          "archetype": "cellwall_architect",
+          "description": "Alpha/beta-amylases breaking down endosperm starch reserves and expansin enzymes loosening embryonic cell walls to drive radicle emergence through harsh, jagged mineral beds."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Vault of Taurus-Littrow",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Brassicaceae",
+            "Asteraceae"
+          ],
+          "summary": "The final footsteps of Apollo. Before leaving the lunar surface, astronauts Gene Cernan and Harrison Schmitt seal kilograms of virgin regolith into aluminum sample…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-63/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Vault of Taurus-Littrow",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Brassicaceae",
+            "Asteraceae"
+          ],
+          "summary": "Quantitative scoring sheet: Radish germination at 24 hours hits 92% in both control and lunar treatments.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-63/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Lunar Farmstead",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "Brassicaceae",
+            "Asteraceae"
+          ],
+          "summary": "The technicians clean and autoclave the gloveboxes.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-63/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 64,
@@ -93547,56 +99784,64 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Grand Rapids",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Fast-growing, resilient, and highly communicative. Serves as the primary physiological benchmark."
+          "description": "Fast-growing, resilient, and highly communicative. Serves as the primary physiological benchmark.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Oak Leaf (Variety 11)",
           "symbol": "Oak Leaf",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The deep-lobed vanguard. Produces dense secondary protective metabolites and maintains structural integrity under chemical assault."
+          "description": "The deep-lobed vanguard. Produces dense secondary protective metabolites and maintains structural integrity under chemical assault.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Prize Head (Variety 17)",
           "symbol": "Prize Head",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The anthocyanin sentinel. Flares purple under metallic stress, signaling mineral overload before tissue collapse occurs."
+          "description": "The anthocyanin sentinel. Flares purple under metallic stress, signaling mineral overload before tissue collapse occurs.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Fordhook (Variety 9)",
           "symbol": "Fordhook",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Fleshy and nutrient-dense, but exceptionally vulnerable to mineral toxicity when free cations saturate the agar matrix."
+          "description": "Fleshy and nutrient-dense, but exceptionally vulnerable to mineral toxicity when free cations saturate the agar matrix.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "The Mineral Antagonist (Simulated Lunar Soil Batch #005)",
           "symbol": "The Mineral…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A precisely calibrated terrestrial basaltic/anorthositic simulant engineered by NASA geologists to replicate Apollo lunar returned fines. High in crushed titanium, iron oxides, silicate glass, and unbuffered…"
+          "description": "A precisely calibrated terrestrial basaltic/anorthositic simulant engineered by NASA geologists to replicate Apollo lunar returned fines. High in crushed titanium, iron oxides, silicate glass, and unbuffered…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Callus Vanguard (Parenchyma Explants)",
           "symbol": "The Callus…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Undifferentiated, rapidly dividing plant cell clusters derived from aseptically germinated lettuce hypocotyls. Without a thick cuticle or roots to filter inputs, their naked plasma membranes face direct exposure to…"
+          "description": "Undifferentiated, rapidly dividing plant cell clusters derived from aseptically germinated lettuce hypocotyls. Without a thick cuticle or roots to filter inputs, their naked plasma membranes face direct exposure to…",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Cellular Transporter Gatekeepers (IRT1, ZIP, and HMA Transporters)",
           "symbol": "IRT1",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "Membrane ion channels struggling to discern between essential nutrients (calcium, magnesium, zinc) and competing heavy metal cations leaching into the agar substrate."
+          "description": "Membrane ion channels struggling to discern between essential nutrients (calcium, magnesium, zinc) and competing heavy metal cations leaching into the agar substrate.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "The LRL Cell Biologist (Dr. R. S. Halliwell)",
           "symbol": "LRL",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "A pioneering space botanist armed with radio-isotopes, analytical balances, and microtomes, determining humanity's first quantitative dosing curve for extraterrestrial agriculture."
+          "description": "A pioneering space botanist armed with radio-isotopes, analytical balances, and microtomes, determining humanity's first quantitative dosing curve for extraterrestrial agriculture.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -93771,7 +100016,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Grand Rapids (Molecular Actor): Fast-growing, resilient, and highly communicative. Serves as the primary physiological benchmark."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Four Lettuce Sisters (Cultivar Squads)",
+          "archetype": "crop_cultivar",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "Grand Rapids (Variety 8)",
+          "archetype": "omics_sentinel",
+          "description": "Fast-growing, resilient, and highly communicative. Serves as the primary physiological benchmark."
+        },
+        {
+          "name": "Oak Leaf (Variety 11)",
+          "archetype": "omics_sentinel",
+          "description": "The deep-lobed vanguard. Produces dense secondary protective metabolites and maintains structural integrity under chemical assault."
+        },
+        {
+          "name": "Prize Head (Variety 17)",
+          "archetype": "omics_sentinel",
+          "description": "The anthocyanin sentinel. Flares purple under metallic stress, signaling mineral overload before tissue collapse occurs."
+        },
+        {
+          "name": "Fordhook (Variety 9)",
+          "archetype": "omics_sentinel",
+          "description": "Fleshy and nutrient-dense, but exceptionally vulnerable to mineral toxicity when free cations saturate the agar matrix."
+        },
+        {
+          "name": "The Mineral Antagonist (Simulated Lunar Soil Batch…",
+          "archetype": "scientist_crew",
+          "description": "A precisely calibrated terrestrial basaltic/anorthositic simulant engineered by NASA geologists to replicate Apollo lunar returned fines. High in crushed titanium, iron oxides…"
+        },
+        {
+          "name": "The Callus Vanguard (Parenchyma Explants)",
+          "archetype": "omics_sentinel",
+          "description": "Undifferentiated, rapidly dividing plant cell clusters derived from aseptically germinated lettuce hypocotyls. Without a thick cuticle or roots to filter inputs, their naked plasma…"
+        },
+        {
+          "name": "Cellular Transporter Gatekeepers (IRT1, ZIP, and HMA…",
+          "archetype": "ros_alchemist",
+          "description": "Membrane ion channels struggling to discern between essential nutrients (calcium, magnesium, zinc) and competing heavy metal cations leaching into the agar substrate."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Powder on the Agar",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Grand Rapids",
+            "Oak Leaf",
+            "Prize Head"
+          ],
+          "summary": "The Apollo quarantine proved lunar dust carried no alien plague. But a new question immediately arose: Can plants actually feed on crushed Moon rock, or does the…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-64/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Powder on the Agar",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Prize Head",
+            "Fordhook",
+            "IRT1"
+          ],
+          "summary": "But in the 2000 mg tubes, the atmosphere shifts.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-64/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Lunar Blueprint",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "IRT1",
+            "LRL",
+            "Grand Rapids"
+          ],
+          "summary": "Day 28: Final harvest.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-64/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 65,
@@ -95116,35 +101466,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "The Ancient…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Marchantia polymorpha (Liverwort). A primitive non-vascular pioneer plant whose flat green thalli and rhizoids absorb minerals directly across the cell surface without true roots or vascular pipes. Serves as the…"
+          "description": "Marchantia polymorpha (Liverwort). A primitive non-vascular pioneer plant whose flat green thalli and rhizoids absorb minerals directly across the cell surface without true roots or vascular pipes. Serves as the…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad Glycine (Soybean Pioneer 'Kanrich')",
           "symbol": "Glycine",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Glycine max. A high-protein legume requiring balanced nitrogen, phosphorus, and iron. Dissected into root and shoot brigades to track how Apollo minerals partition across tissue boundaries."
+          "description": "Glycine max. A high-protein legume requiring balanced nitrogen, phosphorus, and iron. Dissected into root and shoot brigades to track how Apollo minerals partition across tissue boundaries.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Vegetable Vanguard",
           "symbol": "The Vegetable…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Raphanus sativus ('White Icicle' radish) and Brassica oleracea ('Golden Acre' cabbage). Fast-growing horticultural allies absorbing heavy cations through aggressive root acid secretions."
+          "description": "Raphanus sativus ('White Icicle' radish) and Brassica oleracea ('Golden Acre' cabbage). Fast-growing horticultural allies absorbing heavy cations through aggressive root acid secretions.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "Citrus Explant (Rangpur Lime)",
           "symbol": "Citrus Explant",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Perennial woody tissue bioassay testing deep-root perennial sensitivity to trace lunar elements."
+          "description": "Perennial woody tissue bioassay testing deep-root perennial sensitivity to trace lunar elements.",
+          "archetype": "omics_sentinel"
         },
         {
           "name": "The Spectrochemist's Flame (Perkin-Elmer Atomic Absorption Spectrophotometer)",
           "symbol": "The…",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "A roaring blue air-acetylene flame that atomizes acid-digested plant tissues. Resonant ultraviolet beams pass through the vapor, counting every individual atom absorbed by the plant."
+          "description": "A roaring blue air-acetylene flame that atomizes acid-digested plant tissues. Resonant ultraviolet beams pass through the vapor, counting every individual atom absorbed by the plant.",
+          "archetype": "omics_sentinel"
         }
       ],
       "key_metrics": [
@@ -95310,7 +101665,99 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "The Ancient… (Plant / Mutant Line): Marchantia polymorpha (Liverwort). A primitive non-vascular pioneer plant whose flat green thalli and rhizoids absorb minerals directly across the cell…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Ancient Bryophyte Sentinel (Marchantia Squad)",
+          "archetype": "photoreceptor",
+          "description": "Marchantia polymorpha (Liverwort). A primitive non-vascular pioneer plant whose flat green thalli and rhizoids absorb minerals directly across the cell surface without true roots or…"
+        },
+        {
+          "name": "Squad Glycine (Soybean Pioneer 'Kanrich')",
+          "archetype": "omics_sentinel",
+          "description": "Glycine max. A high-protein legume requiring balanced nitrogen, phosphorus, and iron. Dissected into root and shoot brigades to track how Apollo minerals partition across tissue…"
+        },
+        {
+          "name": "The Vegetable Vanguard",
+          "archetype": "omics_sentinel",
+          "description": "Raphanus sativus ('White Icicle' radish) and Brassica oleracea ('Golden Acre' cabbage). Fast-growing horticultural allies absorbing heavy cations through aggressive root acid…"
+        },
+        {
+          "name": "Citrus Explant (Rangpur Lime)",
+          "archetype": "omics_sentinel",
+          "description": "Perennial woody tissue bioassay testing deep-root perennial sensitivity to trace lunar elements."
+        },
+        {
+          "name": "The Hadley & Descartes Regolith Fines",
+          "archetype": "omics_sentinel",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "The Spectrochemist's Flame (Perkin-Elmer Atomic…",
+          "archetype": "photoreceptor",
+          "description": "A roaring blue air-acetylene flame that atomizes acid-digested plant tissues. Resonant ultraviolet beams pass through the vapor, counting every individual atom absorbed by the plant."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Two Landing Sites on the Bench",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Glycine",
+            "Citrus Explant"
+          ],
+          "summary": "July 1971. April 1972. Two different lunar geological worlds: the dark iron mare of Hadley, and the pale aluminum-calcium highlands of Descartes.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-65/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Two Landing Sites on the Bench",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "Glycine",
+            "Citrus Explant"
+          ],
+          "summary": "The Harvest: Scalpels dissect soybean plants into separate anatomical fractions—roots, hypocotyl stems, and leaf blades.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-65/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Living Rock",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "Glycine",
+            "Citrus Explant"
+          ],
+          "summary": "Cleaning the spectroscopic burner heads.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-65/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 66,
@@ -96658,42 +103105,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Raphanus",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Aggressive, rapidly swelling root vanguard capable of secreting proton fluxes into mineral matrices."
+          "description": "Aggressive, rapidly swelling root vanguard capable of secreting proton fluxes into mineral matrices.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad Daucus ('Danvers Half Long' Carrot)",
           "symbol": "Daucus",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Fine, fibrous taproot bio-indicator with delicate root apical meristems sensitive to microscopic abrasive slicing."
+          "description": "Fine, fibrous taproot bio-indicator with delicate root apical meristems sensitive to microscopic abrasive slicing.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad Brassica (Cabbage & Brussels Sprouts)",
           "symbol": "Brassica",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Robust leaf canopy sentinels producing glucosinolates and maintaining epidermal integrity against physical puncture."
+          "description": "Robust leaf canopy sentinels producing glucosinolates and maintaining epidermal integrity against physical puncture.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Fra Mauro Breccia (Sample 14163)",
           "symbol": "Sample 14163",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Impact-melt breccia blasted from the ancient Imbrium Basin impact, gathered by astronauts Alan Shepard and Edgar Mitchell. Unlike mare basalts, Fra Mauro fines are dominated by KREEP (potassium, rare earth elements…"
+          "description": "Impact-melt breccia blasted from the ancient Imbrium Basin impact, gathered by astronauts Alan Shepard and Edgar Mitchell. Unlike mare basalts, Fra Mauro fines are dominated by KREEP (potassium, rare earth elements…",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The Root Exudate Vanguard (Organic Acid Secretors)",
           "symbol": "The Root…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Root hair epidermal cells exuding malate, citrate, and protons (H⁺) directly onto the lunar grains, actively dissolving crystalline mineral lattices."
+          "description": "Root hair epidermal cells exuding malate, citrate, and protons (H⁺) directly onto the lunar grains, actively dissolving crystalline mineral lattices.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Histologist (Dr. C. H. Walkinshaw & LRL Pathology Crew)",
           "symbol": "LRL",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Armed with paraffin microtomes and phase-contrast optics, discovering that living plants do not merely sit passively on lunar dust—they attack and digest it."
+          "description": "Armed with paraffin microtomes and phase-contrast optics, discovering that living plants do not merely sit passively on lunar dust—they attack and digest it.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -96861,7 +103314,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Raphanus (Plant / Mutant Line): Aggressive, rapidly swelling root vanguard capable of secreting proton fluxes into mineral matrices."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Vegetable Quadrumvirate",
+          "archetype": "omics_sentinel",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "Squad Raphanus ('Early Scarlet Globe' Radish)",
+          "archetype": "auxin_navigator",
+          "description": "Aggressive, rapidly swelling root vanguard capable of secreting proton fluxes into mineral matrices."
+        },
+        {
+          "name": "Squad Daucus ('Danvers Half Long' Carrot)",
+          "archetype": "omics_sentinel",
+          "description": "Fine, fibrous taproot bio-indicator with delicate root apical meristems sensitive to microscopic abrasive slicing."
+        },
+        {
+          "name": "Squad Brassica (Cabbage & Brussels Sprouts)",
+          "archetype": "chaperone_shield",
+          "description": "Robust leaf canopy sentinels producing glucosinolates and maintaining epidermal integrity against physical puncture."
+        },
+        {
+          "name": "The Fra Mauro Breccia (Sample 14163)",
+          "archetype": "scientist_crew",
+          "description": "Impact-melt breccia blasted from the ancient Imbrium Basin impact, gathered by astronauts Alan Shepard and Edgar Mitchell. Unlike mare basalts, Fra Mauro fines are dominated by KREEP…"
+        },
+        {
+          "name": "The Root Exudate Vanguard (Organic Acid Secretors)",
+          "archetype": "omics_sentinel",
+          "description": "Root hair epidermal cells exuding malate, citrate, and protons (H⁺) directly onto the lunar grains, actively dissolving crystalline mineral lattices."
+        },
+        {
+          "name": "The Histologist (Dr. C. H. Walkinshaw & LRL Pathology…",
+          "archetype": "scientist_crew",
+          "description": "Armed with paraffin microtomes and phase-contrast optics, discovering that living plants do not merely sit passively on lunar dust—they attack and digest it."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Imbrium Shards",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Raphanus",
+            "Daucus",
+            "Brassica"
+          ],
+          "summary": "Apollo 14. Returning to the highlands of Fra Mauro to sample the ejecta blanket of the catastrophic Imbrium impact.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-66/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Imbrium Shards",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Brassica",
+            "Sample 14163",
+            "LRL"
+          ],
+          "summary": "Mid-experiment sampling at 14 days.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-66/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Green Fra Mauro",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "LRL",
+            "Raphanus",
+            "Daucus"
+          ],
+          "summary": "Archival preservation: The surviving dried seedlings and etched Fra Mauro glass grains transferred into hermetic argon-filled museum vials.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-66/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 67,
@@ -98214,49 +104767,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Cucumber…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "High-yielding, vertical vining powerhouse producing crisp fruit every 3 days; demands intense water flux and heavy potassium feeding."
+          "description": "High-yielding, vertical vining powerhouse producing crisp fruit every 3 days; demands intense water flux and heavy potassium feeding.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Dwarf Tomato 'Red Robin' (The Ruby Jewel)",
           "symbol": "Dwarf Tomato…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Compact determinate bush loaded with sweet, antioxidant-packed cherry tomatoes, thriving under far-red photon supplementation."
+          "description": "Compact determinate bush loaded with sweet, antioxidant-packed cherry tomatoes, thriving under far-red photon supplementation.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Mizuna & Arugula (The Rapid Cut-and-Come-Again Squad)",
           "symbol": "Mizuna &…",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "High-velocity green leaf biomass engines providing weekly fresh salad harvests for the isolated 10-person overwintering crew."
+          "description": "High-velocity green leaf biomass engines providing weekly fresh salad harvests for the isolated 10-person overwintering crew.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Lettuce 'Waldmann's Green' & 'Outredgeous'",
           "symbol": "Lettuce…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Reliable leafy anchors of the controlled-environment multilevel racks."
+          "description": "Reliable leafy anchors of the controlled-environment multilevel racks.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Polar Operator (Paul Zabel / DLR Overwinterer)",
           "symbol": "DLR",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "The sole human technician embedded inside the Antarctic ice shelf, managing pollination, daily crop audits, nutrient adjustments, and harvesting while blizzards rage outside."
+          "description": "The sole human technician embedded inside the Antarctic ice shelf, managing pollination, daily crop audits, nutrient adjustments, and harvesting while blizzards rage outside.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Mobile Test Facility (FEG Citadel)",
           "symbol": "FEG",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A double-hull, hermetically insulated container facility standing on steel stilts above the drifting Antarctic snow. Its internal air-circulation and LED engines maintain an oasis of 21°C while the polar outside…"
+          "description": "A double-hull, hermetically insulated container facility standing on steel stilts above the drifting Antarctic snow. Its internal air-circulation and LED engines maintain an oasis of 21°C while the polar outside…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Spectral Light Vanguard (Water-Cooled Heliospectra LED Arrays)",
           "symbol": "LED",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Water-jacketed lighting fixtures radiating precisely tuned photon ratios (Red:Blue:Far-Red = 6:2:1) while heat-recovery exchangers capture waste thermal energy to warm the habitat."
+          "description": "Water-jacketed lighting fixtures radiating precisely tuned photon ratios (Red:Blue:Far-Red = 6:2:1) while heat-recovery exchangers capture waste thermal energy to warm the habitat.",
+          "archetype": "photoreceptor"
         }
       ],
       "key_metrics": [
@@ -98435,7 +104995,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Cucumber… (Molecular Actor): High-yielding, vertical vining powerhouse producing crisp fruit every 3 days; demands intense water flux and heavy potassium feeding."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Overwintering Garden Vanguard (The EDEN ISS Squad)",
+          "archetype": "photoreceptor",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "Cucumber 'Picowell' (The Biomass Giant)",
+          "archetype": "photoreceptor",
+          "description": "High-yielding, vertical vining powerhouse producing crisp fruit every 3 days; demands intense water flux and heavy potassium feeding."
+        },
+        {
+          "name": "Dwarf Tomato 'Red Robin' (The Ruby Jewel)",
+          "archetype": "photoreceptor",
+          "description": "Compact determinate bush loaded with sweet, antioxidant-packed cherry tomatoes, thriving under far-red photon supplementation."
+        },
+        {
+          "name": "Mizuna & Arugula (The Rapid Cut-and-Come-Again Squad)",
+          "archetype": "scientist_crew",
+          "description": "High-velocity green leaf biomass engines providing weekly fresh salad harvests for the isolated 10-person overwintering crew."
+        },
+        {
+          "name": "Lettuce 'Waldmann's Green' & 'Outredgeous'",
+          "archetype": "photoreceptor",
+          "description": "Reliable leafy anchors of the controlled-environment multilevel racks."
+        },
+        {
+          "name": "The Polar Operator (Paul Zabel / DLR Overwinterer)",
+          "archetype": "photoreceptor",
+          "description": "The sole human technician embedded inside the Antarctic ice shelf, managing pollination, daily crop audits, nutrient adjustments, and harvesting while blizzards rage outside."
+        },
+        {
+          "name": "The Mobile Test Facility (FEG Citadel)",
+          "archetype": "photoreceptor",
+          "description": "A double-hull, hermetically insulated container facility standing on steel stilts above the drifting Antarctic snow. Its internal air-circulation and LED engines maintain an oasis of…"
+        },
+        {
+          "name": "Spectral Light Vanguard (Water-Cooled Heliospectra…",
+          "archetype": "photoreceptor",
+          "description": "Water-jacketed lighting fixtures radiating precisely tuned photon ratios (Red:Blue:Far-Red = 6:2:1) while heat-recovery exchangers capture waste thermal energy to warm the habitat."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The White Desert",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "DLR",
+            "FEG",
+            "LED"
+          ],
+          "summary": "February 2018. The southern edge of the world. Isolated from all humanity for nine months by winter ice, a crew of ten enters polar night.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-67/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The White Desert",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "LED",
+            "DLR",
+            "FEG"
+          ],
+          "summary": "Day 60: The cucumber surge.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-67/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Model for Mars",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "FEG",
+            "LED",
+            "DLR"
+          ],
+          "summary": "November 2018: Summer thaw.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-67/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 68,
@@ -99768,49 +106433,56 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "The veteran spaceflight warrior. Experienced in dozens of orbital missions, but still prone to chronic transcriptomic stress, oxidative burst, cell wall softening, and premature senescence in microgravity."
+          "description": "The veteran spaceflight warrior. Experienced in dozens of orbital missions, but still prone to chronic transcriptomic stress, oxidative burst, cell wall softening, and premature senescence in microgravity.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Commander ADC2 (Arginine Decarboxylase 2)",
           "symbol": "ADC2",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Primary tactical officer initiating the synthesis of putrescine from basic amino acid stores."
+          "description": "Primary tactical officer initiating the synthesis of putrescine from basic amino acid stores.",
+          "archetype": "ros_alchemist"
         },
         {
           "name": "Officer SPDS1 & SPDS2 (Spermidine Synthases)",
           "symbol": "SPDS1",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "The downstream gatekeepers controlling the conversion of putrescine into higher polyamines."
+          "description": "The downstream gatekeepers controlling the conversion of putrescine into higher polyamines.",
+          "archetype": "ros_alchemist"
         },
         {
           "name": "The ROS Scavenger Vanguard (CAT1, APX1, SOD)",
           "symbol": "CAT1",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Peroxidase and dismutase enzymes working hand-in-hand with polyamine pools to extinguish free radicals."
+          "description": "Peroxidase and dismutase enzymes working hand-in-hand with polyamine pools to extinguish free radicals.",
+          "archetype": "ros_alchemist"
         },
         {
           "name": "The Transcriptomic Dampener (WRKY, HSF, DREB Axis)",
           "symbol": "WRKY",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Stress transcription factor brigades whose emergency alarms are naturally quieted when putrescine levels are fortified."
+          "description": "Stress transcription factor brigades whose emergency alarms are naturally quieted when putrescine levels are fortified.",
+          "archetype": "ros_alchemist"
         },
         {
           "name": "The Space Biologist Architects (Dr. Patrick Masson & Dr. Shih-Heng Su)",
           "symbol": "The Space…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Leading space geneticists deciphering how altering a single ancient metabolic node can silence the cacophony of spaceflight stress genes."
+          "description": "Leading space geneticists deciphering how altering a single ancient metabolic node can silence the cacophony of spaceflight stress genes.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "The CoSE Ensemble (Doc B, Sprout, Myco, Statolith, Pixel, and Commander Astra)",
           "symbol": "The CoSE…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Gathered in the ISS Cupola to witness the final synthesis of sixty-eight volumes of discovery."
+          "description": "Gathered in the ISS Cupola to witness the final synthesis of sixty-eight volumes of discovery.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -99986,7 +106658,112 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): The veteran spaceflight warrior. Experienced in dozens of orbital missions, but still prone to chronic transcriptomic stress, oxidative burst, cell wall…"
         }
       ],
-      "raster_page_count": 1
+      "raster_page_count": 1,
+      "dramatis_cards": [
+        {
+          "name": "Squad Col-0 (Wild-Type Benchmark)",
+          "archetype": "crop_cultivar",
+          "description": "The veteran spaceflight warrior. Experienced in dozens of orbital missions, but still prone to chronic transcriptomic stress, oxidative burst, cell wall softening, and premature…"
+        },
+        {
+          "name": "Squad Polyamine (The Putrescine Mutants)",
+          "archetype": "ros_alchemist",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "The Putrescine Sentinel (spds1 spds2)",
+          "archetype": "scientist_crew",
+          "description": "Genetically engineered line blocking downstream spermidine conversion, accumulating abundant intracellular putrescine. Radiates a calm blue metabolic aura that deflects oxidative…"
+        },
+        {
+          "name": "The Depleted Scout (adc1 adc2)",
+          "archetype": "ros_alchemist",
+          "description": "Lacking arginine decarboxylase; hyper-sensitized to orbital stress, confirming the protective role of polyamines."
+        },
+        {
+          "name": "The Molecular Commanders (The Polyamine Regulatory…",
+          "archetype": "scientist_crew",
+          "description": "Key mission actor grounded in NASA OSDR study script."
+        },
+        {
+          "name": "Commander ADC2 (Arginine Decarboxylase 2)",
+          "archetype": "scientist_crew",
+          "description": "Primary tactical officer initiating the synthesis of putrescine from basic amino acid stores."
+        },
+        {
+          "name": "Officer SPDS1 & SPDS2 (Spermidine Synthases)",
+          "archetype": "ros_alchemist",
+          "description": "The downstream gatekeepers controlling the conversion of putrescine into higher polyamines."
+        },
+        {
+          "name": "The ROS Scavenger Vanguard (CAT1, APX1, SOD)",
+          "archetype": "ros_alchemist",
+          "description": "Peroxidase and dismutase enzymes working hand-in-hand with polyamine pools to extinguish free radicals."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Sixty-Eight Missions of Stress",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Col-0",
+            "ADC2",
+            "SPDS1"
+          ],
+          "summary": "For sixty-eight volumes, we have chronicled the battle. From the silent suffocation of OSD-7 to the Apollo regolith challenges and polar greenhouses, plants in…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-68/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Sixty-Eight Missions of Stress",
+          "page_range": "10–22",
+          "start_page_index": 9,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "SPDS1",
+            "CAT1",
+            "WRKY"
+          ],
+          "summary": "The adc1 adc2 tragedy: In the putrescine-deficient mutant, without the polyamine shield, cells suffer severe lipid peroxidation and stunted growth, proving that…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-68/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Green Frontier Unlocked",
+          "page_range": "23–32",
+          "start_page_index": 22,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "WRKY",
+            "Col-0",
+            "ADC2"
+          ],
+          "summary": "The CoSE War Room: Doc B, Sprout, Myco, and Pixel surrounded by floating holographic screens displaying the sixty-eight volumes of ASTRO-BOTANICA.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-68/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 69,
@@ -101465,42 +108242,48 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "SKU6 / SPR1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A plant-specific cortical microtubule-associated protein that stabilizes helical tubulin arrays inside expanding root epidermal cells. Removing SKU6 turns right-handed skewing into a distinct left-handed developmental…"
+          "description": "A plant-specific cortical microtubule-associated protein that stabilizes helical tubulin arrays inside expanding root epidermal cells. Removing SKU6 turns right-handed skewing into a distinct left-handed developmental…",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Squad Col-0 (Wild-Type Navigator)",
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Reference Arabidopsis roots exhibiting classical microgravity rightward skewing across agar surfaces and robust developmental transcriptome progression from Day 4 to Day 8."
+          "description": "Reference Arabidopsis roots exhibiting classical microgravity rightward skewing across agar surfaces and robust developmental transcriptome progression from Day 4 to Day 8.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad sku6 (The Counter-Twisting Mutant)",
           "symbol": "sku6",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Col-0-background mutant roots lacking At2g03680; engages a dramatically different set of developmental and spaceflight-responsive genes than Col-0 both on Earth and aboard the ISS!"
+          "description": "Col-0-background mutant roots lacking At2g03680; engages a dramatically different set of developmental and spaceflight-responsive genes than Col-0 both on Earth and aboard the ISS!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Cortical Microtubule Helices (α/β-Tubulin)",
           "symbol": "α/β-Tubulin",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Structural cytoskeletal tracks beneath the plasma membrane guiding cellulose synthase complexes to weave cell-wall hoops that determine root twist."
+          "description": "Structural cytoskeletal tracks beneath the plasma membrane guiding cellulose synthase complexes to weave cell-wall hoops that determine root twist.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Cell-Wall & ROS Remodelers (XTH, Peroxidases, EXT)",
           "symbol": "XTH",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "Downstream enzymatic squads differentially recruited in sku6 vs. Col-0 roots between Day 4 and Day 8."
+          "description": "Downstream enzymatic squads differentially recruited in sku6 vs. Col-0 roots between Day 4 and Day 8.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Brandon Califar, Natasha Sng, Agata Zupanska, Dr. Anna-Lisa Paul & Dr. Robert J. Ferl",
           "symbol": "Brandon…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "University of Florida space biology team dissecting how root-skewing genetics reshape the entire orbital transcriptome (PMID: 32194611)."
+          "description": "University of Florida space biology team dissecting how root-skewing genetics reshape the entire orbital transcriptome (PMID: 32194611).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -101642,7 +108425,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "SKU6 / SPR1 (Molecular Actor): A plant-specific cortical microtubule-associated protein that stabilizes helical tubulin arrays inside expanding root epidermal cells. Removing SKU6 turns…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "SKU6 / SPR1 (At2g03680, The Microtubule Linker)",
+          "archetype": "photoreceptor",
+          "description": "A plant-specific cortical microtubule-associated protein that stabilizes helical tubulin arrays inside expanding root epidermal cells. Removing SKU6 turns right-handed skewing into a…"
+        },
+        {
+          "name": "Squad Col-0 (Wild-Type Navigator)",
+          "archetype": "crop_cultivar",
+          "description": "Reference Arabidopsis roots exhibiting classical microgravity rightward skewing across agar surfaces and robust developmental transcriptome progression from Day 4 to Day 8."
+        },
+        {
+          "name": "Squad sku6 (The Counter-Twisting Mutant)",
+          "archetype": "photoreceptor",
+          "description": "Col-0-background mutant roots lacking At2g03680; engages a dramatically different set of developmental and spaceflight-responsive genes than Col-0 both on Earth and aboard the ISS!"
+        },
+        {
+          "name": "Cortical Microtubule Helices (α/β-Tubulin)",
+          "archetype": "photoreceptor",
+          "description": "Structural cytoskeletal tracks beneath the plasma membrane guiding cellulose synthase complexes to weave cell-wall hoops that determine root twist."
+        },
+        {
+          "name": "Cell-Wall & ROS Remodelers (XTH, Peroxidases, EXT)",
+          "archetype": "crop_cultivar",
+          "description": "Downstream enzymatic squads differentially recruited in sku6 vs. Col-0 roots between Day 4 and Day 8."
+        },
+        {
+          "name": "Brandon Califar, Natasha Sng, Agata Zupanska, Dr.…",
+          "archetype": "scientist_crew",
+          "description": "University of Florida space biology team dissecting how root-skewing genetics reshape the entire orbital transcriptome (PMID: 32194611)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Mystery of the Skewed Root",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "SKU6 / SPR1",
+            "Col-0",
+            "sku6"
+          ],
+          "summary": "For years, space biologists wondered: is microgravity root skewing an accident of weightlessness—or an ancient, genetically wired cytoskeletal compass?",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-69/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Mystery of the Skewed Root",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "sku6",
+            "α/β-Tubulin",
+            "XTH"
+          ],
+          "summary": "Act I complete. Thirty-two root transcriptomes enter Illumina RNA-Seq.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-69/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Engineering Orbital Root Architecture",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "XTH",
+            "SKU6 / SPR1",
+            "Col-0"
+          ],
+          "summary": "In deep-space root pillows and lunar regolith trays, uncontrolled root skewing can tangle adjacent seedlings or push roots out of moist nutrient zones!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-69/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 70,
@@ -103086,28 +109964,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "hsfa2",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Seedlings lacking functional HsfA2; even when given a 38°C heat pretreatment, their cross-acclimation to anoxia collapses!"
+          "description": "Seedlings lacking functional HsfA2; even when given a 38°C heat pretreatment, their cross-acclimation to anoxia collapses!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Small Heat-Shock Chaperone Shield (HSP25.3-P, HSP18.2, HSP70, HSP101)",
           "symbol": "HSP25.3-P",
           "role": "Molecular Actor",
           "direction": "up",
-          "description": "Molecular chaperones strongly co-induced by Heat + Anoxia and 35S::HsfA2 to prevent protein aggregation during energy starvation."
+          "description": "Molecular chaperones strongly co-induced by Heat + Anoxia and 35S::HsfA2 to prevent protein aggregation during energy starvation.",
+          "archetype": "chaperone_shield"
         },
         {
           "name": "The Anaerobic Core (ADH1, PDC1, SUS1, APX2)",
           "symbol": "ADH1",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Alcohol dehydrogenase, pyruvate decarboxylase, sucrose synthase, and ascorbate peroxidase 2 sustaining glycolytic ATP flux and scavenging reactive oxygen bursts."
+          "description": "Alcohol dehydrogenase, pyruvate decarboxylase, sucrose synthase, and ascorbate peroxidase 2 sustaining glycolytic ATP flux and scavenging reactive oxygen bursts.",
+          "archetype": "ros_alchemist"
         },
         {
           "name": "Dr. Valeria Banti, Dr. Elena Loreti & Prof. Pierdomenico Perata",
           "symbol": "Dr. Banti",
           "role": "Researcher / Crew",
           "direction": "dual",
-          "description": "Plant physiology pioneers who proved that heat-shock transcription factor HsfA2 bridges thermal stress and oxygen deprivation (DOI: 10.1104/pp.109.149815)."
+          "description": "Plant physiology pioneers who proved that heat-shock transcription factor HsfA2 bridges thermal stress and oxygen deprivation (DOI: 10.1104/pp.109.149815).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -103252,7 +110134,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "hsfa2 (Plant / Mutant Line): Seedlings lacking functional HsfA2; even when given a 38°C heat pretreatment, their cross-acclimation to anoxia collapses!"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "HsfA2 (HEAT SHOCK TRANSCRIPTION FACTOR A2, At2g26150)",
+          "archetype": "auxin_navigator",
+          "description": "The cross-tolerance knight. Famous for surviving extreme heat, HsfA2 is dramatically induced when mild heat precedes anoxia—unlocking a shared chaperone shield that keeps cells alive…"
+        },
+        {
+          "name": "Squad 35S::HsfA2 (The Pre-Armed Overexpressors)",
+          "archetype": "chaperone_shield",
+          "description": "Transgenic Arabidopsis seedlings expressing HsfA2 constitutively; they survive lethal anoxia and prolonged submergence without needing a prior 38°C heat warning!"
+        },
+        {
+          "name": "Squad hsfa2 Knockout (The Unshielded Mutant)",
+          "archetype": "chaperone_shield",
+          "description": "Seedlings lacking functional HsfA2; even when given a 38°C heat pretreatment, their cross-acclimation to anoxia collapses!"
+        },
+        {
+          "name": "The Small Heat-Shock Chaperone Shield (HSP25.3-P…",
+          "archetype": "chaperone_shield",
+          "description": "Molecular chaperones strongly co-induced by Heat + Anoxia and 35S::HsfA2 to prevent protein aggregation during energy starvation."
+        },
+        {
+          "name": "The Anaerobic Core (ADH1, PDC1, SUS1, APX2)",
+          "archetype": "ros_alchemist",
+          "description": "Alcohol dehydrogenase, pyruvate decarboxylase, sucrose synthase, and ascorbate peroxidase 2 sustaining glycolytic ATP flux and scavenging reactive oxygen bursts."
+        },
+        {
+          "name": "Dr. Valeria Banti, Dr. Elena Loreti & Prof.…",
+          "archetype": "scientist_crew",
+          "description": "Plant physiology pioneers who proved that heat-shock transcription factor HsfA2 bridges thermal stress and oxygen deprivation (DOI: 10.1104/pp.109.149815)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Suffocating Water Film & The Cross-Tolerance Clue",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "hsfa2",
+            "HSP25.3-P",
+            "ADH1"
+          ],
+          "summary": "In microgravity, water does not fall—it clings. Without gravity-driven drainage, roots face an invisible enemy: anoxia.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-70/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Putting HsfA2 to the Genetic Test",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "mission_control_lab",
+          "cast_symbols": [
+            "ADH1",
+            "Dr. Banti",
+            "hsfa2"
+          ],
+          "summary": "Correlation on a microarray is only half the proof. Genetics will render the final verdict.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-70/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Engineering Hypoxia-Proof Orbital Crops",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "hsfa2",
+            "HSP25.3-P",
+            "ADH1"
+          ],
+          "summary": "Inside ISS Veggie wicks and Advanced Plant Habitat porous ceramic tubes, slight over-watering in 0g instantly floods air pores around roots—making genetic anoxia…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-70/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 71,
@@ -104648,21 +111625,24 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "RAD51",
           "role": "Plant / Mutant Line",
           "direction": "up",
-          "description": "Frontline DNA repair enzymes whose rapid 45-minute to 3-hour gamma-ray surge collapses completely in atm mutant seedlings!"
+          "description": "Frontline DNA repair enzymes whose rapid 45-minute to 3-hour gamma-ray surge collapses completely in atm mutant seedlings!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Whole-Plant vs. Root-Tip Brigades (Organism Part Factor)",
           "symbol": "Organism Part",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Comparing 4-day whole seedlings (0.75 h, 1.5 h, 3 h, 5 h) against dissected meristematic roots (1 h across WT, atm, and atr) to isolate root-specific division checkpoints."
+          "description": "Comparing 4-day whole seedlings (0.75 h, 1.5 h, 3 h, 5 h) against dissected meristematic roots (1 h across WT, atm, and atr) to isolate root-specific division checkpoints.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Dr. Ludivine Taconnat & the URGV / Plant Radiobiology Team",
           "symbol": "URGV",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Architects of the massive 80-sample OSD-329 kinetic microarray atlas mapping how plants sense shattered chromosomes across space and time."
+          "description": "Architects of the massive 80-sample OSD-329 kinetic microarray atlas mapping how plants sense shattered chromosomes across space and time.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -104801,7 +111781,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "RAD51 (Plant / Mutant Line): Frontline DNA repair enzymes whose rapid 45-minute to 3-hour gamma-ray surge collapses completely in atm mutant seedlings!"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Kinase Commander ATM (ATAXIA TELANGIECTASIA MUTATED…",
+          "archetype": "scientist_crew",
+          "description": "Giant phosphatidylinositol 3-kinase-like (PI3K-like) nuclear sensor that detects double-strand DNA breaks (DSBs) within minutes of ionizing gamma radiation and launches almost the…"
+        },
+        {
+          "name": "Kinase Sentinel ATR (ADM / RAD3-RELATED, At5g40820)",
+          "archetype": "guardian_repair",
+          "description": "Sister PI3K-like sensor kinase tuned to single-strand DNA gaps and stalled replication forks (S-phase stress), guarding dividing root meristem cells alongside ATM."
+        },
+        {
+          "name": "The Homologous Recombination Vanguard (RAD51, BRCA1…",
+          "archetype": "guardian_repair",
+          "description": "Frontline DNA repair enzymes whose rapid 45-minute to 3-hour gamma-ray surge collapses completely in atm mutant seedlings!"
+        },
+        {
+          "name": "Whole-Plant vs. Root-Tip Brigades (Organism Part…",
+          "archetype": "guardian_repair",
+          "description": "Comparing 4-day whole seedlings (0.75 h, 1.5 h, 3 h, 5 h) against dissected meristematic roots (1 h across WT, atm, and atr) to isolate root-specific division checkpoints."
+        },
+        {
+          "name": "Dr. Ludivine Taconnat & the URGV / Plant Radiobiology…",
+          "archetype": "scientist_crew",
+          "description": "Architects of the massive 80-sample OSD-329 kinetic microarray atlas mapping how plants sense shattered chromosomes across space and time."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Forty-Five Minutes After Impact",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "RAD51",
+            "Organism Part",
+            "URGV"
+          ],
+          "summary": "Before SOG1 can activate a single repair gene, someone must hear the chromosome snap. Meet the primary sensors of the plant genome: ATM and ATR.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-71/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Scanning 80 CATMA Dye-Swap Arrays",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "URGV",
+            "RAD51",
+            "Organism Part"
+          ],
+          "summary": "Cy3 emerald and Cy5 crimson fluorescence channels blaze across 80 CATMA gene-specific tag microarrays, feeding normalized log-ratios into the OSD-329 time-series…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-71/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Protecting Meristems Across Deep Space",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Organism Part",
+            "URGV",
+            "RAD51"
+          ],
+          "summary": "Solar protons sleet across regolith shielding; inside hydroponic root troughs, ATM and ATR fire in coordinated lockstep to protect dividing wheat and Arabidopsis…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-71/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 72,
@@ -106198,21 +113268,24 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "EMCS",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "ESA's precision dual-rotor incubator aboard the ISS, spinning seedling cassettes to simulate the Moon (0.09–0.18 g) and Mars (0.30–0.38 g) right in Low Earth Orbit!"
+          "description": "ESA's precision dual-rotor incubator aboard the ISS, spinning seedling cassettes to simulate the Moon (0.09–0.18 g) and Mars (0.30–0.38 g) right in Low Earth Orbit!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Blue-Light Phototropin Compasses (PHOT1, PHOT2, NPH3)",
           "symbol": "PHOT1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Directional blue-light sensors guiding shoots and roots when Earth's 1 g gravity vector weakens or disappears."
+          "description": "Directional blue-light sensors guiding shoots and roots when Earth's 1 g gravity vector weakens or disappears.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Dr. Raúl Herranz, Dr. Joshua P. Vandenbrink, Dr. F. Javier Medina & Dr. John Z. Kiss",
           "symbol": "Dr. Herranz",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "International NASA–ESA Seedling Growth science team charting how light receptors rescue plant orientation on the Moon and Mars (PMID: 31850027)."
+          "description": "International NASA–ESA Seedling Growth science team charting how light receptors rescue plant orientation on the Moon and Mars (PMID: 31850027).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -106384,7 +113457,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "EMCS (Plant / Mutant Line): ESA's precision dual-rotor incubator aboard the ISS, spinning seedling cassettes to simulate the Moon (0.09–0.18 g) and Mars (0.30–0.38 g) right in Low…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Photoreceptor Sentinel PHYA (PHYTOCHROME A, At1g09570)",
+          "archetype": "photoreceptor",
+          "description": "Far-red / very-low-fluence photoreceptor that unexpectedly modulates blue-light root phototropism and dampens gravity-stress transcriptional swings at Moon-level (<0.1 g) gravity!"
+        },
+        {
+          "name": "Photoreceptor Sentinel PHYB (PHYTOCHROME B, At2g18790)",
+          "archetype": "photoreceptor",
+          "description": "Red/far-red photosensor and master thermostat of photosynthesis, cell-wall growth, and hormone balance; phyB mutants show dramatically altered plastid and stress-gene sensitivity…"
+        },
+        {
+          "name": "The EMCS Orbital Centrifuge",
+          "archetype": "omics_sentinel",
+          "description": "ESA's precision dual-rotor incubator aboard the ISS, spinning seedling cassettes to simulate the Moon (0.09–0.18 g) and Mars (0.30–0.38 g) right in Low Earth Orbit!"
+        },
+        {
+          "name": "Blue-Light Phototropin Compasses (PHOT1, PHOT2, NPH3)",
+          "archetype": "photoreceptor",
+          "description": "Directional blue-light sensors guiding shoots and roots when Earth's 1 g gravity vector weakens or disappears."
+        },
+        {
+          "name": "Dr. Raúl Herranz, Dr. Joshua P. Vandenbrink, Dr. F.…",
+          "archetype": "scientist_crew",
+          "description": "International NASA–ESA Seedling Growth science team charting how light receptors rescue plant orientation on the Moon and Mars (PMID: 31850027)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Spinning the Moon and Mars Inside the ISS",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "EMCS",
+            "PHOT1",
+            "Dr. Herranz"
+          ],
+          "summary": "Humanity's next greenhouses won't float at zero-g forever—they will stand on the Moon (0.16 g) and Mars (0.38 g). How much gravity does a plant need when light…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-72/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: A Shocking Curve at Lunar <0.1 g!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Dr. Herranz",
+            "EMCS",
+            "PHOT1"
+          ],
+          "summary": "Instead of gene changes shrinking smoothly from μg to 0.1 g to 0.3 g to 1 g, the <0.1 g Lunar-level condition triggers EVEN MORE differentially expressed genes in…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-72/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Lighting the Greenhouses of Artemis and Mars",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "PHOT1",
+            "Dr. Herranz",
+            "EMCS"
+          ],
+          "summary": "Inside a Shackleton Crater Lunar agricultural dome (0.16 g—right near the low-g transition zone!), overhead directional blue-and-red LEDs guide crop shoots upward…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-72/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 73,
@@ -107779,35 +114942,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Wild-type seedlings whose dense columella statoliths tumble onto lower ER/plasma-membrane beds within seconds of a 90° tilt."
+          "description": "Wild-type seedlings whose dense columella statoliths tumble onto lower ER/plasma-membrane beds within seconds of a 90° tilt.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad pgm-1 (The Weightless-Plastid Mutant)",
           "symbol": "pgm-1",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Starchless mutant seedlings whose buoyant plastids barely sediment—yet still retain residual gravity sensing, hinting at a second, non-statolith gravity detector!"
+          "description": "Starchless mutant seedlings whose buoyant plastids barely sediment—yet still retain residual gravity sensing, hinting at a second, non-statolith gravity detector!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Tissue-Specific Dissection Zones (Organism Part Factor)",
           "symbol": "Organism Part",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Separating the gravity-sensing Root Tip / Cap, bending Root Elongation Zone, Hypocotyl, and Cotyledons after just 10 minutes of 90° tilt so tiny root-cap signals aren't drowned out by whole-plant RNA!"
+          "description": "Separating the gravity-sensing Root Tip / Cap, bending Root Elongation Zone, Hypocotyl, and Cotyledons after just 10 minutes of 90° tilt so tiny root-cap signals aren't drowned out by whole-plant RNA!",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Early Auxin & Gravity Messengers (LAZY, PIN3, SAUR, IAA)",
           "symbol": "LAZY",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "Rapidly shifting signaling transcripts triggered within 600 seconds of reorientation."
+          "description": "Rapidly shifting signaling transcripts triggered within 600 seconds of reorientation.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Dr. Chris Wolverton & Dr. Sarah E. Wyatt",
           "symbol": "Dr. Wolverton",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Plant gravitropism pioneers validating every dissection and RNA-Seq step on Earth (OSD-411) before launching 400 flight samples to the ISS (OSD-480, Vol. 79)!"
+          "description": "Plant gravitropism pioneers validating every dissection and RNA-Seq step on Earth (OSD-411) before launching 400 flight samples to the ISS (OSD-480, Vol. 79)!",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -107945,7 +115113,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Wild-type seedlings whose dense columella statoliths tumble onto lower ER/plasma-membrane beds within seconds of a 90° tilt."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "PGM1 (PHOSPHOGLUCOMUTASE 1, At5g51820, The Starch…",
+          "archetype": "photoreceptor",
+          "description": "Plastidial enzyme converting glucose-6-phosphate into glucose-1-phosphate so root-cap columella amyloplasts can pack heavy crystalline starch statoliths!"
+        },
+        {
+          "name": "Squad Col-0 (The Heavy-Statolith Navigator)",
+          "archetype": "crop_cultivar",
+          "description": "Wild-type seedlings whose dense columella statoliths tumble onto lower ER/plasma-membrane beds within seconds of a 90° tilt."
+        },
+        {
+          "name": "Squad pgm-1 (The Weightless-Plastid Mutant)",
+          "archetype": "photoreceptor",
+          "description": "Starchless mutant seedlings whose buoyant plastids barely sediment—yet still retain residual gravity sensing, hinting at a second, non-statolith gravity detector!"
+        },
+        {
+          "name": "Tissue-Specific Dissection Zones (Organism Part…",
+          "archetype": "photoreceptor",
+          "description": "Separating the gravity-sensing Root Tip / Cap, bending Root Elongation Zone, Hypocotyl, and Cotyledons after just 10 minutes of 90° tilt so tiny root-cap signals aren't drowned out by…"
+        },
+        {
+          "name": "Early Auxin & Gravity Messengers (LAZY, PIN3, SAUR…",
+          "archetype": "photoreceptor",
+          "description": "Rapidly shifting signaling transcripts triggered within 600 seconds of reorientation."
+        },
+        {
+          "name": "Dr. Chris Wolverton & Dr. Sarah E. Wyatt",
+          "archetype": "scientist_crew",
+          "description": "Plant gravitropism pioneers validating every dissection and RNA-Seq step on Earth (OSD-411) before launching 400 flight samples to the ISS (OSD-480, Vol. 79)!"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Ten Minutes That Precede Every Bend",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Col-0",
+            "pgm-1",
+            "Organism Part"
+          ],
+          "summary": "Long before a root visibly bends downward, a hidden transcriptional spark fires in the first ten minutes. To catch it before flying to the ISS, NASA launched the…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-73/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Transcriptional Ripples at Just 10 Minutes!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "Organism Part",
+            "LAZY",
+            "Dr. Wolverton"
+          ],
+          "summary": "Even at a mere 600 seconds post-tilt, distinct early-response transcripts ignite in Col-0—and a non-overlapping subset stirs inside starchless pgm-1!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-73/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Why Pilot Studies Build Great Space Science",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "Dr. Wolverton",
+            "Col-0",
+            "pgm-1"
+          ],
+          "summary": "Before flying 400 precious cassettes to the ISS, OSD-411 proved on the ground exactly how much RNA each tiny 4-day organ yields and which genes fire first.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-73/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 74,
@@ -109500,35 +116763,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "Reference Arabidopsis seedlings demonstrating organ-specific DNA methylome remodeling—diverging sharply between orbital leaves and roots."
+          "description": "Reference Arabidopsis seedlings demonstrating organ-specific DNA methylome remodeling—diverging sharply between orbital leaves and roots.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad elp2-5 (The Epigenetically Locked)",
           "symbol": "elp2-5",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Mutant seedlings showing stunted, severely compromised development in orbit compared to terrestrial controls, proving ELP2 is indispensable for spaceflight physiological acclimation."
+          "description": "Mutant seedlings showing stunted, severely compromised development in orbit compared to terrestrial controls, proving ELP2 is indispensable for spaceflight physiological acclimation.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad met1-7 (The Demethylated Pioneer)",
           "symbol": "met1-7",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Mutant seedlings with globally depleted CG methylation that nevertheless mount surprisingly robust orbital survival through alternative non-CG (CHG/CHH) pathways."
+          "description": "Mutant seedlings with globally depleted CG methylation that nevertheless mount surprisingly robust orbital survival through alternative non-CG (CHG/CHH) pathways.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The 5-Methylcytosine Marks (5mCyt — CG, CHG, CHH)",
           "symbol": "5mCyt",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Chemical methyl flags decorating cytosine bases; acting as a dynamic second layer of instruction above the DNA sequence."
+          "description": "Chemical methyl flags decorating cytosine bases; acting as a dynamic second layer of instruction above the DNA sequence.",
+          "archetype": "epigenome_weaver"
         },
         {
           "name": "Dr. Anna-Lisa Paul, Dr. Robert J. Ferl, Natasha Haveman & Brandon Califar",
           "symbol": "Dr. Paul",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "University of Florida spaceflight epigenomics pioneers executing APEX04-EPEX aboard the ISS."
+          "description": "University of Florida spaceflight epigenomics pioneers executing APEX04-EPEX aboard the ISS.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -109670,7 +116938,107 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Reference Arabidopsis seedlings demonstrating organ-specific DNA methylome remodeling—diverging sharply between orbital leaves and roots."
         }
       ],
-      "raster_page_count": 1
+      "raster_page_count": 1,
+      "dramatis_cards": [
+        {
+          "name": "The Master Methylator (MET1, METHYLTRANSFERASE 1)",
+          "archetype": "epigenome_weaver",
+          "description": "Primary maintenance DNA methyltransferase responsible for preserving symmetrical CG cytosine methylation across gene bodies and transposons. When lost in met1-7, spaceflight triggers…"
+        },
+        {
+          "name": "The Chromatin Remodeler (ELP2, ELONGATOR COMPLEX…",
+          "archetype": "crop_cultivar",
+          "description": "Epigenomic histone-acetyltransferase regulator essential for terrestrial pathogen-defense signaling. In elp2-5, seedlings fail to mount normal spaceflight root growth and…"
+        },
+        {
+          "name": "Squad Col-0 (Wild-Type Benchmark)",
+          "archetype": "crop_cultivar",
+          "description": "Reference Arabidopsis seedlings demonstrating organ-specific DNA methylome remodeling—diverging sharply between orbital leaves and roots."
+        },
+        {
+          "name": "Squad elp2-5 (The Epigenetically Locked)",
+          "archetype": "epigenome_weaver",
+          "description": "Mutant seedlings showing stunted, severely compromised development in orbit compared to terrestrial controls, proving ELP2 is indispensable for spaceflight physiological acclimation."
+        },
+        {
+          "name": "Squad met1-7 (The Demethylated Pioneer)",
+          "archetype": "epigenome_weaver",
+          "description": "Mutant seedlings with globally depleted CG methylation that nevertheless mount surprisingly robust orbital survival through alternative non-CG (CHG/CHH) pathways."
+        },
+        {
+          "name": "The 5-Methylcytosine Marks (5mCyt — CG, CHG, CHH)",
+          "archetype": "epigenome_weaver",
+          "description": "Chemical methyl flags decorating cytosine bases; acting as a dynamic second layer of instruction above the DNA sequence."
+        },
+        {
+          "name": "Dr. Anna-Lisa Paul, Dr. Robert J. Ferl, Natasha…",
+          "archetype": "scientist_crew",
+          "description": "University of Florida spaceflight epigenomics pioneers executing APEX04-EPEX aboard the ISS."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Second Code in Orbit",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Col-0",
+            "elp2-5",
+            "met1-7"
+          ],
+          "summary": "Every cell carries the same four-letter DNA sequence. Yet in microgravity, plants rewrite the invisible punctuation marks sitting on top of the genome—the epigenome.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-74/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: The Second Code in Orbit",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "met1-7",
+            "5mCyt",
+            "Dr. Paul"
+          ],
+          "summary": "Act I complete. Now comes the chemical test that makes invisible methyl marks readable at single-base resolution.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-74/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Epigenetic Inheritance & Deep-Space Crops",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "Dr. Paul",
+            "Col-0",
+            "elp2-5"
+          ],
+          "summary": "A deep-space transit greenhouse orbiting toward Mars.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-74/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 75,
@@ -111138,28 +118506,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Veteran Arabidopsis seedlings strapped inside KFT canisters inside the F-104 fuselage, enduring roaring 4g pull-ups and sudden weightlessness within sixty breathless seconds."
+          "description": "Veteran Arabidopsis seedlings strapped inside KFT canisters inside the F-104 fuselage, enduring roaring 4g pull-ups and sudden weightlessness within sixty breathless seconds.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The F-104 Starfighter (\"Mach-2 Botanical Laboratory\")",
           "symbol": "The F-104…",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Sleek needle-nosed supersonic interceptor modified at KSC for rapid-turnaround suborbital biology—bridging the gap between terrestrial centrifuges and orbital ISS missions."
+          "description": "Sleek needle-nosed supersonic interceptor modified at KSC for rapid-turnaround suborbital biology—bridging the gap between terrestrial centrifuges and orbital ISS missions.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Metabolic Remodeling Brigade (Glycolysis, Trehalose & Sugar Transporters)",
           "symbol": "Metabolic…",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "Core carbohydrate and energy-metabolism transcripts revealed by Califar et al. (2021) as shared hallmarks across diverse suborbital and parabolic platforms."
+          "description": "Core carbohydrate and energy-metabolism transcripts revealed by Califar et al. (2021) as shared hallmarks across diverse suborbital and parabolic platforms.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Brandon Califar, Agata Zupanska, Jordan Callaham, Dr. Anna-Lisa Paul & Dr. Robert J. Ferl",
           "symbol": "Brandon…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "University of Florida spaceflight biologists pioneering suborbital plant transcriptomics aboard fighter jets and commercial rockets."
+          "description": "University of Florida spaceflight biologists pioneering suborbital plant transcriptomics aboard fighter jets and commercial rockets.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -111300,7 +118672,91 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "WS (Plant / Mutant Line): Veteran Arabidopsis seedlings strapped inside KFT canisters inside the F-104 fuselage, enduring roaring 4g pull-ups and sudden weightlessness within sixty…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Phosphoprotein Sentinel (14-3-3κ::GFP / GRF8)",
+          "archetype": "auxin_navigator",
+          "description": "A regulatory phosphoserine/phosphothreonine-binding scaffold protein tagged with glowing GFP; interacts directly with plasma membrane H⁺-ATPase pumps, metabolic enzymes, and stress…"
+        },
+        {
+          "name": "Squad WS (Wassilewskija Suborbital Flyers)",
+          "archetype": "crop_cultivar",
+          "description": "Veteran Arabidopsis seedlings strapped inside KFT canisters inside the F-104 fuselage, enduring roaring 4g pull-ups and sudden weightlessness within sixty breathless seconds."
+        },
+        {
+          "name": "The F-104 Starfighter (\"Mach-2 Botanical Laboratory\")",
+          "archetype": "auxin_navigator",
+          "description": "Sleek needle-nosed supersonic interceptor modified at KSC for rapid-turnaround suborbital biology—bridging the gap between terrestrial centrifuges and orbital ISS missions."
+        },
+        {
+          "name": "Metabolic Remodeling Brigade (Glycolysis, Trehalose &…",
+          "archetype": "auxin_navigator",
+          "description": "Core carbohydrate and energy-metabolism transcripts revealed by Califar et al. (2021) as shared hallmarks across diverse suborbital and parabolic platforms."
+        },
+        {
+          "name": "Brandon Califar, Agata Zupanska, Jordan Callaham, Dr.…",
+          "archetype": "scientist_crew",
+          "description": "University of Florida spaceflight biologists pioneering suborbital plant transcriptomics aboard fighter jets and commercial rockets."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Ignition on the Shuttle Runway",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "WS"
+          ],
+          "summary": "Orbit takes weeks and millions of dollars. What happens to a plant genome during the violent sixty-second transition from four times Earth's gravity to…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-75/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Ignition on the Shuttle Runway",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "WS"
+          ],
+          "summary": "Act I complete. Can a fleeting supersonic parabola truly rewrite a plant's transcriptome?",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-75/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Rapid-Response Frontier",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "WS"
+          ],
+          "summary": "Every future lunar or Martian greenhouse seedling or hydrated payload will endure launch hypergravity followed by weightlessness.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-75/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 76,
@@ -112707,35 +120163,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "14-3-3κ",
           "role": "Master Regulator",
           "direction": "down",
-          "description": "A conserved dimeric regulatory scaffold protein that binds phosphorylated client enzymes (H⁺-ATPases, nitrate reductase, calcium-dependent protein kinases) within seconds of gravitational load shifts!"
+          "description": "A conserved dimeric regulatory scaffold protein that binds phosphorylated client enzymes (H⁺-ATPases, nitrate reductase, calcium-dependent protein kinases) within seconds of gravitational load shifts!",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "The Supersonic Mount (Lockheed F-104 Starfighter, First Flight)",
           "symbol": "Lockheed F-104 Starfighter",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Dubbed the \"Missile with a Man in It\"—climbing past Mach 1.5 off Kennedy Space Center's Shuttle runway to carve a single, pristine suborbital-class ballistic parabola without multi-parabola cumulative fatigue!"
+          "description": "Dubbed the \"Missile with a Man in It\"—climbing past Mach 1.5 off Kennedy Space Center's Shuttle runway to carve a single, pristine suborbital-class ballistic parabola without multi-parabola cumulative fatigue!",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Metabolic Remodeling Core (TCA Cycle, Glycolysis, Cell-Wall & Ca²⁺ Responders)",
           "symbol": "TCA Cycle",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "Rapidly shifting primary metabolic and signaling transcripts discovered by Califar et al. (2021) as the shared suborbital signature across jets and rockets."
+          "description": "Rapidly shifting primary metabolic and signaling transcripts discovered by Califar et al. (2021) as the shared suborbital signature across jets and rockets.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "KSC Fixation Tubes (KFTs)",
           "symbol": "KFT",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Flight-hardened aluminum-and-polymer fixation cylinders enabling back-seat researchers or automated actuators to flood seedlings with RNAlater mid-maneuver."
+          "description": "Flight-hardened aluminum-and-polymer fixation cylinders enabling back-seat researchers or automated actuators to flood seedlings with RNAlater mid-maneuver.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Brandon Califar, Dr. Agata Zupanska, Dr. Thomas Graham, Dr. Anna-Lisa Paul & Dr. Robert J. Ferl",
           "symbol": "Brandon…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "University of Florida & Kennedy Space Center suborbital biology pioneers (DOI: 10.2478/gsr-2021-0002)."
+          "description": "University of Florida & Kennedy Space Center suborbital biology pioneers (DOI: 10.2478/gsr-2021-0002).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -112881,7 +120342,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "14-3-3κ (Master Regulator): A conserved dimeric regulatory scaffold protein that binds phosphorylated client enzymes (H⁺-ATPases, nitrate reductase, calcium-dependent protein…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "14-3-3κ (GRF8, At5g65430, The Phospho-Clamp Adapter)",
+          "archetype": "auxin_navigator",
+          "description": "A conserved dimeric regulatory scaffold protein that binds phosphorylated client enzymes (H⁺-ATPases, nitrate reductase, calcium-dependent protein kinases) within seconds of…"
+        },
+        {
+          "name": "The Supersonic Mount (Lockheed F-104 Starfighter…",
+          "archetype": "auxin_navigator",
+          "description": "Dubbed the \"Missile with a Man in It\"—climbing past Mach 1.5 off Kennedy Space Center's Shuttle runway to carve a single, pristine suborbital-class ballistic parabola without…"
+        },
+        {
+          "name": "Metabolic Remodeling Core (TCA Cycle, Glycolysis…",
+          "archetype": "auxin_navigator",
+          "description": "Rapidly shifting primary metabolic and signaling transcripts discovered by Califar et al. (2021) as the shared suborbital signature across jets and rockets."
+        },
+        {
+          "name": "KSC Fixation Tubes (KFTs)",
+          "archetype": "scientist_crew",
+          "description": "Flight-hardened aluminum-and-polymer fixation cylinders enabling back-seat researchers or automated actuators to flood seedlings with RNAlater mid-maneuver."
+        },
+        {
+          "name": "Brandon Califar, Dr. Agata Zupanska, Dr. Thomas…",
+          "archetype": "scientist_crew",
+          "description": "University of Florida & Kennedy Space Center suborbital biology pioneers (DOI: 10.2478/gsr-2021-0002)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Missile on the Shuttle Runway",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "14-3-3κ",
+            "TCA Cycle",
+            "KFT"
+          ],
+          "summary": "Before a suborbital rocket ever reaches space, living cells endure a violent dance: crushing hypergravity, sudden weightlessness, and high-g reentry. In OSD-434, a…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-76/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Hybridizing the 9 Affymetrix ATH1 Chips",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "KFT",
+            "14-3-3κ",
+            "TCA Cycle"
+          ],
+          "summary": "All 9 Affymetrix ATH1 whole-genome arrays scan cleanly (OSD-434, Study DOI: 10.26030/qrj2-1d26), revealing a distinct single-arc suborbital transcriptome!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-76/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Suborbital Jets as Gateways to Space",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "TCA Cycle",
+            "KFT",
+            "14-3-3κ"
+          ],
+          "summary": "Instead of waiting years for an orbital rocket manifest, suborbital jets let scientists test transgenic sensor lines (14-3-3κ:GFP), land 45 minutes later, and…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-76/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 77,
@@ -114257,28 +121808,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "WS",
           "role": "Plant / Mutant Line",
           "direction": "dual",
-          "description": "Spaceflight-classic Arabidopsis ecotype (featured across early Shuttle and ISS BRIC missions) tested unmodified under oscillating 1.8 g ↔ 0 g parabolic pulses!"
+          "description": "Spaceflight-classic Arabidopsis ecotype (featured across early Shuttle and ISS BRIC missions) tested unmodified under oscillating 1.8 g ↔ 0 g parabolic pulses!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Oscillating Mechanosensors (TCH2, TCH4, CMLs, WRKYs)",
           "symbol": "TCH2",
           "role": "Signal / Sensor",
           "direction": "dual",
-          "description": "Touch- and calcium-responsive signaling genes riding the rhythmic whip-saw between 1.8 g hypergravity compression and 0 g weightless release."
+          "description": "Touch- and calcium-responsive signaling genes riding the rhythmic whip-saw between 1.8 g hypergravity compression and 0 g weightless release.",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "The Shared Suborbital Metabolic Engine (Glycolysis, Fermentation, TCA, Cell-Wall)",
           "symbol": "Glycolysis",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "Central metabolic pathways that progressively remodel from early parabolas (Parabola 10) to late parabolas (Parabola 20–40)."
+          "description": "Central metabolic pathways that progressively remodel from early parabolas (Parabola 10) to late parabolas (Parabola 20–40).",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Brandon Califar, Jordan Callaham, Dr. Matthew Bamsey, Dr. Anna-Lisa Paul & Dr. Robert J. Ferl",
           "symbol": "Brandon…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Flight researchers floating inside the padded C-9 cabin to actuate KFT fixation tubes right on cue (DOI: 10.2478/gsr-2021-0002)."
+          "description": "Flight researchers floating inside the padded C-9 cabin to actuate KFT fixation tubes right on cue (DOI: 10.2478/gsr-2021-0002).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -114424,7 +121979,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "WS (Plant / Mutant Line): Spaceflight-classic Arabidopsis ecotype (featured across early Shuttle and ISS BRIC missions) tested unmodified under oscillating 1.8 g ↔ 0 g parabolic…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Squad WS (Wassilewskija Wild-Type Veteran)",
+          "archetype": "crop_cultivar",
+          "description": "Spaceflight-classic Arabidopsis ecotype (featured across early Shuttle and ISS BRIC missions) tested unmodified under oscillating 1.8 g ↔ 0 g parabolic pulses!"
+        },
+        {
+          "name": "NASA's C-9B Reduced-Gravity Aircraft (\"Weightless…",
+          "archetype": "auxin_navigator",
+          "description": "Modified twin-turbofan airliner carving 45° nose-high climbs and 45° dives across the sky to deliver dozens of repeatable microgravity pulses in a single morning!"
+        },
+        {
+          "name": "Oscillating Mechanosensors (TCH2, TCH4, CMLs, WRKYs)",
+          "archetype": "auxin_navigator",
+          "description": "Touch- and calcium-responsive signaling genes riding the rhythmic whip-saw between 1.8 g hypergravity compression and 0 g weightless release."
+        },
+        {
+          "name": "The Shared Suborbital Metabolic Engine (Glycolysis…",
+          "archetype": "auxin_navigator",
+          "description": "Central metabolic pathways that progressively remodel from early parabolas (Parabola 10) to late parabolas (Parabola 20–40)."
+        },
+        {
+          "name": "Brandon Califar, Jordan Callaham, Dr. Matthew Bamsey…",
+          "archetype": "scientist_crew",
+          "description": "Flight researchers floating inside the padded C-9 cabin to actuate KFT fixation tubes right on cue (DOI: 10.2478/gsr-2021-0002)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Aboard the Weightless Wonder",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "WS",
+            "TCH2",
+            "Glycolysis"
+          ],
+          "summary": "What happens when gravity switches OFF and ON every sixty seconds like a cosmic metronome? Welcome to the 2015 C-9 Parabolic Campaign: OSD-436.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-77/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Scanning 21 WS GeneChips",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "Glycolysis",
+            "WS",
+            "TCH2"
+          ],
+          "summary": "Hybridizing all 21 Affymetrix ATH1 chips (OSD-436, Study DOI: 10.26030/mbng-6c84) reveals how repeated 30-second pulses accumulate into a full-scale transcriptional…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-77/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Lessons from Intermittent Gravity",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "TCH2",
+            "Glycolysis",
+            "WS"
+          ],
+          "summary": "In future rotating orbital habitats where crew and plants move between 0 g hubs and 1 g centrifuge rings, crops will experience intermittent gravity…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-77/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 78,
@@ -115800,14 +123445,16 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "AHA1 / AHA2",
           "role": "Molecular Actor",
           "direction": "dual",
-          "description": "Proton-pumping engines bound directly by 14-3-3κ upon C-terminal threonine phosphorylation, controlling apoplastic pH and cell-wall extensibility during gravity oscillations."
+          "description": "Proton-pumping engines bound directly by 14-3-3κ upon C-terminal threonine phosphorylation, controlling apoplastic pH and cell-wall extensibility during gravity oscillations.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Mission PF2013 Flight Crew",
           "symbol": "PF2013",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Dr. Robert J. Ferl, Dr. Anna-Lisa Paul, Dr. Agata Zupanska, Dr. Thomas Graham, Dr. Matthew Bamsey, Jordan Callaham & Brandon Califar uniting four suborbital datasets into one coherent biological law (DOI…"
+          "description": "Dr. Robert J. Ferl, Dr. Anna-Lisa Paul, Dr. Agata Zupanska, Dr. Thomas Graham, Dr. Matthew Bamsey, Jordan Callaham & Brandon Califar uniting four suborbital datasets into one coherent biological law (DOI…",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -115953,7 +123600,89 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "AHA1 / AHA2 (Molecular Actor): Proton-pumping engines bound directly by 14-3-3κ upon C-terminal threonine phosphorylation, controlling apoplastic pH and cell-wall extensibility during…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "14-3-3κ:GFP (GRF8, At5g65430, The Cross-Vehicle…",
+          "archetype": "photoreceptor",
+          "description": "Having ridden the supersonic F-104 Starfighter (Vol. 76 / OSD-434), this phosphoprotein-binding scaffold line boards the PF2013 C-9 airliner—unlocking a controlled genotype-matched…"
+        },
+        {
+          "name": "Client Pump AHA1 / AHA2 (Plasma-Membrane H⁺-ATPase)",
+          "archetype": "photoreceptor",
+          "description": "Proton-pumping engines bound directly by 14-3-3κ upon C-terminal threonine phosphorylation, controlling apoplastic pH and cell-wall extensibility during gravity oscillations."
+        },
+        {
+          "name": "Client Enzyme NIA1 / NIA2 (Nitrate Reductase) & SPS…",
+          "archetype": "photoreceptor",
+          "description": "Nitrogen- and carbon-assimilating enzymes gated by 14-3-3 binding during suborbital metabolic remodeling."
+        },
+        {
+          "name": "Mission PF2013 Flight Crew",
+          "archetype": "scientist_crew",
+          "description": "Dr. Robert J. Ferl, Dr. Anna-Lisa Paul, Dr. Agata Zupanska, Dr. Thomas Graham, Dr. Matthew Bamsey, Jordan Callaham & Brandon Califar uniting four suborbital datasets into one coherent…"
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Closing the Experimental Triangle on PF2013",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "jet_parabola",
+          "cast_symbols": [
+            "AHA1 / AHA2",
+            "PF2013"
+          ],
+          "summary": "In science, changing both the aircraft AND the plant genotype leaves an unsolved riddle. OSD-450 locks the final piece of the puzzle into place: flying the exact…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-78/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Putting All Four Flight Datasets Side by Side!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "AHA1 / AHA2",
+            "PF2013"
+          ],
+          "summary": "OSD-428, OSD-434, OSD-436, and OSD-450 project onto four glowing monitors—and a shared core of metabolic genes lights up across every single screen!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-78/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Real-Time Biosensors for the Suborbital Era",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "AHA1 / AHA2",
+            "PF2013"
+          ],
+          "summary": "Pairing 14-3-3κ:GFP reporters with compact orbital fluorescence microscopes lets scientists watch protein relocalization live during 0 g transitions before fixing…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-78/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 79,
@@ -117339,28 +125068,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Dense starch-filled plastids inside root-cap columella cells that detect astonishingly tiny accelerations down to < 0.02 g (0.005–0.014 g) aboard the ISS EMCS rotor!"
+          "description": "Dense starch-filled plastids inside root-cap columella cells that detect astonishingly tiny accelerations down to < 0.02 g (0.005–0.014 g) aboard the ISS EMCS rotor!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "System II — The Backup Non-Statolith Gravity Sensor (pgm-1 Protoplast / Wall-Tension System)",
           "symbol": "pgm-1",
           "role": "Plant / Mutant Line",
           "direction": "down",
-          "description": "Revealed unambiguously in orbit when starchless pgm-1 seedlings remain blind to ultra-low micro-g (< 0.05 g) yet awaken a second, independent transcriptional and bending program once centrifugal acceleration crosses ≥…"
+          "description": "Revealed unambiguously in orbit when starchless pgm-1 seedlings remain blind to ultra-low micro-g (< 0.05 g) yet awaken a second, independent transcriptional and bending program once centrifugal acceleration crosses ≥…",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The 400-Library Organ Atlas (Root Tip, Hypocotyl, Cotyledon)",
           "symbol": "Root Tip",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Unprecedented 400-sample Illumina RNA-Seq matrix separating organ-specific transcriptional thresholds across fractional gravity."
+          "description": "Unprecedented 400-sample Illumina RNA-Seq matrix separating organ-specific transcriptional thresholds across fractional gravity.",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Emma L. J. Canaday, Dr. Alexander Meyers, Nathan Scinto-Madonich, Dr. Sarah E. Wyatt & Dr. Chris Wolverton",
           "symbol": "Emma L. J.…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Ohio Wesleyan University & Ohio University space biology team proving that plants evolved two distinct gravity signaling systems (PMID: 41761687)."
+          "description": "Ohio Wesleyan University & Ohio University space biology team proving that plants evolved two distinct gravity signaling systems (PMID: 41761687).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -117509,7 +125242,92 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Dense starch-filled plastids inside root-cap columella cells that detect astonishingly tiny accelerations down to < 0.02 g (0.005–0.014 g) aboard the ISS…"
         }
       ],
-      "raster_page_count": 1
+      "raster_page_count": 1,
+      "dramatis_cards": [
+        {
+          "name": "System I — The Ultra-Sensitive Statolith Compass…",
+          "archetype": "crop_cultivar",
+          "description": "Dense starch-filled plastids inside root-cap columella cells that detect astonishingly tiny accelerations down to < 0.02 g (0.005–0.014 g) aboard the ISS EMCS rotor!"
+        },
+        {
+          "name": "System II — The Backup Non-Statolith Gravity Sensor…",
+          "archetype": "photoreceptor",
+          "description": "Revealed unambiguously in orbit when starchless pgm-1 seedlings remain blind to ultra-low micro-g (< 0.05 g) yet awaken a second, independent transcriptional and bending program once…"
+        },
+        {
+          "name": "The 400-Library Organ Atlas (Root Tip, Hypocotyl…",
+          "archetype": "photoreceptor",
+          "description": "Unprecedented 400-sample Illumina RNA-Seq matrix separating organ-specific transcriptional thresholds across fractional gravity."
+        },
+        {
+          "name": "Emma L. J. Canaday, Dr. Alexander Meyers, Nathan…",
+          "archetype": "scientist_crew",
+          "description": "Ohio Wesleyan University & Ohio University space biology team proving that plants evolved two distinct gravity signaling systems (PMID: 41761687)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Four Hundred Libraries Aboard SpaceX-13",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "centrifuge_rotor",
+          "cast_symbols": [
+            "Col-0",
+            "pgm-1",
+            "Root Tip"
+          ],
+          "summary": "On Earth, 1.0 g never turns off—masking where one gravity sensor ends and another begins. Aboard SpaceX-13, OSD-480 dials gravity up from absolute zero across 400…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-79/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Two Non-Overlapping Transcriptomes!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "Root Tip",
+            "Col-0",
+            "pgm-1"
+          ],
+          "summary": "Comparing the gravity-responsive genes of Col-0 at low-g against the gravity-responsive genes of pgm-1 at higher-g reveals two dramatically distinct transcriptional…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-79/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Navigating Gravity Across the Solar System",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "pgm-1",
+            "Root Tip",
+            "Col-0"
+          ],
+          "summary": "On tiny moons like Phobos or rotating transitcraft hubs spinning at just 0.02 g, starch-rich System I (PGM1 + LAZY + PIN3) is enough to guide crop roots into…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-79/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 80,
@@ -118922,21 +126740,24 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "MYB3R",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Cell-cycle gatekeepers that execute the repression half of the DNA damage response—shutting down G2/M mitotic genes so broken chromosomes never split prematurely!"
+          "description": "Cell-cycle gatekeepers that execute the repression half of the DNA damage response—shutting down G2/M mitotic genes so broken chromosomes never split prematurely!",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Direct Repair Vanguard (RAD51, BRCA1, PARP2, SMR5/7)",
           "symbol": "RAD51",
           "role": "Enzyme / Remodeler",
           "direction": "dual",
-          "description": "Homologous recombination repair proteins and cyclin-dependent kinase inhibitors directly bound and switched on by SOG1."
+          "description": "Homologous recombination repair proteins and cyclin-dependent kinase inhibitors directly bound and switched on by SOG1.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
           "symbol": "Clara…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Salk Institute epigenetics & plant genome integrity researchers who mapped the complete direct DNA-binding landscape of SOG1 (PMID: 30541889)."
+          "description": "Salk Institute epigenetics & plant genome integrity researchers who mapped the complete direct DNA-binding landscape of SOG1 (PMID: 30541889).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -119093,7 +126914,94 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "MYB3R (Master Regulator): Cell-cycle gatekeepers that execute the repression half of the DNA damage response—shutting down G2/M mitotic genes so broken chromosomes never split…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "SOG1 (SUPPRESSOR OF GAMMA RESPONSE 1, The Plant p53)",
+          "archetype": "guardian_repair",
+          "description": "A NAC-family master transcription factor phosphorylated directly by the ATM kinase upon DNA double-strand breaks. Acts strictly as a transcriptional activator binding hundreds of…"
+        },
+        {
+          "name": "The MYB3R Repressor Trio (MYB3R1, MYB3R3, MYB3R5)",
+          "archetype": "guardian_repair",
+          "description": "Cell-cycle gatekeepers that execute the repression half of the DNA damage response—shutting down G2/M mitotic genes so broken chromosomes never split prematurely!"
+        },
+        {
+          "name": "Kinase Commander ATM (ATAXIA TELANGIECTASIA MUTATED)",
+          "archetype": "scientist_crew",
+          "description": "Nuclear break sensor that detects shattered phosphodiester backbones and stamps activating phosphate charges onto SOG1."
+        },
+        {
+          "name": "The Direct Repair Vanguard (RAD51, BRCA1, PARP2…",
+          "archetype": "guardian_repair",
+          "description": "Homologous recombination repair proteins and cyclin-dependent kinase inhibitors directly bound and switched on by SOG1."
+        },
+        {
+          "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
+          "archetype": "scientist_crew",
+          "description": "Salk Institute epigenetics & plant genome integrity researchers who mapped the complete direct DNA-binding landscape of SOG1 (PMID: 30541889)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Plant Equivalent of p53",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "MYB3R",
+            "RAD51"
+          ],
+          "summary": "Animals rely on tumor suppressor p53 to guard their genomes from radiation. Plants lack p53 entirely—yet they survive cosmic radiation with an equally formidable…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-80/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Enter the MYB3R Repressors",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "MYB3R",
+            "RAD51"
+          ],
+          "summary": "Standing opposite the luminous activator SOG1 appear three dark-armored nuclear gatekeepers—MYB3R1, MYB3R3, and MYB3R5—ready to slam the brakes on mitosis!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-80/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Safeguarding Genomes Beyond Earth",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "MYB3R",
+            "RAD51"
+          ],
+          "summary": "Understanding SOG1 tells us exactly how space crops keep their DNA intact during a three-year Mars voyage.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-80/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 81,
@@ -120469,28 +128377,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "CCA1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Endogenous 24-hour biological clock genes that rise and fall by 10-fold over a day even without radiation—ready to masquerade as false \"DNA damage genes\" unless every post-gamma hour is paired with an exact time-matched…"
+          "description": "Endogenous 24-hour biological clock genes that rise and fall by 10-fold over a day even without radiation—ready to masquerade as false \"DNA damage genes\" unless every post-gamma hour is paired with an exact time-matched…",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Master Activator SOG1 (At1g25580)",
           "symbol": "SOG1",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Phosphorylated within minutes of 100 Gy gamma rays to ignite direct DNA repair (RAD51, BRCA1, PARP2) and checkpoint (SMR5, SMR7) transcription."
+          "description": "Phosphorylated within minutes of 100 Gy gamma rays to ignite direct DNA repair (RAD51, BRCA1, PARP2) and checkpoint (SMR5, SMR7) transcription.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The True gIR vs. Mock Bifurcation (~2,400 DEGs)",
           "symbol": "gIR vs. Mock",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Roughly half surging UP (homologous recombination, nucleotide synthesis, immune defense) and half plunging DOWN (G2/M cyclins, kinesins, cytokinesis machinery)."
+          "description": "Roughly half surging UP (homologous recombination, nucleotide synthesis, immune defense) and half plunging DOWN (G2/M cyclins, kinesins, cytokinesis machinery).",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
           "symbol": "Clara…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Salk Institute genome-integrity architects who paired time-matched Mock controls (OSD-498) with t0 baselines (OSD-508) to filter out every circadian false positive (PMID: 30541889)."
+          "description": "Salk Institute genome-integrity architects who paired time-matched Mock controls (OSD-498) with t0 baselines (OSD-508) to filter out every circadian false positive (PMID: 30541889).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -120636,7 +128548,92 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "CCA1 (Molecular Actor): Endogenous 24-hour biological clock genes that rise and fall by 10-fold over a day even without radiation—ready to masquerade as false \"DNA damage genes\"…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Circadian Mirage (CCA1, LHY, TOC1)",
+          "archetype": "guardian_repair",
+          "description": "Endogenous 24-hour biological clock genes that rise and fall by 10-fold over a day even without radiation—ready to masquerade as false \"DNA damage genes\" unless every post-gamma hour…"
+        },
+        {
+          "name": "Master Activator SOG1 (At1g25580)",
+          "archetype": "guardian_repair",
+          "description": "Phosphorylated within minutes of 100 Gy gamma rays to ignite direct DNA repair (RAD51, BRCA1, PARP2) and checkpoint (SMR5, SMR7) transcription."
+        },
+        {
+          "name": "The True gIR vs. Mock Bifurcation (~2,400 DEGs)",
+          "archetype": "guardian_repair",
+          "description": "Roughly half surging UP (homologous recombination, nucleotide synthesis, immune defense) and half plunging DOWN (G2/M cyclins, kinesins, cytokinesis machinery)."
+        },
+        {
+          "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
+          "archetype": "scientist_crew",
+          "description": "Salk Institute genome-integrity architects who paired time-matched Mock controls (OSD-498) with t0 baselines (OSD-508) to filter out every circadian false positive (PMID: 30541889)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Circadian Trap Inside Every Time Course",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "CCA1",
+            "SOG1",
+            "gIR vs. Mock"
+          ],
+          "summary": "Track an irradiated plant for twenty-four hours against Hour Zero alone, and two thousand circadian clock genes will fool you into thinking radiation moved them.…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-81/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: ~2,400 High-Confidence Radiation Genes Revealed!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "gIR vs. Mock",
+            "CCA1",
+            "SOG1"
+          ],
+          "summary": "Two colossal wings unfurl across the screen: ~1,200 upregulated repair & defense genes on the right, and ~1,200 downregulated cell-cycle & growth genes on the left!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-81/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Clean Controls for Deep-Space Radiobiology",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "SOG1",
+            "gIR vs. Mock",
+            "CCA1"
+          ],
+          "summary": "When a Solar Particle Event strikes Mars, crop biodosimeters must distinguish genuine proton DNA damage from normal afternoon circadian gene rhythms—using the exact…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-81/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 82,
@@ -122033,35 +130030,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "MYB3R1",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Three functionally redundant R1R2R3-MYB transcription factors (Rep-MYB3Rs) that bind Mitosis-Specific Activator (MSA) elements (AACGG) in G2/M gene promoters to slam shut cell division when DNA breaks!"
+          "description": "Three functionally redundant R1R2R3-MYB transcription factors (Rep-MYB3Rs) that bind Mitosis-Specific Activator (MSA) elements (AACGG) in G2/M gene promoters to slam shut cell division when DNA breaks!",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Squad myb3r135 (The Brake-Cut Triple Mutant)",
           "symbol": "myb3r135",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Arabidopsis seedlings lacking all three MYB3R1/3/5 repressors simultaneously; after 100 Gy gamma rays, their SOG1 DNA-repair genes still fire normally, but their G2/M mitotic genes refuse to shut down!"
+          "description": "Arabidopsis seedlings lacking all three MYB3R1/3/5 repressors simultaneously; after 100 Gy gamma rays, their SOG1 DNA-repair genes still fire normally, but their G2/M mitotic genes refuse to shut down!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Upstream Bridges (ANAC044, ANAC085 & SMR5/7)",
           "symbol": "ANAC044",
           "role": "Master Regulator",
           "direction": "dual",
-          "description": "Direct SOG1 target genes that inhibit CDK phosphorylation of MYB3R1/3/5, preventing ubiquitin-proteasome degradation so the repressor trio accumulates in damaged nuclei!"
+          "description": "Direct SOG1 target genes that inhibit CDK phosphorylation of MYB3R1/3/5, preventing ubiquitin-proteasome degradation so the repressor trio accumulates in damaged nuclei!",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Unbraked Mitotic Targets (KNOLLE, CYCB1;2, CDKB2;1, NACK1, AURORA1)",
           "symbol": "KNOLLE",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Cytokinesis and spindle genes that stay dangerously ON after radiation in myb3r135!"
+          "description": "Cytokinesis and spindle genes that stay dangerously ON after radiation in myb3r135!",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
           "symbol": "Clara…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Salk Institute researchers who cracked the mystery of SOG1-dependent gene repression (PMID: 30541889)."
+          "description": "Salk Institute researchers who cracked the mystery of SOG1-dependent gene repression (PMID: 30541889).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -122207,7 +130209,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "MYB3R1 (Master Regulator): Three functionally redundant R1R2R3-MYB transcription factors (Rep-MYB3Rs) that bind Mitosis-Specific Activator (MSA) elements (AACGG) in G2/M gene…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Repressor Triple (MYB3R1, MYB3R3, MYB3R5)",
+          "archetype": "guardian_repair",
+          "description": "Three functionally redundant R1R2R3-MYB transcription factors (Rep-MYB3Rs) that bind Mitosis-Specific Activator (MSA) elements (AACGG) in G2/M gene promoters to slam shut cell division…"
+        },
+        {
+          "name": "Squad myb3r135 (The Brake-Cut Triple Mutant)",
+          "archetype": "guardian_repair",
+          "description": "Arabidopsis seedlings lacking all three MYB3R1/3/5 repressors simultaneously; after 100 Gy gamma rays, their SOG1 DNA-repair genes still fire normally, but their G2/M mitotic genes…"
+        },
+        {
+          "name": "Upstream Bridges (ANAC044, ANAC085 & SMR5/7)",
+          "archetype": "guardian_repair",
+          "description": "Direct SOG1 target genes that inhibit CDK phosphorylation of MYB3R1/3/5, preventing ubiquitin-proteasome degradation so the repressor trio accumulates in damaged nuclei!"
+        },
+        {
+          "name": "Unbraked Mitotic Targets (KNOLLE, CYCB1;2, CDKB2;1…",
+          "archetype": "guardian_repair",
+          "description": "Cytokinesis and spindle genes that stay dangerously ON after radiation in myb3r135!"
+        },
+        {
+          "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
+          "archetype": "scientist_crew",
+          "description": "Salk Institute researchers who cracked the mystery of SOG1-dependent gene repression (PMID: 30541889)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Who Pulls the Mitotic Emergency Brake?",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "MYB3R1",
+            "myb3r135",
+            "ANAC044"
+          ],
+          "summary": "Volume 80 proved SOG1 only turns genes ON. Volume 81 proved 1,200 genes turn OFF. Now Volume 82 (OSD-502) unmasks the trio that executes the great mitotic shutdown…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-82/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Surgical Uncoupling of Repair from Arrest!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "ANAC044",
+            "KNOLLE",
+            "MYB3R1"
+          ],
+          "summary": "Gear 1 (SOG1 → RAD51 / BRCA1 Repair) spins at full speed in myb3r135; Gear 2 (MYB3R1/3/5 → G2/M Shutdown) stands completely disengaged!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-82/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Tuning the Radiation Brake for Space Crops",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "MYB3R1",
+            "myb3r135",
+            "ANAC044"
+          ],
+          "summary": "Under low-dose-rate Galactic Cosmic Rays (~0.5–1 mGy/day), an overly hair-trigger MYB3R arrest could stunt crop yields unnecessarily—while full SOG1 repair easily…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-82/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 83,
@@ -123583,35 +131675,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "Col-0",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Wild-type seedlings executing a breathtaking 6-stage symphony—from 20-minute immediate-early sensors to 1–3 hour homologous recombination peak, 3–12 hour G2/M mitotic silence, and 24-hour genomic recovery!"
+          "description": "Wild-type seedlings executing a breathtaking 6-stage symphony—from 20-minute immediate-early sensors to 1–3 hour homologous recombination peak, 3–12 hour G2/M mitotic silence, and 24-hour genomic recovery!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Squad sog1-1 (sog1-1 Point Mutant)",
           "symbol": "sog1-1",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Seedlings carrying a missense mutation in the NAC DNA-binding domain of SOG1; across 20 min, 1 h, and 3 h, their transcriptional response to 100 Gy gamma radiation is virtually flatlined (>98% abolished)!"
+          "description": "Seedlings carrying a missense mutation in the NAC DNA-binding domain of SOG1; across 20 min, 1 h, and 3 h, their transcriptional response to 100 Gy gamma radiation is virtually flatlined (>98% abolished)!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The 20-Minute Vanguard (PARP2, BRCA1, RAD51, XRI1)",
           "symbol": "20-Minute",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Ultra-fast SOG1 direct targets already surging just 1,200 seconds after radiation!"
+          "description": "Ultra-fast SOG1 direct targets already surging just 1,200 seconds after radiation!",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Late sog1-1 Backup Ripple (8 h – 24 h)",
           "symbol": "sog1-1",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "A delayed, weak SOG1-independent trickle appearing only hours later when unrepaired breaks stall DNA replication in sog1-1."
+          "description": "A delayed, weak SOG1-independent trickle appearing only hours later when unrepaired breaks stall DNA replication in sog1-1.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
           "symbol": "Clara…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Chronobiologists of DNA repair mapping t vs. t0 kinetics across 36 RNA-Seq libraries (PMID: 30541889)."
+          "description": "Chronobiologists of DNA repair mapping t vs. t0 kinetics across 36 RNA-Seq libraries (PMID: 30541889).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -123758,7 +131855,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "Col-0 (Plant / Mutant Line): Wild-type seedlings executing a breathtaking 6-stage symphony—from 20-minute immediate-early sensors to 1–3 hour homologous recombination peak, 3–12 hour…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Squad Col-0 Across 24 Hours",
+          "archetype": "crop_cultivar",
+          "description": "Wild-type seedlings executing a breathtaking 6-stage symphony—from 20-minute immediate-early sensors to 1–3 hour homologous recombination peak, 3–12 hour G2/M mitotic silence, and…"
+        },
+        {
+          "name": "Squad sog1-1 (sog1-1 Point Mutant)",
+          "archetype": "guardian_repair",
+          "description": "Seedlings carrying a missense mutation in the NAC DNA-binding domain of SOG1; across 20 min, 1 h, and 3 h, their transcriptional response to 100 Gy gamma radiation is virtually…"
+        },
+        {
+          "name": "The 20-Minute Vanguard (PARP2, BRCA1, RAD51, XRI1)",
+          "archetype": "guardian_repair",
+          "description": "Ultra-fast SOG1 direct targets already surging just 1,200 seconds after radiation!"
+        },
+        {
+          "name": "The Late sog1-1 Backup Ripple (8 h – 24 h)",
+          "archetype": "guardian_repair",
+          "description": "A delayed, weak SOG1-independent trickle appearing only hours later when unrepaired breaks stall DNA replication in sog1-1."
+        },
+        {
+          "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
+          "archetype": "scientist_crew",
+          "description": "Chronobiologists of DNA repair mapping t vs. t0 kinetics across 36 RNA-Seq libraries (PMID: 30541889)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: From Twenty Minutes to Twenty-Four Hours",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "Col-0",
+            "sog1-1",
+            "20-Minute"
+          ],
+          "summary": "Genome repair is not a snapshot—it is a twenty-four-hour race against chromosomal catastrophe. OSD-508 films every lap across 36 Illumina RNA-Seq libraries.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-83/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: What Happened Inside sog1-1 at 8–24 Hours?",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "20-Minute",
+            "sog1-1",
+            "Col-0"
+          ],
+          "summary": "Plotting sog1-1 across the entire 24-hour timeline reveals 0% response from 20 min to 3 h—followed by a mysterious, delayed late trickle of SOG1-independent genes…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-83/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Mastering the Clock of Genome Repair",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Col-0",
+            "sog1-1",
+            "20-Minute"
+          ],
+          "summary": "Following a solar proton storm, OSD-508 tells lunar agronomists to give crop meristems a 12-to-24-hour recovery window before demanding peak proliferative growth!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-83/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 84,
@@ -125129,28 +133316,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "D1–D3",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "High-velocity upward paths splitting off at 20 min – 1 h, heavily enriched for physical SOG1 ChIP-seq peaks (CTT[N]₇AAG) and homologous recombination DNA repair (RAD51, BRCA1, PARP2, SMR5/7)."
+          "description": "High-velocity upward paths splitting off at 20 min – 1 h, heavily enriched for physical SOG1 ChIP-seq peaks (CTT[N]₇AAG) and homologous recombination DNA repair (RAD51, BRCA1, PARP2, SMR5/7).",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Paths D4–D7 (The Secondary WRKY / NAC / HB Defense Relays)",
           "symbol": "D4–D7",
           "role": "Master Regulator",
           "direction": "up",
-          "description": "Mid-latency upward paths branching at 1 h – 3 h, driven by SOG1-activated WRKY, NAC, and zinc-finger transcription factors governing oxidative defense and immunity."
+          "description": "Mid-latency upward paths branching at 1 h – 3 h, driven by SOG1-activated WRKY, NAC, and zinc-finger transcription factors governing oxidative defense and immunity.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Paths D9–D11 (The Deep MYB3R MSA Shutdown Trench)",
           "symbol": "D9–D11",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Steep downward trajectories plunging at 1 h – 3 h, saturated with AACGG (MSA) motifs bound by the MYB3R1/3/5 repressor trio (KNOLLE, CDKB2;1, CYCB1;2)!"
+          "description": "Steep downward trajectories plunging at 1 h – 3 h, saturated with AACGG (MSA) motifs bound by the MYB3R1/3/5 repressor trio (KNOLLE, CDKB2;1, CYCB1;2)!",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
           "symbol": "Clara…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Systems biologists uniting all 5 Salk radiation datasets (OSD-496, OSD-498, OSD-502, OSD-508, OSD-510) into one predictive circuit diagram (PMID: 30541889)."
+          "description": "Systems biologists uniting all 5 Salk radiation datasets (OSD-496, OSD-498, OSD-502, OSD-508, OSD-510) into one predictive circuit diagram (PMID: 30541889).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -125297,7 +133488,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "D1–D3 (Molecular Actor): High-velocity upward paths splitting off at 20 min – 1 h, heavily enriched for physical SOG1 ChIP-seq peaks (CTT[N]₇AAG) and homologous recombination DNA…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The DREM Engine (Dynamic Regulatory Events Miner)",
+          "archetype": "guardian_repair",
+          "description": "An Input-Output Hidden Markov Model machine-learning framework that finds exact bifurcation points in time where co-expressed genes split apart—and identifies which transcription…"
+        },
+        {
+          "name": "Paths D1–D3 (The Rapid SOG1 Direct Expressways)",
+          "archetype": "guardian_repair",
+          "description": "High-velocity upward paths splitting off at 20 min – 1 h, heavily enriched for physical SOG1 ChIP-seq peaks (CTT[N]₇AAG) and homologous recombination DNA repair (RAD51, BRCA1, PARP2…"
+        },
+        {
+          "name": "Paths D4–D7 (The Secondary WRKY / NAC / HB Defense…",
+          "archetype": "guardian_repair",
+          "description": "Mid-latency upward paths branching at 1 h – 3 h, driven by SOG1-activated WRKY, NAC, and zinc-finger transcription factors governing oxidative defense and immunity."
+        },
+        {
+          "name": "Paths D9–D11 (The Deep MYB3R MSA Shutdown Trench)",
+          "archetype": "guardian_repair",
+          "description": "Steep downward trajectories plunging at 1 h – 3 h, saturated with AACGG (MSA) motifs bound by the MYB3R1/3/5 repressor trio (KNOLLE, CDKB2;1, CYCB1;2)!"
+        },
+        {
+          "name": "Clara Bourbousse, Neeraja Vegesna & Dr. Julie A. Law",
+          "archetype": "scientist_crew",
+          "description": "Systems biologists uniting all 5 Salk radiation datasets (OSD-496, OSD-498, OSD-502, OSD-508, OSD-510) into one predictive circuit diagram (PMID: 30541889)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Turning 48 RNA-Seq Libraries Into a Living Circuit Board",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "D1–D3",
+            "D4–D7",
+            "D9–D11"
+          ],
+          "summary": "Four chapters gave us the parts list: ChIP binding (Vol. 80), Mock controls (Vol. 81), MYB3R repressors (Vol. 82), and 24-hour kinetics (Vol. 83). Now Volume 84…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-84/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Zooming Inside Each of the 11 DREM Paths!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "D9–D11",
+            "D1–D3",
+            "D4–D7"
+          ],
+          "summary": "Clara Bourbousse and Julie Law walk through the biological specialty of every single DREM highway from D1 at the summit to D11 in the trench.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-84/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Systems Biology for Interplanetary Life",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "D4–D7",
+            "D9–D11",
+            "D1–D3"
+          ],
+          "summary": "Deep-space crops face steady low-flux Galactic Cosmic Rays punctuated by sudden Solar Particle Events—a dynamic time-varying input tailor-made for DREM state-space…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-84/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 85,
@@ -126667,28 +134948,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "LAZY1",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Founding member of the IGT gene family carrying a conserved C-terminal CCL (Conserved C-terminal in LAZY) domain; channels gravity perception into asymmetric polar auxin transport to bend lateral shoots upward!"
+          "description": "Founding member of the IGT gene family carrying a conserved C-terminal CCL (Conserved C-terminal in LAZY) domain; channels gravity perception into asymmetric polar auxin transport to bend lateral shoots upward!",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Squad tac1 (The Compact Space Pillar)",
           "symbol": "tac1",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Mutant shoots lacking TAC1 whose branches hug the main stem tightly (~20° narrow upright architecture)—ideal for high-density orbital growth racks!"
+          "description": "Mutant shoots lacking TAC1 whose branches hug the main stem tightly (~20° narrow upright architecture)—ideal for high-density orbital growth racks!",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Squad lazy1 & tac1 lazy1 (The Epistatic Weepers)",
           "symbol": "lazy1",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Mutants lacking LAZY1 whose branches sprawl horizontally (>80°); critically, tac1 lazy1 double mutants look just like lazy1, proving LAZY1 functions epistatically upstream/foundationally to TAC1's outward push!"
+          "description": "Mutants lacking LAZY1 whose branches sprawl horizontally (>80°); critically, tac1 lazy1 double mutants look just like lazy1, proving LAZY1 functions epistatically upstream/foundationally to TAC1's outward push!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "Dr. Courtney A. Hollender, Dr. Joseph L. Hill, Jennifer Waite & Dr. Chris Dardick",
           "symbol": "Dr. A.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Plant architecture geneticists who solved how TAC1 and LAZY1 balance light capture against gravity (PMID: 32269265)."
+          "description": "Plant architecture geneticists who solved how TAC1 and LAZY1 balance light capture against gravity (PMID: 32269265).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -126834,7 +135119,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "LAZY1 (Researcher / Crew): Founding member of the IGT gene family carrying a conserved C-terminal CCL (Conserved C-terminal in LAZY) domain; channels gravity perception into…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "LAZY1 (At5g14090, The Upward Gravity Architect)",
+          "archetype": "auxin_navigator",
+          "description": "Founding member of the IGT gene family carrying a conserved C-terminal CCL (Conserved C-terminal in LAZY) domain; channels gravity perception into asymmetric polar auxin transport to…"
+        },
+        {
+          "name": "TAC1 (TILLER ANGLE CONTROL 1, At2g46610, The Outward…",
+          "archetype": "crop_cultivar",
+          "description": "Rebel sibling of the IGT family that evolutionarily lost the CCL domain; activated by photosynthetic light signals to push lateral branches outward (wider branch angle) so leaves don't…"
+        },
+        {
+          "name": "Squad tac1 (The Compact Space Pillar)",
+          "archetype": "cellwall_architect",
+          "description": "Mutant shoots lacking TAC1 whose branches hug the main stem tightly (~20° narrow upright architecture)—ideal for high-density orbital growth racks!"
+        },
+        {
+          "name": "Squad lazy1 & tac1 lazy1 (The Epistatic Weepers)",
+          "archetype": "auxin_navigator",
+          "description": "Mutants lacking LAZY1 whose branches sprawl horizontally (>80°); critically, tac1 lazy1 double mutants look just like lazy1, proving LAZY1 functions epistatically…"
+        },
+        {
+          "name": "Dr. Courtney A. Hollender, Dr. Joseph L. Hill…",
+          "archetype": "scientist_crew",
+          "description": "Plant architecture geneticists who solved how TAC1 and LAZY1 balance light capture against gravity (PMID: 32269265)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Tug-of-War Inside Every Branch Axil",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "LAZY1",
+            "tac1",
+            "lazy1"
+          ],
+          "summary": "Why don't tree limbs or crop branches grow straight up at 0° like the main trunk? Because every lateral shoot is locked in a molecular duel between LAZY1 and TAC1…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-85/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Separate Pathways Converging on Growth!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "lazy1",
+            "Dr. A.",
+            "LAZY1"
+          ],
+          "summary": "Rather than flipping the exact same genes up and down like a simple toggle switch, TAC1 and LAZY1 operate complex, largely independent signaling branches that…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-85/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Sculpting Compact Canopies for Space Habitats",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "LAZY1",
+            "tac1",
+            "lazy1"
+          ],
+          "summary": "Editing TAC1 via CRISPR in dwarf tomato, pepper, soy, and brassica creates sleek 20° upright canopies that never snarl ventilation ducts or shade neighboring plants!",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-85/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 86,
@@ -128210,35 +136585,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "PUCHI",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Auxin-inducible AP2/EREBP transcription factor expressed around the flanks and base of young Lateral Root Primordia (LRP); acts as a precision temporal brake preventing premature meristem identity until a clean…"
+          "description": "Auxin-inducible AP2/EREBP transcription factor expressed around the flanks and base of young Lateral Root Primordia (LRP); acts as a precision temporal brake preventing premature meristem identity until a clean…",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Squad puchi-1 (The Unbraked Twin-Tip Mutant)",
           "symbol": "puchi-1",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "Seedlings lacking PUCHI; their early primordia over-proliferate laterally, activate stem-cell markers (PLT, WOX5, SCR) too early, and erupt with swollen bases and twin/ectopic lateral root tips!"
+          "description": "Seedlings lacking PUCHI; their early primordia over-proliferate laterally, activate stem-cell markers (PLT, WOX5, SCR) too early, and erupt with swollen bases and twin/ectopic lateral root tips!",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Very-Long-Chain Fatty Acid (VLCFA) Shield (KCS1, KCS2, KCS20, KCR1, PAS2)",
           "symbol": "VLCFA",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "β-ketoacyl-CoA synthase enzymes directly promoted by PUCHI to weave C20–C28 sphingolipid/cuticular lipid barriers that restrict premature formative divisions!"
+          "description": "β-ketoacyl-CoA synthase enzymes directly promoted by PUCHI to weave C20–C28 sphingolipid/cuticular lipid barriers that restrict premature formative divisions!",
+          "archetype": "hormone_herald"
         },
         {
           "name": "Early Meristem Identity Markers (PLT3, WOX5, BBM, PIN1)",
           "symbol": "PLT3",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Master stem-cell regulators held neatly on standby by PUCHI until Stage IV!"
+          "description": "Master stem-cell regulators held neatly on standby by PUCHI until Stage IV!",
+          "archetype": "auxin_navigator"
         },
         {
           "name": "Dr. Kevin Bellande, Dr. Dinh-Cuong Trinh, Prof. Laurent Laplaze & Dr. Soazig Guyomarc'h",
           "symbol": "Dr. Bellande",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Root developmental biologists who mapped the 36-library gravistimulated lateral root time course (PMID: 35224628)."
+          "description": "Root developmental biologists who mapped the 36-library gravistimulated lateral root time course (PMID: 35224628).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -128386,7 +136766,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "PUCHI (Master Regulator): Auxin-inducible AP2/EREBP transcription factor expressed around the flanks and base of young Lateral Root Primordia (LRP); acts as a precision temporal…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "PUCHI (At5g18560, The Lateral Primordium Sculptor)",
+          "archetype": "auxin_navigator",
+          "description": "Auxin-inducible AP2/EREBP transcription factor expressed around the flanks and base of young Lateral Root Primordia (LRP); acts as a precision temporal brake preventing premature…"
+        },
+        {
+          "name": "Squad puchi-1 (The Unbraked Twin-Tip Mutant)",
+          "archetype": "hypoxia_channel",
+          "description": "Seedlings lacking PUCHI; their early primordia over-proliferate laterally, activate stem-cell markers (PLT, WOX5, SCR) too early, and erupt with swollen bases and twin/ectopic lateral…"
+        },
+        {
+          "name": "The Very-Long-Chain Fatty Acid (VLCFA) Shield (KCS1…",
+          "archetype": "hormone_herald",
+          "description": "β-ketoacyl-CoA synthase enzymes directly promoted by PUCHI to weave C20–C28 sphingolipid/cuticular lipid barriers that restrict premature formative divisions!"
+        },
+        {
+          "name": "Early Meristem Identity Markers (PLT3, WOX5, BBM…",
+          "archetype": "auxin_navigator",
+          "description": "Master stem-cell regulators held neatly on standby by PUCHI until Stage IV!"
+        },
+        {
+          "name": "Dr. Kevin Bellande, Dr. Dinh-Cuong Trinh, Prof.…",
+          "archetype": "scientist_crew",
+          "description": "Root developmental biologists who mapped the 36-library gravistimulated lateral root time course (PMID: 35224628)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Using Gravity to Synchronize Birth Underground",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "PUCHI",
+            "puchi-1",
+            "VLCFA"
+          ],
+          "summary": "Every branched root system begins with a tiny hidden dome just four cell layers tall. Build the stem-cell engine too early, and the organ fractures in two. Meet the…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-86/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Fatty Acids Sculpting Stem-Cell Geometry!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "organelle_metabolism",
+          "cast_symbols": [
+            "VLCFA",
+            "PLT3",
+            "Dr. Bellande"
+          ],
+          "summary": "Who expected C20–C26 fatty acid elongases to control stem-cell timing?",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-86/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Engineering Fibrous Root Nets for Lunar & Martian Soils",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "Dr. Bellande",
+            "PUCHI",
+            "puchi-1"
+          ],
+          "summary": "Unbranched taproots slip poorly through coarse lunar regolith simulants (Vol.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-86/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 87,
@@ -129761,14 +138231,16 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "SGR1 / SCARECROW",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "Unlike roots (which sense gravity in a tiny root-cap tip), flowering inflorescence stems sense gravity all along their length inside a single cylinder of shoot endodermal cells packed with falling amyloplasts!"
+          "description": "Unlike roots (which sense gravity in a tiny root-cap tip), flowering inflorescence stems sense gravity all along their length inside a single cylinder of shoot endodermal cells packed with falling amyloplasts!",
+          "archetype": "hormone_herald"
         },
         {
           "name": "Dr. Masatoshi Taniguchi, Dr. Moritaka Nakamura, Prof. Masao Tasaka & Prof. Miyo Terao Morita",
           "symbol": "Dr. Taniguchi",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Masters of shoot gravitropism who forged the OSD-531 flank-ratio indicator toolkit (PMID: 25763694)."
+          "description": "Masters of shoot gravitropism who forged the OSD-531 flank-ratio indicator toolkit (PMID: 25763694).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -129915,7 +138387,94 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "SGR1 / SCARECROW (Signal / Sensor): Unlike roots (which sense gravity in a tiny root-cap tip), flowering inflorescence stems sense gravity all along their length inside a single cylinder of…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "IAA5 (INDOLE-3-ACETIC ACID INDUCIBLE 5, At1g15580…",
+          "archetype": "auxin_navigator",
+          "description": "Top-scoring endogenous auxin-responsive transcript identified in OSD-531—surging dramatically in the Lower Flank while dropping in the Upper Flank within 30–60 minutes of horizontal…"
+        },
+        {
+          "name": "The Endodermal Statolith Sheath (SGR1 / SCARECROW)",
+          "archetype": "auxin_navigator",
+          "description": "Unlike roots (which sense gravity in a tiny root-cap tip), flowering inflorescence stems sense gravity all along their length inside a single cylinder of shoot endodermal cells packed…"
+        },
+        {
+          "name": "Synthetic Reporters (DR5::GUS / DR5::GFP) vs.…",
+          "archetype": "auxin_navigator",
+          "description": "Thick, green, chlorophyll-packed inflorescence stems block live GFP optics and resist uniform GUS dye penetration—making endogenous mRNA tracers like IAA5 indispensable for spaceflight…"
+        },
+        {
+          "name": "Squad sgr (shoot gravitropism Mutants)",
+          "archetype": "auxin_navigator",
+          "description": "Agravitropic mutant stems lacking functional endodermal statolith sedimentation; their Lower / Upper IAA5 ratio stays completely flat (1.0×) after tilting!"
+        },
+        {
+          "name": "Dr. Masatoshi Taniguchi, Dr. Moritaka Nakamura, Prof.…",
+          "archetype": "scientist_crew",
+          "description": "Masters of shoot gravitropism who forged the OSD-531 flank-ratio indicator toolkit (PMID: 25763694)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Opaque Stem Problem & The Longitudinal Scalpel",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "root_statoliths",
+          "cast_symbols": [
+            "SGR1 / SCARECROW",
+            "Dr. Taniguchi"
+          ],
+          "summary": "Tiny translucent seedling roots let microscopes watch DR5::GFP glow live. Thick, chlorophyll-rich adult flowering stems hide their auxin deep inside opaque green…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-87/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Putting IAA5 to the Agravitropic Mutant Test!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "SGR1 / SCARECROW",
+            "Dr. Taniguchi"
+          ],
+          "summary": "What if IAA5 merely responds to mechanical sag on the underside of a horizontal stem rather than true endodermal gravity perception?",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-87/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Keeping Grain & Flower Stalks Upright Beyond Earth",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "atmosphere_chamber",
+          "cast_symbols": [
+            "SGR1 / SCARECROW",
+            "Dr. Taniguchi"
+          ],
+          "summary": "When tall seed-bearing stalks (Brassica, wheat, soybean) tip over (lodging) under water droplets or airflow fans in partial gravity, endodermal LAZY → PIN3 →…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-87/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 88,
@@ -131302,21 +139861,24 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "KFT",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Pioneered in orbit during PESTO (Paul et al. 2005, PMID: 15736319), allowing astronauts to fix crisp wheat leaves in space at ambient temperature without toxic fixatives!"
+          "description": "Pioneered in orbit during PESTO (Paul et al. 2005, PMID: 15736319), allowing astronauts to fix crisp wheat leaves in space at ambient temperature without toxic fixatives!",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Chloroplast & Carbon Crew (Rubisco / rbcL, LHCII, Sucrose & Starch Pools)",
           "symbol": "Rubisco / rbcL",
           "role": "Signal / Sensor",
           "direction": "neutral",
-          "description": "Photosynthetic machinery put to the ultimate test—proving that when ventilation and ethylene scrubbing work properly, microgravity does NOT impair C3 canopy photosynthesis!"
+          "description": "Photosynthetic machinery put to the ultimate test—proving that when ventilation and ethylene scrubbing work properly, microgravity does NOT impair C3 canopy photosynthesis!",
+          "archetype": "photoreceptor"
         },
         {
           "name": "Dr. Gary W. Stutte, Dr. Oscar Monje, Dr. Ronald D. Hatfield, Dr. Anna-Lisa Paul & Dr. Robert J. Ferl",
           "symbol": "Dr. W.",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "NASA KSC, USDA, and UF scientists who overturned decades of early spaceflight crop pessimism (DOI: 10.1007/s00425-006-0290-4)."
+          "description": "NASA KSC, USDA, and UF scientists who overturned decades of early spaceflight crop pessimism (DOI: 10.1007/s00425-006-0290-4).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -131488,7 +140050,97 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "KFT (Researcher / Crew): Pioneered in orbit during PESTO (Paul et al. 2005, PMID: 15736319), allowing astronauts to fix crisp wheat leaves in space at ambient temperature without…"
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Cultivar USU-Apogee (Triticum aestivum, The Space…",
+          "archetype": "scientist_crew",
+          "description": "Ultra-compact (~45 cm), high-yield, calcium-tipburn-resistant dwarf wheat bred by Dr. Bruce Bugbee for NASA bioregenerative life support—flying the first station-era crop experiment…"
+        },
+        {
+          "name": "The BPS (Biomass Production System) Hardware",
+          "archetype": "photoreceptor",
+          "description": "Four independently controlled orbital plant growth chambers monitoring CO₂ drawdown, transpiration, temperature, humidity, and scrubbing cabin ethylene (< 25 ppb) so space wheat never…"
+        },
+        {
+          "name": "KSC Fixation Tubes (KFTs with RNAlater)",
+          "archetype": "scientist_crew",
+          "description": "Pioneered in orbit during PESTO (Paul et al. 2005, PMID: 15736319), allowing astronauts to fix crisp wheat leaves in space at ambient temperature without toxic fixatives!"
+        },
+        {
+          "name": "Chloroplast & Carbon Crew (Rubisco / rbcL, LHCII…",
+          "archetype": "scientist_crew",
+          "description": "Photosynthetic machinery put to the ultimate test—proving that when ventilation and ethylene scrubbing work properly, microgravity does NOT impair C3 canopy photosynthesis!"
+        },
+        {
+          "name": "Dr. Gary W. Stutte, Dr. Oscar Monje, Dr. Ronald D.…",
+          "archetype": "scientist_crew",
+          "description": "NASA KSC, USDA, and UF scientists who overturned decades of early spaceflight crop pessimism (DOI: 10.1007/s00425-006-0290-4)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Seventy-Three Days Aboard the Young Space Station",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "KFT",
+            "Rubisco / rbcL",
+            "Dr. W."
+          ],
+          "summary": "Early Mir and Shuttle plant experiments came home stunted and sterile—making skeptics fear zero gravity broke photosynthesis itself. Aboard STS-110, NASA's PESTO…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-88/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Surprising Calm Across the Wheat Genome!",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "Dr. W.",
+            "KFT",
+            "Rubisco / rbcL"
+          ],
+          "summary": "When Dr.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-88/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Baking Daily Bread on the Moon and Mars",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "astronaut_kft",
+          "cast_symbols": [
+            "Rubisco / rbcL",
+            "Dr. W.",
+            "KFT"
+          ],
+          "summary": "Leafy greens (Veggie lettuce & mizuna) supply vitamins and morale; dwarf wheat (USU-Apogee) supplies dense complex carbohydrates, protein, and 100% O₂ regeneration…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-88/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 89,
@@ -132902,35 +141554,40 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "90% Red / 10% Blue",
           "role": "Plant / Mutant Line",
           "direction": "neutral",
-          "description": "High-efficiency photosynthetic recipe maximizing leaf expansion and biomass yield inside Veggie pillows."
+          "description": "High-efficiency photosynthetic recipe maximizing leaf expansion and biomass yield inside Veggie pillows.",
+          "archetype": "crop_cultivar"
         },
         {
           "name": "The Blue-Rich Spectrum (50% Red / 50% Blue LEDs)",
           "symbol": "50% Red / 50% Blue",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Photon-dense cryptochrome/phototropin signaling recipe designed to boost secondary metabolites, compact stature, and antioxidant phenolics!"
+          "description": "Photon-dense cryptochrome/phototropin signaling recipe designed to boost secondary metabolites, compact stature, and antioxidant phenolics!",
+          "archetype": "photoreceptor"
         },
         {
           "name": "The Elemental Ionome (K, Ca, Mg, P, Fe, Zn)",
           "symbol": "K",
           "role": "Molecular Actor",
           "direction": "neutral",
-          "description": "Essential dietary minerals quantified via ICP-OES plasma spectroscopy to verify whether space-grown greens rival Earth produce in real crew nutrition."
+          "description": "Essential dietary minerals quantified via ICP-OES plasma spectroscopy to verify whether space-grown greens rival Earth produce in real crew nutrition.",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Antioxidant Vanguard (ORAC & Total Phenolics)",
           "symbol": "ORAC",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Protective plant phytochemicals that neutralize free radicals—vital both for the plant and for astronauts exposed to orbital radiation!"
+          "description": "Protective plant phytochemicals that neutralize free radicals—vital both for the plant and for astronauts exposed to orbital radiation!",
+          "archetype": "scientist_crew"
         },
         {
           "name": "Jess Bunchek, Dr. Gioia Massa, Dr. Raymond Wheeler, Mary Hummerick, LaShelle Spencer & Matt Romeyn",
           "symbol": "Jess Bunchek…",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "NASA Kennedy Space Center Space Crop Production team turning orbital botany into real spaceflight food (DOI: 10.1080/17429145.2023.2292220)."
+          "description": "NASA Kennedy Space Center Space Crop Production team turning orbital botany into real spaceflight food (DOI: 10.1080/17429145.2023.2292220).",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -133090,7 +141747,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "90% Red / 10% Blue (Plant / Mutant Line): High-efficiency photosynthetic recipe maximizing leaf expansion and biomass yield inside Veggie pillows."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "Mizuna Mustard (Brassica rapa var. nipposinica)",
+          "archetype": "scientist_crew",
+          "description": "Fast-growing, peppery Japanese leafy green selected by NASA for the VEG-04A and VEG-04B ISS pick-and-eat harvest trials—providing bioavailable minerals, vitamin-rich greens, and…"
+        },
+        {
+          "name": "The Red-Rich Spectrum (90% Red / 10% Blue LEDs)",
+          "archetype": "hypoxia_channel",
+          "description": "High-efficiency photosynthetic recipe maximizing leaf expansion and biomass yield inside Veggie pillows."
+        },
+        {
+          "name": "The Blue-Rich Spectrum (50% Red / 50% Blue LEDs)",
+          "archetype": "photoreceptor",
+          "description": "Photon-dense cryptochrome/phototropin signaling recipe designed to boost secondary metabolites, compact stature, and antioxidant phenolics!"
+        },
+        {
+          "name": "The Elemental Ionome (K, Ca, Mg, P, Fe, Zn)",
+          "archetype": "scientist_crew",
+          "description": "Essential dietary minerals quantified via ICP-OES plasma spectroscopy to verify whether space-grown greens rival Earth produce in real crew nutrition."
+        },
+        {
+          "name": "Antioxidant Vanguard (ORAC & Total Phenolics)",
+          "archetype": "scientist_crew",
+          "description": "Protective plant phytochemicals that neutralize free radicals—vital both for the plant and for astronauts exposed to orbital radiation!"
+        },
+        {
+          "name": "Jess Bunchek, Dr. Gioia Massa, Dr. Raymond Wheeler…",
+          "archetype": "scientist_crew",
+          "description": "NASA Kennedy Space Center Space Crop Production team turning orbital botany into real spaceflight food (DOI: 10.1080/17429145.2023.2292220)."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: Planting the Orbital Salad Bar",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "crop_canopy_harvest",
+          "cast_symbols": [
+            "90% Red / 10% Blue",
+            "50% Red / 50% Blue",
+            "K"
+          ],
+          "summary": "Pre-packaged space rations lose vitamins over months in transit to Mars. Can pick-and-eat crops grown under tuned LEDs deliver real minerals, antioxidants, and…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-89/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I: Planting the Orbital Salad Bar",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "rocket_launch",
+          "cast_symbols": [
+            "K",
+            "ORAC",
+            "90% Red / 10% Blue"
+          ],
+          "summary": "Act I complete. Now plasma flames and fluorescence readers judge the true nutritional power of space-grown food.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-89/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: Feeding Deep-Space Crews",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "photobiology_leds",
+          "cast_symbols": [
+            "90% Red / 10% Blue",
+            "50% Red / 50% Blue",
+            "K"
+          ],
+          "summary": "Packaged meals supply calories, yet vitamins B1, C, and K plus fresh phytonutrients degrade over multi-year missions—pick-and-eat mizuna and lettuce close that…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-89/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     },
     {
       "volume": 90,
@@ -134596,28 +143348,32 @@ window.ASTRO_BOTANICA_DATA = {
           "symbol": "EIN3",
           "role": "Master Regulator",
           "direction": "neutral",
-          "description": "Ethylene-responsive nuclear regulators binding directly to newly opened chromatin promoters to trigger stress defense and recovery programs."
+          "description": "Ethylene-responsive nuclear regulators binding directly to newly opened chromatin promoters to trigger stress defense and recovery programs.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The Chromatin Accessibility Probe (MAPit — M.CviPI Methyltransferase)",
           "symbol": "MAPit",
           "role": "Enzyme / Remodeler",
           "direction": "neutral",
-          "description": "Experimental molecular sentinel that footprints open, accessible DNA (GC sites) simultaneously alongside endogenous plant CG methylation (MET1) on the very same DNA molecule!"
+          "description": "Experimental molecular sentinel that footprints open, accessible DNA (GC sites) simultaneously alongside endogenous plant CG methylation (MET1) on the very same DNA molecule!",
+          "archetype": "guardian_repair"
         },
         {
           "name": "The DNA Methylation Guardian (MET1 / Endogenous 5mC)",
           "symbol": "MET1",
           "role": "Enzyme / Remodeler",
           "direction": "up",
-          "description": "Native cytosine methylation network whose promoter remodeling aligns with radiation-induced chromatin opening."
+          "description": "Native cytosine methylation network whose promoter remodeling aligns with radiation-induced chromatin opening.",
+          "archetype": "guardian_repair"
         },
         {
           "name": "Dr. Jeremy Newman, Dr. Mingqi Zhou, Dr. Michael Kladde & Dr. Patrick Concannon",
           "symbol": "Dr. Newman",
           "role": "Researcher / Crew",
           "direction": "neutral",
-          "description": "Systems geneticists and epigenomic pioneers applying single-molecule MAPit + RNA-Seq to decode how plants sense and survive low-dose space-relevant ionizing radiation."
+          "description": "Systems geneticists and epigenomic pioneers applying single-molecule MAPit + RNA-Seq to decode how plants sense and survive low-dose space-relevant ionizing radiation.",
+          "archetype": "scientist_crew"
         }
       ],
       "key_metrics": [
@@ -134773,7 +143529,102 @@ window.ASTRO_BOTANICA_DATA = {
           "explanation": "EIN3 (Master Regulator): Ethylene-responsive nuclear regulators binding directly to newly opened chromatin promoters to trigger stress defense and recovery programs."
         }
       ],
-      "raster_page_count": 0
+      "raster_page_count": 0,
+      "dramatis_cards": [
+        {
+          "name": "The Invisible Gas (C₂H₄, Ethylene)",
+          "archetype": "guardian_repair",
+          "description": "The simplest gaseous phytohormone on Earth—revealed by OSD-782 multi-omics as the master signaling hub coordinating both transcriptional and epigenetic chromatin responses to low-dose…"
+        },
+        {
+          "name": "The Master Transcription Factors (EIN3, EIL1 & ERF…",
+          "archetype": "guardian_repair",
+          "description": "Ethylene-responsive nuclear regulators binding directly to newly opened chromatin promoters to trigger stress defense and recovery programs."
+        },
+        {
+          "name": "The Central Signaling Conduit (EIN2, ETHYLENE…",
+          "archetype": "guardian_repair",
+          "description": "Transmembrane messenger linking ethylene perception at the endoplasmic reticulum to nuclear gene regulation and chromatin state remodeling."
+        },
+        {
+          "name": "The Chromatin Accessibility Probe (MAPit — M.CviPI…",
+          "archetype": "scientist_crew",
+          "description": "Experimental molecular sentinel that footprints open, accessible DNA (GC sites) simultaneously alongside endogenous plant CG methylation (MET1) on the very same DNA molecule!"
+        },
+        {
+          "name": "The DNA Methylation Guardian (MET1 / Endogenous 5mC)",
+          "archetype": "guardian_repair",
+          "description": "Native cytosine methylation network whose promoter remodeling aligns with radiation-induced chromatin opening."
+        },
+        {
+          "name": "Dr. Jeremy Newman, Dr. Mingqi Zhou, Dr. Michael…",
+          "archetype": "scientist_crew",
+          "description": "Systems geneticists and epigenomic pioneers applying single-molecule MAPit + RNA-Seq to decode how plants sense and survive low-dose space-relevant ionizing radiation."
+        }
+      ],
+      "acts": [
+        {
+          "act_num": 1,
+          "label": "Act I",
+          "title": "Act I: The Low-Dose Whisper",
+          "page_range": "1–9",
+          "start_page_index": 1,
+          "lead_scene": "dna_chromatin_repair",
+          "cast_symbols": [
+            "EIN3",
+            "MAPit",
+            "MET1"
+          ],
+          "summary": "High-dose radiation shatters genomes in an instant. Low-dose space radiation is a quieter riddle: how does a living plant detect, remember, and adapt to subtle…",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-90/act-1.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 2,
+          "label": "Act II",
+          "title": "Act I Turn: Is Ethylene Epigenetic Too?",
+          "page_range": "10–22",
+          "start_page_index": 10,
+          "lead_scene": "omics_sequencer",
+          "cast_symbols": [
+            "MET1",
+            "Dr. Newman",
+            "EIN3"
+          ],
+          "summary": "Top: RNA-Seq expression peaks.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-90/act-2.webp",
+            "width": 1400,
+            "height": 788
+          }
+        },
+        {
+          "act_num": 3,
+          "label": "Act III",
+          "title": "Act III: The Interplanetary Green Fleet",
+          "page_range": "23–32",
+          "start_page_index": 23,
+          "lead_scene": "regolith_horizon",
+          "cast_symbols": [
+            "EIN3",
+            "MAPit",
+            "MET1"
+          ],
+          "summary": "Ninety verified NASA OSDR plant biology missions. Every single one is a stepping stone from Earth's cradle to living ecosystems among the stars.",
+          "art": {
+            "has_raster": false,
+            "path": "assets/astro_botanica/acts/vol-90/act-3.webp",
+            "width": 1400,
+            "height": 788
+          }
+        }
+      ],
+      "raster_act_count": 0
     }
   ]
 };

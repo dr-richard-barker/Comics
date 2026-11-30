@@ -3616,12 +3616,28 @@ def main():
         }
         catalog_comics.append(comic_obj)
 
+    cast_manifest_path = DATA_DIR / "cast_portraits_manifest.json"
+    cast_manifest = {}
+    if cast_manifest_path.exists():
+        try:
+            cast_manifest = json.loads(cast_manifest_path.read_text(encoding="utf-8"))
+        except Exception:
+            cast_manifest = {}
+
+    enriched_cast = []
+    for ch in concepts_meta["cast"]:
+        ch_copy = dict(ch)
+        cm = cast_manifest.get(ch["id"].lower())
+        if cm and (ROOT_DIR / cm["path"]).exists():
+            ch_copy["portrait_webp"] = cm["path"]
+        enriched_cast.append(ch_copy)
+
     full_payload = {
         "title": "CoSE Science Comics: The Illustrated Space Biology Anthology",
         "subtitle": "Exploring Dr. Richard Barker's Open-Science GitHub Universe — From Quantum Spin & Leaf Boundary Layers to Lunar Farms & Astronaut Health",
         "author": "Dr. Richard J. Barker (CoSE / NASA GeneLab Plant AWG Chair)",
         "total_issues": len(catalog_comics),
-        "cast": concepts_meta["cast"],
+        "cast": enriched_cast,
         "series": concepts_meta["series"],
         "concepts": concepts_meta["concepts"],
         "comics": catalog_comics

@@ -110,5 +110,69 @@
     "bytes": 256026,
     "kb": 250.0,
     "has_raster": true
+  },
+  "2": {
+    "path": "assets/astro_botanica/covers/vol-02.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 153496,
+    "kb": 149.9,
+    "has_raster": true
+  },
+  "3": {
+    "path": "assets/astro_botanica/covers/vol-03.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 135812,
+    "kb": 132.6,
+    "has_raster": true
+  },
+  "4": {
+    "path": "assets/astro_botanica/covers/vol-04.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 166312,
+    "kb": 162.4,
+    "has_raster": true
+  },
+  "6": {
+    "path": "assets/astro_botanica/covers/vol-06.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 207296,
+    "kb": 202.4,
+    "has_raster": true
+  },
+  "7": {
+    "path": "assets/astro_botanica/covers/vol-07.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 186526,
+    "kb": 182.2,
+    "has_raster": true
+  },
+  "8": {
+    "path": "assets/astro_botanica/covers/vol-08.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 262502,
+    "kb": 256.3,
+    "has_raster": true
+  },
+  "9": {
+    "path": "assets/astro_botanica/covers/vol-09.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 220664,
+    "kb": 215.5,
+    "has_raster": true
+  },
+  "11": {
+    "path": "assets/astro_botanica/covers/vol-11.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 169512,
+    "kb": 165.5,
+    "has_raster": true
   }
 }

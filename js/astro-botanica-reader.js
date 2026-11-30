@@ -104,6 +104,76 @@
     return `<div class="ab-spread-fallback"><h4>Page ${esc(page.page_label)}</h4></div>`;
   }
 
+  function renderActVisual(volume, actObj) {
+    if (actObj && actObj.art && actObj.art.has_raster && actObj.art.path) {
+      return `<img src="${esc(actObj.art.path)}" alt="${esc(volume.title)} — ${esc(actObj.title)}" class="ab-act-img" width="1400" height="788" loading="lazy" decoding="async">`;
+    }
+    if (window.AstroBotanicaArtStudio && typeof window.AstroBotanicaArtStudio.renderActKeyArt === "function") {
+      return window.AstroBotanicaArtStudio.renderActKeyArt(volume, actObj);
+    }
+    return "";
+  }
+
+  function renderActsTriptych(volume, activeActNum) {
+    const acts = volume.acts || [];
+    if (!acts.length) return "";
+    const cards = acts
+      .map((a) => {
+        const isCurrent = a.act_num === activeActNum;
+        const syms = (a.cast_symbols || [])
+          .slice(0, 2)
+          .map((s) => `<span class="ab-act-sym">${esc(s)}</span>`)
+          .join("");
+        return `
+          <button type="button" class="ab-act-card ${isCurrent ? "active" : ""}" data-ab-jump-act-page="${a.start_page_index || 1}" title="Jump to ${esc(a.title)} (Page ${esc(a.page_range)})">
+            <div class="ab-act-art-wrap">
+              ${renderActVisual(volume, a)}
+              <span class="ab-act-pill">${esc(a.label)} · P${esc(a.page_range)}</span>
+            </div>
+            <div class="ab-act-card-body">
+              <strong>${esc(a.title)}</strong>
+              <p>${esc(a.summary || "")}</p>
+              <div class="ab-act-card-foot">
+                <div class="ab-act-syms">${syms}</div>
+                <span class="ab-act-jump-cta">${isCurrent ? "● Reading Now" : "Jump to Act →"}</span>
+              </div>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+
+    return `
+      <section class="ab-acts-triptych" aria-label="3-Act Illustrated Story Overview">
+        <div class="ab-acts-triptych-head">
+          <h3>🎭 3-Act Illustrated Story Architecture · Vol. ${String(volume.volume).padStart(2, "0")} (${esc(volume.accession)})</h3>
+          <span>Click any Act illustration to jump directly to its opening spread</span>
+        </div>
+        <div class="ab-acts-triptych-grid">${cards}</div>
+      </section>
+    `;
+  }
+
+  function renderActFrontispiece(volume, actObj) {
+    if (!actObj) return "";
+    const syms = (actObj.cast_symbols || [])
+      .map((s) => `<span class="ab-hud-pill">🧬 ${esc(s)}</span>`)
+      .join("");
+    return `
+      <section class="ab-act-frontispiece" aria-label="${esc(actObj.title)} Chapter Frontispiece">
+        <div class="ab-act-front-bar">
+          <span class="ab-page-act-tag">${esc(actObj.label)} CHAPTER FRONTISPIECE</span>
+          <strong>${esc(actObj.title)} (Pages ${esc(actObj.page_range)})</strong>
+        </div>
+        <div class="ab-act-front-art">${renderActVisual(volume, actObj)}</div>
+        <div class="ab-act-front-caption">
+          <p>${esc(actObj.summary || "")}</p>
+          <div class="ab-act-front-syms">${syms}</div>
+        </div>
+      </section>
+    `;
+  }
+
   function shortActLabel(actStr, actNum) {
     if (actNum === 3 || /act\s+iii/i.test(actStr || "")) return "Act III";
     if (actNum === 2 || /act\s+ii/i.test(actStr || "")) return "Act II";
@@ -241,6 +311,7 @@
             <span class="ab-stat-pill ab-stat-highlight">✅ ${verifiedCount}/90 NASA OSDR API Verified</span>
             <span class="ab-stat-pill">🧪 ${totalSamples.toLocaleString()} Verified Biological Samples</span>
             <span class="ab-stat-pill">✨ ${rasterCount} Tankōbon Covers${rasterPageCount ? ` + ${rasterPageCount} AI Splash Plates` : ""}</span>
+            <span class="ab-stat-pill">🎭 270 Illustrated Acts (90 × 3)</span>
             <span class="ab-stat-pill">🎬 2,713 Multi-Layout Comic Pages</span>
             <span class="ab-stat-pill">🧬 ${Object.keys(AB_DATA.gene_index || {}).length} Indexed Molecular Actors</span>
             <span class="ab-stat-pill ab-stat-mastery">🏆 ${masteredSet.size} / 90 Missions Mastered</span>
@@ -521,15 +592,25 @@
             ? `<button type="button" class="ab-cast-xref-btn ${isFocused ? "active" : ""}" data-ab-gene-focus="${esc(c.symbol)}">🔗 Compare across ${appearances.length} NASA missions ${isFocused ? "▲" : "▼"}</button>`
             : "";
 
+        const portraitSvg =
+          window.AstroBotanicaArtStudio && typeof window.AstroBotanicaArtStudio.renderCastPortraitSVG === "function"
+            ? window.AstroBotanicaArtStudio.renderCastPortraitSVG(c, volume)
+            : "";
+
         return `
           <div class="ab-cast-card ab-cast-${c.direction || "neutral"} ${isFocused ? "ab-cast-focused" : ""}">
-            <div class="ab-cast-head">
-              <span class="ab-cast-symbol">${esc(c.symbol)}</span>
-              <span class="ab-cast-dir">${dirLabel}</span>
+            <div class="ab-cast-card-inner">
+              ${portraitSvg ? `<div class="ab-cast-portrait-wrap">${portraitSvg}</div>` : ""}
+              <div class="ab-cast-card-copy">
+                <div class="ab-cast-head">
+                  <span class="ab-cast-symbol">${esc(c.symbol)}</span>
+                  <span class="ab-cast-dir">${dirLabel}</span>
+                </div>
+                <div class="ab-cast-role">${esc(c.role)}</div>
+                <p class="ab-cast-desc">${esc(c.description)}</p>
+                ${crossBadge}
+              </div>
             </div>
-            <div class="ab-cast-role">${esc(c.role)}</div>
-            <p class="ab-cast-desc">${esc(c.description)}</p>
-            ${crossBadge}
           </div>
         `;
       })
@@ -747,7 +828,31 @@
 
   function renderVolumeReader(root, volume) {
     const safePageIdx = Math.max(0, Math.min(volume.pages.length - 1, activePageNum - 1));
-    const pagesToShow = readerLayout === "scroll" ? volume.pages : [volume.pages[safePageIdx]];
+    const currentPageObj = volume.pages[safePageIdx] || volume.pages[0] || {};
+    const activeActNum = currentPageObj.act_num || 1;
+    const actsByNum = {};
+    (volume.acts || []).forEach((a) => {
+      actsByNum[a.act_num] = a;
+    });
+
+    let streamHtml = "";
+    if (readerLayout === "scroll") {
+      let lastActSeen = 0;
+      streamHtml = volume.pages
+        .map((p) => {
+          const pAct = p.act_num || 1;
+          let prefix = "";
+          if (pAct !== lastActSeen && actsByNum[pAct]) {
+            prefix = renderActFrontispiece(volume, actsByNum[pAct]);
+            lastActSeen = pAct;
+          }
+          return prefix + renderPageArticle(volume, p);
+        })
+        .join("");
+    } else {
+      streamHtml = renderPageArticle(volume, currentPageObj);
+    }
+
     const audioOn = window.AstroBotanicaAudio && window.AstroBotanicaAudio.isEnabled();
 
     const stateClasses = [
@@ -814,6 +919,9 @@
         <!-- Adaptive K-5 / 6-8 / 9-12 Educational Mission Briefing -->
         ${renderEduBriefingCard(volume)}
 
+        <!-- 3-Act Illustrated Story Architecture Triptych (Cinema Mode) -->
+        ${readerLayout === "cinema" ? renderActsTriptych(volume, activeActNum) : ""}
+
         <!-- Filmstrip Page Navigation (Cinema Mode) -->
         ${
           readerLayout === "cinema"
@@ -836,7 +944,7 @@
 
         <!-- Manga Spreads Stream -->
         <div class="ab-pages-stream">
-          ${pagesToShow.map((p) => renderPageArticle(volume, p)).join("")}
+          ${streamHtml}
         </div>
 
         ${
@@ -896,11 +1004,34 @@
             </div>
 
             ${
-              volume.dramatis_personae
+              (volume.dramatis_cards && volume.dramatis_cards.length) || volume.dramatis_personae
                 ? `
               <div class="ab-dramatis-section">
-                <h4>👥 Dramatis Personae (Grounded in Study Data)</h4>
-                <div class="ab-preformatted-markdown">${formatMarkdown(volume.dramatis_personae)}</div>
+                <h4>👥 Illustrated Dramatis Personae (Grounded in Study Data)</h4>
+                ${
+                  volume.dramatis_cards && volume.dramatis_cards.length
+                    ? `<div class="ab-dramatis-grid">
+                        ${volume.dramatis_cards
+                          .map((dc) => {
+                            const pSvg =
+                              window.AstroBotanicaArtStudio && typeof window.AstroBotanicaArtStudio.renderCastPortraitSVG === "function"
+                                ? window.AstroBotanicaArtStudio.renderCastPortraitSVG({ symbol: dc.name, name: dc.name, archetype: dc.archetype }, volume)
+                                : "";
+                            return `
+                              <div class="ab-dramatis-card">
+                                <div class="ab-dramatis-portrait">${pSvg}</div>
+                                <div class="ab-dramatis-copy">
+                                  <strong>${esc(dc.name)}</strong>
+                                  <p>${esc(dc.description)}</p>
+                                </div>
+                              </div>
+                            `;
+                          })
+                          .join("")}
+                      </div>`
+                    : ""
+                }
+                ${volume.dramatis_personae ? `<div class="ab-preformatted-markdown">${formatMarkdown(volume.dramatis_personae)}</div>` : ""}
               </div>
             `
                 : ""
@@ -992,7 +1123,17 @@
       if (e.target === dlg) dlg.close();
     });
 
-    // Cross-mission gene focus buttons
+    // Cross-mission gene focus buttons & 3-Act Triptych jump buttons
+    root.querySelectorAll("[data-ab-jump-act-page]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        const targetIdx = Number(btn.getAttribute("data-ab-jump-act-page")) || 1;
+        activePageNum = Math.max(1, Math.min(volume.pages.length, targetIdx));
+        playSfx("page");
+        syncHash();
+        render();
+      })
+    );
+
     root.querySelectorAll("[data-ab-gene-focus]").forEach((btn) =>
       btn.addEventListener("click", () => {
         const sym = btn.getAttribute("data-ab-gene-focus");

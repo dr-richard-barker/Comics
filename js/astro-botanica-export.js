@@ -226,9 +226,33 @@
         ? `<img src="${esc(volume.cover.path)}" alt="${esc(volume.title)} cover" style="width:100%;height:100%;object-fit:cover;border-radius:6px;">`
         : window.AstroBotanicaArtStudio.renderMangaCover(volume);
 
-    const spreadsHtml = (volume.pages || [])
-      .slice(0, 6)
-      .map((p) => {
+    const actsPrintHtml = (volume.acts || [])
+      .map((a) => {
+        const actArt =
+          a.art && a.art.has_raster && a.art.path
+            ? `<img src="${esc(a.art.path)}" alt="${esc(a.title)}" style="width:100%;height:100%;object-fit:cover;">`
+            : window.AstroBotanicaArtStudio.renderActKeyArt(volume, a);
+        return `
+          <section class="manga-sheet story-sheet">
+            <header class="sheet-bar">
+              <span><strong>🎭 ${esc(a.label)} CHAPTER FRONTISPIECE — ${esc(a.title)}</strong></span>
+              <span>Pages ${esc(a.page_range)} · ${esc(volume.accession)}</span>
+            </header>
+            <div class="sheet-art">${actArt}</div>
+            <footer class="sheet-hud">
+              <div><strong>Act Synopsis:</strong> ${esc(a.summary || "")}</div>
+              <div><strong>Featured Molecular Actors:</strong> ${esc((a.cast_symbols || []).join(" · "))}</div>
+            </footer>
+          </section>
+        `;
+      })
+      .join("");
+
+    const spreadsHtml =
+      actsPrintHtml +
+      (volume.pages || [])
+        .slice(0, 6)
+        .map((p) => {
         const spreadArt =
           p.art && p.art.has_raster && p.art.path
             ? `<img src="${esc(p.art.path)}" alt="Page ${esc(p.page_label)}" style="width:100%;height:100%;object-fit:cover;">`
@@ -256,14 +280,21 @@
 
     const castHtml = (volume.molecular_cast || [])
       .slice(0, 6)
-      .map(
-        (c) => `
-        <div class="cast-mini">
-          <div class="cast-mini-top"><strong>${esc(c.symbol)}</strong> <span>${esc(c.role)}</span></div>
-          <p>${esc(c.description)}</p>
+      .map((c) => {
+        const pSvg =
+          window.AstroBotanicaArtStudio && typeof window.AstroBotanicaArtStudio.renderCastPortraitSVG === "function"
+            ? window.AstroBotanicaArtStudio.renderCastPortraitSVG(c, volume)
+            : "";
+        return `
+        <div class="cast-mini" style="display:flex;gap:8px;align-items:flex-start;">
+          ${pSvg ? `<div style="width:52px;flex-shrink:0;">${pSvg}</div>` : ""}
+          <div>
+            <div class="cast-mini-top"><strong>${esc(c.symbol)}</strong> <span>${esc(c.role)}</span></div>
+            <p>${esc(c.description)}</p>
+          </div>
         </div>
-      `
-      )
+      `;
+      })
       .join("");
 
     const tablesHtml = (volume.debrief_tables || [])

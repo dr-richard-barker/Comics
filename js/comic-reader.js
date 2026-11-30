@@ -1114,7 +1114,9 @@
     if (castContainer) {
       castContainer.innerHTML = DATA.cast
         .map((ch) => {
-          const avatar = window.CoSEArtEngine.renderCharacterAvatarSVG(ch.id, ch.color);
+          const avatar = ch.portrait_webp
+            ? `<img src="${esc(ch.portrait_webp)}" alt="${esc(ch.name)} portrait" class="cast-avatar-img" loading="lazy" decoding="async">`
+            : window.CoSEArtEngine.renderCharacterAvatarSVG(ch.id, ch.color);
           const bio = ch["bio_" + currentLevel] || ch.bio_ms;
           const count = DATA.comics.filter((c) => c.characters.includes(ch.id)).length;
           return `

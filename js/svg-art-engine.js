@@ -1344,12 +1344,200 @@
   }
 
   function renderCharacterAvatarSVG(charId, color) {
-    const pal = getPalette("blueprint-manga");
+    const uid = "tc_" + String(charId || "hero").replace(/[^a-z0-9]/gi, "_");
+    const W = 320;
+    const H = 360;
+
+    let backdrop = "";
+    let heroArt = "";
+    let badgeTxt = "COSE SPACE LAB";
+
+    if (charId === "doc-b") {
+      badgeTxt = "PRINCIPAL INVESTIGATOR";
+      backdrop = `
+        <rect width="${W}" height="${H}" fill="#061526"/>
+        <circle cx="248" cy="78" r="64" fill="#0284c7" opacity="0.32"/>
+        <path d="M 0,275 Q 160,235 320,282 L 320,360 L 0,360 Z" fill="#0c2d48"/>
+        <path d="M 22,88 L 96,88 L 112,108" fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.55"/>
+        <circle cx="255" cy="92" r="42" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4" opacity="0.7"/>
+      `;
+      heroArt = `
+        <!-- Lab Coat & NASA/CoSE Flight Vest -->
+        <path d="M 68,362 L 88,218 Q 160,192 232,218 L 252,362 Z" fill="#f8fafc" stroke="#09090b" stroke-width="4.5"/>
+        <path d="M 98,220 L 116,362 L 204,362 L 222,220 Q 160,202 98,220 Z" fill="#0f7f9f" stroke="#09090b" stroke-width="3.5"/>
+        <polygon points="134,212 160,286 186,212" fill="#082f49" stroke="#09090b" stroke-width="3"/>
+        <polygon points="122,208 98,248 138,268" fill="#e2e8f0" stroke="#09090b" stroke-width="3"/>
+        <polygon points="198,208 222,248 182,268" fill="#e2e8f0" stroke="#09090b" stroke-width="3"/>
+        <!-- Mission Patch -->
+        <circle cx="202" cy="264" r="14" fill="#0284c7" stroke="#fde047" stroke-width="2.5"/>
+        <path d="M 196,268 L 202,254 L 208,268 Z" fill="#ffffff"/>
+        <!-- Neck & Jaw Shadow -->
+        <rect x="142" y="176" width="36" height="38" rx="10" fill="#eab38f" stroke="#09090b" stroke-width="3"/>
+        <path d="M 144,186 Q 160,198 176,186" fill="#c28562"/>
+        <!-- Expressive Cel-Shaded Head -->
+        <path d="M 112,122 Q 112,74 160,74 Q 208,74 208,122 Q 208,186 160,190 Q 112,186 112,122 Z" fill="#fed7aa" stroke="#09090b" stroke-width="4"/>
+        <path d="M 182,102 Q 204,132 194,168 Q 178,186 160,188 Q 192,174 192,128 Z" fill="#f2b885" opacity="0.75"/>
+        <!-- Tousled Layered Scientist Hair -->
+        <path d="M 106,126 Q 98,84 128,64 Q 158,46 196,62 Q 222,78 212,124 Q 202,96 184,92 Q 166,104 148,90 Q 126,98 112,124 Z" fill="#5c3317" stroke="#09090b" stroke-width="4"/>
+        <path d="M 128,72 Q 156,58 186,70" fill="none" stroke="#9a5b32" stroke-width="4" stroke-linecap="round"/>
+        <!-- Expressive Anime/Marvel Eyes + Smart AR Telemetry Glasses -->
+        <path d="M 126,118 Q 138,112 150,117" fill="none" stroke="#3b1d0a" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 170,117 Q 182,112 194,118" fill="none" stroke="#3b1d0a" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="139" cy="130" rx="8" ry="9" fill="#ffffff" stroke="#09090b" stroke-width="2.2"/>
+        <ellipse cx="181" cy="130" rx="8" ry="9" fill="#ffffff" stroke="#09090b" stroke-width="2.2"/>
+        <circle cx="140" cy="130" r="5" fill="#0369a1"/><circle cx="138" cy="127" r="2" fill="#ffffff"/>
+        <circle cx="180" cy="130" r="5" fill="#0369a1"/><circle cx="178" cy="127" r="2" fill="#ffffff"/>
+        <rect x="121" y="118" width="35" height="23" rx="6" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="3"/>
+        <rect x="164" y="118" width="35" height="23" rx="6" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="3"/>
+        <line x1="156" y1="128" x2="164" y2="128" stroke="#38bdf8" stroke-width="3"/>
+        <!-- Nose & Confident Warm Smile -->
+        <path d="M 160,134 L 156,148 L 163,150" fill="none" stroke="#9a5b32" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 144,162 Q 160,174 176,161" fill="#ffffff" stroke="#09090b" stroke-width="2.8" stroke-linecap="round"/>
+        <!-- Floating Holographic DNA + Seedling Projection in Hand -->
+        <g transform="translate(254, 224)">
+          <circle r="44" fill="rgba(14,165,233,0.22)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 3"/>
+          <path d="M -18,22 C 18,6 -18,-8 18,-24" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+          <path d="M 18,22 C -18,6 18,-8 -18,-24" fill="none" stroke="#4ade80" stroke-width="3.5"/>
+          <circle cx="0" cy="-2" r="5" fill="#fde047"/>
+        </g>
+      `;
+    } else if (charId === "astra") {
+      badgeTxt = "CREW PHYSIOLOGIST & FARMER";
+      backdrop = `
+        <rect width="${W}" height="${H}" fill="#120816"/>
+        <circle cx="72" cy="82" r="56" fill="#0284c7" opacity="0.45"/>
+        <path d="M -10,275 Q 160,225 330,285 L 330,360 L -10,360 Z" fill="#290d16"/>
+        <circle cx="258" cy="68" r="3" fill="#fff"/><circle cx="44" cy="142" r="2.2" fill="#fff"/>
+      `;
+      heroArt = `
+        <!-- EVA/IVA Artemis Flight Suit & Collar Ring -->
+        <rect x="86" y="198" width="148" height="145" rx="22" fill="#334155" stroke="#09090b" stroke-width="4"/>
+        <path d="M 64,362 L 84,228 Q 160,204 236,228 L 256,362 Z" fill="#f8fafc" stroke="#09090b" stroke-width="4.5"/>
+        <path d="M 88,244 L 232,244" stroke="#e11d48" stroke-width="9"/>
+        <ellipse cx="160" cy="218" rx="58" ry="16" fill="#cbd5e1" stroke="#09090b" stroke-width="3.5"/>
+        <rect x="128" y="264" width="64" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+        <path d="M 138,288 L 150,288 L 156,274 L 164,298 L 170,286 L 182,286" fill="none" stroke="#4ade80" stroke-width="2.8"/>
+        <!-- Open Space Helmet & Expressive Crew Portrait -->
+        <circle cx="160" cy="132" r="76" fill="rgba(226,232,240,0.22)" stroke="#f8fafc" stroke-width="5"/>
+        <path d="M 92,102 A 72 72 0 0 1 228,102" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+        <!-- Braided Hair & Warm Skin Shading -->
+        <path d="M 114,136 Q 108,82 160,78 Q 212,82 206,136 Q 214,174 196,192 L 182,176 L 138,176 L 124,192 Q 106,174 114,136 Z" fill="#451a03" stroke="#09090b" stroke-width="3.5"/>
+        <path d="M 118,128 Q 118,88 160,88 Q 202,88 202,128 Q 202,182 160,186 Q 118,182 118,128 Z" fill="#eab38f" stroke="#09090b" stroke-width="3.8"/>
+        <path d="M 116,122 Q 138,88 176,96 Q 196,100 204,122 Q 186,104 160,104 Q 134,104 116,122 Z" fill="#451a03"/>
+        <!-- Expressive Determined Eyes & Smile -->
+        <ellipse cx="141" cy="132" rx="8" ry="9" fill="#ffffff" stroke="#09090b" stroke-width="2.2"/>
+        <ellipse cx="179" cy="132" rx="8" ry="9" fill="#ffffff" stroke="#09090b" stroke-width="2.2"/>
+        <circle cx="142" cy="132" r="5" fill="#7c2d12"/><circle cx="140" cy="129" r="2" fill="#ffffff"/>
+        <circle cx="178" cy="132" r="5" fill="#7c2d12"/><circle cx="176" cy="129" r="2" fill="#ffffff"/>
+        <path d="M 131,119 Q 142,114 151,119 M 169,119 Q 178,114 189,119" fill="none" stroke="#290f02" stroke-width="3" stroke-linecap="round"/>
+        <path d="M 146,160 Q 160,171 174,160" fill="#ffffff" stroke="#09090b" stroke-width="2.6" stroke-linecap="round"/>
+        <!-- Floating Red Robin Space Tomato Vine -->
+        <g transform="translate(64, 242)">
+          <path d="M 0,34 Q 12,0 32,-18" fill="none" stroke="#22c55e" stroke-width="4.5" stroke-linecap="round"/>
+          <circle cx="24" cy="-6" r="16" fill="#ef4444" stroke="#ffffff" stroke-width="2.5"/>
+          <circle cx="19" cy="-11" r="4.5" fill="#fecaca"/>
+        </g>
+      `;
+    } else if (charId === "sprout") {
+      badgeTxt = "MODEL PHYTONAUT HERO";
+      backdrop = `
+        <rect width="${W}" height="${H}" fill="#041c13"/>
+        <circle cx="160" cy="176" r="126" fill="#10b981" opacity="0.22"/>
+        <path d="M 0,288 Q 160,248 320,288 L 320,360 L 0,360 Z" fill="#062e1e"/>
+      `;
+      heroArt = `
+        <!-- Zero-G Water Sphere Dome & Bioluminescent Roots -->
+        <circle cx="160" cy="172" r="108" fill="rgba(56,189,248,0.14)" stroke="#7dd3fc" stroke-width="3.5" stroke-dasharray="10 5"/>
+        <path d="M 160,236 C 128,274 102,292 88,332 M 160,236 C 160,282 148,312 162,344 M 160,236 C 192,276 218,294 234,332" fill="none" stroke="#a7f3d0" stroke-width="5.5" stroke-linecap="round"/>
+        <!-- Heroic Rosette Leaf Cape & Crown -->
+        <path d="M 160,122 C 74,78 56,16 122,38 C 148,48 156,88 160,122 Z" fill="#10b981" stroke="#09090b" stroke-width="4"/>
+        <path d="M 160,122 C 246,78 264,16 198,38 C 172,48 164,88 160,122 Z" fill="#34d399" stroke="#09090b" stroke-width="4"/>
+        <path d="M 160,118 C 128,48 160,14 160,14 C 160,14 192,48 160,118 Z" fill="#6ee7b7" stroke="#09090b" stroke-width="4"/>
+        <path d="M 160,114 L 160,34 M 160,118 L 106,54 M 160,118 L 214,54" fill="none" stroke="#ecfdf5" stroke-width="2.5"/>
+        <!-- Expressive Seedling Character Head & Stem Body -->
+        <path d="M 146,242 L 150,188 L 170,188 L 174,242 Z" fill="#22c55e" stroke="#09090b" stroke-width="3.8"/>
+        <circle cx="160" cy="158" r="46" fill="#4ade80" stroke="#09090b" stroke-width="4.2"/>
+        <ellipse cx="138" cy="162" rx="11" ry="13" fill="#064e3b"/><circle cx="135" cy="157" r="4.5" fill="#ffffff"/>
+        <ellipse cx="182" cy="162" rx="11" ry="13" fill="#064e3b"/><circle cx="179" cy="157" r="4.5" fill="#ffffff"/>
+        <path d="M 146,180 Q 160,194 174,180" fill="#065f46" stroke="#09090b" stroke-width="3" stroke-linecap="round"/>
+      `;
+    } else if (charId === "myco") {
+      badgeTxt = "MYCELIAL BIO-ARCHITECT";
+      backdrop = `
+        <rect width="${W}" height="${H}" fill="#1c0d06"/>
+        <circle cx="160" cy="168" r="118" fill="#f59e0b" opacity="0.2"/>
+        <path d="M 0,282 L 88,262 L 184,276 L 320,256 L 320,360 L 0,360 Z" fill="#291509" stroke="#fb923c" stroke-width="2"/>
+      `;
+      heroArt = `
+        <!-- Bioluminescent Hyphal Web & Lunar Brick -->
+        <rect x="92" y="284" width="136" height="44" rx="8" fill="#44403c" stroke="#fde047" stroke-width="3"/>
+        <path d="M 52,324 Q 112,262 160,262 Q 208,262 268,324 M 84,342 Q 160,278 236,342" fill="none" stroke="#fde047" stroke-width="3.5" stroke-dasharray="6 4"/>
+        <!-- Stipe Cloak & Expressive Face -->
+        <path d="M 124,284 L 136,158 L 184,158 L 196,284 Z" fill="#fef3c7" stroke="#09090b" stroke-width="4"/>
+        <!-- Wide Solarpunk Mushroom Canopy Hat -->
+        <path d="M 54,162 Q 160,44 266,162 Q 160,182 54,162 Z" fill="#ea580c" stroke="#09090b" stroke-width="4.5"/>
+        <circle cx="114" cy="124" r="13" fill="#fef08a"/><circle cx="168" cy="104" r="16" fill="#fef08a"/><circle cx="216" cy="132" r="11" fill="#fef08a"/>
+        <circle cx="144" cy="196" r="7.5" fill="#451a03"/><circle cx="142" cy="193" r="2.6" fill="#ffffff"/>
+        <circle cx="176" cy="196" r="7.5" fill="#451a03"/><circle cx="174" cy="193" r="2.6" fill="#ffffff"/>
+        <path d="M 148,216 Q 160,226 172,216" fill="none" stroke="#451a03" stroke-width="3.2" stroke-linecap="round"/>
+      `;
+    } else if (charId === "statolith") {
+      badgeTxt = "GRAVITY COMPASS CRYSTAL";
+      backdrop = `
+        <rect width="${W}" height="${H}" fill="#140826"/>
+        <circle cx="160" cy="176" r="120" fill="#9333ea" opacity="0.28"/>
+        <rect x="34" y="34" width="252" height="292" rx="26" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="10 6" opacity="0.45"/>
+      `;
+      heroArt = `
+        <!-- Actin Filaments & Auxin Vector Stars -->
+        <line x1="48" y1="96" x2="272" y2="256" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <line x1="272" y1="96" x2="48" y2="256" stroke="#fde047" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <!-- Faceted Crystalline Amyloplast Hero -->
+        <polygon points="160,62 238,124 216,238 104,238 82,124" fill="#7e22ce" stroke="#09090b" stroke-width="4.5"/>
+        <polygon points="160,62 238,124 160,156 82,124" fill="#c084fc" stroke="#09090b" stroke-width="3"/>
+        <polygon points="82,124 160,156 104,238" fill="#9333ea" stroke="#09090b" stroke-width="2.5"/>
+        <circle cx="136" cy="168" r="11" fill="#ffffff" stroke="#09090b" stroke-width="2.5"/><circle cx="136" cy="168" r="5.5" fill="#1e1b4b"/>
+        <circle cx="184" cy="168" r="11" fill="#ffffff" stroke="#09090b" stroke-width="2.5"/><circle cx="184" cy="168" r="5.5" fill="#1e1b4b"/>
+        <path d="M 146,196 Q 160,210 174,196" fill="none" stroke="#fef08a" stroke-width="3.8" stroke-linecap="round"/>
+      `;
+    } else {
+      badgeTxt = "AI MULTI-OMICS DECODER";
+      backdrop = `
+        <rect width="${W}" height="${H}" fill="#041524"/>
+        <circle cx="160" cy="174" r="122" fill="#00b4d8" opacity="0.24"/>
+      `;
+      heroArt = `
+        <!-- Hovering Hologram Rings -->
+        <ellipse cx="160" cy="288" rx="76" ry="18" fill="none" stroke="#22d3ee" stroke-width="3.5"/>
+        <ellipse cx="160" cy="308" rx="48" ry="11" fill="none" stroke="#34d399" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <!-- Sleek AI Companion Chassis -->
+        <line x1="160" y1="54" x2="160" y2="88" stroke="#38bdf8" stroke-width="5"/>
+        <circle cx="160" cy="48" r="11" fill="#fde047" stroke="#09090b" stroke-width="3"/>
+        <rect x="78" y="88" width="164" height="142" rx="34" fill="#e0f2fe" stroke="#09090b" stroke-width="4.5"/>
+        <rect x="96" y="106" width="128" height="96" rx="20" fill="#082f49" stroke="#38bdf8" stroke-width="3.5"/>
+        <!-- Expressive Cyan LED Eyes & Waveform Smile -->
+        <ellipse cx="132" cy="146" rx="13" ry="16" fill="#22d3ee"/><circle cx="128" cy="140" r="4.5" fill="#ffffff"/>
+        <ellipse cx="188" cy="146" rx="13" ry="16" fill="#22d3ee"/><circle cx="184" cy="140" r="4.5" fill="#ffffff"/>
+        <path d="M 120,180 L 140,180 L 148,168 L 158,190 L 168,172 L 176,180 L 200,180" fill="none" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      `;
+    }
+
     return `
-      <svg viewBox="0 0 110 110" class="cast-avatar-svg" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="55" cy="55" r="50" fill="${pal.bg1}" stroke="${esc(color)}" stroke-width="3"/>
-        <circle cx="55" cy="55" r="42" fill="${esc(color)}" fill-opacity="0.16"/>
-        ${renderCharacter(charId, 55, 54, 1.25, "discovery")}
+      <svg viewBox="0 0 ${W} ${H}" class="cast-avatar-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(charId)} character trading card">
+        <defs>
+          <clipPath id="clip-${uid}"><rect x="8" y="8" width="${W - 16}" height="${H - 16}" rx="14"/></clipPath>
+          <pattern id="ht-${uid}" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.14"/>
+          </pattern>
+        </defs>
+        <g clip-path="url(#clip-${uid})">
+          ${backdrop}
+          <rect width="${W}" height="${H}" fill="url(#ht-${uid})"/>
+          ${heroArt}
+          <rect x="18" y="18" width="184" height="24" rx="5" fill="rgba(9,13,22,0.88)" stroke="${esc(color)}" stroke-width="1.8"/>
+          <text x="28" y="34" font-family="monospace" font-size="10.5" font-weight="900" fill="#ffffff">${esc(badgeTxt)}</text>
+        </g>
+        <rect x="8" y="8" width="${W - 16}" height="${H - 16}" rx="14" fill="none" stroke="${esc(color)}" stroke-width="4"/>
       </svg>
     `;
   }

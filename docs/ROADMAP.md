@@ -7,9 +7,9 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ## ✅ All Major Roadmap Initiatives Completed
 
 ### Option 2: Iconic AI Manga Cover Plates for AstroBotanical GeneLab Graphical Catalogue
-- **Status:** `COMPLETED ✅ (14 Anchor Tankōbon WebP Covers Live at 900×1200)`
+- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (22/90 AI Tankōbon WebP Covers Live at 900×1200 + 68 v4 Character-Driven Vector Covers)`
 - **Completed Assets (`assets/astro_botanica/covers/`):**
-  - `vol-01.webp` (`OSD-7`), `vol-05.webp` (`OSD-22`), `vol-10.webp` (`OSD-46`), `vol-18.webp` (`OSD-147`), `vol-25.webp` (`OSD-220`), `vol-34.webp` (`OSD-320`), `vol-42.webp` (`OSD-414`), `vol-50.webp` (`OSD-594`), `vol-58.webp` (`OSD-745`), `vol-66.webp` (`OSD-883`), `vol-74.webp` (`OSD-416`), `vol-78.webp` (`OSD-450`), `vol-86.webp` (`OSD-519`), and `vol-90.webp` (`OSD-782`), paired with bespoke procedural Vector Art Studio covers across the remaining 76 volumes.
+  - **100% of `Vols. 01–11` (`OSD-7` through `OSD-57`)** + anchor covers `Vol. 18` (`OSD-147`), `Vol. 25` (`OSD-220`), `Vol. 34` (`OSD-320`), `Vol. 42` (`OSD-414`), `Vol. 50` (`OSD-594`), `Vol. 58` (`OSD-745`), `Vol. 66` (`OSD-883`), `Vol. 74` (`OSD-416`), `Vol. 78` (`OSD-450`), `Vol. 86` (`OSD-519`), and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`68` remaining covers queued in priority order starting at `Vol. 12`).
 
 ---
 
@@ -53,3 +53,13 @@ This document records the completed engineering milestones for the **CoSE Scienc
   - Upgraded [scripts/optimize_astro_botanica_assets.py](file:///Users/drb_laptop/Documents/Comics/scripts/optimize_astro_botanica_assets.py) (`--ingest-pages`) and [data/astro_botanica_pages_manifest.json](file:///Users/drb_laptop/Documents/Comics/data/astro_botanica_pages_manifest.json) for `1400×788` interior WebP plates (`Vol. 01` P1 & P29–30, `Vol. 45` P1, `Vol. 51` P1, `Vol. 68` P1, `Vol. 74` P1, `Vol. 79` P1; additional tentpole plates can be ingested anytime with `--ingest-pages`).
   - Upgraded [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) and [js/astro-botanica-art-studio.js](file:///Users/drb_laptop/Documents/Comics/js/astro-botanica-art-studio.js) (`v3`) with 5 dynamic layout modes (`splash`, `split-2`, `manga-3-wide`, `manga-3-tall`, `infographic`), 14 bespoke scene archetypes (`0` identical adjacent spreads across `2,713` pages), role-colored speech balloons, rotated SFX, page-specific Science Data HUDs, and Storyboard Choreography strips.
 
+
+
+---
+
+### TODO-7: Cast/Character Trading-Card Overhaul & 270 Illustrated Acts (`90 Vols × 3 Acts`)
+- **Status:** `COMPLETED ✅`
+- **Completed Deliverables:**
+  - **6 CoSE Recurring Cast Trading-Card Portraits (`320×360`):** Upgraded `renderCharacterAvatarSVG` in [js/svg-art-engine.js](file:///Users/drb_laptop/Documents/Comics/js/svg-art-engine.js) and `#view-educator` in [js/comic-reader.js](file:///Users/drb_laptop/Documents/Comics/js/comic-reader.js) with cel-shaded comic trading cards + `assets/cast/*.webp` manifest support.
+  - **12-Archetype Molecular & `Dramatis Personae` Cast Portraits (`220×240`):** Added `renderCastPortraitSVG` in [js/astro-botanica-art-studio.js](file:///Users/drb_laptop/Documents/Comics/js/astro-botanica-art-studio.js) across every `.ab-cast-card` and Script Modal `Dramatis Personae` grid.
+  - **270 Illustrated Acts (`90 × 3`):** Enriched [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) with `volume.acts`, built `renderActKeyArt` (`1400×788` widescreen Act compositions + `--ingest-acts` WebP support), and wired the interactive **3-Act Illustrated Story Architecture Triptych** (Cinema Mode) + **Act Chapter Frontispieces** (Scroll Mode & PDF Booklets).

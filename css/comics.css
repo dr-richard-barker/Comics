@@ -1604,28 +1604,36 @@ body {
 
 .cast-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 20px;
   margin-bottom: 40px;
 }
 
 .cast-profile-card {
   display: flex;
-  gap: 16px;
+  gap: 18px;
+  align-items: stretch;
   background: var(--bg-surface);
   border: 1.5px solid var(--border-line);
-  border-radius: 12px;
-  padding: 18px;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: var(--shadow-card);
 }
 
 .cast-avatar-wrap {
-  width: 92px;
+  width: 148px;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
 }
 
-.cast-avatar-svg {
-  width: 92px;
-  height: 92px;
+.cast-avatar-svg,
+.cast-avatar-img {
+  width: 148px;
+  height: 166px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
 }
 
 .cast-species-tag {

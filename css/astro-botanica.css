@@ -1854,3 +1854,294 @@
     width: 72%;
   }
 }
+
+
+/* ==========================================================================
+   v4 Enhancements: 3-Act Illustrated Triptych, Scroll Act Frontispieces,
+   and 12-Archetype Illustrated Molecular & Dramatis Cast Portrait Cards
+   ========================================================================== */
+
+.ab-acts-triptych {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.ab-acts-triptych-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.ab-acts-triptych-head h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 900;
+  color: var(--fg-primary);
+}
+
+.ab-acts-triptych-head span {
+  font-size: 0.78rem;
+  color: var(--fg-muted);
+}
+
+.ab-acts-triptych-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ab-act-card {
+  text-align: left;
+  padding: 0;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-line);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  color: var(--fg-primary);
+}
+
+.ab-act-card:hover {
+  transform: translateY(-2px);
+  border-color: #38bdf8;
+}
+
+.ab-act-card.active {
+  border-color: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.32);
+}
+
+.ab-act-art-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1400 / 788;
+  background: #09090b;
+  overflow: hidden;
+}
+
+.ab-act-art-wrap svg,
+.ab-act-art-wrap .ab-act-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.ab-act-pill {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(9, 13, 22, 0.92);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.5);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.ab-act-card-body {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.ab-act-card-body strong {
+  font-size: 0.84rem;
+  line-height: 1.28;
+  color: var(--fg-primary);
+}
+
+.ab-act-card-body p {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--fg-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ab-act-card-foot {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.ab-act-syms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.ab-act-sym {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-line);
+  color: #38bdf8;
+}
+
+.ab-act-jump-cta {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #10b981;
+  white-space: nowrap;
+}
+
+/* Scroll Mode Act Chapter Frontispiece */
+.ab-act-frontispiece {
+  background: var(--bg-card);
+  border: 2.5px solid #10b981;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  margin: 12px 0 4px;
+}
+
+.ab-act-front-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(90deg, rgba(5, 150, 105, 0.18), var(--bg-surface));
+  border-bottom: 1.5px solid var(--border-line);
+  font-size: 0.9rem;
+}
+
+.ab-act-front-art {
+  width: 100%;
+  aspect-ratio: 1400 / 788;
+  background: #09090b;
+}
+
+.ab-act-front-art svg,
+.ab-act-front-art .ab-act-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.ab-act-front-caption {
+  padding: 12px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-surface);
+}
+
+.ab-act-front-caption p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--fg-secondary);
+  max-width: 78ch;
+}
+
+.ab-act-front-syms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Illustrated Molecular Cast Portrait Cards */
+.ab-cast-grid {
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+}
+
+.ab-cast-card-inner {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.ab-cast-portrait-wrap {
+  width: 92px;
+  flex-shrink: 0;
+}
+
+.ab-cast-portrait-svg {
+  width: 92px;
+  height: 100px;
+  display: block;
+  border-radius: 8px;
+}
+
+.ab-cast-card-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Illustrated Dramatis Personae Grid inside Script Modal */
+.ab-dramatis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ab-dramatis-card {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-line);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.ab-dramatis-portrait {
+  width: 72px;
+  flex-shrink: 0;
+}
+
+.ab-dramatis-portrait svg {
+  width: 72px;
+  height: 78px;
+  display: block;
+}
+
+.ab-dramatis-copy strong {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--fg-primary);
+  margin-bottom: 3px;
+}
+
+.ab-dramatis-copy p {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.38;
+  color: var(--fg-secondary);
+}
+
+@media (max-width: 900px) {
+  .ab-acts-triptych-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -255,9 +255,11 @@
         <rect x="-52" y="-62" width="104" height="118" rx="14" fill="#334155" stroke="#09090b" stroke-width="4" />
         <circle cx="-38" cy="-48" r="5" fill="#34d399" />
         <circle cx="38" cy="-48" r="5" fill="#38bdf8" />
-        <!-- Torso IVA/EVA Space Suit -->
+        <!-- Cel-Shaded Torso IVA/EVA Space Suit -->
         <path d="M -44,68 L -38,-28 Q 0,-42 38,-28 L 44,68 Z" fill="#f8fafc" stroke="#09090b" stroke-width="4" />
-        <path d="M -38,-8 L 38,-8" stroke="#0284c7" stroke-width="6" />
+        <path d="M 14,-30 L 38,-28 L 44,68 L 18,68 Z" fill="#cbd5e1" opacity="0.65" />
+        <path d="M -38,-8 L 38,-8" stroke="#0284c7" stroke-width="7" />
+        <circle cx="-24" cy="-20" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
         <!-- Chest Telemetry Control Module -->
         <rect x="-24" y="4" width="48" height="32" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
         <line x1="-16" y1="14" x2="16" y2="14" stroke="#34d399" stroke-width="2.5" />
@@ -266,12 +268,16 @@
         <path d="M -38,-16 Q -78,8 -88,36" fill="none" stroke="#f8fafc" stroke-width="18" stroke-linecap="round" />
         <circle cx="-90" cy="40" r="11" fill="#e2e8f0" stroke="#09090b" stroke-width="3" />
         ${armRight}
-        <!-- Space Helmet & Reflective Gold/Cyan Visor -->
-        <circle cx="0" cy="-68" r="42" fill="#f8fafc" stroke="#09090b" stroke-width="4.5" />
-        <ellipse cx="4" cy="-68" rx="31" ry="25" fill="url(#visor-${uid})" stroke="#09090b" stroke-width="3.5" />
-        <!-- Visor Starlight & Leaf Reflection -->
-        <path d="M -14,-82 Q 4,-90 20,-78" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.88" />
-        <circle cx="-12" cy="-62" r="4" fill="#ffffff" opacity="0.75" />
+        <!-- Space Helmet & Semi-Translucent Gold/Cyan Visor Showing Expressive Eyes -->
+        <circle cx="0" cy="-68" r="43" fill="#f8fafc" stroke="#09090b" stroke-width="4.5" />
+        <ellipse cx="2" cy="-68" rx="32" ry="26" fill="#fed7aa" stroke="#09090b" stroke-width="3" />
+        <path d="M -26,-78 Q 2,-96 30,-78 Q 16,-86 -12,-84 Z" fill="#3b1d0a" />
+        <ellipse cx="-9" cy="-68" rx="4.5" ry="5.2" fill="#09090b" /><circle cx="-10.5" cy="-70" r="1.7" fill="#ffffff" />
+        <ellipse cx="14" cy="-68" rx="4.5" ry="5.2" fill="#09090b" /><circle cx="12.5" cy="-70" r="1.7" fill="#ffffff" />
+        <path d="M -5,-55 Q 3,-50 11,-55" fill="none" stroke="#7c2d12" stroke-width="2.2" stroke-linecap="round" />
+        <!-- Translucent Visor Glaze & Starlight Reflection -->
+        <ellipse cx="2" cy="-68" rx="32" ry="26" fill="url(#visor-${uid})" opacity="0.38" stroke="#09090b" stroke-width="3.5" />
+        <path d="M -16,-83 Q 4,-92 22,-79" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.9" />
       </g>
     `;
   }
@@ -280,10 +286,11 @@
     const sc = scale || 1;
     return `
       <g transform="scale(${sc})">
-        <!-- Lab Coat & Mission Flight Vest -->
-        <path d="M -42,74 L -34,-24 Q 0,-36 34,-24 L 42,74 Z" fill="#f1f5f9" stroke="#09090b" stroke-width="4" />
-        <path d="M -14,-24 L 0,32 L 14,-24" fill="#0f172a" stroke="#09090b" stroke-width="2.5" />
-        <circle cx="20" cy="4" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="1.5" />
+        <!-- Cel-Shaded Lab Coat & NASA Flight Vest -->
+        <path d="M -44,74 L -35,-24 Q 0,-38 35,-24 L 44,74 Z" fill="#f8fafc" stroke="#09090b" stroke-width="4" />
+        <path d="M -24,-24 L -18,74 L 18,74 L 24,-24 Z" fill="#0f7f9f" stroke="#09090b" stroke-width="2.5" />
+        <polygon points="-12,-24 0,24 12,-24" fill="#082f49" stroke="#09090b" stroke-width="2.5" />
+        <circle cx="23" cy="4" r="6.5" fill="#0284c7" stroke="#fde047" stroke-width="1.8" />
         <!-- Raised Arm Holding Glowing GeneLab Tablet -->
         <path d="M 32,-12 Q 66,4 78,-18" fill="none" stroke="#f1f5f9" stroke-width="15" stroke-linecap="round" />
         <g transform="translate(88, -32) rotate(-10)">
@@ -291,13 +298,16 @@
           <path d="M -14,12 L -4,-4 L 6,4 L 16,-16" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linecap="round" />
           <circle cx="16" cy="-16" r="3.5" fill="#fde047" />
         </g>
-        <!-- Expressive Scientist Head & Smart Glasses -->
-        <circle cx="0" cy="-58" r="30" fill="#fed7aa" stroke="#09090b" stroke-width="3.8" />
-        <path d="M -30,-62 Q -26,-96 6,-92 Q 34,-88 30,-56 Q 16,-74 -6,-74 Q -22,-74 -30,-62 Z" fill="#1e293b" stroke="#09090b" stroke-width="3" />
-        <rect x="-20" y="-64" width="17" height="11" rx="3" fill="rgba(56,189,248,0.32)" stroke="#09090b" stroke-width="2.5" />
-        <rect x="3" y="-64" width="17" height="11" rx="3" fill="rgba(56,189,248,0.32)" stroke="#09090b" stroke-width="2.5" />
-        <line x1="-3" y1="-59" x2="3" y2="-59" stroke="#09090b" stroke-width="2.5" />
-        <path d="M -8,-42 Q 2,-36 10,-42" fill="none" stroke="#09090b" stroke-width="2.6" stroke-linecap="round" />
+        <!-- Expressive Anime/Marvel Scientist Head, Layered Hair & AR Glasses -->
+        <circle cx="0" cy="-58" r="31" fill="#fed7aa" stroke="#09090b" stroke-width="3.8" />
+        <path d="M 14,-76 Q 28,-58 20,-34 Q 8,-28 0,-28 Q 18,-38 18,-62 Z" fill="#eab38f" opacity="0.7" />
+        <path d="M -32,-60 Q -28,-98 6,-94 Q 36,-90 32,-56 Q 20,-76 -4,-74 Q -20,-74 -32,-60 Z" fill="#3b1d0a" stroke="#09090b" stroke-width="3.2" />
+        <ellipse cx="-11" cy="-58" rx="4.5" ry="5.2" fill="#09090b" /><circle cx="-12.5" cy="-60" r="1.7" fill="#ffffff" />
+        <ellipse cx="11" cy="-58" rx="4.5" ry="5.2" fill="#09090b" /><circle cx="9.5" cy="-60" r="1.7" fill="#ffffff" />
+        <rect x="-22" y="-65" width="19" height="13" rx="3.5" fill="rgba(56,189,248,0.26)" stroke="#38bdf8" stroke-width="2.5" />
+        <rect x="3" y="-65" width="19" height="13" rx="3.5" fill="rgba(56,189,248,0.26)" stroke="#38bdf8" stroke-width="2.5" />
+        <line x1="-3" y1="-59" x2="3" y2="-59" stroke="#38bdf8" stroke-width="2.5" />
+        <path d="M -8,-41 Q 1,-34 10,-41" fill="none" stroke="#7c2d12" stroke-width="2.6" stroke-linecap="round" />
       </g>
     `;
   }
@@ -307,16 +317,16 @@
     const label = trunc(symbol || "SOG1", 10);
     return `
       <g transform="scale(${sc})">
-        <circle r="92" fill="url(#glow-${uid})" />
-        <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="rgba(9,13,22,0.86)" stroke="${pal.accent}" stroke-width="4" />
-        <polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30" fill="none" stroke="${pal.accent2}" stroke-width="2" stroke-dasharray="6 4" />
-        <!-- Glowing Avatar Core -->
-        <circle cx="0" cy="-8" r="24" fill="${pal.accent}" opacity="0.3" />
-        <circle cx="-9" cy="-12" r="4" fill="#ffffff" />
-        <circle cx="9" cy="-12" r="4" fill="#ffffff" />
-        <path d="M -12,2 Q 0,10 12,2" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
-        <rect x="-46" y="24" width="92" height="24" rx="5" fill="#09090b" stroke="${pal.glow}" stroke-width="2" />
-        <text x="0" y="40" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="900" fill="#ffffff" text-anchor="middle">${esc(label)}</text>
+        <circle r="94" fill="url(#glow-${uid})" />
+        <polygon points="0,-80 70,-40 70,40 0,80 -70,40 -70,-40" fill="rgba(9,13,22,0.9)" stroke="${pal.accent}" stroke-width="4.2" />
+        <polygon points="0,-62 54,-31 54,31 0,62 -54,31 -54,-31" fill="none" stroke="${pal.accent2}" stroke-width="2" stroke-dasharray="6 4" />
+        <!-- Armored Visor Crest & Glowing Eyes -->
+        <path d="M -34,-26 L 0,-46 L 34,-26 L 26,8 L -26,8 Z" fill="#1e1b4b" stroke="${pal.glow}" stroke-width="2.8" />
+        <polygon points="-18,-14 -5,-10 -8,-4 -20,-8" fill="#38bdf8" />
+        <polygon points="18,-14 5,-10 8,-4 20,-8" fill="#38bdf8" />
+        <circle cx="0" cy="-28" r="5" fill="#fde047" />
+        <rect x="-48" y="22" width="96" height="25" rx="5" fill="#09090b" stroke="${pal.glow}" stroke-width="2" />
+        <text x="0" y="39" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="900" fill="#ffffff" text-anchor="middle">${esc(label)}</text>
       </g>
     `;
   }
@@ -819,7 +829,7 @@
   }
 
   /* ============================================================================
-   * SEINEN MANGA TANKOBON COVER (900x1200)
+   * SEINEN MANGA TANKOBON COVER (900x1200) — v4 Character-Driven Edition
    * ============================================================================ */
 
   function renderMangaCover(volume) {
@@ -830,6 +840,8 @@
     const pal = getPalette(volume);
     const volNumStr = String(volume.volume).padStart(2, "0");
     const castChips = (volume.molecular_cast || []).slice(0, 3);
+    const useAstronaut = volume.world !== "Ground Analog" && volume.volume % 3 !== 0;
+    const leadSym = (castChips[0] && castChips[0].symbol) || volume.accession;
 
     return `
       <svg class="manga-svg-cover" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="100%" height="100%" role="img" aria-label="AstroBotanical GeneLab Graphical Catalogue Volume ${volNumStr} Manga Cover">
@@ -840,31 +852,211 @@
 
         <g clip-path="url(#clip-cov-${uid})">
           ${renderWorldBackdrop(volume.world || "ISS", W, H, uid, pal, seed)}
-          <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.5" />
-          <text x="58" y="340" font-family="'Hiragino Kaku Gothic Pro', 'Noto Sans JP', sans-serif" font-size="44" font-weight="900" fill="#ffffff" opacity="0.14" writing-mode="tb" letter-spacing="10">アストロボタニカ</text>
-          <g opacity="0.35">
-            ${renderClippedSpeedLines(W, H, W * 0.5, H * 0.54, 42, seed, pal.accent2, 165)}
+          <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.45" />
+          <text x="54" y="320" font-family="'Hiragino Kaku Gothic Pro', 'Noto Sans JP', sans-serif" font-size="42" font-weight="900" fill="#ffffff" opacity="0.14" writing-mode="tb" letter-spacing="10">アストロボタニカ</text>
+          <g opacity="0.36">
+            ${renderClippedSpeedLines(W, H, W * 0.54, H * 0.50, 44, seed, pal.accent2, 165)}
           </g>
-          <g transform="translate(${W * 0.5}, ${H * 0.54})">
-            ${renderBotanicalHero(volume, uid, pal, 1.18)}
+          ${renderKirbyKrackle(W * 0.54, H * 0.50, 260, 18, seed, pal.accent)}
+
+          <!-- Central Botanical / Molecular Hero -->
+          <g transform="translate(${W * 0.56}, ${H * 0.50})">
+            ${renderBotanicalHero(volume, uid, pal, 1.12)}
           </g>
-          <g transform="translate(${W - 220}, 280)">
-            <rect x="0" y="0" width="186" height="32" rx="4" fill="rgba(6,9,15,0.84)" stroke="${pal.accent}" stroke-width="1.8" />
-            <text x="93" y="21" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="800" fill="${pal.glow}" text-anchor="middle">${esc(pal.tag)}</text>
+
+          <!-- Foreground Character Lead (Astronaut or Space Biologist PI) -->
+          <g transform="translate(215, 920)">
+            ${useAstronaut ? renderAstronautRig(uid, pal, 1.68, "fixation") : renderScientistRig(uid, pal, 1.72)}
+          </g>
+
+          <!-- Floating Gene Sentinel Emblem Bottom-Right -->
+          <g transform="translate(715, 915)">
+            ${renderGeneSentinelRig(leadSym, uid, pal, 1.08)}
+          </g>
+
+          <!-- Right-Side Scientific Telemetry Reticle -->
+          <g transform="translate(${W - 224}, 256)">
+            <rect x="0" y="0" width="190" height="32" rx="4" fill="rgba(6,9,15,0.88)" stroke="${pal.accent}" stroke-width="1.8" />
+            <text x="95" y="21" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="800" fill="${pal.glow}" text-anchor="middle">${esc(pal.tag)}</text>
             ${castChips
               .map(
                 (c, i) => `
                 <g transform="translate(18, ${44 + i * 32})">
-                  <rect x="0" y="0" width="168" height="24" rx="4" fill="rgba(6,9,15,0.78)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" />
+                  <rect x="0" y="0" width="172" height="24" rx="4" fill="rgba(6,9,15,0.82)" stroke="rgba(255,255,255,0.25)" stroke-width="1.2" />
                   <circle cx="13" cy="12" r="4" fill="${c.direction === "up" ? "#34d399" : c.direction === "down" ? "#fb7185" : pal.accent2}" />
-                  <text x="26" y="16" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800" fill="#f8fafc">${esc(trunc(c.symbol, 16))}</text>
+                  <text x="26" y="16" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="800" fill="#f8fafc">${esc(trunc(c.symbol, 16))}</text>
                 </g>
               `
               )
               .join("")}
           </g>
-          <rect x="14" y="14" width="${W - 28}" height="${H - 28}" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.24" />
+          <rect x="14" y="14" width="${W - 28}" height="${H - 28}" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.26" />
         </g>
+      </svg>
+    `;
+  }
+
+  /* ============================================================================
+   * 12-ARCHETYPE MOLECULAR & DRAMATIS CAST PORTRAIT CARDS (220x240)
+   * ============================================================================ */
+
+  function renderCastPortraitSVG(actor, volume) {
+    const W = 220;
+    const H = 240;
+    const pal = getPalette(volume || {});
+    const sym = (actor && (actor.symbol || actor.name)) || "ACTOR";
+    const arch = (actor && actor.archetype) || "omics_sentinel";
+    const uid = "cp_" + hashStr(sym + "_" + arch + "_" + (volume ? volume.volume : 0));
+
+    const archMeta = {
+      scientist_crew: { bg: "#07192b", ring: "#38bdf8", badge: "CREW / PI" },
+      crop_cultivar: { bg: "#052418", ring: "#34d399", badge: "PHYTONAUT" },
+      guardian_repair: { bg: "#1b092e", ring: "#c084fc", badge: "DNA GUARDIAN" },
+      epigenome_weaver: { bg: "#08142c", ring: "#38bdf8", badge: "5mC WEAVER" },
+      photoreceptor: { bg: "#210828", ring: "#f472b6", badge: "PHOTON SENSOR" },
+      auxin_navigator: { bg: "#130d2e", ring: "#fbbf24", badge: "0g NAVIGATOR" },
+      cellwall_architect: { bg: "#062121", ring: "#2dd4bf", badge: "WALL ARCHITECT" },
+      chaperone_shield: { bg: "#260f09", ring: "#fb923c", badge: "HSP SHIELD" },
+      ros_alchemist: { bg: "#171807", ring: "#facc15", badge: "ROS ALCHEMIST" },
+      hypoxia_channel: { bg: "#051b2c", ring: "#22d3ee", badge: "O2 CHANNEL" },
+      hormone_herald: { bg: "#06261a", ring: "#4ade80", badge: "SIGNAL HERALD" },
+      omics_sentinel: { bg: "#0b1329", ring: "#818cf8", badge: "OMICS SENTINEL" },
+    }[arch] || { bg: "#0b1329", ring: pal.accent, badge: "STUDY ACTOR" };
+
+    let portraitBody = "";
+    if (arch === "scientist_crew") {
+      const isAstro = /astronaut|crew|commander|specialist/i.test(sym + " " + (actor.role || ""));
+      portraitBody = `<g transform="translate(110, 152)">${isAstro ? renderAstronautRig(uid, pal, 1.05, "fixation") : renderScientistRig(uid, pal, 1.12)}</g>`;
+    } else if (arch === "crop_cultivar") {
+      portraitBody = `<g transform="translate(110, 134)">${renderBotanicalHero(volume || {}, uid, pal, 0.44)}</g>`;
+    } else if (arch === "guardian_repair") {
+      portraitBody = `
+        <line x1="18" y1="42" x2="96" y2="120" stroke="#f43f5e" stroke-width="4" />
+        <g transform="translate(110, 132)">${renderGeneSentinelRig(sym, uid, { accent: "#a855f7", accent2: "#fde047", glow: "#e9d5ff" }, 0.92)}</g>
+      `;
+    } else if (arch === "epigenome_weaver") {
+      portraitBody = `
+        <path d="M 48,205 C 152,165 48,105 172,65" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" />
+        <path d="M 172,205 C 68,165 172,105 48,65" fill="none" stroke="#c084fc" stroke-width="6" stroke-linecap="round" />
+        <g transform="translate(110, 134)">${renderGeneSentinelRig(sym, uid, { accent: "#38bdf8", accent2: "#c084fc", glow: "#7dd3fc" }, 0.78)}</g>
+      `;
+    } else if (arch === "photoreceptor") {
+      portraitBody = `
+        <polygon points="110,36 188,210 32,210" fill="rgba(244,114,182,0.2)" stroke="#f472b6" stroke-width="2" stroke-dasharray="6 4" />
+        <circle cx="110" cy="56" r="14" fill="#fde047" stroke="#ffffff" stroke-width="2.5" />
+        <g transform="translate(110, 142)">${renderGeneSentinelRig(sym, uid, { accent: "#ec4899", accent2: "#38bdf8", glow: "#f9a8d4" }, 0.82)}</g>
+      `;
+    } else if (arch === "auxin_navigator") {
+      portraitBody = `
+        <circle cx="110" cy="132" r="68" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="8 5" />
+        <polygon points="110,58 164,112 142,188 78,188 56,112" fill="#4c1d95" stroke="#fde047" stroke-width="3.5" />
+        <circle cx="94" cy="126" r="7" fill="#ffffff" /><circle cx="126" cy="126" r="7" fill="#ffffff" />
+        <path d="M 96,148 Q 110,160 124,148" fill="none" stroke="#fde047" stroke-width="3" stroke-linecap="round" />
+      `;
+    } else if (arch === "cellwall_architect") {
+      portraitBody = `
+        <g stroke="#2dd4bf" stroke-width="3" opacity="0.65">
+          <line x1="30" y1="75" x2="190" y2="185" /><line x1="30" y1="185" x2="190" y2="75" />
+          <line x1="30" y1="130" x2="190" y2="130" />
+        </g>
+        <g transform="translate(110, 134)">${renderGeneSentinelRig(sym, uid, { accent: "#14b8a6", accent2: "#fde047", glow: "#99f6e4" }, 0.84)}</g>
+      `;
+    } else {
+      portraitBody = `
+        <circle cx="110" cy="134" r="66" fill="none" stroke="${archMeta.ring}" stroke-width="2.2" stroke-dasharray="6 4" />
+        <g transform="translate(110, 136)">${renderGeneSentinelRig(sym, uid, { accent: archMeta.ring, accent2: pal.accent2, glow: "#ffffff" }, 0.86)}</g>
+      `;
+    }
+
+    return `
+      <svg viewBox="0 0 ${W} ${H}" class="ab-cast-portrait-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(sym)} character portrait">
+        ${buildDefs(uid, pal)}
+        <clipPath id="clip-${uid}"><rect x="6" y="6" width="${W - 12}" height="${H - 12}" rx="12" /></clipPath>
+        <g clip-path="url(#clip-${uid})">
+          <rect width="${W}" height="${H}" fill="${archMeta.bg}" />
+          <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.4" />
+          ${portraitBody}
+          <rect x="14" y="14" width="132" height="22" rx="4" fill="rgba(6,9,15,0.88)" stroke="${archMeta.ring}" stroke-width="1.5" />
+          <text x="22" y="29" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="900" fill="#ffffff">${esc(archMeta.badge)}</text>
+        </g>
+        <rect x="6" y="6" width="${W - 12}" height="${H - 12}" rx="12" fill="none" stroke="${archMeta.ring}" stroke-width="3.2" />
+      </svg>
+    `;
+  }
+
+  /* ============================================================================
+   * 270 ACT KEY-ART ILLUSTRATION COMPOSITOR (1400x788 — 3 Acts x 90 Volumes)
+   * ============================================================================ */
+
+  function renderActKeyArt(volume, actObj) {
+    const W = 1400;
+    const H = 788;
+    const actNum = (actObj && actObj.act_num) || 1;
+    const uid = "act_" + volume.volume + "_" + actNum;
+    const seed = hashStr(volume.accession + "_act_" + actNum);
+    const pal = getPalette(volume);
+    const leadScene = (actObj && actObj.lead_scene) || (actNum === 1 ? "rocket_launch" : actNum === 2 ? "dna_chromatin_repair" : "omics_sequencer");
+    const syms = (actObj && actObj.cast_symbols) || [];
+
+    // Left cinematic action arena + Right character/molecular montage
+    const splitX = 835;
+    const rightHero =
+      actNum === 1
+        ? `<g transform="translate(1110, 465)">${renderAstronautRig(uid, pal, 1.95, "fixation")}</g>`
+        : actNum === 2
+        ? `<g transform="translate(1115, 420)">${renderBotanicalHero(volume, uid, pal, 1.05)}</g>`
+        : `<g transform="translate(1095, 475)">${renderScientistRig(uid, pal, 2.02)}</g>`;
+
+    const symPills = syms
+      .slice(0, 3)
+      .map(
+        (s, idx) => `
+        <g transform="translate(${46 + idx * 178}, ${H - 86})">
+          <rect width="166" height="32" rx="6" fill="rgba(9,13,22,0.9)" stroke="${pal.accent2}" stroke-width="2" />
+          <text x="14" y="21" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="900" fill="#ffffff">🧬 ${esc(trunc(s, 14))}</text>
+        </g>
+      `
+      )
+      .join("");
+
+    return `
+      <svg class="ab-act-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="100%" height="100%" role="img" aria-label="Volume ${volume.volume} Act ${actNum} Key Art">
+        ${buildDefs(uid, pal)}
+        <defs>
+          <clipPath id="act-left-${uid}"><polygon points="18,18 ${splitX + 55},18 ${splitX - 55},${H - 18} 18,${H - 18}" /></clipPath>
+          <clipPath id="act-right-${uid}"><polygon points="${splitX + 67},18 ${W - 18},18 ${W - 18},${H - 18} ${splitX - 43},${H - 18}" /></clipPath>
+        </defs>
+        <rect width="${W}" height="${H}" fill="#09090b" />
+
+        <!-- Left Panoramic Mission Scene -->
+        <g clip-path="url(#act-left-${uid})">
+          ${renderScene(leadScene, splitX + 70, H, volume, { page_label: "Act" + actNum }, uid, pal, seed, "left")}
+          ${symPills}
+        </g>
+
+        <!-- Right Dramatic Character / Botanical Spotlight -->
+        <g clip-path="url(#act-right-${uid})">
+          ${renderWorldBackdrop(volume.world || "ISS", W, H, uid, pal, seed + 99)}
+          <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.38" />
+          ${renderKirbyKrackle(1115, 420, 215, 16, seed + 55, pal.accent)}
+          ${rightHero}
+        </g>
+
+        <!-- Diagonal Sumi-Ink Lightning Divider -->
+        <line x1="${splitX + 61}" y1="18" x2="${splitX - 49}" y2="${H - 18}" stroke="#f8fafc" stroke-width="6" />
+
+        <!-- Top-Left Act Crest Banner -->
+        <g transform="translate(42, 38)">
+          <rect width="585" height="74" rx="8" fill="rgba(6,9,15,0.92)" stroke="${pal.accent}" stroke-width="2.5" />
+          <text x="20" y="30" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="900" fill="${pal.glow}">
+            VOL. ${String(volume.volume).padStart(2, "0")} (${esc(volume.accession)}) · PAGES ${esc((actObj && actObj.page_range) || "1–10")}
+          </text>
+          <text x="20" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="900" fill="#ffffff">
+            ${esc(trunc((actObj && actObj.title) || ("Act " + actNum), 44))}
+          </text>
+        </g>
+
+        <rect x="18" y="18" width="${W - 36}" height="${H - 36}" rx="8" fill="none" stroke="${pal.accent}" stroke-width="4" opacity="0.9" />
       </svg>
     `;
   }
@@ -1072,6 +1264,8 @@
   window.AstroBotanicaArtStudio = {
     renderMangaCover: renderMangaCover,
     renderCoverSVG: renderMangaCover,
+    renderCastPortraitSVG: renderCastPortraitSVG,
+    renderActKeyArt: renderActKeyArt,
     renderMangaPageSpread: renderMangaPageSpread,
     renderSpreadSVG: function (volume, pageNum, pageObj) {
       const p =

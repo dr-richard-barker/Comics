@@ -212,6 +212,177 @@ def extract_key_metrics(debrief_tables: list[dict], molecular_cast: list[dict]) 
     return metrics
 
 
+def classify_cast_archetype(symbol: str, role: str, desc: str, domain: str) -> str:
+    txt = f"{symbol} {role} {desc} {domain}".lower()
+    sym_u = (symbol or "").upper()
+    if any(k in txt for k in ["dr.", "astronaut", "commander", "specialist", "pi ", "investigator", "researcher", "crew", "engineer", "analyst"]):
+        return "scientist_crew"
+    if any(k in sym_u for k in ["COL-0", "WS", "LER", "CV.", "APOGEE", "MIZUNA", "MICRO-TOM"]) or "plant / mutant" in role.lower() or any(k in txt for k in ["ecotype", "cultivar", "seedling squad", "battalion"]):
+        return "crop_cultivar"
+    if any(k in sym_u for k in ["SOG1", "ATM", "ATR", "RAD51", "BRCA", "PARP", "KU70", "WEE1", "MYB3R"]) or any(k in txt for k in ["double-strand", "dna repair", "checkpoint", "ionizing", "gamma"]):
+        return "guardian_repair"
+    if any(k in sym_u for k in ["MET1", "CMT", "DRM", "ROS1", "DME", "H3K", "VIM", "DDM"]) or any(k in txt for k in ["methyl", "bisulfite", "chromatin", "epigenet", "histone", "5mc"]):
+        return "epigenome_weaver"
+    if any(k in sym_u for k in ["HY5", "PHY", "CRY", "PHOT", "UVR", "PIF", "COP1", "LHCB"]) or any(k in txt for k in ["phototrop", "red light", "blue light", "phytochrome", "cryptochrome"]):
+        return "photoreceptor"
+    if any(k in sym_u for k in ["PIN", "AUX", "IAA", "LAZY", "ARL", "WAV", "DR5", "SCR", "PLT"]) or any(k in txt for k in ["auxin", "statolith", "columella", "gravitrop", "skewing"]):
+        return "auxin_navigator"
+    if any(k in sym_u for k in ["TCH4", "XTH", "CESA", "EXPA", "PME", "TUA", "TUB", "ACT", "FLA", "IRX"]) or any(k in txt for k in ["xyloglucan", "xylan", "cellulose", "cell wall", "microtubule", "cytoskeleton"]):
+        return "cellwall_architect"
+    if any(k in sym_u for k in ["HSP", "HSFA", "DREB", "BAG", "BIP", "IRE1", "bZIP"]) or any(k in txt for k in ["heat shock", "chaperone", "unfolded protein", "endoplasmic"]):
+        return "chaperone_shield"
+    if any(k in sym_u for k in ["ADC", "SPDS", "PAO", "PER", "APX", "SOD", "CAT", "RBOH", "CHS", "TT4", "PAL"]) or any(k in txt for k in ["putrescine", "polyamine", "spermidine", "peroxidase", "antioxidant", "flavonoid", "reactive oxygen"]):
+        return "ros_alchemist"
+    if any(k in sym_u for k in ["ADH", "PDC", "SUS", "PIP", "TIP", "PCO", "HRA"]) or any(k in txt for k in ["hypoxia", "anoxia", "submerg", "aquaporin", "hypobar", "ferment"]):
+        return "hypoxia_channel"
+    if any(k in sym_u for k in ["ETR", "EIN", "ACS", "ACO", "ERF", "JAZ", "MYC", "LOX", "NCED", "ABI"]) or any(k in txt for k in ["ethylene", "jasmonate", "abscisic", "hormone"]):
+        return "hormone_herald"
+    return "omics_sentinel"
+
+
+def parse_dramatis_cards(dramatis_md: str, domain: str, fallback_cast: list[dict]) -> list[dict]:
+    cards = []
+    seen = set()
+    for line in (dramatis_md or "").splitlines():
+        s = line.strip()
+        m = re.match(r"^[-*]\s+\*\*(.+?)\*\*[:\s—–-]*(.*)$", s)
+        if not m:
+            continue
+        raw_name = re.sub(r"`", "", m.group(1)).strip().rstrip(":")
+        raw_desc = re.sub(r"[`*_]", "", m.group(2)).strip()
+        if not raw_name or raw_name.lower() in seen:
+            continue
+        seen.add(raw_name.lower())
+        arch = classify_cast_archetype(raw_name, "", raw_desc, domain)
+        cards.append({
+            "name": smart_truncate(raw_name, 54),
+            "archetype": arch,
+            "description": smart_truncate(raw_desc or "Key mission actor grounded in NASA OSDR study script.", 185),
+        })
+        if len(cards) >= 8:
+            break
+
+    if not cards:
+        for c in (fallback_cast or [])[:6]:
+            cards.append({
+                "name": c.get("name") or c.get("symbol") or "Mission Actor",
+                "archetype": c.get("archetype") or classify_cast_archetype(c.get("symbol", ""), c.get("role", ""), c.get("description", ""), domain),
+                "description": smart_truncate(c.get("description") or "", 185),
+            })
+    return cards
+
+
+def build_volume_acts(vol_data: dict, vol_acts_manifest: dict) -> tuple[list[dict], int]:
+    pages = vol_data.get("pages") or []
+    vn = vol_data["volume"]
+    world = vol_data.get("world") or "ISS"
+    domain = vol_data.get("study_domain") or "Spaceflight Botany"
+    hw = vol_data.get("hardware_short") or vol_data.get("hardware") or "Orbital Chamber"
+    org = vol_data.get("organism_short") or vol_data.get("organism") or "Arabidopsis thaliana"
+
+    default_titles = {
+        1: "Act I — Mission Launch & Chamber Deployment",
+        2: "Act II — Spaceflight Stress & Molecular Cascade",
+        3: "Act III — On-Orbit Fixation & Multi-Omics Debrief",
+    }
+    default_scenes = {
+        1: "rocket_launch" if world in ("ISS", "Suborbital") else ("regolith_horizon" if world in ("Moon", "Mars") else "atmosphere_chamber"),
+        2: "dna_chromatin_repair" if ("Radiation" in domain or "Epigenet" in domain) else "root_statoliths",
+        3: "omics_sequencer",
+    }
+
+    clean_cast = [
+        c["symbol"]
+        for c in (vol_data.get("molecular_cast") or [])
+        if c.get("symbol") and not c["symbol"].endswith("…") and len(c["symbol"]) <= 18
+    ]
+
+    acts_out = []
+    raster_acts = 0
+    used_scenes = set()
+
+    for act_num in (1, 2, 3):
+        act_pages = [(idx + 1, p) for idx, p in enumerate(pages) if p.get("act_num") == act_num]
+        if not act_pages and pages:
+            # Deterministic fallback slice if act_num wasn't tagged on a slice
+            n = len(pages)
+            s_idx = 0 if act_num == 1 else (n // 3 if act_num == 2 else (2 * n) // 3)
+            e_idx = (n // 3 if act_num == 1 else ((2 * n) // 3 if act_num == 2 else n))
+            act_pages = [(i + 1, pages[i]) for i in range(s_idx, max(s_idx + 1, e_idx))]
+
+        start_idx = act_pages[0][0] if act_pages else 1
+        first_lbl = act_pages[0][1].get("page_label", "1") if act_pages else "1"
+        last_lbl = act_pages[-1][1].get("page_label", "32") if act_pages else "32"
+        page_range = first_lbl if first_lbl == last_lbl else f"{first_lbl}–{last_lbl}"
+
+        # Pick cleanest Act title from this act's pages
+        act_title = default_titles[act_num]
+        for _, ap in act_pages:
+            raw_act = (ap.get("act") or "").strip()
+            raw_clean = re.sub(r"\s*\(Pages?[^)]*\)\s*$", "", raw_act, flags=re.IGNORECASE).strip()
+            if raw_clean and "double-page" not in raw_clean.lower() and "epilogue coda" not in raw_clean.lower():
+                act_title = raw_clean
+                break
+
+        # Pick distinct lead scene for this Act
+        lead_scene = default_scenes[act_num]
+        for _, ap in act_pages:
+            sc = (ap.get("visual") or {}).get("primary_scene")
+            if sc and sc not in used_scenes:
+                lead_scene = sc
+                break
+        used_scenes.add(lead_scene)
+
+        # Build concise Act synopsis
+        summaries = [
+            (ap.get("caption") or ap.get("summary") or "").strip()
+            for _, ap in act_pages[:2]
+            if (ap.get("caption") or ap.get("summary"))
+        ]
+        act_summary = smart_truncate(
+            summaries[0] if summaries else f"{org} inside {hw} ({world}) undergoes {domain.lower()} profiling.",
+            165,
+        )
+
+        # Slice cast symbols per act
+        if clean_cast:
+            offset = ((act_num - 1) * 2) % len(clean_cast)
+            act_syms = (clean_cast[offset:] + clean_cast[:offset])[:3]
+        else:
+            act_syms = [vol_data["accession"], world]
+
+        act_man = vol_acts_manifest.get(str(act_num))
+        if act_man and (ROOT / act_man["path"]).exists():
+            art_obj = {
+                "has_raster": True,
+                "path": act_man["path"],
+                "width": act_man.get("width", 1400),
+                "height": act_man.get("height", 788),
+            }
+            raster_acts += 1
+        else:
+            art_obj = {
+                "has_raster": False,
+                "path": f"assets/astro_botanica/acts/vol-{vn:02d}/act-{act_num}.webp",
+                "width": 1400,
+                "height": 788,
+            }
+
+        acts_out.append({
+            "act_num": act_num,
+            "label": f"Act {'I' * act_num}",
+            "title": smart_truncate(act_title, 68),
+            "page_range": page_range,
+            "start_page_index": start_idx,
+            "lead_scene": lead_scene,
+            "cast_symbols": act_syms,
+            "summary": act_summary,
+            "art": art_obj,
+        })
+
+    return acts_out, raster_acts
+
+
 def classify_speaker_role(speaker: str) -> str:
     s = (speaker or "").lower()
     if any(k in s for k in ["astronaut", "commander", "pilot", "crew", "flight director", "launch", "wilson", "yamazaki", "wilmore", "swanson", "mcarthur", "pesquet"]):
@@ -941,6 +1112,14 @@ def build(verify: bool) -> int:
         except Exception:
             pages_manifest = {}
 
+    acts_manifest_path = ROOT / "data" / "astro_botanica_acts_manifest.json"
+    acts_manifest = {}
+    if acts_manifest_path.exists():
+        try:
+            acts_manifest = json.loads(acts_manifest_path.read_text(encoding="utf-8"))
+        except Exception:
+            acts_manifest = {}
+
     live_meta_path = DATA_DIR / "osdr_live_metadata.json"
     live_studies = {}
     live_fetched_at = None
@@ -955,6 +1134,7 @@ def build(verify: bool) -> int:
     compiled_volumes = []
     raster_cover_count = 0
     raster_page_count = 0
+    raster_act_count = 0
     verified_api_count = 0
     gene_index: dict[str, list[dict]] = {}
 
@@ -1049,6 +1229,23 @@ def build(verify: bool) -> int:
         vol_data["raster_page_count"] = v_raster_pages
         raster_page_count += v_raster_pages
 
+        # Enrich molecular_cast with visual persona archetypes & parse dramatis_cards
+        domain_str = vol_data.get("study_domain") or "Spaceflight Botany"
+        for c in vol_data.get("molecular_cast") or []:
+            c["archetype"] = classify_cast_archetype(
+                c.get("symbol", ""), c.get("role", ""), c.get("description", ""), domain_str
+            )
+        vol_data["dramatis_cards"] = parse_dramatis_cards(
+            vol_data.get("dramatis_personae") or "", domain_str, vol_data.get("molecular_cast") or []
+        )
+
+        # Build structured 3-Act Illustrated Metadata (270 Acts across 90 Volumes)
+        vol_acts_man = acts_manifest.get(v_num_str, {})
+        acts_list, v_raster_acts = build_volume_acts(vol_data, vol_acts_man)
+        vol_data["acts"] = acts_list
+        vol_data["raster_act_count"] = v_raster_acts
+        raster_act_count += v_raster_acts
+
         # Populate Cross-Volume Gene Index (clean biological symbols only)
         skip_syms = {"the", "the…", "squad", "root", "leaf", "plant", "nasa", "iss", "ksc", "uf", "ground", "flight", "wild", "control", "crew", "brandon…", "space"}
         for c in vol_data.get("molecular_cast") or []:
@@ -1085,6 +1282,8 @@ def build(verify: bool) -> int:
         "raster_cover_count": raster_cover_count,
         "vector_cover_count": len(compiled_volumes) - raster_cover_count,
         "raster_page_count": raster_page_count,
+        "total_acts_cataloged": len(compiled_volumes) * 3,
+        "raster_act_count": raster_act_count,
         "osdr_verified_count": verified_api_count,
         "osdr_verified_at": live_fetched_at,
         "total_samples_verified": sum(v.get("sample_count", 0) for v in compiled_volumes),
@@ -1122,6 +1321,9 @@ def build(verify: bool) -> int:
         for i, v in enumerate(compiled_volumes, start=1):
             if v["volume"] != i:
                 print(f"ERROR: Volume indexing mismatch at position {i}: found volume {v['volume']}", file=sys.stderr)
+                return 1
+            if len(v.get("acts") or []) != 3:
+                print(f"ERROR: Volume {i} expected 3 acts, found {len(v.get('acts') or [])}", file=sys.stderr)
                 return 1
 
     return 0
