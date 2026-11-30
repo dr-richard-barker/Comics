@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 20
 title: "Two Millimeters of Destiny: Zone 1, Zone 2 & the Dual-Lens Root Apex"
 accession: OSD-208
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 47)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 28-30.
 ## 1. Volume Metadata Header
 
 - **Series & Volume:** *Roots in Orbit: The NASA OSDR Plant Chronicles* — **Volume 20**
@@ -107,7 +104,11 @@ source: docs/astro-botanica/source/conversation.md (turn 47)
 
 **Page 27:** Narrative caption: *Before you can read how microgravity bends a root in orbit, you have to know which lens you're looking through—and which half of the first two millimeters is speaking.*
 
-**Pages 28–30:** Visual summary triptych of the `4,180` shared core, the `771` `RNA-Seq`-unique genes + `19` novel `TARs`, and the `> 50` low-expression spaceflight genes saved by `ATH1`.
+**Page 28:** Left panel of the closing triptych: the **`4,180`-gene shared concordant core** uniting `Affymetrix ATH1` and `NextSeq 500` `RNA-Seq` across meristematic Zone 1 (`0.5 mm`) and elongating Zone 2 (`1.5 mm`).
+
+**Page 29:** Center panel of the triptych: **`771` `RNA-Seq`-unique DEGs**, exon-level alternative isoform switches (`NPY4`, `AT5G05960`), and `107` unannotated `TARs` (`19` zone-differential) beyond fixed array probes.
+
+**Page 30:** Right panel of the triptych: **`> 50` low-copy spaceflight biomarkers** faithfully detected by `ATH1` hybridization where `40M`-read `RNA-Seq` faces high-abundance dilution—sealing the dual-lens baseline!
 
 **Pages 31–32:** Full-bleed **Mission Debrief Infographic Spread** (detailed in Section 4).
 

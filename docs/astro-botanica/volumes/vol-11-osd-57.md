@@ -1,16 +1,13 @@
 ---
 series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 11
-title: "Vol. 11 — The Single-Cell Compass"
+title: "The Single-Cell Compass"
 accession: OSD-57
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 29)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 4-10, 8-10, 13-18, 13-15, 16-18, 19-22, 23-26, 27-30.
 ## 1. Volume Metadata Header
 
 - **Volume Title:** *Vol. 11 — The Single-Cell Compass*
@@ -93,7 +90,9 @@ source: docs/astro-botanica/source/conversation.md (turn 29)
 
   - *Dialogue (`Ca2+`-ATPase Pump):* *"Every spike has a ceiling. We keep the cytosolic tide from drowning the signal."*
 
-- **Pages 8–10:** Outside the plasma membrane, an unexpected glow rises from the cell wall into the `1/2 MS` agar: **`eATP`**—extracellular ATP—accumulating in the medium as the spore polarizes, guarded by membrane-bound **Apyrase** enzymes.
+- **Pages 8–9:** Outside the plasma membrane, an unexpected luminescent tide rises from the spore cell wall into the `1/2 MS` agar: **`eATP`**—extracellular ATP—pooling asymmetrically along the lower pole as gravity fixes the downward rhizoid axis!
+
+- **Page 10:** Stationed along the outer membrane and cell wall, **Apyrase** ecto-enzymes (`CrAPY`) patrol the boundary—hydrolyzing excess extracellular ATP so the single cell can read a crisp bottom-to-top nucleotide gradient.
 
 ### Act II: The Molecular Battle (Pages 11–22)
 
@@ -107,9 +106,13 @@ source: docs/astro-botanica/source/conversation.md (turn 29)
 
 **Pages 13–18 (The Two Arms of Spore Polarity)**
 
-- **Pages 13–15:** Inside the `BHQ`-treated spore, the **Endomembrane `Ca2+`-ATPase** protests from its chains: *"Wait—if the trans-cell current is weaker, why did orientation *increase*?*" Cytosolic `Ca2+` retention amplifies the internal asymmetry, proving the trans-cell current isn't the whole story.
+- **Pages 13–14:** Inside the `BHQ`-treated spore, the chained **Endomembrane `Ca2+`-ATPase** protests in astonishment: *"Wait—if the trans-cell `Ca2+` current is weaker, why did downward gravity orientation *increase*?*"
 
-- **Pages 16–18:** Outside, **Apyrase** fights to hydrolyze excess ATP into ADP and AMP, trying to preserve a directional contrast between the bottom and top of the spore against `ATPγS`'s stubborn sulfur bond.
+- **Page 15:** Because blocking ER/endomembrane uptake retains free **`Ca2+` inside the cytosol**, amplifying intracellular second-messenger asymmetry and sharpening rhizoid alignment toward `1g`!
+
+- **Pages 16–17:** Outside the wall, **Apyrase** fights furiously to cleave excess ATP into ADP and AMP, struggling against `150 μM` **`ATPγS`**'s non-hydrolyzable thiophosphate bond while `350 μM` **`PPADS`** jams purinoceptor docking.
+
+- **Page 18:** Deprived of both receptor sensing and enzymatic `eATP` clearance, gravity-directed rhizoid polarization drops sharply—confirming extracellular nucleotides modulate single-cell gravitropism!
 
 **Pages 19–22 (Evolutionary Echoes)**
 

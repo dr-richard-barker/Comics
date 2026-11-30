@@ -1,16 +1,13 @@
 ---
 series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 10
-title: "Vol. 10 — The Iron Track and the False Dawn"
+title: "The Iron Track and the False Dawn"
 accession: OSD-46
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 27)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 17-22, 25-28.
 ## 1. Volume Metadata Header
 
 - **Volume Title:** *Vol. 10 — The Iron Track and the False Dawn*

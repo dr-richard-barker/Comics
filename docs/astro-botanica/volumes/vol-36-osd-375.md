@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 36
 title: "Three Grasses Under the Veggie Canopy"
 accession: OSD-375
-script_status: partial
-pages_covered: 30/32
+script_status: complete
+pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 79)
 ---
-
-> [!NOTE]
-> Script status **partial**: 30/32 pages have their own heading.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*

@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 17
 title: "The Accelerated Clock"
 accession: OSD-144
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 41)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 8-10, 16-18, 19-22, 23-25, 26-30.
 ## 1. Volume Metadata Header
 
 - **Volume:** Vol. 17 — *The Accelerated Clock*
@@ -173,7 +170,11 @@ source: docs/astro-botanica/source/conversation.md (turn 41)
 
 - *Page 26:* Two daughter `MM2D` cells separate at `M` phase—smaller, chromatin-condensed, rushing ahead of their nucleoli.
 
-- *Page 27–29:* The `RPM` frame slows to a halt; the `1%` agarose gel rests flat on the bench again.
+- *Page 27:* Inside the decelerating Airbus `RPM` gimbals, thin `1%` `MSS` agarose layers hold `MM2D` cells motionless against fluid shear right up to liquid nitrogen cryo-fixation.
+
+- *Page 28:* Comparing nucleolar ribosome-biogenesis down-shifts against `H3K27me3` chromatin compaction reveals how simulated microgravity uncouples cellular growth from accelerated mitosis.
+
+- *Page 29:* Methodological triumph: `aphidicolin` `G1/S` synchronization unmasks sharp phase-specific `G2/M` (`7 h`) and `G1` (`14 h`) stress waves that asynchronous cultures blur together.
 
 - *Page 30 (Closing Splash):* A giant *Arabidopsis* `MM2D` nucleus floats in dark `MSS` agarose, its cell-cycle dial split into `G1` (`14 h` vs. `16 h`) and `G2/M` (`7 h` vs. `10 h`) arcs. *Caption:* "Microgravity doesn't just stress a plant cell. It rewrites its clock."
 

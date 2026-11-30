@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 16
 title: "Five Days Old in Thin Air"
 accession: OSD-136
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 39)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 6-8, 16-18, 19-22, 23-25, 26-30.
 ## 1. Volume Metadata Header
 
 - **Volume:** Vol. 16 — *Five Days Old in Thin Air*
@@ -157,7 +154,11 @@ source: docs/astro-botanica/source/conversation.md (turn 39)
 
 - *Page 26:* `WS-5` Root lengthens along the vertical Phytagel, `SWEET11` quietly throttling sugar flux in `50 kPa/NormOx`.
 
-- *Page 27–29:* The `LPGC` telemetry log ticks every `5` minutes—second-by-second proof that plants can adapt to half an atmosphere if water and oxygen are managed.
+- *Page 27:* Every `5` minutes, the Guelph `LPGC` telemetry computer logs steady `50.0 kPa` total pressure, `21.0 kPa O₂`, `0.05 kPa CO₂`, and `≥ 95%` relative humidity across all chambers.
+
+- *Page 28:* Restoring normoxic `21 kPa O₂` (`50 kPa/NormOx`) quiets `EPF2`, `CWLP`, and `23` young-root spikes—proving `5 d` seedlings cleanly separate hypoxia from pure barometric unloading.
+
+- *Page 29:* Engineering blueprint for Moon and Mars nurseries: `50 kPa` low-pressure greenhouses support healthy `5-day` seedling establishment without desiccation when `pO₂` and humidity are controlled.
 
 - *Page 30 (Closing Splash):* Two *Arabidopsis* `WS` roots—one `5` days old, one `10` days old—stand side by side inside a `50 kPa` chamber, linked by a single glowing `SWEET11` thread. *Caption:* "Same sky. Five days apart. Only one sugar gate remembers both."
 

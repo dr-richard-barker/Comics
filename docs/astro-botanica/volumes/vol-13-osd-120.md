@@ -1,16 +1,13 @@
 ---
 series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 13
-title: "Vol. 13 — The Dispensable Alarm"
+title: "The Dispensable Alarm"
 accession: OSD-120
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 33)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 3-10, 3-5, 6-8, 13-18, 13-15, 16-18, 19-22, 23-25, 26-30.
 ## 1. Volume Metadata Header
 
 - **Volume Title:** *Vol. 13 — The Dispensable Alarm*
@@ -73,9 +70,13 @@ source: docs/astro-botanica/source/conversation.md (turn 33)
 
 **Pages 3–10 (Three Genotypes, One Root-Length Verdict)**
 
-- **Pages 3–5:** Days `3, 6, 9, 11`. Nikon shutters click on orbit; Panasonic shutters click at KSC—often shooting through the *back* of the Petri dishes to dodge lid condensation.
+- **Pages 3–4:** Days `3, 6, 9, 11`: Flight Engineer Steve Swanson snaps high-resolution Nikon images on the open Destiny Lab wall while the KSC `ISSES` team photographs `24-hour`-delayed ground plates—shooting cleanly through the *back* of the Phytagel to bypass lid condensation!
 
-- **Pages 6–8:** Inside the `2 mm` light-grown root tips, `Col-0` sounds a frantic **297-gene** general alarm—flooding oxidative-stress, hormone, and defense channels.
+- **Page 5:** Morphometric root-growth curves lock in the first surprise: across `11` orbital days, `Col-0`, `WS`, and `phyD` elongate to the **exact same primary root length** (`F2,310 = 12.112`, zero orbital growth penalty!).
+
+- **Pages 6–7:** Zooming inside the `2 mm` dim-light (`4–6 μmol m^-2 s^-1`) root tips, **`Col-0`** triggers a loud **`297`-DEG** transcriptional alarm flooding defense, ROS, and cell-wall pathways.
+
+- **Page 8:** Yet **`217` of those `297` `Col-0` genes** never budge in `phyD` or `WS`—exposing them as physiologically *dispensable* transcriptional noise!
 
 - **Pages 9–10:** Right beside it, **`phyD`** (`130` DEGs) and **`WS`** (`71` DEGs) glide along the exact same Phytagel at the exact same root length (`F2,310 = 12.112`, no orbital difference among genotypes!).
 
@@ -93,9 +94,13 @@ source: docs/astro-botanica/source/conversation.md (turn 33)
 
 **Pages 13–18 (The Dark Flip)**
 
-- **Pages 13–15:** Cut to the Duvetyne-wrapped **Dark** plates (`1 mm` root tips, `461` total DEGs across genotypes). Now the tables turn: stripped of ambient light cues, **`WS`** suddenly spikes to **`218` DEGs** (nearly matching `Col-0`'s **`224`**), while **`phyD`** stays leanest at **`131` DEGs**.
+- **Pages 13–14:** Cut inside the double-layer Duvetyne **Dark** plates (`1 mm` extreme root tips, `461` total DEGs): stripped of ambient cabin light, **`WS`** suddenly jumps from `71` to **`218` DEGs**—nearly matching `Col-0`'s **`224` DEGs**!
 
-- **Pages 16–18:** In the dark, hormone-metabolism (`auxin`, `ABA`, `GA`) and gravitropism genes crowd the floor, while `11` light-grown and `17` dark-grown genes even flip in *opposite* directions between genotypes.
+- **Page 15:** Even in total darkness, the single-gene **`Col-0 phyD`** knockout remains the quietest genome in orbit at **`131` DEGs**, proving `Phytochrome D` shapes baseline root-tip reactivity without photons!
+
+- **Pages 16–17:** Across the etiolated `1 mm` root tips, **hormone-metabolism** (`auxin`, `ABA`, `gibberellin`) and gravitropic signaling transcripts replace light-harvesting alarms.
+
+- **Page 18:** Even more striking, `11` light-grown and `17` dark-grown spaceflight DEGs flip in **opposite regulatory directions** (`up` in one genotype, `down` in another)—shattering one-ecotype stereotypes!
 
 **Pages 19–22 (The `18`, the `11`, and the One)**
 

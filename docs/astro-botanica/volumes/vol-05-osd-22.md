@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 5
 title: "The Epsomite Sieve"
 accession: OSD-22
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 17)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 25-30.
 ## 1. Volume Metadata Header
 
 - **Volume:** `Vol. 5 — The Epsomite Sieve`

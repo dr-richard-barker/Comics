@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 29
 title: "The Skewed Cost of Letting Go"
 accession: OSD-281
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 65)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 4-6, 7-10, 11-13, 14-18, 16-18, 19-22, 23-26, 27-30.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*
@@ -91,7 +88,9 @@ source: docs/astro-botanica/source/conversation.md (turn 65)
 
 - **Pages 14–15:** Inside a `spr1` root cell. Cortical microtubules (`SPR1` + `EB1b`) depolymerize and reorient smoothly, while salicylic-acid and cell-wall defense regulators (`ALD1`, `NIMIN-1`, `DLO1`) and `RuBisCo` transcripts tune the cell wall without panic.
 
-- **Pages 16–18:** Inside a `4d` `FLT sku5` root cell. The `GPI`-anchored `SKU5` protein is missing from the plasma membrane's sterol-rich lipid-raft nanodomains. Without it, auxin-`ABP1`-`TOR` growth signaling falters, reactive carbonyls and `ROS` spike, and the nucleus floods the cell with `30- to 1,000-fold` (`Log2[5 to 10]`) surges of `LEA` dehydrins, `CRA1`/`CRA3` seed-storage proteins, and ABA/dormancy brakes (`DOG1`, `RDO5`, `HAI2`, `HAI3`), alongside `ChlADR` and `TSPO` for membrane rescue.
+- **Pages 16–17:** Inside a `4d` `FLT sku5` root cell, the `GPI`-anchored **`SKU5`** protein is missing from sterol-rich plasma-membrane lipid-raft nanodomains—causing auxin-`ABP1`-`TOR` growth signaling to falter while reactive carbonyls and apoplastic `ROS` spike!
+
+- **Page 18:** Nuclear emergency cascade: `4d` `FLT sku5` erupts `30- to 1,000-fold` (`Log2[5 to 10]`) with `LEA` dehydrins, `CRA1`/`CRA3` storage proteins, ABA/dormancy brakes (`DOG1`, `RDO5`, `HAI2`, `HAI3`), and `ChlADR` + `TSPO` membrane-rescue shields!
 
 - **Ferl (Caption):** *"On Earth, `sku5` just looks like a slightly shorter root with a rightward bend. In orbit, without `SKU5` guarding the membrane-wall interface, the seedling thinks it's drying out and freezing at the same time."*
 

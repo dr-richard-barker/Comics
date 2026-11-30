@@ -1,16 +1,13 @@
 ---
 series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 12
-title: "Vol. 12 — The Over-Watered Greenhouse"
+title: "The Over-Watered Greenhouse"
 accession: OSD-59
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 31)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 4-10, 8-10, 13-18, 13-15, 16-18, 19-22, 19-21, 23-25, 26-30.
 ## 1. Volume Metadata Header
 
 - **Volume Title:** *Vol. 12 — The Over-Watered Greenhouse*
@@ -87,7 +84,9 @@ source: docs/astro-botanica/source/conversation.md (turn 31)
 
 - **Pages 6–7:** **`20` of `32` ROS oxidative marker genes** light up across the leaf transcriptome, led by `4` blazing hallmark sentinels.
 
-- **Pages 8–10:** **`OXI1`** and **`MEKK1`** intercept the oxidative surge, passing the baton down **`MKK4`** to **`MPK3`** as Mizuna's leaf cells brace for `27` days without night or gravity.
+- **Pages 8–9:** Serine/threonine kinase **`OXI1`** (*OXIDATIVE SIGNAL-INDUCIBLE 1*) and MAPKKK **`MEKK1`** intercept the apoplastic ROS wave surging off `RbohD` and `RbohF`.
+
+- **Page 10:** Phosphorylation sparks cascade down **`MKK4`** straight onto **`MPK3`**, arming Mizuna's leaf nuclei for `27` continuous days without night or gravity inside `Zvezda`.
 
 ### Act II: The Molecular Battle (Pages 11–22)
 
@@ -101,13 +100,19 @@ source: docs/astro-botanica/source/conversation.md (turn 31)
 
 **Pages 13–18 (Acclimation vs. Alarm)**
 
-- **Pages 13–15:** **`AOX`** stands at the mitochondrial inner membrane, bleeding off electron pressure under `24-hour` continuous light and `4,303 ppm CO2` so the respiratory chain doesn't choke on its own ROS.
+- **Pages 13–14:** Deep inside leaf mitochondria, **Alternative Oxidase (`AOX`)** opens its cyanide-insensitive bypass valve along the inner membrane under relentless `24-hour` fluorescent light and `4,303 ppm CO2`.
 
-- **Pages 16–18:** **Thioredoxin** and **Glutaredoxin** patrol the stroma, resetting disulfide bonds on Calvin-cycle enzymes—explaining why Mizuna grows just as vigorously in Zvezda as on Earth.
+- **Page 15:** Excess ubiquinol electrons bleed safely directly to oxygen without over-reducing Complex III—preventing mitochondrial superoxide runaway!
+
+- **Pages 16–17:** Across the chloroplast stroma, **Thioredoxin** and **Glutaredoxin** redox crews patrol side-by-side, resetting oxidized disulfide bridges on Calvin-cycle enzymes.
+
+- **Page 18:** Physiological payoff: despite `22,428` shifted transcripts and an early `35-hour` pump over-watering scare, orbital Mizuna achieves lush, crisp edible leaf biomass matching terrestrial controls!
 
 **Pages 19–22 (The Space-Exclusive Cohort)**
 
-- **Pages 19–21:** Some transcripts on the battlefield wear familiar abiotic/biotic stress armor; others carry no terrestrial badge at all—genes preferentially awakened *only* by the spaceflight combination of microgravity, `8.37 mGy` radiation, and stagnant boundary layers.
+- **Pages 19–20:** Cross-referencing terrestrial stress catalogs separates familiar drought, cold, and pathogen responders from a distinct cohort of **spaceflight-preferential transcripts**.
+
+- **Page 21:** Only the orbital convergence of weightlessness, `8.37 mGy` ionizing dose, `4,303 ppm CO2`, and reduced leaf-surface convection awakens this uniquely space-tuned `Brassica rapa` signature.
 
 - **Page 22:** `Day 27.` The Zvezda harvest shears close around the crisp Mizuna leaves.
 

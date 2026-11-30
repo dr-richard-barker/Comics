@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 8
 title: "The Ruptured Tip"
 accession: OSD-44
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 23)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 9-11, 14-24, 17-19, 20-24, 25-30, 25-27.
 ## 1. Volume Metadata Header
 
 - **Volume:** `Vol. 8 — The Ruptured Tip`
@@ -139,15 +136,31 @@ source: docs/astro-botanica/source/conversation.md (turn 23)
 
 - **Page 16:** *Discovery* lands (`Apr 20, 2010`). Within **`4 hours`** of wheel-stop, KSC engineers extract the fixed seedlings from the BRIC-PDFUs.
 
-- **Page 17–19:** RNA extraction (`RNeasy`, `NanoDrop 8000`, `Bioanalyzer 2100`) and **Affymetrix `ATH1`** hybridization across `12` arrays (`GW`, `GA`, `SW`, `SA`, `n = 3` each).
+- **Page 17:** Total RNA is isolated from each thawed `RNAlater` BRIC-PDFU pool via `Qiagen RNeasy` and verified for purity and intactness on `NanoDrop 8000` and `Agilent Bioanalyzer 2100`.
 
-- **Page 20–24:** `limma` / `RMA` analysis locks in `3,826` original DEGs (`4,031` GeneLab DEGs, `2,597` overlapping). `eFP` browser mapping proves the downregulated cluster is **root-hair-specific**, while `GENEVESTIGATOR` ties it to **hypoxia**.
+- **Page 18:** Biotin-labeled cRNA targets hybridize across **`12` Affymetrix `ATH1` GeneChips** (`GW`, `GA`, `SW`, and `SA` biological triplicates, `n = 3` per group).
+
+- **Page 19:** High-resolution GeneChip laser scans lock all `12` `.CEL` intensity matrices into `E-MTAB-3011` and NASA GeneLab `GLDS-44` (`OSD-44`).
+
+- **Page 20:** `RMA` normalization and `limma` modeling resolve `3,826` original spaceflight DEGs (`4,031` in standardized GeneLab reprocessing, with `2,597` overlapping core genes).
+
+- **Page 21:** Projecting the downregulated transcripts onto the *Arabidopsis* `eFP` developmental tissue atlas reveals razor-sharp enrichment inside **root hair epidermal cells**!
+
+- **Page 22:** `GENEVESTIGATOR` perturbation biclustering links that root-hair repression directly to microgravity boundary-layer **hypoxia** inside sealed `BRIC-16` canisters.
+
+- **Page 23:** Comparing `Col-0` (`SW`) and `act2-3` (`SA`) separates two mechanisms: class III peroxidase (`PRX44`/`PRX57`) repression is **actin-independent**, whereas **phosphoinositide** root-hair signaling is **actin-dependent**.
+
+- **Page 24:** Fast-Fourier Transform (`FFT`) root-wave entropy and TEM wall cross-sections (`Nakashima et al., 2014`) prove `act2-3` unleashes left-handed helical root coiling and wall delamination in `0g`.
 
 ### Page 25–30 (Act III: Fixation & Data Epilogue)
 
 *(Pages 25–30 close the Shuttle-era arc:)*
 
-- **Page 25–27:** Root-hair tip-growth engineering becomes a priority for space hydroponics and regolith farming—boosting `PRX44`/`PRX57` resilience and relieving root-zone hypoxia.
+- **Page 25:** Space agronomy lesson one: safeguarding root-hair tip cell walls (`PRX44` / `PRX57` apoplastic cross-linking) is critical for water and mineral uptake in orbit.
+
+- **Page 26:** Space agronomy lesson two: active root-zone aeration prevents stagnant zero-g liquid films from triggering hypoxia-driven root-hair silencing.
+
+- **Page 27:** Space agronomy lesson three: maintaining intact vegetative `ACTIN2` cables anchors root geometry when Earth's downward gravity vector vanishes.
 
 - **Page 28:** `BRIC-16` (`OSD-17` + `OSD-44`) stands complete in the Series Bible.
 

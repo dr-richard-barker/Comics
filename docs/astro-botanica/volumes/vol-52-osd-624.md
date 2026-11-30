@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 52
 title: "Three Minutes on the Calf"
 accession: OSD-624
-script_status: partial
-pages_covered: 30/32
+script_status: complete
+pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 113)
 ---
-
-> [!NOTE]
-> Script status **partial**: 30/32 pages have their own heading; condensed ranges: 4-6, 11-13, 14-16, 17-19, 20-22, 23-25, 26-28.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*

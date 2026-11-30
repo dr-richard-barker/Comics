@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 18
 title: "The Hidden Logic of ARG1"
 accession: OSD-147
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 43)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 8-10, 15-17, 23-25, 26-30.
 ## 1. Volume Metadata Header
 
 - **Volume:** Vol. 18 — *The Hidden Logic of `ARG1`*
@@ -167,7 +164,13 @@ source: docs/astro-botanica/source/conversation.md (turn 43)
 
 **Page 26–30 — Epilogue Montage: Many Roads to Orbit**
 
-- *Page 26–29:* `WT` and `ARG1 KO` callus cells divide peacefully in dark `BRIC` agar—two genotypes, two distinct transcriptomic paths, one shared destination.
+- *Page 26:* Side by side inside dark `BRIC-17` `PDFU` plates, `WT` (`78` DEGs) and `ARG1 KO` (`130` DEGs) callus cells achieve orbital survival along almost completely distinct transcriptional highways.
+
+- *Page 27:* Spotlight on the `102` **Corrected** genes (`TIP1;1`, `MATE`, `NHX2`, `SPS1F`): silent in `WT` only because `WT` already holds endomembrane transport at space-ready levels before launch!
+
+- *Page 28:* Spotlight on the `107` **Compensated** genes (`XTH4`, `XTH8`, `XTH9`, `SGR7`/`SHR`): exposing the cell-wall and endomembrane remodeling deficit left behind when `ARG1` is absent.
+
+- *Page 29:* Cold `-80°C` `MELFI` preservation and `TaqMan` qPCR validation lock `OSD-147` into the archive as the definitive proof of single-cell spaceflight expression logic.
 
 - *Page 30 (Closing Splash):* A glowing endomembrane network links `ARG1` to `WRKY2`, `PEN2`, `TIP1;1`, and `XTH9` inside a single undifferentiated `Col-0` cell. *Caption:* "A cell doesn't need a root cap to feel spaceflight. It only needs its internal traffic—and a backup plan when `ARG1` is gone."
 

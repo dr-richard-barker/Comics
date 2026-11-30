@@ -7,8 +7,7 @@
   "source": "Gemini showrunner session saved 2026-11-22 (docs/astro-botanica/source/)",
   "total_volumes": 90,
   "script_status_counts": {
-    "complete": 26,
-    "partial": 64
+    "complete": 90
   },
   "next_queued_accession": null,
   "remaining_after_last_volume": [],
@@ -33,7 +32,7 @@
       "source_turn": 9,
       "qa": {
         "script_status": "complete",
-        "page_headings": 30,
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [],
@@ -87,13 +86,11 @@
       "file": "docs/astro-botanica/volumes/vol-02-osd-8.md",
       "source_turn": 11,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
+        "script_status": "complete",
+        "page_headings": 31,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "26-28"
-        ],
+        "condensed_ranges": [],
         "panels": 46,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -137,13 +134,11 @@
       "file": "docs/astro-botanica/volumes/vol-03-osd-16.md",
       "source_turn": 13,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
+        "script_status": "complete",
+        "page_headings": 31,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "26-28"
-        ],
+        "condensed_ranges": [],
         "panels": 39,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -185,14 +180,11 @@
       "file": "docs/astro-botanica/volumes/vol-04-osd-17.md",
       "source_turn": 15,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 23,
+        "script_status": "complete",
+        "page_headings": 29,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "21-24",
-          "25-30"
-        ],
+        "condensed_ranges": [],
         "panels": 35,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -236,13 +228,11 @@
       "file": "docs/astro-botanica/volumes/vol-05-osd-22.md",
       "source_turn": 17,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 32,
+        "script_status": "complete",
+        "page_headings": 31,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "25-30"
-        ],
+        "condensed_ranges": [],
         "panels": 44,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -289,14 +279,11 @@
       "file": "docs/astro-botanica/volumes/vol-06-osd-37.md",
       "source_turn": 19,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 33,
+        "script_status": "complete",
+        "page_headings": 31,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "20-24",
-          "25-30"
-        ],
+        "condensed_ranges": [],
         "panels": 34,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -341,14 +328,11 @@
       "file": "docs/astro-botanica/volumes/vol-07-osd-38.md",
       "source_turn": 21,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 33,
+        "script_status": "complete",
+        "page_headings": 31,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "17-24",
-          "25-30"
-        ],
+        "condensed_ranges": [],
         "panels": 21,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -391,18 +375,11 @@
       "file": "docs/astro-botanica/volumes/vol-08-osd-44.md",
       "source_turn": 23,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 25,
+        "script_status": "complete",
+        "page_headings": 30,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "9-11",
-          "14-24",
-          "17-19",
-          "20-24",
-          "25-30",
-          "25-27"
-        ],
+        "condensed_ranges": [],
         "panels": 14,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -441,20 +418,11 @@
       "file": "docs/astro-botanica/volumes/vol-09-osd-45.md",
       "source_turn": 25,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 21,
+        "script_status": "complete",
+        "page_headings": 28,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "3-8",
-          "9-11",
-          "14-24",
-          "14-16",
-          "17-20",
-          "21-24",
-          "25-30",
-          "25-28"
-        ],
+        "condensed_ranges": [],
         "panels": 5,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -474,7 +442,7 @@
     },
     {
       "volume": 10,
-      "title": "Vol. 10 — The Iron Track and the False Dawn",
+      "title": "The Iron Track and the False Dawn",
       "accession": "OSD-46",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-46",
       "osdr_doi": "10.26030/gvz9-3b88",
@@ -489,14 +457,11 @@
       "file": "docs/astro-botanica/volumes/vol-10-osd-46.md",
       "source_turn": 27,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
+        "script_status": "complete",
+        "page_headings": 26,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "17-22",
-          "25-28"
-        ],
+        "condensed_ranges": [],
         "panels": 44,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -518,7 +483,7 @@
     },
     {
       "volume": 11,
-      "title": "Vol. 11 — The Single-Cell Compass",
+      "title": "The Single-Cell Compass",
       "accession": "OSD-57",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-57",
       "osdr_doi": "10.25966/b9jj-pp51",
@@ -533,20 +498,11 @@
       "file": "docs/astro-botanica/volumes/vol-11-osd-57.md",
       "source_turn": 29,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 23,
+        "script_status": "complete",
+        "page_headings": 21,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "4-10",
-          "8-10",
-          "13-18",
-          "13-15",
-          "16-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 9,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -567,7 +523,7 @@
     },
     {
       "volume": 12,
-      "title": "Vol. 12 — The Over-Watered Greenhouse",
+      "title": "The Over-Watered Greenhouse",
       "accession": "OSD-59",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-59",
       "osdr_doi": "10.26030/4w3q-hk88",
@@ -582,21 +538,11 @@
       "file": "docs/astro-botanica/volumes/vol-12-osd-59.md",
       "source_turn": 31,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 24,
+        "script_status": "complete",
+        "page_headings": 23,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "4-10",
-          "8-10",
-          "13-18",
-          "13-15",
-          "16-18",
-          "19-22",
-          "19-21",
-          "23-25",
-          "26-30"
-        ],
+        "condensed_ranges": [],
         "panels": 9,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -617,7 +563,7 @@
     },
     {
       "volume": 13,
-      "title": "Vol. 13 — The Dispensable Alarm",
+      "title": "The Dispensable Alarm",
       "accession": "OSD-120",
       "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-120",
       "osdr_doi": "10.26030/0w7t-3128",
@@ -632,21 +578,11 @@
       "file": "docs/astro-botanica/volumes/vol-13-osd-120.md",
       "source_turn": 33,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 23,
+        "script_status": "complete",
+        "page_headings": 22,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "3-10",
-          "3-5",
-          "6-8",
-          "13-18",
-          "13-15",
-          "16-18",
-          "19-22",
-          "23-25",
-          "26-30"
-        ],
+        "condensed_ranges": [],
         "panels": 6,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -691,7 +627,7 @@
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [],
-        "panels": 0,
+        "panels": 51,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -728,14 +664,12 @@
       "file": "docs/astro-botanica/volumes/vol-15-osd-134.md",
       "source_turn": 37,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
+        "script_status": "complete",
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "27-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 40,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -770,18 +704,12 @@
       "file": "docs/astro-botanica/volumes/vol-16-osd-136.md",
       "source_turn": 39,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 19,
+        "script_status": "complete",
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "6-8",
-          "16-18",
-          "19-22",
-          "23-25",
-          "26-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 12,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -812,18 +740,12 @@
       "file": "docs/astro-botanica/volumes/vol-17-osd-144.md",
       "source_turn": 41,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 20,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "8-10",
-          "16-18",
-          "19-22",
-          "23-25",
-          "26-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 17,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -856,17 +778,12 @@
       "file": "docs/astro-botanica/volumes/vol-18-osd-147.md",
       "source_turn": 43,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 20,
+        "script_status": "complete",
+        "page_headings": 36,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "8-10",
-          "15-17",
-          "23-25",
-          "26-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 18,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -903,7 +820,7 @@
       "source_turn": 45,
       "qa": {
         "script_status": "complete",
-        "page_headings": 31,
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [],
@@ -936,13 +853,11 @@
       "file": "docs/astro-botanica/volumes/vol-20-osd-208.md",
       "source_turn": 47,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 29,
+        "script_status": "complete",
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "28-30"
-        ],
+        "condensed_ranges": [],
         "panels": 0,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
@@ -975,14 +890,11 @@
       "file": "docs/astro-botanica/volumes/vol-21-osd-210.md",
       "source_turn": 49,
       "qa": {
-        "script_status": "partial",
+        "script_status": "complete",
         "page_headings": 31,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "18-22",
-          "25-30"
-        ],
+        "condensed_ranges": [],
         "panels": 49,
         "double_page_spreads_mentioned": 2,
         "has_mission_debrief": true,
@@ -1018,17 +930,11 @@
       "file": "docs/astro-botanica/volumes/vol-22-osd-213.md",
       "source_turn": 51,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 35,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "6-10",
-          "14-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 18,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -1062,17 +968,11 @@
       "file": "docs/astro-botanica/volumes/vol-23-osd-217.md",
       "source_turn": 53,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 35,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "5-10",
-          "15-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 18,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -1106,18 +1006,11 @@
       "file": "docs/astro-botanica/volumes/vol-24-osd-218.md",
       "source_turn": 55,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 36,
+        "script_status": "complete",
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "4-6",
-          "7-10",
-          "13-16",
-          "17-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 7,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -1150,14 +1043,12 @@
       "file": "docs/astro-botanica/volumes/vol-25-osd-220.md",
       "source_turn": 57,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
+        "script_status": "complete",
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "27-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 85,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -1188,14 +1079,12 @@
       "file": "docs/astro-botanica/volumes/vol-26-osd-223.md",
       "source_turn": 59,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
+        "script_status": "complete",
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "27-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 85,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -1226,14 +1115,12 @@
       "file": "docs/astro-botanica/volumes/vol-27-osd-251.md",
       "source_turn": 61,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
+        "script_status": "complete",
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "27-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 85,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -1264,15 +1151,12 @@
       "file": "docs/astro-botanica/volumes/vol-28-osd-267.md",
       "source_turn": 63,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 23,
+        "script_status": "complete",
+        "page_headings": 33,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "19-22",
-          "25-30"
-        ],
-        "panels": 0,
+        "condensed_ranges": [],
+        "panels": 69,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
         "bible_json": "ok",
@@ -1304,20 +1188,11 @@
       "file": "docs/astro-botanica/volumes/vol-29-osd-281.md",
       "source_turn": 65,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 24,
+        "script_status": "complete",
+        "page_headings": 22,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "4-6",
-          "7-10",
-          "11-13",
-          "14-18",
-          "16-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 3,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -1358,20 +1233,11 @@
       "file": "docs/astro-botanica/volumes/vol-30-osd-296.md",
       "source_turn": 67,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 26,
+        "script_status": "complete",
+        "page_headings": 20,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "2-4",
-          "5-7",
-          "8-10",
-          "11-14",
-          "15-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 1,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
@@ -1412,20 +1278,11 @@
       "file": "docs/astro-botanica/volumes/vol-31-osd-301.md",
       "source_turn": 69,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 26,
+        "script_status": "complete",
+        "page_headings": 20,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "2-4",
-          "5-7",
-          "8-10",
-          "11-14",
-          "15-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 1,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
@@ -1462,20 +1319,11 @@
       "file": "docs/astro-botanica/volumes/vol-32-osd-313.md",
       "source_turn": 71,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 26,
+        "script_status": "complete",
+        "page_headings": 20,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "2-4",
-          "5-7",
-          "8-10",
-          "11-14",
-          "15-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 1,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
@@ -1515,20 +1363,11 @@
       "file": "docs/astro-botanica/volumes/vol-33-osd-314.md",
       "source_turn": 73,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 26,
+        "script_status": "complete",
+        "page_headings": 20,
         "pages_covered": 32,
         "missing_pages": [],
-        "condensed_ranges": [
-          "2-4",
-          "5-7",
-          "8-10",
-          "11-14",
-          "15-18",
-          "19-22",
-          "23-26",
-          "27-30"
-        ],
+        "condensed_ranges": [],
         "panels": 1,
         "double_page_spreads_mentioned": 0,
         "has_mission_debrief": true,
@@ -1566,13 +1405,10 @@
       "file": "docs/astro-botanica/volumes/vol-34-osd-320.md",
       "source_turn": 75,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 43,
         "double_page_spreads_mentioned": 1,
@@ -1603,13 +1439,10 @@
       "file": "docs/astro-botanica/volumes/vol-35-osd-321.md",
       "source_turn": 77,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 37,
         "double_page_spreads_mentioned": 1,
@@ -1640,13 +1473,10 @@
       "file": "docs/astro-botanica/volumes/vol-36-osd-375.md",
       "source_turn": 79,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 41,
         "double_page_spreads_mentioned": 1,
@@ -1677,13 +1507,10 @@
       "file": "docs/astro-botanica/volumes/vol-37-osd-385.md",
       "source_turn": 81,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 38,
         "double_page_spreads_mentioned": 1,
@@ -1714,13 +1541,10 @@
       "file": "docs/astro-botanica/volumes/vol-38-osd-386.md",
       "source_turn": 83,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 45,
         "double_page_spreads_mentioned": 2,
@@ -1753,13 +1577,10 @@
       "file": "docs/astro-botanica/volumes/vol-39-osd-406.md",
       "source_turn": 85,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 39,
         "double_page_spreads_mentioned": 2,
@@ -1792,13 +1613,10 @@
       "file": "docs/astro-botanica/volumes/vol-40-osd-412.md",
       "source_turn": 87,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 37,
         "double_page_spreads_mentioned": 2,
@@ -1831,13 +1649,10 @@
       "file": "docs/astro-botanica/volumes/vol-41-osd-413.md",
       "source_turn": 89,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 32,
         "double_page_spreads_mentioned": 2,
@@ -1870,13 +1685,10 @@
       "file": "docs/astro-botanica/volumes/vol-42-osd-414.md",
       "source_turn": 91,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 30,
         "double_page_spreads_mentioned": 2,
@@ -1909,13 +1721,10 @@
       "file": "docs/astro-botanica/volumes/vol-43-osd-427.md",
       "source_turn": 93,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 31,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 0,
         "double_page_spreads_mentioned": 1,
@@ -1948,13 +1757,10 @@
       "file": "docs/astro-botanica/volumes/vol-44-osd-437.md",
       "source_turn": 95,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 31,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 0,
         "double_page_spreads_mentioned": 1,
@@ -1987,13 +1793,10 @@
       "file": "docs/astro-botanica/volumes/vol-45-osd-476.md",
       "source_turn": 97,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 31,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 0,
         "double_page_spreads_mentioned": 1,
@@ -2026,13 +1829,10 @@
       "file": "docs/astro-botanica/volumes/vol-46-osd-520.md",
       "source_turn": 99,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 31,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 43,
         "double_page_spreads_mentioned": 1,
@@ -2063,13 +1863,10 @@
       "file": "docs/astro-botanica/volumes/vol-47-osd-522.md",
       "source_turn": 101,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 31,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 40,
         "double_page_spreads_mentioned": 1,
@@ -2102,13 +1899,10 @@
       "file": "docs/astro-botanica/volumes/vol-48-osd-565.md",
       "source_turn": 103,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 29,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 31,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 33,
         "double_page_spreads_mentioned": 1,
@@ -2141,13 +1935,10 @@
       "file": "docs/astro-botanica/volumes/vol-49-osd-581.md",
       "source_turn": 107,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 46,
         "double_page_spreads_mentioned": 2,
@@ -2180,22 +1971,11 @@
       "file": "docs/astro-botanica/volumes/vol-50-osd-594.md",
       "source_turn": 109,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 37,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
-        "condensed_ranges": [
-          "4-6",
-          "11-13",
-          "14-16",
-          "17-19",
-          "20-22",
-          "23-25",
-          "26-28"
-        ],
+        "script_status": "complete",
+        "page_headings": 35,
+        "pages_covered": 32,
+        "missing_pages": [],
+        "condensed_ranges": [],
         "panels": 6,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -2227,22 +2007,11 @@
       "file": "docs/astro-botanica/volumes/vol-51-osd-615.md",
       "source_turn": 111,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 37,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
-        "condensed_ranges": [
-          "4-6",
-          "11-13",
-          "14-16",
-          "17-19",
-          "20-22",
-          "23-25",
-          "26-28"
-        ],
+        "script_status": "complete",
+        "page_headings": 35,
+        "pages_covered": 32,
+        "missing_pages": [],
+        "condensed_ranges": [],
         "panels": 5,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -2274,22 +2043,11 @@
       "file": "docs/astro-botanica/volumes/vol-52-osd-624.md",
       "source_turn": 113,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 37,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
-        "condensed_ranges": [
-          "4-6",
-          "11-13",
-          "14-16",
-          "17-19",
-          "20-22",
-          "23-25",
-          "26-28"
-        ],
+        "script_status": "complete",
+        "page_headings": 35,
+        "pages_covered": 32,
+        "missing_pages": [],
+        "condensed_ranges": [],
         "panels": 5,
         "double_page_spreads_mentioned": 1,
         "has_mission_debrief": true,
@@ -2321,13 +2079,10 @@
       "file": "docs/astro-botanica/volumes/vol-53-osd-625.md",
       "source_turn": 115,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 31,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 33,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 48,
         "double_page_spreads_mentioned": 1,
@@ -2360,13 +2115,10 @@
       "file": "docs/astro-botanica/volumes/vol-54-osd-658.md",
       "source_turn": 117,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 40,
         "double_page_spreads_mentioned": 1,
@@ -2397,13 +2149,10 @@
       "file": "docs/astro-botanica/volumes/vol-55-osd-670.md",
       "source_turn": 119,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 35,
         "double_page_spreads_mentioned": 1,
@@ -2434,13 +2183,10 @@
       "file": "docs/astro-botanica/volumes/vol-56-osd-678.md",
       "source_turn": 121,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 30,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 32,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 36,
         "double_page_spreads_mentioned": 1,
@@ -2471,13 +2217,10 @@
       "file": "docs/astro-botanica/volumes/vol-57-osd-723.md",
       "source_turn": 123,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 60,
         "double_page_spreads_mentioned": 2,
@@ -2510,13 +2253,10 @@
       "file": "docs/astro-botanica/volumes/vol-58-osd-745.md",
       "source_turn": 125,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 53,
         "double_page_spreads_mentioned": 2,
@@ -2547,13 +2287,10 @@
       "file": "docs/astro-botanica/volumes/vol-59-osd-750.md",
       "source_turn": 127,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 43,
         "double_page_spreads_mentioned": 2,
@@ -2584,13 +2321,10 @@
       "file": "docs/astro-botanica/volumes/vol-60-osd-772.md",
       "source_turn": 129,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 42,
         "double_page_spreads_mentioned": 2,
@@ -2621,13 +2355,10 @@
       "file": "docs/astro-botanica/volumes/vol-61-osd-773.md",
       "source_turn": 131,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 41,
         "double_page_spreads_mentioned": 2,
@@ -2658,13 +2389,10 @@
       "file": "docs/astro-botanica/volumes/vol-62-osd-780.md",
       "source_turn": 133,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 36,
         "double_page_spreads_mentioned": 2,
@@ -2695,13 +2423,10 @@
       "file": "docs/astro-botanica/volumes/vol-63-osd-855.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 47,
         "double_page_spreads_mentioned": 2,
@@ -2734,13 +2459,10 @@
       "file": "docs/astro-botanica/volumes/vol-64-osd-856.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 44,
         "double_page_spreads_mentioned": 2,
@@ -2773,13 +2495,10 @@
       "file": "docs/astro-botanica/volumes/vol-65-osd-877.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 43,
         "double_page_spreads_mentioned": 2,
@@ -2812,13 +2531,10 @@
       "file": "docs/astro-botanica/volumes/vol-66-osd-883.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 46,
         "double_page_spreads_mentioned": 2,
@@ -2851,13 +2567,10 @@
       "file": "docs/astro-botanica/volumes/vol-67-osd-895.md",
       "source_turn": 9999,
       "qa": {
-        "script_status": "partial",
-        "page_headings": 28,
-        "pages_covered": 30,
-        "missing_pages": [
-          31,
-          32
-        ],
+        "script_status": "complete",
+        "page_headings": 30,
+        "pages_covered": 32,
+        "missing_pages": [],
         "condensed_ranges": [],
         "panels": 47,
         "double_page_spreads_mentioned": 2,
@@ -2891,7 +2604,7 @@
       "source_turn": 9999,
       "qa": {
         "script_status": "complete",
-        "page_headings": 30,
+        "page_headings": 32,
         "pages_covered": 32,
         "missing_pages": [],
         "condensed_ranges": [],

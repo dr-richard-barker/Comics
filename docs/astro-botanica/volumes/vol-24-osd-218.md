@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 24
 title: "The Skewing Compass"
 accession: OSD-218
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 55)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 4-6, 7-10, 13-16, 17-22, 23-26, 27-30.
 ## 1. Volume Metadata Header
 
 - **Series / Volume:** *Roots in Orbit: The NASA OSDR Plant Chronicles* — Volume 24

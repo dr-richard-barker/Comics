@@ -4,7 +4,7 @@
 
 ## Summary
 
-- Volumes ingested: **90** (complete: 26, partial: 64)
+- Volumes ingested: **90** (complete: 90)
 - Science verification: **0 / 90 verified** (all `unverified` — Phase B)
 - Molecular characters in merged bible: **68**; hardware entries: **126**
 - Next queued accession: `None`
@@ -18,74 +18,9 @@ None.
 
 None.
 
-## Partial volumes — some pages lack their own heading (64)
+## Partial volumes — some pages lack their own heading (0)
 
-| Vol | Accession | Title | Detail |
-|---:|---|---|---|
-| 2 | OSD-8 | THE LEVITATING ABYSS | 32/32 pages; missing [] |
-| 3 | OSD-16 | THE DENATURED PROTEOME | 32/32 pages; missing [] |
-| 4 | OSD-17 | THE DARK VAULT & THE HEAT SHOCK FURNACE | 32/32 pages; missing [] |
-| 5 | OSD-22 | The Epsomite Sieve | 32/32 pages; missing [] |
-| 6 | OSD-37 | Four Flags in the Dark Vault | 32/32 pages; missing [] |
-| 7 | OSD-38 | The Uncoupled Proteome | 32/32 pages; missing [] |
-| 8 | OSD-44 | The Ruptured Tip | 32/32 pages; missing [] |
-| 9 | OSD-45 | The Dual-Axis Pendulum | 32/32 pages; missing [] |
-| 10 | OSD-46 | Vol. 10 — The Iron Track and the False Dawn | 32/32 pages; missing [] |
-| 11 | OSD-57 | Vol. 11 — The Single-Cell Compass | 32/32 pages; missing [] |
-| 12 | OSD-59 | Vol. 12 — The Over-Watered Greenhouse | 32/32 pages; missing [] |
-| 13 | OSD-120 | Vol. 13 — The Dispensable Alarm | 32/32 pages; missing [] |
-| 15 | OSD-134 | The Thin-Air Dissection | 32/32 pages; missing [] |
-| 16 | OSD-136 | Five Days Old in Thin Air | 32/32 pages; missing [] |
-| 17 | OSD-144 | The Accelerated Clock | 32/32 pages; missing [] |
-| 18 | OSD-147 | The Hidden Logic of ARG1 | 32/32 pages; missing [] |
-| 20 | OSD-208 | Two Millimeters of Destiny: Zone 1, Zone 2 & the Dual-Lens Root Apex | 32/32 pages; missing [] |
-| 21 | OSD-210 | Seeds Under the Polar Sky | 32/32 pages; missing [] |
-| 22 | OSD-213 | The Centrifuge Alibi | 32/32 pages; missing [] |
-| 23 | OSD-217 | The Methylation Veil | 32/32 pages; missing [] |
-| 24 | OSD-218 | The Skewing Compass | 32/32 pages; missing [] |
-| 25 | OSD-220 | The Recoverable Epigenome | 32/32 pages; missing [] |
-| 26 | OSD-223 | The Fractional Gradient | 32/32 pages; missing [] |
-| 27 | OSD-251 | Blue Light on the Moon | 32/32 pages; missing [] |
-| 28 | OSD-267 | The Outredgeous Harvest | 32/32 pages; missing [] |
-| 29 | OSD-281 | The Skewed Cost of Letting Go | 32/32 pages; missing [] |
-| 30 | OSD-296 | The UV-B Handshake | 32/32 pages; missing [] |
-| 31 | OSD-301 | The Slow Clock in Dry Seeds | 32/32 pages; missing [] |
-| 32 | OSD-313 | Red Light in the Nucleolus | 32/32 pages; missing [] |
-| 33 | OSD-314 | A Red Light for Mars | 32/32 pages; missing [] |
-| 34 | OSD-320 | The Iron Track and the False Night | 30/32 pages; missing [31, 32] |
-| 35 | OSD-321 | The Equalizer in the Dark | 30/32 pages; missing [31, 32] |
-| 36 | OSD-375 | Three Grasses Under the Veggie Canopy | 30/32 pages; missing [31, 32] |
-| 37 | OSD-385 | The Clean Seed Paradox | 30/32 pages; missing [31, 32] |
-| 38 | OSD-386 | The Mustard's Quiet Border | 30/32 pages; missing [31, 32] |
-| 39 | OSD-406 | Two Rides to the Edge | 30/32 pages; missing [31, 32] |
-| 40 | OSD-412 | Three Greens Under One Fan | 30/32 pages; missing [31, 32] |
-| 41 | OSD-413 | The Clean Chamber's First Crop | 30/32 pages; missing [31, 32] |
-| 42 | OSD-414 | The Veteran Chamber's Red Harvest | 30/32 pages; missing [31, 32] |
-| 43 | OSD-427 | Marks That Steer the Root | 30/32 pages; missing [31, 32] |
-| 44 | OSD-437 | Two Rotors, One Truth | 30/32 pages; missing [31, 32] |
-| 45 | OSD-476 | First Roots in Lunar Dust | 30/32 pages; missing [31, 32] |
-| 46 | OSD-520 | Threshold of the Third Seed | 30/32 pages; missing [31, 32] |
-| 47 | OSD-522 | Two Ledgers, One Orbit | 30/32 pages; missing [31, 32] |
-| 48 | OSD-565 | Triple-Contained for Three Minutes | 30/32 pages; missing [31, 32] |
-| 49 | OSD-581 | Iron in the Mojave Dust | 30/32 pages; missing [31, 32] |
-| 50 | OSD-594 | Blades in the Bead Mill | 30/32 pages; missing [31, 32] |
-| 51 | OSD-615 | Walls Woven in Zero-G | 30/32 pages; missing [31, 32] |
-| 52 | OSD-624 | Three Minutes on the Calf | 30/32 pages; missing [31, 32] |
-| 53 | OSD-625 | Flap-Cleaved Epialleles | 30/32 pages; missing [31, 32] |
-| 54 | OSD-658 | Six Ions in the Dark | 30/32 pages; missing [31, 32] |
-| 55 | OSD-670 | The Carbonaceous Crust | 30/32 pages; missing [31, 32] |
-| 56 | OSD-678 | Ten Times in the Light | 30/32 pages; missing [31, 32] |
-| 57 | OSD-723 | The Unbuffered Ion | 30/32 pages; missing [31, 32] |
-| 58 | OSD-745 | First Harvest in the Pink Light | 30/32 pages; missing [31, 32] |
-| 59 | OSD-750 | Tubers in the Basalt Dust | 30/32 pages; missing [31, 32] |
-| 60 | OSD-772 | 137 Days to Heat | 30/32 pages; missing [31, 32] |
-| 61 | OSD-773 | Roots in Thin Air | 30/32 pages; missing [31, 32] |
-| 62 | OSD-780 | Red-Rich, Blue-Rich, Pick-and-Eat | 30/32 pages; missing [31, 32] |
-| 63 | OSD-855 | The Shadow of Taurus-Littrow: The Apollo 17 Challenge | 30/32 pages; missing [31, 32] |
-| 64 | OSD-856 | The Simulant Threshold: Batch #005 | 30/32 pages; missing [31, 32] |
-| 65 | OSD-877 | The Elemental Ledger: Hadley and Descartes | 30/32 pages; missing [31, 32] |
-| 66 | OSD-883 | Fra Mauro's Breccia: The 21-Day Contact | 30/32 pages; missing [31, 32] |
-| 67 | OSD-895 | The Polar Citadel: 268 Days at Neumayer III | 30/32 pages; missing [31, 32] |
+None.
 
 ## Accessions not in Gemini's 76-study master list (14)
 

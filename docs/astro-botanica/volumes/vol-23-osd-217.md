@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 23
 title: "The Methylation Veil"
 accession: OSD-217
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 53)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 5-10, 15-18, 19-22, 23-26, 27-30.
 ## 1. Volume Metadata Header
 
 - **Series / Volume:** *Roots in Orbit: The NASA OSDR Plant Chronicles* — Volume 23

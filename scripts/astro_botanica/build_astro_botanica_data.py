@@ -296,18 +296,42 @@ def parse_volume_markdown(path: Path) -> dict:
         elif isinstance(hw_b, str):
             hardware = hw_b
 
-    # Parse Pages from Chapter Script while tracking current Act sequentially
+    # Parse Pages from Chapter Script (plus Section 4 Page 31/32 spreads if present) while tracking Act sequentially
     pages = []
-    # Split keeping Act headers and Page headers in sequence
+    combined_script = script_txt
+    if debrief_txt and re.search(r"Pages?\s+3[12]\b", debrief_txt, re.I) and not re.search(r"Pages?\s+31(?:\s*[–—-]\s*32)?[^\n]*\n\s*-\s*\*\*(?:Panel|Left|Right)", script_txt, re.I):
+        combined_script = script_txt + "\n\n" + debrief_txt
+
     token_re = re.compile(
         r"(?:^|\n)(?:"
         r"(?P<act>#{2,4}\s*Act\s+[IVX]+[^\n]*)"
         r"|"
-        r"(?P<page>(?:-\s*)?(?:#{2,4}\s*|\*\*\s*)Pages?\s+\d+(?:[–—-]\d+)?[^\n]*)"
+        r"(?P<page>(?:-\s*)?(?:#{2,4}\s*(?:(?:Left|Right)\s+Spread\s*[\(:—–-]+\s*)?|\*\*?\s*(?:(?:Left|Right)\s+Spread\s*[\(:—–-]+\s*)?)Pages?\s+\d+(?:\s*(?:[–—-]|to|&|and)\s*\d+)?[^\n]*)"
         r")",
         re.I,
     )
-    matches = list(token_re.finditer(script_txt))
+    raw_matches = list(token_re.finditer(combined_script))
+
+    # Filter out umbrella multi-page headers (e.g. "Pages 4-10") when discrete child page headers immediately follow
+    matches = []
+    for idx, m in enumerate(raw_matches):
+        if m.group("page"):
+            span_m = re.search(r"Pages?\s+(\d+)(?:\s*(?:[–—-]|to|&|and)\s*(\d+))?", m.group("page"), re.I)
+            if span_m and span_m.group(2):
+                a, b = int(span_m.group(1)), int(span_m.group(2))
+                if b - a >= 2 and idx + 1 < len(raw_matches) and raw_matches[idx + 1].group("page"):
+                    nxt_m = re.search(r"Pages?\s+(\d+)", raw_matches[idx + 1].group("page"), re.I)
+                    if nxt_m and a <= int(nxt_m.group(1)) <= b:
+                        between = combined_script[m.end():raw_matches[idx + 1].start()].strip()
+                        if len(between) < 120:
+                            continue
+                # Also skip placeholder lines like "**Pages 31-32:** *(See Section 4 below)*" when real Page 31 follows
+                if a == 31 and b == 32 and idx + 1 < len(raw_matches):
+                    between = combined_script[m.start():raw_matches[idx + 1].start()]
+                    if re.search(r"See Section 4|Detailed in Section 4", between, re.I):
+                        continue
+        matches.append(m)
+
     current_act = "Act I — Launch & Environmental Shift"
     current_act_num = 1
 
@@ -325,16 +349,16 @@ def parse_volume_markdown(path: Path) -> dict:
 
         page_head_raw = m.group("page").strip()
         start_pos = m.end()
-        end_pos = matches[idx + 1].start() if idx + 1 < len(matches) else len(script_txt)
-        p_body = script_txt[start_pos:end_pos].strip()
+        end_pos = matches[idx + 1].start() if idx + 1 < len(matches) else len(combined_script)
+        p_body = combined_script[start_pos:end_pos].strip()
 
         # Extract page label & optional inline act/subtitle
         pm = re.match(
-            r"(?:-\s*)?(?:#{2,4}\s*|\*\*\s*)Pages?\s+(\d+(?:[–—-]\d+)?):?(?:\*\*)?:?\s*(.*)$",
+            r"(?:-\s*)?(?:#{2,4}\s*(?:(?:Left|Right)\s+Spread\s*[\(:—–-]+\s*)?|\*\*?\s*(?:(?:Left|Right)\s+Spread\s*[\(:—–-]+\s*)?)Pages?\s+(\d+(?:\s*[–—-]\s*\d+)?)\)?\s*:?(?:\*\*?)?:?\s*(.*)$",
             page_head_raw,
             re.I,
         )
-        p_id = pm.group(1).strip() if pm else str(len(pages) + 1)
+        p_id = re.sub(r"\s+", "", pm.group(1)) if pm else str(len(pages) + 1)
         head_rest = clean_text(pm.group(2)) if pm else ""
 
         # If page prose sits inline right after `- **Page N:** ...`, treat it as p_body

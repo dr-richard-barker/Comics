@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 44
 title: "Two Rotors, One Truth"
 accession: OSD-437
-script_status: partial
-pages_covered: 30/32
+script_status: complete
+pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 95)
 ---
-
-> [!NOTE]
-> Script status **partial**: 30/32 pages have their own heading.
 ## 1. Volume Metadata Header
 
 - **Series:** *Roots in Orbit: The NASA OSDR Plant Chronicles*

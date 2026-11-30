@@ -1744,6 +1744,42 @@
   color: #38bdf8;
 }
 
+.ab-pack-actions {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ab-pack-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: opacity 0.15s ease, transform 0.12s ease;
+}
+
+.ab-pack-btn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.ab-pack-btn.pdf {
+  background: #10b981;
+  color: #052e16;
+}
+
+.ab-pack-btn.html {
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  color: #38bdf8;
+}
+
 @media (max-width: 768px) {
   .ab-reader-toolbar {
     position: relative;

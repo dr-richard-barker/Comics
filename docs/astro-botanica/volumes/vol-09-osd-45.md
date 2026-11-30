@@ -3,14 +3,11 @@ series: "ASTRO-BOTANICA: ZERO-G ROOTS"
 volume: 9
 title: "The Dual-Axis Pendulum"
 accession: OSD-45
-script_status: partial
+script_status: complete
 pages_covered: 32/32
 science_verification: unverified
 source: docs/astro-botanica/source/conversation.md (turn 25)
 ---
-
-> [!NOTE]
-> Script status **partial**: 32/32 pages have their own heading; condensed ranges: 3-8, 9-11, 14-24, 14-16, 17-20, 21-24, 25-30, 25-28.
 ## 1. Volume Metadata Header
 
 - **Volume:** `Vol. 9 — The Dual-Axis Pendulum`
@@ -91,17 +88,39 @@ source: docs/astro-botanica/source/conversation.md (turn 25)
 
 *(Pages 14–24 explore the archival reality of `OSD-45`:)*
 
-- **Page 14–16:** Twelve `.gpr` files (`14286614`–`14286626`) upload to GEO (`GSE39631`, July 2012) and OSDR (`OSD-45`), preserving `log2(Cy5/Cy3)` root ratios across `4d`, `8d`, and `12d`.
+- **Page 14:** Twelve raw `GenePix` `.gpr` files (`14286614`–`14286626`) pass `-100` bad-spot filtering across all `384` CATMA metablocks.
 
-- **Page 17–20:** Yet no peer-reviewed paper is ever linked to `OSD-45` in the repository! The `LOESS`-normalized tables sit intact—an unmined time-series waiting for cross-study comparison against true spaceflight roots (`OSD-7`, `OSD-44`, and later `OSD-120`).
+- **Page 15:** Print-tip `LOESS` intensity normalization and metablock median subtraction balance every dye-swapped `log2(Cy5/Cy3)` ratio.
 
-- **Page 21–24:** Engineers reflect on the **clinostat's paradox**: `10%` sucrose and `100%` hygrometry keep roots hydrated, while horizontal vs. vertical rotation cancels mechanical vibration—yet `1g` is still *present* locally, never truly zeroed like orbit.
+- **Page 16:** In July 2012, Ludivine Soubigou-Taconnat and the URGV team deposit the complete `12`-slide series into `GEO:GSE39631`, later curated by NASA into **`OSD-45`** (`GLDS-45`).
+
+- **Page 17:** Archival twist: unlike flashy shuttle missions, `OSD-45` sits in the open vault with **no linked primary journal article**—a treasure chest of unmined `CATMA` root data!
+
+- **Page 18:** Examining the **`Day 4`** arrays (`GSM973424–GSM973427`): early post-germination `Col-0` roots adjust initial cell-wall and osmotic transcripts as horizontal rotation scrambles statolith settling.
+
+- **Page 19:** Examining the **`Day 8`** arrays (`GSM973428–GSM973431`): emerging lateral roots diverge between the horizontally tumbled `μg` wheel and the vertically spun `1G` wheel.
+
+- **Page 20:** Examining the **`Day 12`** arrays (`GSM973422–423`, `432–433`): mature root networks stabilize on `10%` sucrose media, offering a clean ground benchmark against orbital `OSD-7`, `OSD-44`, and `OSD-120`.
+
+- **Page 21:** Engineers dissect the **clinostat's physical paradox**: rotating a horizontal plate averages the gravity vector over `360°`, yet Earth's `1g` still pulls every statolith in microscopic circles!
+
+- **Page 22:** Pairing the horizontal `μg` wheel with an identical **vertical `1G` rotating wheel** cancels motor vibration and airflow shear—isolating vector randomization cleanly.
+
+- **Page 23:** Rich `MS10` + `10%` sucrose agar at `100%` hygrometry buffers carbon demand across `12` days while highlighting sugar-responsive root remodeling.
+
+- **Page 24:** Open-science triumph: by publishing every raw `.gpr` and normalized table under `DOI: 10.26030/rdt0-yx94`, `OSD-45` turns unpublished bench work into permanent public discovery infrastructure.
 
 ### Page 25–30 (Act III: Fixation & Data Epilogue)
 
 *(Pages 25–30 close the ground-analog arc:)*
 
-- **Page 25–28:** The `4d -> 8d -> 12d` root time-series locks into the Series Bible as the **French CATMA Clinostat Benchmark**, ready for future meta-analyses.
+- **Page 25:** Side-by-side timeline synthesis aligns `Day 4`, `Day 8`, and `Day 12` root profiles—proving developmental age reshapes simulated-microgravity transcripts just as strongly as orbital flight.
+
+- **Page 26:** Six `Cy3/Cy5` dye-swap mirrors (`R1` and `R2`) verify zero residual channel bias across the `CATMA` `A-GEOD-9553` platform.
+
+- **Page 27:** Ground analog pre-screening with matched vertical controls becomes standard protocol before committing experiments to rockets.
+
+- **Page 28:** The `4d -> 8d -> 12d` root time-series locks permanently into the Series Bible as the **French CATMA Clinostat Benchmark**.
 
 - **Page 29:** Foreshadowing **Vol. 10 (`OSD-46`)**—leaving Earth's clinostats behind to enter a brand-new species or orbital hardware!
 

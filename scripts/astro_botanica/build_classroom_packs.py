@@ -247,6 +247,301 @@ def render_arc_pack_html(arc: dict, vols: list[dict]) -> str:
 """
 
 
+def pdf_safe(text: str) -> str:
+    """Normalize Unicode glyphs not in standard PDF Helvetica/Courier fonts and XML-escape."""
+    s = str(text or "")
+    repls = {
+        "—": " - ",
+        "–": "-",
+        "−": "-",
+        "·": "|",
+        "•": "*",
+        "×": "x",
+        "±": "+/-",
+        "≥": ">=",
+        "≤": "<=",
+        "≈": "~",
+        "→": "->",
+        "↔": "<->",
+        "μ": "u",
+        "µ": "u",
+        "κ": "kappa",
+        "α": "alpha",
+        "β": "beta",
+        "γ": "gamma",
+        "°": " deg",
+        "₂": "2",
+        "₃": "3",
+        "₄": "4",
+        "₅": "5",
+        "₆": "6",
+        "₇": "7",
+        "₈": "8",
+        "⁰": "0",
+        "¹": "1",
+        "²": "2",
+        "³": "3",
+        "⁴": "4",
+        "⁵": "5",
+        "⁻": "-",
+        "⁺": "+",
+        "“": '"',
+        "”": '"',
+        "‘": "'",
+        "’": "'",
+    }
+    for k, v in repls.items():
+        s = s.replace(k, v)
+    # Strip emoji / non-latin-1 characters so core PDF fonts render crisply without tofu boxes
+    s = "".join(ch if ord(ch) < 256 else "" for ch in s)
+    return html.escape(s, quote=False)
+
+
+def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
+    """Render a standalone US Letter multi-page Classroom Arc Curriculum Book PDF via ReportLab."""
+    try:
+        from reportlab.lib import colors
+        from reportlab.lib.pagesizes import letter
+        from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+        from reportlab.lib.units import inch
+        from reportlab.platypus import (
+            HRFlowable,
+            KeepTogether,
+            PageBreak,
+            Paragraph,
+            SimpleDocTemplate,
+            Spacer,
+            Table,
+            TableStyle,
+        )
+    except ImportError:
+        return False
+
+    v_start, v_end = arc["range"]
+    total_samples = sum(v.get("sample_count", 0) for v in vols)
+    verified_cnt = sum(1 for v in vols if v.get("osdr_verified") == "live")
+
+    styles = getSampleStyleSheet()
+    st_eyebrow = ParagraphStyle(
+        "Eyebrow",
+        parent=styles["Normal"],
+        fontName="Helvetica-Bold",
+        fontSize=8.5,
+        leading=11,
+        textColor=colors.HexColor("#047857"),
+        spaceAfter=4,
+    )
+    st_title = ParagraphStyle(
+        "ArcTitle",
+        parent=styles["Heading1"],
+        fontName="Helvetica-Bold",
+        fontSize=17,
+        leading=21,
+        textColor=colors.HexColor("#0f172a"),
+        spaceAfter=6,
+    )
+    st_sub = ParagraphStyle(
+        "ArcSub",
+        parent=styles["Normal"],
+        fontName="Helvetica",
+        fontSize=9.5,
+        leading=13.5,
+        textColor=colors.HexColor("#334155"),
+        spaceAfter=6,
+    )
+    st_h2 = ParagraphStyle(
+        "SecH2",
+        parent=styles["Heading2"],
+        fontName="Helvetica-Bold",
+        fontSize=12.5,
+        leading=16,
+        textColor=colors.HexColor("#065f46"),
+        spaceBefore=10,
+        spaceAfter=6,
+    )
+    st_h3 = ParagraphStyle(
+        "VolH3",
+        parent=styles["Heading3"],
+        fontName="Helvetica-Bold",
+        fontSize=10.5,
+        leading=13.5,
+        textColor=colors.HexColor("#0f172a"),
+        spaceBefore=4,
+        spaceAfter=3,
+    )
+    st_body = ParagraphStyle(
+        "BodySm",
+        parent=styles["Normal"],
+        fontName="Helvetica",
+        fontSize=8.6,
+        leading=12,
+        textColor=colors.HexColor("#1e293b"),
+        spaceAfter=3,
+    )
+    st_cell = ParagraphStyle(
+        "CellSm",
+        parent=styles["Normal"],
+        fontName="Helvetica",
+        fontSize=7.8,
+        leading=10.2,
+        textColor=colors.HexColor("#1e293b"),
+    )
+    st_cell_hdr = ParagraphStyle(
+        "CellHdr",
+        parent=styles["Normal"],
+        fontName="Helvetica-Bold",
+        fontSize=7.8,
+        leading=10.2,
+        textColor=colors.HexColor("#0f172a"),
+    )
+
+    story = []
+
+    # Cover Header Card
+    story.append(Paragraph("COSE SCIENCE COMICS | ASTROBOTANICAL GENELAB GRAPHICAL CATALOGUE EDUCATOR PACK", st_eyebrow))
+    story.append(Paragraph(pdf_safe(arc["title"]), st_title))
+    story.append(Paragraph(pdf_safe(arc["summary"]), st_sub))
+    story.append(Paragraph(f"<b>NGSS Alignment:</b> {pdf_safe(arc['ngss'])}", st_body))
+    stats_line = (
+        f"<b>Volumes {v_start:02d}-{v_end:02d}:</b> {len(vols)} Missions &nbsp;&nbsp;|&nbsp;&nbsp; "
+        f"<b>Live NASA OSDR Verified:</b> {verified_cnt}/{len(vols)} &nbsp;&nbsp;|&nbsp;&nbsp; "
+        f"<b>Biological Samples:</b> {total_samples:,} &nbsp;&nbsp;|&nbsp;&nbsp; "
+        f"<b>Levels:</b> K-5, 6-8 &amp; 9-12"
+    )
+    story.append(Paragraph(stats_line, st_body))
+    story.append(Spacer(1, 6))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=colors.HexColor("#10b981"), spaceAfter=8))
+
+    # Roster Table
+    story.append(Paragraph("Arc Mission Roster &amp; NASA OSDR Index", st_h2))
+    roster_data = [[
+        Paragraph("Vol", st_cell_hdr),
+        Paragraph("Accession", st_cell_hdr),
+        Paragraph("Manga Title", st_cell_hdr),
+        Paragraph("World", st_cell_hdr),
+        Paragraph("Hardware", st_cell_hdr),
+        Paragraph("Samples", st_cell_hdr),
+    ]]
+    for v in vols:
+        sc = str(v.get("sample_count") or "-")
+        roster_data.append([
+            Paragraph(f"{v['volume']:02d}", st_cell),
+            Paragraph(pdf_safe(v["accession"]), st_cell),
+            Paragraph(pdf_safe(v["title"]), st_cell),
+            Paragraph(pdf_safe(v["world"]), st_cell),
+            Paragraph(pdf_safe(v["hardware_short"]), st_cell),
+            Paragraph(sc, st_cell),
+        ])
+
+    roster_tbl = Table(roster_data, colWidths=[0.42 * inch, 0.80 * inch, 2.68 * inch, 0.95 * inch, 1.45 * inch, 0.65 * inch], repeatRows=1)
+    roster_tbl.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#ecfdf5")),
+        ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#cbd5e1")),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#f8fafc")]),
+        ("TOPPADDING", (0, 0), (-1, -1), 3),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+    ]))
+    story.append(roster_tbl)
+    story.append(Spacer(1, 10))
+
+    # Per-Volume Study Sheets
+    story.append(Paragraph(f"Verified Mission Study Sheets (Volumes {v_start:02d}-{v_end:02d})", st_h2))
+    quiz_items = []
+    answer_items = []
+
+    for v in vols:
+        vnum = v["volume"]
+        acc = v["accession"]
+        edu = v.get("edu") or {}
+        pubs = v.get("verified_publications") or []
+        pub_str = pdf_safe(pubs[0]["title"]) if pubs else pdf_safe(v.get("publication", "NASA OSDR Archive"))
+        cast_syms = ", ".join(pdf_safe(c["symbol"]) for c in (v.get("molecular_cast") or [])[:5]) or "Spaceflight Regulon"
+        factors_str = ", ".join(pdf_safe(f) for f in (v.get("factors") or [])[:4]) or "Spaceflight vs Ground Control"
+        sc_str = f"n={v.get('sample_count', 0)}" if v.get("sample_count") else "Archive"
+
+        block = [
+            Paragraph(
+                f"Vol. {vnum:02d} ({pdf_safe(acc)}) - {pdf_safe(v['title'])}  "
+                f"<font size=8 color='#047857'>[{pdf_safe(v['world'])} | {pdf_safe(v['hardware_short'])} | {sc_str}]</font>",
+                st_h3,
+            ),
+            Paragraph(
+                f"<b>Organism:</b> <i>{pdf_safe(v['organism_short'])}</i> &nbsp;|&nbsp; "
+                f"<b>Domain:</b> {pdf_safe(v['study_domain'])} &nbsp;|&nbsp; "
+                f"<b>Factors:</b> {factors_str}",
+                st_body,
+            ),
+            Paragraph(
+                f"<b>Key Molecular Cast:</b> {cast_syms} &nbsp;|&nbsp; <b>Reference:</b> {pub_str[:140]}",
+                st_body,
+            ),
+            Paragraph(f"<b>[K-5 Discovery]:</b> {pdf_safe(edu.get('k5_discovery', ''))}", st_body),
+            Paragraph(f"<b>[6-8 Mechanism]:</b> {pdf_safe(edu.get('ms_mechanism', ''))}", st_body),
+            Paragraph(f"<b>[9-12 Methods]:</b> {pdf_safe(edu.get('hs_methods', ''))}", st_body),
+            HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#e2e8f0"), spaceBefore=3, spaceAfter=5),
+        ]
+        story.append(KeepTogether(block))
+
+        qlist = v.get("quiz") or []
+        if qlist:
+            q0 = qlist[0]
+            letters = ["A", "B", "C", "D"]
+            opts_line = " &nbsp;&nbsp; ".join(
+                f"[ ] <b>{letters[i]}.</b> {pdf_safe(opt)}" for i, opt in enumerate(q0["options"])
+            )
+            quiz_items.append(KeepTogether([
+                Paragraph(f"<b>Vol. {vnum:02d} ({pdf_safe(acc)}):</b> {pdf_safe(q0['question'])}", st_body),
+                Paragraph(opts_line, st_body),
+                Spacer(1, 4),
+            ]))
+            ans_idx = q0["answer_index"]
+            answer_items.append(Paragraph(
+                f"<b>Vol. {vnum:02d} ({pdf_safe(acc)}):</b> {letters[ans_idx]} - {pdf_safe(q0['options'][ans_idx])} "
+                f"<font color='#475569'>({pdf_safe(q0['explanation'])})</font>",
+                st_body,
+            ))
+
+    # Printable Student Quiz Worksheet
+    story.append(PageBreak())
+    story.append(Paragraph(f"Student Classroom Assessment Worksheet - {pdf_safe(arc['title'])}", st_h2))
+    story.append(Paragraph(
+        "<b>Student Name:</b> ___________________________________ &nbsp;&nbsp;&nbsp; "
+        "<b>Class / Period:</b> ______________ &nbsp;&nbsp;&nbsp; <b>Date:</b> ____________",
+        st_body,
+    ))
+    story.append(Spacer(1, 6))
+    story.extend(quiz_items)
+
+    # Teacher Answer Key
+    story.append(PageBreak())
+    story.append(Paragraph(f"Teacher Answer Key &amp; Scientific Rationales - {pdf_safe(arc['title'])}", st_h2))
+    story.extend(answer_items)
+
+    footer_title = html.unescape(pdf_safe(arc["title"]))
+
+    def draw_footer(canv, doc_obj):
+        canv.saveState()
+        canv.setFont("Helvetica", 7.5)
+        canv.setFillColor(colors.HexColor("#64748b"))
+        canv.drawString(0.55 * inch, 0.36 * inch, f"AstroBotanical GeneLab Graphical Catalogue | {footer_title}")
+        canv.drawRightString(8.5 * inch - 0.55 * inch, 0.36 * inch, f"Page {doc_obj.page}")
+        canv.restoreState()
+
+    doc = SimpleDocTemplate(
+        str(pdf_path),
+        pagesize=letter,
+        leftMargin=0.55 * inch,
+        rightMargin=0.55 * inch,
+        topMargin=0.52 * inch,
+        bottomMargin=0.56 * inch,
+        title=f"AstroBotanical GeneLab Graphical Catalogue - {arc['title']}",
+        author="CoSE Science Comics / NASA OSDR Educator Portal",
+    )
+    doc.build(story, onFirstPage=draw_footer, onLaterPages=draw_footer)
+    return pdf_path.exists() and pdf_path.stat().st_size > 2000
+
+
 def find_chrome() -> str | None:
     for c in CHROME_CANDIDATES:
         if c and Path(c).exists():
@@ -256,7 +551,7 @@ def find_chrome() -> str | None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--pdf", action="store_true", help="Also render PDF files via local headless Chrome")
+    ap.add_argument("--pdf", action="store_true", help="Also render standalone US Letter PDF books")
     ap.add_argument("--verify", action="store_true", help="Assert all 5 classroom packs exist and are non-empty")
     args = ap.parse_args()
 
@@ -273,24 +568,29 @@ def main() -> int:
         html_path = OUT_DIR / f"{arc['filename']}.html"
         html_path.write_text(render_arc_pack_html(arc, arc_vols), encoding="utf-8")
 
+        pdf_path = OUT_DIR / f"{arc['filename']}.pdf"
         pdf_rel = None
-        if args.pdf and chrome_bin:
-            pdf_path = OUT_DIR / f"{arc['filename']}.pdf"
-            cmd = [
-                chrome_bin,
-                "--headless=new",
-                "--disable-gpu",
-                "--no-sandbox",
-                f"--print-to-pdf={pdf_path}",
-                "--no-pdf-header-footer",
-                html_path.resolve().as_uri(),
-            ]
-            try:
-                res = subprocess.run(cmd, capture_output=True, text=True, timeout=45)
-                if res.returncode == 0 and pdf_path.exists() and pdf_path.stat().st_size > 1000:
-                    pdf_rel = str(pdf_path.relative_to(ROOT)).replace("\\", "/")
-            except Exception as e:
-                print(f"  [WARN] Headless PDF skipped for {arc['id']}: {e}", file=sys.stderr)
+        if args.pdf:
+            if render_arc_pack_pdf(arc, arc_vols, pdf_path):
+                pdf_rel = str(pdf_path.relative_to(ROOT)).replace("\\", "/")
+            elif chrome_bin:
+                cmd = [
+                    chrome_bin,
+                    "--headless=new",
+                    "--disable-gpu",
+                    "--no-sandbox",
+                    f"--print-to-pdf={pdf_path}",
+                    "--no-pdf-header-footer",
+                    html_path.resolve().as_uri(),
+                ]
+                try:
+                    res = subprocess.run(cmd, capture_output=True, text=True, timeout=45)
+                    if res.returncode == 0 and pdf_path.exists() and pdf_path.stat().st_size > 1000:
+                        pdf_rel = str(pdf_path.relative_to(ROOT)).replace("\\", "/")
+                except Exception as e:
+                    print(f"  [WARN] Headless PDF skipped for {arc['id']}: {e}", file=sys.stderr)
+        elif pdf_path.exists() and pdf_path.stat().st_size > 2000:
+            pdf_rel = str(pdf_path.relative_to(ROOT)).replace("\\", "/")
 
         rec = {
             "id": arc["id"],
@@ -313,8 +613,11 @@ def main() -> int:
         assert len(manifest) == 5, f"Expected 5 arc packs, got {len(manifest)}"
         for m in manifest:
             hp = ROOT / m["html_path"]
-            assert hp.exists() and hp.stat().st_size > 2000, f"Invalid pack: {hp}"
-        print("VERIFICATION PASSED: All 5 Classroom Arc Curriculum Packs are valid and print-ready.")
+            assert hp.exists() and hp.stat().st_size > 2000, f"Invalid HTML pack: {hp}"
+            if m.get("pdf_path"):
+                pp = ROOT / m["pdf_path"]
+                assert pp.exists() and pp.stat().st_size > 2000, f"Invalid PDF pack: {pp}"
+        print("VERIFICATION PASSED: All 5 Classroom Arc Curriculum Packs (HTML + PDF) are valid and print-ready.")
     return 0
 
 
