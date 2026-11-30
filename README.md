@@ -1,12 +1,41 @@
-# 🚀 CoSE Science Comics: The Space Biology Chronicles & K–12 Anthology
+# 🚀 CoSE Science Comics: AstroBotanical GeneLab Graphical Catalogue, The CoSE Chronicles & K–12 Anthology
 
-An interactive, educational graphic novel portal and GitHub Pages showcase featuring **10 Flagship Marvel- & Manga-Styled Graphic Novels** (*The CoSE Chronicles*) alongside the complete **114-issue open-source research archive** across **Dr. Richard J. Barker's** Collaborative Science Environment ([CoSE](https://cosecloud.com)) and GitHub portfolio (`@dr-richard-barker`).
+An interactive, zero-CORS educational graphic novel portal and GitHub Pages showcase uniting **three illustrated open-science collections** across **Dr. Richard J. Barker's** Collaborative Science Environment ([CoSE](https://cosecloud.com)) and the **NASA Open Science Data Repository (OSDR)**:
+
+1. **🌱 AstroBotanical GeneLab Graphical Catalogue (90 Volumes · `2,713` Multi-Layout Pages)** — A complete 90-volume seinen & sci-fi graphic novel series adapting **100% of NASA OSDR plant space biology (`OSD-7` through `OSD-971`)**, verified against the live NASA OSDR REST API (**88/90 live API + 2 international archive studies · `3,787` biological samples · `274` indexed molecular actors · `0` organism/publication audit flags**).
+2. **⚡ The CoSE Chronicles (10 Flagship Graphic Novels · `70/70` AI-Illustrated WebP Plates)** — Ten 3-act Marvel- and Manga-styled graphic novels synthesizing breakthroughs across the ISS, the Moon, and Earth, pre-compiled into 30 multi-grade US Letter comic PDFs and 30 saddle-stitch booklets.
+3. **📚 Open-Source Research Comic Archive (114 Issues · 8 Thematic Series)** — 114 5-panel K–12 science comics with equations, mini-plots, and direct launchers to live CoSE simulators and GitHub repositories.
 
 ---
 
-## ⚡ NEW: The CoSE Chronicles — 10 Flagship Graphic Novels
+## 🌱 AstroBotanical GeneLab Graphical Catalogue (90 NASA OSDR Volumes)
 
-Synthesizing the biggest discoveries across all 114 projects into ten 3-act illustrated adventures across **the ISS, the Moon, and Earth**, told from the perspectives of **Astronauts**, **Phytonauts** (spacefaring plants & fungi), and **Mission Control Scientists**:
+Every volume (`Vol. 01` – `Vol. 90`) features a complete **32-page script (`status={'complete': 90}`, `0` partial, `0` condensed)** rendered through the **`v3` Hybrid Flagship + Multi-Layout Comic Engine**:
+
+- **Dynamic Multi-Layout Interior Spreads (`1400 × 788`)**:
+  - **🎨 AI-Illustrated Widescreen Splash Plates (`assets/astro_botanica/pages/`)**: Full-bleed `16:9` raster plates on tentpole splashes (`Vol. 01` P1 & P29–30, `Vols. 45, 51, 68, 74, 79` P1, extensible via `--ingest-pages`), paired with **14 AI-illustrated `900 × 1200` Tankōbon covers** (`Vols. 01, 05, 10, 18, 25, 34, 42, 50, 58, 66, 74, 78, 86, 90`) and 76 bespoke Vector Studio covers.
+  - **🗾 5 Dynamic Layout Modes & 14 Bespoke Scene Archetypes**: Consecutive pages vary dynamically across `splash`, `split-2`, `manga-3-wide`, `manga-3-tall`, and `infographic` layouts (`0` identical adjacent spreads across all `2,713` pages), depicting astronauts executing KFT fixation, parabolic jets, EMCS dual-rotor centrifuges, Apollo lunar regolith horizons, bisulfite `5mC` methylomes, `SOG1` DNA repair shields, narrowband LED chambers, and volcano plots.
+  - **💬 Role-Colored Lettering, Science Data HUD & Storyboard Strip**: Speaker-role color-coded balloons (`scientist`, `astronaut`, `gene`, `plant`), rotated comic SFX stamps, page-specific `🔬 Science Data HUD` equations/factors, and a `🎬 Storyboard Choreography` strip—plus `📸 HD PNG` (`1400 × 960`) and `🖨️ Classroom Tankōbon Booklet` export.
+- **🧬 Cross-Mission Gene Tracker, Adaptive K–12 Guides & Mastery Quizzes**:
+  - Click any of the **274 indexed molecular actors** (`HY5`, `SOG1`, `MET1`, `RAD51`, `DREB2A`, `TCH4`, `HSP101`, etc.) to trace differential expression across missions, switch instantly between **🌱 K–5**, **🔬 6–8**, and **🚀 9–12 + Researcher** briefings, toggle procedural **🔊 Web Audio** habitat ambience, and earn Mastery Badges.
+
+### 📚 Printable Classroom Arc Curriculum Packs (HTML + US Letter PDF)
+
+All 90 volumes are organized into **5 standalone Classroom Arc Curriculum Books** (`docs/astro-botanica/classroom_packs/`), each containing an Arc Mission Roster, verified NASA OSDR Study Sheets, K–5 / 6–8 / 9–12 Educator Guides, Student Lab-Check Worksheets, and a Teacher Answer Key:
+
+| Arc | Coverage | Standalone US Letter PDF | Printable HTML |
+| :---: | :--- | :---: | :---: |
+| **Arc I** | **Foundations of Zero-G Botany** (`Vols. 01–15`) | [Download PDF](docs/astro-botanica/classroom_packs/AstroBotanica_Arc1_Foundations_Vols01-15.pdf) | [Open HTML](docs/astro-botanica/classroom_packs/AstroBotanica_Arc1_Foundations_Vols01-15.html) |
+| **Arc II** | **Deep Space Agriculture & Crop Systems** (`Vols. 16–35`) | [Download PDF](docs/astro-botanica/classroom_packs/AstroBotanica_Arc2_DeepSpaceAg_Vols16-35.pdf) | [Open HTML](docs/astro-botanica/classroom_packs/AstroBotanica_Arc2_DeepSpaceAg_Vols16-35.html) |
+| **Arc III** | **Multi-Omics, Regolith & Radiation** (`Vols. 36–50`) | [Download PDF](docs/astro-botanica/classroom_packs/AstroBotanica_Arc3_MultiOmics_Vols36-50.pdf) | [Open HTML](docs/astro-botanica/classroom_packs/AstroBotanica_Arc3_MultiOmics_Vols36-50.html) |
+| **Arc IV** | **Frontier Chambers & Polyamine Defense** (`Vols. 51–68`) | [Download PDF](docs/astro-botanica/classroom_packs/AstroBotanica_Arc4_Frontier_Vols51-68.pdf) | [Open HTML](docs/astro-botanica/classroom_packs/AstroBotanica_Arc4_Frontier_Vols51-68.html) |
+| **Arc V** | **Special Chronicles: Epigenomes & Wheat** (`Vols. 69–90`) | [Download PDF](docs/astro-botanica/classroom_packs/AstroBotanica_Arc5_SpecialChronicles_Vols69-90.pdf) | [Open HTML](docs/astro-botanica/classroom_packs/AstroBotanica_Arc5_SpecialChronicles_Vols69-90.html) |
+
+---
+
+## ⚡ The CoSE Chronicles — 10 Flagship Graphic Novels (`70/70` AI Plates)
+
+Synthesizing the biggest discoveries across all 114 CoSE projects into ten 3-act illustrated adventures across **the ISS, the Moon, and Earth**, told from the perspectives of **Astronauts**, **Phytonauts** (spacefaring plants & fungi), and **Mission Control Scientists**:
 
 | Vol. | Title | Worlds | Perspective | Art Style |
 | :---: | :--- | :--- | :--- | :--- |
@@ -21,20 +50,17 @@ Synthesizing the biggest discoveries across all 114 projects into ten 3-act illu
 | **09** | **MISSION CONTROL EVERYWHERE**: *The Citizen-Scientist Uprising* | Earth · ISS | Mission Control | Modern Marvel Pop-Art (*Spider-Verse* Energy) |
 | **10** | **THE CLOSED-LOOP FRONTIER**: *Architects of Artemis City* | Earth · ISS · Moon | Astronaut · Phytonaut · Mission Control | Marvel Cinematic Crossover Event |
 
-- **3-Layer Interactive Reader**: Toggle **💬 Story Lettering** (synced live to K–5 / 6–8 / 9–12), **🔬 Science Data HUD** (governing equations, OSDR datasets, live simulator links), **🎨 Clean Art Mode**, **🎬 Cinema vs. 📜 Webtoon Scroll**, **📸 HD PNG** downloads, **📥 Direct 8.5"×11" Print PDF & Booklet Downloads**, and the **🎬 Director's Script & Storyboard** modal.
-- **Full Story Bible & Scripts**: See [docs/STORY_BIBLE.md](docs/STORY_BIBLE.md).
+- **Full Story Bible & Scripts**: See [docs/STORY_BIBLE.md](docs/STORY_BIBLE.md) and [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ---
 
 ## 🖨️ Print-Ready 8.5" × 11" Comic Books, Folded Booklets & Teacher Map
 
-Every completed volume is pre-compiled into publication-grade **8-page US Letter Portrait (`8.5" × 11"`) 2-Tier Comic Book PDFs** (alternating duplex binding gutters, full vertical cover, inside mission briefing, 2 stacked comic beats/page with Science Data HUDs, 6-equation Science Lab, clickable Open-Source Repository Directory, and Collectible Back Cover) in **3 reading levels** (`K–5`, `6–8`, and `9–12 + Teacher`), plus **2-sheet fold-and-staple booklets**!
+Every volume of *The CoSE Chronicles* is pre-compiled into publication-grade **8-page US Letter Portrait (`8.5" × 11"`) Comic Book PDFs** in **3 reading levels** (`K–5`, `6–8`, and `9–12 + Teacher`), plus **2-sheet fold-and-staple booklets**:
 
 - **📋 1-Page Teacher NGSS Curriculum Map**: [`exports/pdf/CoSE_Chronicles_Teacher_NGSS_Curriculum_Map.pdf`](exports/pdf/CoSE_Chronicles_Teacher_NGSS_Curriculum_Map.pdf)
 - **🎭 1-Page Cast & 16-Term Space Biology Glossary Wall Poster**: [`exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf`](exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf)
-- **📝 10-Page Printable Student Lab Worksheet Pack**: [`exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf`](exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf) (1 photocopy-ready NGSS investigation lab sheet per volume)
-- **📚 Standard 8.5" × 11" Comic PDFs** (`exports/pdf/`): Print 8 portrait pages double-sided (**Flip on Long Edge**) at 100% scale; staple along the left gutter.
-- **📖 2-Sheet Fold-and-Staple Mini-Comics** (`exports/pdf/booklets/*_Booklet_11x8.5.pdf`): Print 4 landscape pages double-sided (**Flip on Short Edge** — `[8|1]`, `[2|7]`, `[6|3]`, `[4|5]`), fold in half, and staple twice down the spine!
+- **📝 10-Page Printable Student Lab Worksheet Pack**: [`exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf`](exports/pdf/CoSE_Chronicles_Student_Lab_Worksheets.pdf)
 
 | Vol. | Title | K–5 Explorer | 6–8 Investigator | 9–12+ Teacher |
 | :---: | :--- | :---: | :---: | :---: |
@@ -49,103 +75,32 @@ Every completed volume is pre-compiled into publication-grade **8-page US Letter
 | **09** | **Mission Control Everywhere** | [PDF](exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol09_Mission_Control_Everywhere_9-12_Teacher_Booklet_11x8.5.pdf) |
 | **10** | **The Closed-Loop Frontier** | [PDF](exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_K-5.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_K-5_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_6-8.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_6-8_Booklet_11x8.5.pdf) | [PDF](exports/pdf/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_9-12_Teacher.pdf) · [Booklet](exports/pdf/booklets/CoSE_Chronicles_Vol10_The_Closed_Loop_Frontier_9-12_Teacher_Booklet_11x8.5.pdf) |
 
-To regenerate all print PDFs, saddle-stitch booklets, and the Teacher NGSS Map locally:
+---
+
+## 🌌 3-Ring Concept Constellation & 114-Issue Research Archive
+
+- **3-Ring Concept Constellation (`js/constellation.js`)**: Interactive HTML5 Canvas radial graph connecting **16 Core Scientific Concepts**, all **90 AstroBotanical OSDR Volumes**, and all **114 Open-Source Research Comics**.
+- **8 Research Archive Series**: Gas Transport & CFD (12), Spaceflight Multi-Omics (17), Radiation & Magnetobiology (12), Seeds, Roots & Signaling (13), Regolith, Fungi & BLSS (13), Astronaut Health & Food (9), Open Phenomics & AI Tools (21), and Serious Simulations & Games (17).
+
+---
+
+## 🛠️ Verification & Local Preview
+
+Run the full 7-suite verification pipeline across all 90 OSDR volumes, 10 flagship graphic novels, 114 research issues, WebP manifests, and PDF classroom packs:
 
 ```bash
-python3 scripts/export_novels_pdf.py --level k5 --only-complete --booklet
-python3 scripts/export_novels_pdf.py --level ms --only-complete --booklet
-python3 scripts/export_novels_pdf.py --level hs --only-complete --booklet
-python3 scripts/export_curriculum_map_pdf.py
-python3 scripts/export_cast_glossary_poster_pdf.py
-python3 scripts/export_student_worksheets_pdf.py
+python3 scripts/optimize_astro_botanica_assets.py --verify
+python3 scripts/astro_botanica/split_volumes.py --verify
+python3 scripts/astro_botanica/build_astro_botanica_data.py --verify
+python3 scripts/astro_botanica/verify_osdr_ground_truth.py --audit
+python3 scripts/astro_botanica/build_classroom_packs.py --pdf --verify
 python3 scripts/build_graphic_novels.py --verify
-```
-
----
-
-## ✨ Full Anthology & Archive Features
-
-1. **114 Complete 5-Panel Comic Issues Across 8 Thematic Series & Art Styles**:
-   - **Series 1 — Invisible Winds: Gas Transport & Spaceflight Biophysics** (*Retro NASA Blueprint & Airflow Manga* · 12 issues)
-   - **Series 2 — Code of the Cosmos: Spaceflight Multi-Omics & Epigenetic Decoders** (*Neon Cyber-Genomics & Hologram Noir* · 17 issues)
-   - **Series 3 — Shields of the Solar System: Radiation, Magnetobiology & Quantum Spin** (*Silver-Age Cosmic Sci-Fi & Jack Kirby Energy* · 12 issues)
-   - **Series 4 — Roots in Orbit: Seeds, Signaling Waves & Space Crop Physiology** (*Botanical Watercolor & Studio Ghibli Storybook* · 13 issues)
-   - **Series 5 — From Dust to Life: Regolith, Mycoponics & Closed-Loop Ecosystems** (*Solarpunk Graphic Novel & Terracotta Woodcut* · 13 issues)
-   - **Series 6 — Crew Vital: Astronaut Health, Biomarkers & Space Nutrition** (*Dynamic Bio-Action & Medical Anatomy Infographic* · 9 issues)
-   - **Series 7 — Science for Everyone: Open Phenomics, AI Vision & Classroom Tools** (*Maker-Zine Risograph & Pop-Art Lab Notebook* · 21 issues)
-   - **Series 8 — Play to Discover: Serious Simulations, Space Arcade & Citizen Science** (*16-Bit Isometric Pixel-Comic & Maxis Retro-Futurism* · 17 issues)
-
-2. **Recurring CoSE Space Lab Cast**:
-   - **Dr. Richard ("Doc B")** — Space Systems Biologist & Mission Guide
-   - **Sprout** — *Arabidopsis thaliana* Spaceflight Model Seedling
-   - **Myco** — Cosmic Mycelium & Bio-Architect
-   - **Statolith** — Cellular Gravity Compass (Amyloplast Starch Crystal)
-   - **Pixel** — Holographic AI Multi-Omics & Physics Decoder Droid
-   - **Commander Astra** — Astronaut Physiologist & Space Farmer
-
-3. **Instant Multi-Grade Reading Toggle**:
-   - **🌱 Elementary (Grades K–5 Explorer)**: Wonder-driven analogies, lively character dialogue, and foundational ideas.
-   - **🔬 Middle School (Grades 6–8 Investigator)**: Cause-and-effect mechanisms and systems thinking aligned with NGSS middle school standards.
-   - **🚀 High School & Educator (Grades 9–12 + Teacher Guide)**: Quantitative methods, equations, gene/OSDR dataset IDs, and classroom investigation protocols.
-
-4. **Inspirational Take-Home Banner & Live Tool Launchers**:
-   - Every comic ends with an uplifting K–12 take-home message, a 5-minute hands-on activity, and one-click buttons to **Launch the Live Web App** and **View the Open-Source GitHub Repo**.
-
-5. **Interactive Concept Constellation Graph**:
-   - Force-directed radial constellation showing how **16 Core Scientific Concepts** (`#Microgravity`, `#BoundaryLayer`, `#Photorespiration`, `#Gravitropism`, `#CosmicRadiation`, `#Magnetobiology`, `#MultiOmics`, `#DigitalTwins`, `#Epigenetics`, `#CellSignaling`, `#Mycoponics`, `#Regolith`, `#ClosedLoop`, `#AstronautHealth`, `#OpenPhenomics`, `#SeriousGames`) connect every project across the portfolio.
-
-6. **Classroom Poster / Zine Print Mode**:
-   - Click **🖨️ Print Classroom Poster** inside any comic issue to print or save a clean PDF handout for classroom walls or lab notebooks.
-
----
-
-## 📂 Repository Structure
-
-```text
-Comics/
-├── index.html                  # Main GitHub Pages Anthology Portal (Newsstand, Reader, Constellation, Educator Hub)
-├── css/
-│   └── comics.css              # Multi-style comic typography, 5-panel grid, speech bubbles, and print-to-poster rules
-├── js/
-│   ├── svg-art-engine.js       # Bespoke SVG character rigs, 8 art style backdrops, and 22 scientific scene compositors
-│   ├── constellation.js        # Interactive HTML5 Canvas Concept Constellation Explorer
-│   └── comic-reader.js         # Newsstand filters, grade-level toggle, deep-linking, and issue reader
-├── data/
-│   ├── concepts.json           # Cast members, 8 series definitions, and 16 NGSS-aligned connecting concepts
-│   ├── comics_catalog.json     # Generated 114-issue multi-grade comic catalog (JSON)
-│   └── comics_catalog.js       # Generated zero-CORS JavaScript bundle (window.COSE_COMICS_DATA)
-├── scripts/
-│   └── build_comics_data.py    # Deterministic builder & schema validator for all 114 comic issues
-└── README.md
-```
-
----
-
-## 🛠️ Local Preview & Rebuilding the Catalog
-
-To rebuild and validate both the **10 Flagship Graphic Novels** and the **114-issue Research Archive**:
-
-```bash
 python3 scripts/build_comics_data.py --verify
-python3 scripts/build_graphic_novels.py --verify
 ```
 
 To preview locally:
 
 ```bash
-python3 -m http.server 8765
+python3 -m http.server 8888
 ```
-Then open **[http://localhost:8765](http://localhost:8765)** (or open `index.html` directly in any browser—`data/comics_catalog.js` works offline without CORS issues!).
-
----
-
-## 🌐 Deploying to GitHub Pages & Linking into `sites.js`
-
-1. Initialize and push this repository to `https://github.com/dr-richard-barker/Comics` (or `cose-science-comics`) and enable **GitHub Pages** from `main` branch root (`/`).
-2. To add **CoSE Science Comics** to the shared CoSE site registry (`sites.js`), drop this entry into the `"Documentation & Education Hubs"` (or `"Featured"`) group in `sites.js`:
-
-```javascript
-{ id:"Comics", emoji:"📚", title:"CoSE Science Comics Anthology",
-  desc:"114 illustrated K–12 science comics across 8 art styles connecting every CoSE research project, with an interactive Concept Constellation and K–5 / 6–8 / 9–12 toggle",
-  url:"https://dr-richard-barker.github.io/Comics/" },
-```
+Then open **[http://localhost:8888](http://localhost:8888)** (or open `index.html` directly via `file:///`—all catalog bundles load without CORS).
