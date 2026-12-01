@@ -198,5 +198,13 @@
     "bytes": 191382,
     "kb": 186.9,
     "has_raster": true
+  },
+  "15": {
+    "path": "assets/astro_botanica/covers/vol-15.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 167826,
+    "kb": 163.9,
+    "has_raster": true
   }
 }
