@@ -69,7 +69,7 @@ def build_cover_prompt(vol: dict) -> str:
         f"colorful modern Marvel meets Makoto Yukimura / Planetes cosmic comic book art, crisp black sumi-ink linework, "
         f"cel-shaded dramatic lighting. Scene ({acc}, {domain}): {world_scene}, an expressive space biologist astronaut "
         f"tends vibrant {org} specimens flourishing inside {hw} while weightless roots and leaves radiate a {mol_note}. "
-        f"Leave darker clean negative space along the top 18% and bottom 12% for HTML cover masthead overlays. "
+        f"Full-bleed edge-to-edge 3:4 portrait artwork filling 100% of the canvas with ZERO black letterbox bars, borders, or margins, using natural deep atmospheric space/shadow depth near the top and bottom edges. "
         f"STRICTLY NO TEXT, NO WORDS, NO LETTERS, NO NUMBERS, NO LOGOS, NO WATERMARKS anywhere in the image."
     )
 
