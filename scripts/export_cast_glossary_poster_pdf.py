@@ -9,13 +9,16 @@ Output:
 """
 from __future__ import annotations
 
+import io
 import json
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
+from PIL import Image, ImageOps
 from reportlab.lib.colors import Color
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
@@ -153,18 +156,36 @@ def build_cast_glossary_poster() -> Path:
             c.setFillColor(hex_color(col))
             c.rect(cx, y - cast_h, 4.5, cast_h, fill=1, stroke=0)
 
-            # Circular vector character badge
-            badge_r = 14.0
+            # Circular character portrait (auto-embeds assets/cast/{id}.webp if present, else vector monogram)
+            badge_r = 15.0
             bx = cx + 23.0
-            by = y - 20.0
-            c.setFillColor(hex_color(col))
-            c.circle(bx, by, badge_r, fill=1, stroke=0)
-            c.setStrokeColor(hex_color("#0F172A"))
-            c.setLineWidth(1.1)
-            c.circle(bx, by, badge_r, fill=0, stroke=1)
-            c.setFillColor(hex_color("#FFFFFF"))
-            c.setFont("SansBlack", 9.6)
-            c.drawCentredString(bx, by - 3.4, CAST_BADGES.get(ch["id"], ch["name"][:2].upper()))
+            by = y - 20.5
+            portrait_path = ROOT / "assets" / "cast" / f"{ch['id'].lower()}.webp"
+            if portrait_path.exists():
+                with Image.open(portrait_path) as pim:
+                    pim = ImageOps.fit(pim.convert("RGB"), (240, 240), method=Image.Resampling.LANCZOS)
+                    pbuf = io.BytesIO()
+                    pim.save(pbuf, format="JPEG", quality=90, optimize=True)
+                    pbuf.seek(0)
+                c.saveState()
+                clip = c.beginPath()
+                clip.circle(bx, by, badge_r)
+                c.clipPath(clip, stroke=0, fill=0)
+                c.setFillColor(hex_color("#FFFFFF", 1.0))
+                c.drawImage(ImageReader(pbuf), bx - badge_r, by - badge_r, width=badge_r * 2, height=badge_r * 2)
+                c.restoreState()
+                c.setStrokeColor(hex_color(col))
+                c.setLineWidth(1.8)
+                c.circle(bx, by, badge_r, fill=0, stroke=1)
+            else:
+                c.setFillColor(hex_color(col))
+                c.circle(bx, by, badge_r, fill=1, stroke=0)
+                c.setStrokeColor(hex_color("#0F172A"))
+                c.setLineWidth(1.1)
+                c.circle(bx, by, badge_r, fill=0, stroke=1)
+                c.setFillColor(hex_color("#FFFFFF"))
+                c.setFont("SansBlack", 9.6)
+                c.drawCentredString(bx, by - 3.4, CAST_BADGES.get(ch["id"], ch["name"][:2].upper()))
 
             # Name + Role + Species
             tx = cx + 42.0
