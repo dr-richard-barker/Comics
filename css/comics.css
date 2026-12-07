@@ -1439,8 +1439,67 @@ body {
   background: var(--bg-surface);
   border: 1.5px solid var(--border-line);
   border-radius: var(--radius-lg);
-  padding: 14px;
+  padding: 12px;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 14px 36px rgba(2, 6, 23, 0.24);
+}
+
+#constellation-canvas {
+  display: block;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--border-line) 75%, #38bdf8 25%);
+}
+
+.constellation-hud-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.chud-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chud-btn {
+  appearance: none;
+  background: var(--bg-card);
+  color: var(--fg-secondary);
+  border: 1.5px solid var(--border-line);
+  border-radius: 99px;
+  padding: 4px 10px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.12s ease;
+}
+
+.chud-btn:hover {
+  border-color: var(--cose-cyan);
+  color: var(--fg-primary);
+  transform: translateY(-1px);
+}
+
+.chud-btn.active {
+  background: color-mix(in srgb, var(--cose-teal) 24%, var(--bg-card));
+  border-color: var(--cose-cyan);
+  color: var(--fg-primary);
+}
+
+.chud-btn.chud-export {
+  border-color: #f59e0b;
+  color: var(--fg-primary);
+}
+
+.chud-btn.chud-export:hover {
+  background: #f59e0b;
+  color: #09090b;
 }
 
 .constellation-pills-bar {
@@ -1462,11 +1521,14 @@ body {
   font-size: 0.76rem;
   font-weight: 700;
   cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, transform 0.12s ease;
 }
 
-.constellation-pill:hover {
+.constellation-pill:hover,
+.constellation-pill.active {
   background: var(--c-color);
   color: #ffffff;
+  transform: translateY(-1px);
 }
 
 .cp-count {
@@ -1481,8 +1543,118 @@ body {
   border: 1.5px solid var(--border-line);
   border-radius: var(--radius-lg);
   padding: 18px;
-  max-height: 640px;
+  max-height: 740px;
   overflow-y: auto;
+}
+
+.celestial-empty {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.celestial-orb-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, rgba(2, 132, 199, 0.22), rgba(251, 191, 36, 0.22));
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  color: var(--cose-cyan);
+}
+
+.inspector-tips-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.itip {
+  padding: 10px;
+  border-radius: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-line);
+  font-size: 0.76rem;
+}
+
+.itip strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--fg-primary);
+}
+
+.itip span {
+  color: var(--fg-muted);
+  line-height: 1.38;
+}
+
+.inspector-hero-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.inspector-cover-thumb {
+  width: 78px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid var(--border-line);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.32);
+  flex-shrink: 0;
+}
+
+.inspector-novel-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.inspector-novel-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: var(--bg-card);
+  border: 1.5px solid color-mix(in srgb, var(--border-line) 55%, var(--nv-col, #fbbf24) 45%);
+  color: var(--fg-primary);
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.inspector-novel-card:hover {
+  transform: translateX(3px);
+  border-color: var(--nv-col, #fbbf24);
+}
+
+.inspector-novel-card img {
+  width: 36px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  flex-shrink: 0;
+}
+
+.inspector-novel-card strong {
+  display: block;
+  font-size: 0.8rem;
+  line-height: 1.25;
+}
+
+.inspector-novel-card span {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--fg-muted);
 }
 
 .inspector-header {
