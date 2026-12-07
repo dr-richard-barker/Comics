@@ -15,7 +15,8 @@ window.COSE_COMICS_DATA = {
       "catchphrase": "Nature already wrote the playbook—our job is to learn how to read it in zero-G!",
       "bio_k5": "The friendly space plant scientist who helps seedlings, mushrooms, and astronauts thrive on the Moon and Mars!",
       "bio_ms": "Director of the Collaborative Science Environment (CoSE) and Chair of the NASA GeneLab Plant Analysis Working Group.",
-      "bio_hs": "Principal Investigator integrating spaceflight multi-omics, computational fluid dynamics (CFD), mycoponics, and serious games for bioregenerative life support."
+      "bio_hs": "Principal Investigator integrating spaceflight multi-omics, computational fluid dynamics (CFD), mycoponics, and serious games for bioregenerative life support.",
+      "portrait_webp": "assets/cast/doc-b.webp"
     },
     {
       "id": "sprout",
@@ -27,7 +28,8 @@ window.COSE_COMICS_DATA = {
       "catchphrase": "No gravity? Stagnant air? Cosmic rays? Watch my genes adapt!",
       "bio_k5": "A brave little green sprout who flew to the International Space Station to show us how plants grow among the stars.",
       "bio_ms": "The world's favorite model plant! Because its entire genome is mapped, Sprout reveals how roots, leaves, and cells sense space.",
-      "bio_hs": "Arabidopsis thaliana ecotype Col-0/WS—the flagship model organism across NASA OSDR transcriptomic, proteomic, and epigenomic flight studies."
+      "bio_hs": "Arabidopsis thaliana ecotype Col-0/WS—the flagship model organism across NASA OSDR transcriptomic, proteomic, and epigenomic flight studies.",
+      "portrait_webp": "assets/cast/sprout.webp"
     },
     {
       "id": "myco",
@@ -39,7 +41,8 @@ window.COSE_COMICS_DATA = {
       "catchphrase": "Give me lunar dust and crop scraps, and I'll build you a living habitat!",
       "bio_k5": "A glowing underground web of friendly fungal threads that recycles waste and glues Moon dust into strong bricks.",
       "bio_ms": "Fungal mycelium connects ecosystems, unlocks minerals from crushed rock, and manufactures medicines and food in closed habitats.",
-      "bio_hs": "Filamentous fungi engineered for solid-state fermentation, mycoponic nutrient mobilization, regolith biocomposites, and biosynthetic gene cluster (BGC) discovery."
+      "bio_hs": "Filamentous fungi engineered for solid-state fermentation, mycoponic nutrient mobilization, regolith biocomposites, and biosynthetic gene cluster (BGC) discovery.",
+      "portrait_webp": "assets/cast/myco.webp"
     },
     {
       "id": "statolith",
@@ -51,7 +54,8 @@ window.COSE_COMICS_DATA = {
       "catchphrase": "On Earth I sink to point 'DOWN'—in orbit I float and party!",
       "bio_k5": "A tiny heavy starch pebble inside root tip cells that rolls downhill so roots know which way to dig.",
       "bio_ms": "Dense starch-filled plastids inside columella cells that sediment under gravity to trigger auxin hormone redistribution.",
-      "bio_hs": "Columella amyloplasts governed by Stokes sedimentation, Brownian motion, and actin-cytoskeletal mechanics across fractional gravity (0g, 0.166g, 0.38g, 1g)."
+      "bio_hs": "Columella amyloplasts governed by Stokes sedimentation, Brownian motion, and actin-cytoskeletal mechanics across fractional gravity (0g, 0.166g, 0.38g, 1g).",
+      "portrait_webp": "assets/cast/statolith.webp"
     },
     {
       "id": "pixel",
@@ -63,7 +67,8 @@ window.COSE_COMICS_DATA = {
       "catchphrase": "Beep-boop! Turning 10 billion data points into one clear picture!",
       "bio_k5": "A super-smart hologram helper who reads plant DNA messages and draws 3D maps of invisible air currents.",
       "bio_ms": "An AI engine that combines computer vision, fluid physics simulators, and NASA gene databases right in your web browser.",
-      "bio_hs": "Embodies CoSE's open-source machine learning stack: CVAE autoencoders, Lattice-Boltzmann CFD, TabPFN, Cellpose segmentation, and NASA-IBM foundation models."
+      "bio_hs": "Embodies CoSE's open-source machine learning stack: CVAE autoencoders, Lattice-Boltzmann CFD, TabPFN, Cellpose segmentation, and NASA-IBM foundation models.",
+      "portrait_webp": "assets/cast/pixel.webp"
     },
     {
       "id": "astra",
@@ -75,7 +80,8 @@ window.COSE_COMICS_DATA = {
       "catchphrase": "Healthy plants keep astronauts strong—and healthy astronauts keep the mission alive!",
       "bio_k5": "An astronaut gardener growing fresh space tomatoes and testing how to keep muscles and bones strong in zero gravity.",
       "bio_ms": "Monitors crew biomarkers, harvests VEGGIE salad crops, and tests how space food protects the human body on long voyages.",
-      "bio_hs": "Translates cross-species OSDR & JAXA cell-free RNA signatures, LINCS L1000 drug-gene reversals, and mineral bioavailability into crew health countermeasures."
+      "bio_hs": "Translates cross-species OSDR & JAXA cell-free RNA signatures, LINCS L1000 drug-gene reversals, and mineral bioavailability into crew health countermeasures.",
+      "portrait_webp": "assets/cast/astra.webp"
     }
   ],
   "series": [

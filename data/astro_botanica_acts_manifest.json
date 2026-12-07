@@ -1,0 +1,20 @@
+{
+  "1": {
+    "1": {
+      "path": "assets/astro_botanica/acts/vol-01/act-1.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 281080,
+      "kb": 274.5,
+      "has_raster": true
+    },
+    "2": {
+      "path": "assets/astro_botanica/acts/vol-01/act-2.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 192224,
+      "kb": 187.7,
+      "has_raster": true
+    }
+  }
+}

@@ -3628,7 +3628,7 @@ def main():
     for ch in concepts_meta["cast"]:
         ch_copy = dict(ch)
         cm = cast_manifest.get(ch["id"].lower())
-        if cm and (ROOT_DIR / cm["path"]).exists():
+        if cm and (ROOT / cm["path"]).exists():
             ch_copy["portrait_webp"] = cm["path"]
         enriched_cast.append(ch_copy)
 

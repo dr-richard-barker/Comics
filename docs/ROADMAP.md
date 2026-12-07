@@ -7,9 +7,9 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ## ✅ All Major Roadmap Initiatives Completed
 
 ### Option 2: Iconic AI Manga Cover Plates for AstroBotanical GeneLab Graphical Catalogue
-- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (34/90 AI Tankōbon WebP Covers Live at 900×1200 — 100% of Vols. 01–25 Complete! + 56 v4 Character-Driven Vector Covers)`
+- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (37/90 AI Tankōbon WebP Covers Live at 900×1200 — 100% of Vols. 01–28 Complete! + 53 v4 Character-Driven Vector Covers)`
 - **Completed Assets (`assets/astro_botanica/covers/`):**
-  - **100% of `Vols. 01–25` (`OSD-7` through `OSD-220`)** + anchor covers `Vol. 34` (`OSD-320`), `Vol. 42` (`OSD-414`), `Vol. 50` (`OSD-594`), `Vol. 58` (`OSD-745`), `Vol. 66` (`OSD-883`), `Vol. 74` (`OSD-416`), `Vol. 78` (`OSD-450`), `Vol. 86` (`OSD-519`), and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`56` remaining covers queued in priority order starting at `Vol. 26`).
+  - **100% of `Vols. 01–28` (`OSD-7` through `OSD-267`)** + anchor covers `Vol. 34` (`OSD-320`), `Vol. 42` (`OSD-414`), `Vol. 50` (`OSD-594`), `Vol. 58` (`OSD-745`), `Vol. 66` (`OSD-883`), `Vol. 74` (`OSD-416`), `Vol. 78` (`OSD-450`), `Vol. 86` (`OSD-519`), and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`53` remaining covers queued in priority order starting at `Vol. 29`).
 
 ---
 
@@ -58,8 +58,8 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ---
 
 ### TODO-7: Cast/Character Trading-Card Overhaul & 270 Illustrated Acts (`90 Vols × 3 Acts`)
-- **Status:** `COMPLETED ✅`
+- **Status:** `COMPLETED ✅ (6/6 Bespoke AI Cast Portraits Complete! + First 2 Tentpole 1400×788 AI Act Plates Live: Vol. 01 Act 1 & Act 2)`
 - **Completed Deliverables:**
-  - **6 CoSE Recurring Cast Trading-Card Portraits (`320×360`):** Upgraded `renderCharacterAvatarSVG` in [js/svg-art-engine.js](file:///Users/drb_laptop/Documents/Comics/js/svg-art-engine.js) and `#view-educator` in [js/comic-reader.js](file:///Users/drb_laptop/Documents/Comics/js/comic-reader.js) with cel-shaded comic trading cards + `assets/cast/*.webp` manifest support.
+  - **6 / 6 Bespoke AI CoSE Cast Trading-Card Portraits (`assets/cast/*.webp`, `600×600`):** Generated and ingested full-bleed Marvel-meets-anime collector portraits for **Doc B, Sprout, Myco, Statolith, Pixel, and Commander Astra** (`data/cast_portraits_manifest.json`), wired into `#view-educator` ([js/comic-reader.js](file:///Users/drb_laptop/Documents/Comics/js/comic-reader.js)) and embedded as circular badges inside the 1-page printable [Cast & 16-Term Glossary Wall Poster PDF](file:///Users/drb_laptop/Documents/Comics/exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf).
   - **12-Archetype Molecular & `Dramatis Personae` Cast Portraits (`220×240`):** Added `renderCastPortraitSVG` in [js/astro-botanica-art-studio.js](file:///Users/drb_laptop/Documents/Comics/js/astro-botanica-art-studio.js) across every `.ab-cast-card` and Script Modal `Dramatis Personae` grid.
-  - **270 Illustrated Acts (`90 × 3`):** Enriched [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) with `volume.acts`, built `renderActKeyArt` (`1400×788` widescreen Act compositions + `--ingest-acts` WebP support), and wired the interactive **3-Act Illustrated Story Architecture Triptych** (Cinema Mode) + **Act Chapter Frontispieces** (Scroll Mode & PDF Booklets).
+  - **270 Illustrated Acts (`90 × 3`) + AI Act Plates (`assets/astro_botanica/acts/`):** Enriched [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) with `volume.acts`, built `renderActKeyArt` (`1400×788` widescreen Act compositions + `--ingest-acts` WebP support, with `Vol. 01 Act 1` & `Vol. 01 Act 2` AI WebP plates now live!), and wired the interactive **3-Act Illustrated Story Architecture Triptych** (Cinema Mode) + **Act Chapter Frontispieces** (Scroll Mode & PDF Booklets).

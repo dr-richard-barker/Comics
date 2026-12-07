@@ -1,0 +1,50 @@
+{
+  "doc-b": {
+    "path": "assets/cast/doc-b.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 99198,
+    "kb": 96.9,
+    "has_raster": true
+  },
+  "sprout": {
+    "path": "assets/cast/sprout.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 114644,
+    "kb": 112.0,
+    "has_raster": true
+  },
+  "myco": {
+    "path": "assets/cast/myco.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 123002,
+    "kb": 120.1,
+    "has_raster": true
+  },
+  "statolith": {
+    "path": "assets/cast/statolith.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 101622,
+    "kb": 99.2,
+    "has_raster": true
+  },
+  "pixel": {
+    "path": "assets/cast/pixel.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 83590,
+    "kb": 81.6,
+    "has_raster": true
+  },
+  "astra": {
+    "path": "assets/cast/astra.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 124810,
+    "kb": 121.9,
+    "has_raster": true
+  }
+}
