@@ -414,5 +414,21 @@
     "bytes": 196542,
     "kb": 191.9,
     "has_raster": true
+  },
+  "46": {
+    "path": "assets/astro_botanica/covers/vol-46.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 175244,
+    "kb": 171.1,
+    "has_raster": true
+  },
+  "51": {
+    "path": "assets/astro_botanica/covers/vol-51.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 267424,
+    "kb": 261.2,
+    "has_raster": true
   }
 }

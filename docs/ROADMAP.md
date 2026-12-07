@@ -7,9 +7,9 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ## ✅ All Major Roadmap Initiatives Completed
 
 ### Option 2: Iconic AI Manga Cover Plates for AstroBotanical GeneLab Graphical Catalogue
-- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (52/90 AI Tankōbon WebP Covers Live at 900×1200 — 100% of Vols. 01–45 Complete! + 38 v4 Character-Driven Vector Covers)`
+- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (54/90 AI Tankōbon WebP Covers Live at 900×1200 — 100% of Vols. 01–46 Complete! + 36 v4 Character-Driven Vector Covers)`
 - **Completed Assets (`assets/astro_botanica/covers/`):**
-  - **100% of `Vols. 01–45` (`OSD-7` through `OSD-476` — 100% of Arc I, 100% of Arc II, and 10/15 of Arc III!)** + anchor covers `Vol. 50` (`OSD-594`), `Vol. 58` (`OSD-745`), `Vol. 66` (`OSD-883`), `Vol. 74` (`OSD-416`), `Vol. 78` (`OSD-450`), `Vol. 86` (`OSD-519`), and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`38` remaining covers queued in priority order starting at `Vol. 46`).
+  - **100% of `Vols. 01–46` (`OSD-7` through `OSD-520` — 100% of Arc I, 100% of Arc II, and 11/15 of Arc III!)** + anchor covers `Vol. 50` (`OSD-594`), `Vol. 51` (`OSD-615`), `Vol. 58` (`OSD-745`), `Vol. 66` (`OSD-883`), `Vol. 74` (`OSD-416`), `Vol. 78` (`OSD-450`), `Vol. 86` (`OSD-519`), and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`36` remaining covers queued in priority order starting at `Vol. 47`).
 
 ---
 
@@ -27,9 +27,9 @@ This document records the completed engineering milestones for the **CoSE Scienc
 
 ---
 
-### TODO-3: Concept Constellation Knowledge Graph Expansion
+### TODO-3: Concept Constellation Knowledge Graph Expansion (`v3` Celestial Star-Atlas)
 - **Status:** `COMPLETED ✅`
-- **Completed Deliverables:** 3-ring unified radial knowledge graph ([js/constellation.js](file:///Users/drb_laptop/Documents/Comics/js/constellation.js)) uniting the 16 Core Concept Stars, all 90 verified AstroBotanical GeneLab Graphical Catalogue volumes, and all 114 Research Archive issues.
+- **Completed Deliverables:** 4-ring Celestial Star-Atlas ([js/constellation.js](file:///Users/drb_laptop/Documents/Comics/js/constellation.js)) uniting the 10 Flagship *CoSE Chronicles* cover medallions, 16 bespoke vector scientific Concept Stars, all 90 verified AstroBotanical GeneLab Graphical Catalogue faceted gems, and all 114 Research Archive stars with curved Bézier photon-pulse filaments, Dark Nebula & Light Vintage Star-Chart themes, floating cover tooltips, illustrated Inspector, and HD PNG poster export.
 
 ---
 
@@ -58,8 +58,8 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ---
 
 ### TODO-7: Cast/Character Trading-Card Overhaul & 270 Illustrated Acts (`90 Vols × 3 Acts`)
-- **Status:** `COMPLETED ✅ (6/6 Bespoke AI Cast Portraits Complete! + First 2 Tentpole 1400×788 AI Act Plates Live: Vol. 01 Act 1 & Act 2)`
+- **Status:** `COMPLETED ✅ (6/6 Bespoke AI Cast Portraits Complete! + Complete 3/3 Tentpole 1400×788 AI Act Triptych Live for Vol. 01)`
 - **Completed Deliverables:**
   - **6 / 6 Bespoke AI CoSE Cast Trading-Card Portraits (`assets/cast/*.webp`, `600×600`):** Generated and ingested full-bleed Marvel-meets-anime collector portraits for **Doc B, Sprout, Myco, Statolith, Pixel, and Commander Astra** (`data/cast_portraits_manifest.json`), wired into `#view-educator` ([js/comic-reader.js](file:///Users/drb_laptop/Documents/Comics/js/comic-reader.js)) and embedded as circular badges inside the 1-page printable [Cast & 16-Term Glossary Wall Poster PDF](file:///Users/drb_laptop/Documents/Comics/exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf).
   - **12-Archetype Molecular & `Dramatis Personae` Cast Portraits (`220×240`):** Added `renderCastPortraitSVG` in [js/astro-botanica-art-studio.js](file:///Users/drb_laptop/Documents/Comics/js/astro-botanica-art-studio.js) across every `.ab-cast-card` and Script Modal `Dramatis Personae` grid.
-  - **270 Illustrated Acts (`90 × 3`) + AI Act Plates (`assets/astro_botanica/acts/`):** Enriched [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) with `volume.acts`, built `renderActKeyArt` (`1400×788` widescreen Act compositions + `--ingest-acts` WebP support, with `Vol. 01 Act 1` & `Vol. 01 Act 2` AI WebP plates now live!), and wired the interactive **3-Act Illustrated Story Architecture Triptych** (Cinema Mode) + **Act Chapter Frontispieces** (Scroll Mode & PDF Booklets).
+  - **270 Illustrated Acts (`90 × 3`) + AI Act Plates (`assets/astro_botanica/acts/`):** Enriched [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) with `volume.acts`, built `renderActKeyArt` (`1400×788` widescreen Act compositions + `--ingest-acts` WebP support, with **100% of `Vol. 01` Acts 1–3** AI WebP plates now live!), and wired the interactive **3-Act Illustrated Story Architecture Triptych** (Cinema Mode) + **Act Chapter Frontispieces** (Scroll Mode & PDF Booklets).
