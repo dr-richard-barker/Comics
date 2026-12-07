@@ -119,6 +119,18 @@
           <stop offset="42%" stop-color="#0284c7" stop-opacity="0.74" />
           <stop offset="100%" stop-color="#020617" stop-opacity="1" />
         </radialGradient>
+        <pattern id="hatch-${uid}" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+          <line x1="0" y1="0" x2="0" y2="10" stroke="#ffffff" stroke-width="0.9" opacity="0.08" />
+        </pattern>
+        <radialGradient id="vignette-${uid}" cx="50%" cy="46%" r="68%">
+          <stop offset="55%" stop-color="#000000" stop-opacity="0" />
+          <stop offset="100%" stop-color="#020617" stop-opacity="0.58" />
+        </radialGradient>
+        <linearGradient id="scrim-bot-${uid}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#020617" stop-opacity="0" />
+          <stop offset="68%" stop-color="#020617" stop-opacity="0.18" />
+          <stop offset="100%" stop-color="#020617" stop-opacity="0.78" />
+        </linearGradient>
       </defs>
     `;
   }
@@ -852,16 +864,20 @@
 
         <g clip-path="url(#clip-cov-${uid})">
           ${renderWorldBackdrop(volume.world || "ISS", W, H, uid, pal, seed)}
-          <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.45" />
-          <text x="54" y="320" font-family="'Hiragino Kaku Gothic Pro', 'Noto Sans JP', sans-serif" font-size="42" font-weight="900" fill="#ffffff" opacity="0.14" writing-mode="tb" letter-spacing="10">アストロボタニカ</text>
-          <g opacity="0.36">
-            ${renderClippedSpeedLines(W, H, W * 0.54, H * 0.50, 44, seed, pal.accent2, 165)}
+          <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.48" />
+          <rect width="${W}" height="${H}" fill="url(#hatch-${uid})" opacity="0.75" />
+          <!-- Luminous Atmospheric Rim-Light Halo behind Botanical Hero -->
+          <circle cx="${W * 0.56}" cy="${H * 0.50}" r="360" fill="url(#glow-${uid})" opacity="0.88" />
+          <circle cx="${W * 0.56}" cy="${H * 0.50}" r="245" fill="none" stroke="${pal.glow}" stroke-width="1.6" stroke-dasharray="10 8" opacity="0.34" />
+          <text x="54" y="320" font-family="'Hiragino Kaku Gothic Pro', 'Noto Sans JP', sans-serif" font-size="42" font-weight="900" fill="#ffffff" opacity="0.15" writing-mode="tb" letter-spacing="10">アストロボタニカ</text>
+          <g opacity="0.38">
+            ${renderClippedSpeedLines(W, H, W * 0.54, H * 0.50, 48, seed, pal.accent2, 165)}
           </g>
-          ${renderKirbyKrackle(W * 0.54, H * 0.50, 260, 18, seed, pal.accent)}
+          ${renderKirbyKrackle(W * 0.54, H * 0.50, 260, 20, seed, pal.accent)}
 
           <!-- Central Botanical / Molecular Hero -->
           <g transform="translate(${W * 0.56}, ${H * 0.50})">
-            ${renderBotanicalHero(volume, uid, pal, 1.12)}
+            ${renderBotanicalHero(volume, uid, pal, 1.16)}
           </g>
 
           <!-- Foreground Character Lead (Astronaut or Space Biologist PI) -->
@@ -874,15 +890,19 @@
             ${renderGeneSentinelRig(leadSym, uid, pal, 1.08)}
           </g>
 
+          <!-- Cinematic Vignette & Bottom Title Legibility Scrim -->
+          <rect width="${W}" height="${H}" fill="url(#vignette-${uid})" />
+          <rect x="0" y="${H - 320}" width="${W}" height="320" fill="url(#scrim-bot-${uid})" />
+
           <!-- Right-Side Scientific Telemetry Reticle -->
           <g transform="translate(${W - 224}, 256)">
-            <rect x="0" y="0" width="190" height="32" rx="4" fill="rgba(6,9,15,0.88)" stroke="${pal.accent}" stroke-width="1.8" />
+            <rect x="0" y="0" width="190" height="32" rx="4" fill="rgba(6,9,15,0.9)" stroke="${pal.accent}" stroke-width="1.9" />
             <text x="95" y="21" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="800" fill="${pal.glow}" text-anchor="middle">${esc(pal.tag)}</text>
             ${castChips
               .map(
                 (c, i) => `
                 <g transform="translate(18, ${44 + i * 32})">
-                  <rect x="0" y="0" width="172" height="24" rx="4" fill="rgba(6,9,15,0.82)" stroke="rgba(255,255,255,0.25)" stroke-width="1.2" />
+                  <rect x="0" y="0" width="172" height="24" rx="4" fill="rgba(6,9,15,0.86)" stroke="rgba(255,255,255,0.28)" stroke-width="1.2" />
                   <circle cx="13" cy="12" r="4" fill="${c.direction === "up" ? "#34d399" : c.direction === "down" ? "#fb7185" : pal.accent2}" />
                   <text x="26" y="16" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="800" fill="#f8fafc">${esc(trunc(c.symbol, 16))}</text>
                 </g>
@@ -890,7 +910,15 @@
               )
               .join("")}
           </g>
-          <rect x="14" y="14" width="${W - 28}" height="${H - 28}" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.26" />
+          <!-- Double-Ruled Seinen Tankobon Border & Corner Registration Brackets -->
+          <rect x="14" y="14" width="${W - 28}" height="${H - 28}" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.30" />
+          <rect x="22" y="22" width="${W - 44}" height="${H - 44}" fill="none" stroke="${pal.accent}" stroke-width="1" opacity="0.45" />
+          <g stroke="${pal.glow}" stroke-width="3" fill="none" opacity="0.72">
+            <path d="M 14 54 L 14 14 L 54 14" />
+            <path d="M ${W - 54} 14 L ${W - 14} 14 L ${W - 14} 54" />
+            <path d="M 14 ${H - 54} L 14 ${H - 14} L 54 ${H - 14}" />
+            <path d="M ${W - 54} ${H - 14} L ${W - 14} ${H - 14} L ${W - 14} ${H - 54}" />
+          </g>
         </g>
       </svg>
     `;
@@ -1066,12 +1094,25 @@
    * ============================================================================ */
 
   function renderPanelBadge(x, y, text, pal) {
-    const w = Math.min(340, Math.max(135, text.length * 7.8 + 26));
+    const w = Math.min(340, Math.max(135, text.length * 7.8 + 30));
     return `
       <g transform="translate(${x}, ${y})">
-        <rect width="${w}" height="26" rx="4" fill="rgba(6,9,15,0.88)" stroke="${pal.accent}" stroke-width="1.5" />
-        <text x="12" y="17" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800" fill="${pal.glow}">${esc(text)}</text>
+        <rect x="2" y="2" width="${w}" height="26" rx="4" fill="rgba(0,0,0,0.45)" />
+        <rect width="${w}" height="26" rx="4" fill="rgba(6,9,15,0.92)" stroke="${pal.accent}" stroke-width="1.6" />
+        <rect x="0" y="0" width="4.5" height="26" rx="2" fill="${pal.accent}" />
+        <text x="14" y="17" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800" fill="${pal.glow}">${esc(text)}</text>
       </g>
+    `;
+  }
+
+  function renderPanelDropShadow(x, y, w, h) {
+    return `<rect x="${x + 5}" y="${y + 5}" width="${w}" height="${h}" fill="rgba(9,9,11,0.16)" />`;
+  }
+
+  function renderPanelInkFrame(w, h) {
+    return `
+      <rect width="${w}" height="${h}" fill="none" stroke="#09090b" stroke-width="5" />
+      <rect x="3.5" y="3.5" width="${w - 7}" height="${h - 7}" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2" />
     `;
   }
 
@@ -1137,18 +1178,20 @@
             <clipPath id="cp-ir-${uid}"><rect x="0" y="0" width="${R.w}" height="${R.h}" /></clipPath>
           </defs>
           <rect width="${W}" height="${H}" fill="#f8f7f2" />
+          ${renderPanelDropShadow(L.x, L.y, L.w, L.h)}
+          ${renderPanelDropShadow(R.x, R.y, R.w, R.h)}
           <g transform="translate(${L.x}, ${L.y})">
             <g clip-path="url(#cp-il-${uid})">
               ${renderScientificTelemetryPanel(volume, uid, pal, L.w, L.h)}
             </g>
-            <rect width="${L.w}" height="${L.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(L.w, L.h)}
           </g>
           <g transform="translate(${R.x}, ${R.y})">
             <g clip-path="url(#cp-ir-${uid})">
               ${renderScene(scenes[0], R.w, R.h, volume, page, uid, pal, seed + 101, "right")}
               ${renderPanelBadge(18, 18, "SYNTHESIS · " + trunc((page.page_title || "MISSION DEBRIEF").toUpperCase(), 28), pal)}
             </g>
-            <rect width="${R.w}" height="${R.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(R.w, R.h)}
           </g>
         </svg>
       `;
@@ -1168,26 +1211,29 @@
             <clipPath id="cp-w3-${uid}"><rect x="0" y="0" width="${P3.w}" height="${P3.h}" /></clipPath>
           </defs>
           <rect width="${W}" height="${H}" fill="#f8f7f2" />
+          ${renderPanelDropShadow(P1.x, P1.y, P1.w, P1.h)}
+          ${renderPanelDropShadow(P2.x, P2.y, P2.w, P2.h)}
+          ${renderPanelDropShadow(P3.x, P3.y, P3.w, P3.h)}
           <g transform="translate(${P1.x}, ${P1.y})">
             <g clip-path="url(#cp-w1-${uid})">
               ${renderScene(scenes[0], P1.w, P1.h, volume, page, uid, pal, seed + 11, "top-wide")}
               ${renderPanelBadge(18, P1.h - 40, shotLabel(0), pal)}
             </g>
-            <rect width="${P1.w}" height="${P1.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(P1.w, P1.h)}
           </g>
           <g transform="translate(${P2.x}, ${P2.y})">
             <g clip-path="url(#cp-w2-${uid})">
               ${renderScene(scenes[1] || scenes[0], P2.w, P2.h, volume, page, uid, pal, seed + 37, "left")}
               ${renderPanelBadge(18, 16, shotLabel(1), pal)}
             </g>
-            <rect width="${P2.w}" height="${P2.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(P2.w, P2.h)}
           </g>
           <g transform="translate(${P3.x}, ${P3.y})">
             <g clip-path="url(#cp-w3-${uid})">
               ${renderScene(scenes[2] || scenes[1] || scenes[0], P3.w, P3.h, volume, page, uid, pal, seed + 73, "right-bot")}
               ${renderPanelBadge(18, 16, shotLabel(2), pal)}
             </g>
-            <rect width="${P3.w}" height="${P3.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(P3.w, P3.h)}
           </g>
         </svg>
       `;
@@ -1207,26 +1253,29 @@
             <clipPath id="cp-t3-${uid}"><rect x="0" y="0" width="${P3.w}" height="${P3.h}" /></clipPath>
           </defs>
           <rect width="${W}" height="${H}" fill="#f8f7f2" />
+          ${renderPanelDropShadow(P1.x, P1.y, P1.w, P1.h)}
+          ${renderPanelDropShadow(P2.x, P2.y, P2.w, P2.h)}
+          ${renderPanelDropShadow(P3.x, P3.y, P3.w, P3.h)}
           <g transform="translate(${P1.x}, ${P1.y})">
             <g clip-path="url(#cp-t1-${uid})">
               ${renderScene(scenes[0], P1.w, P1.h, volume, page, uid, pal, seed + 19, "left-tall")}
               ${renderPanelBadge(18, P1.h - 42, shotLabel(0), pal)}
             </g>
-            <rect width="${P1.w}" height="${P1.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(P1.w, P1.h)}
           </g>
           <g transform="translate(${P2.x}, ${P2.y})">
             <g clip-path="url(#cp-t2-${uid})">
               ${renderScene(scenes[1] || scenes[0], P2.w, P2.h, volume, page, uid, pal, seed + 53, "right-top")}
               ${renderPanelBadge(18, 16, shotLabel(1), pal)}
             </g>
-            <rect width="${P2.w}" height="${P2.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(P2.w, P2.h)}
           </g>
           <g transform="translate(${P3.x}, ${P3.y})">
             <g clip-path="url(#cp-t3-${uid})">
               ${renderScene(scenes[2] || scenes[1] || scenes[0], P3.w, P3.h, volume, page, uid, pal, seed + 89, "right-bot")}
               ${renderPanelBadge(18, 16, shotLabel(2), pal)}
             </g>
-            <rect width="${P3.w}" height="${P3.h}" fill="none" stroke="#09090b" stroke-width="5" />
+            ${renderPanelInkFrame(P3.w, P3.h)}
           </g>
         </svg>
       `;
@@ -1243,19 +1292,21 @@
           <clipPath id="cp-s2-${uid}"><rect x="0" y="0" width="${P2.w}" height="${P2.h}" /></clipPath>
         </defs>
         <rect width="${W}" height="${H}" fill="#f8f7f2" />
+        ${renderPanelDropShadow(P1.x, P1.y, P1.w, P1.h)}
+        ${renderPanelDropShadow(P2.x, P2.y, P2.w, P2.h)}
         <g transform="translate(${P1.x}, ${P1.y})">
           <g clip-path="url(#cp-s1-${uid})">
             ${renderScene(scenes[0], P1.w, P1.h, volume, page, uid, pal, seed + 23, "left")}
             ${renderPanelBadge(18, P1.h - 42, shotLabel(0), pal)}
           </g>
-          <rect width="${P1.w}" height="${P1.h}" fill="none" stroke="#09090b" stroke-width="5" />
+          ${renderPanelInkFrame(P1.w, P1.h)}
         </g>
         <g transform="translate(${P2.x}, ${P2.y})">
           <g clip-path="url(#cp-s2-${uid})">
             ${renderScene(scenes[1] || scenes[0], P2.w, P2.h, volume, page, uid, pal, seed + 67, "right")}
             ${renderPanelBadge(18, 18, shotLabel(1), pal)}
           </g>
-          <rect width="${P2.w}" height="${P2.h}" fill="none" stroke="#09090b" stroke-width="5" />
+          ${renderPanelInkFrame(P2.w, P2.h)}
         </g>
       </svg>
     `;

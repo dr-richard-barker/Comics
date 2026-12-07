@@ -11,12 +11,28 @@
   </script>
   <title>CoSE Science Comics — AstroBotanical GeneLab Graphical Catalogue (90 Manga Vols), 10 Flagship Graphic Novels &amp; 114-Issue Research Archive</title>
   <meta name="description" content="90-volume AstroBotanical GeneLab Graphical Catalogue seinen manga series exploring 100% of NASA OSDR plant biology, 10 flagship Marvel- and Manga-styled illustrated space biology graphic novels, plus a 114-issue open-science research archive from Dr. Richard Barker's CoSE portfolio.">
+  <link rel="canonical" href="https://dr-richard-barker.github.io/Comics/">
+  <!-- Open Graph / Social Share Preview Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CoSE Science Comics">
+  <meta property="og:title" content="CoSE Science Comics — The Space Biology Chronicles">
+  <meta property="og:description" content="10 Flagship Illustrated Graphic Novels, 90 NASA OSDR AstroBotanical Manga Volumes, and 114 Open-Science Research Comics across the ISS, Moon, and Mars.">
+  <meta property="og:url" content="https://dr-richard-barker.github.io/Comics/">
+  <meta property="og:image" content="https://dr-richard-barker.github.io/Comics/assets/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CoSE Science Comics showcase featuring AI-illustrated covers from The CoSE Chronicles and the AstroBotanical GeneLab Graphical Catalogue alongside the 6 CoSE Cast Portraits">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CoSE Science Comics — The Space Biology Chronicles">
+  <meta name="twitter:description" content="10 Flagship Graphic Novels · 90 NASA OSDR Manga Volumes · 114 Research Archive Comics · Free K–12 &amp; Researcher Portal.">
+  <meta name="twitter:image" content="https://dr-richard-barker.github.io/Comics/assets/og-card.jpg">
   <link rel="icon" href="https://dr-richard-barker.github.io/Plant_response_to_radiation/cose/cose-logo.png">
-  <link rel="stylesheet" href="css/comics.css?v=10">
+  <link rel="stylesheet" href="css/comics.css?v=11">
   <link rel="stylesheet" href="css/graphic-novels.css?v=7">
   <link rel="stylesheet" href="css/astro-botanica.css?v=9">
 </head>
 <body data-site-id="Comics">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- Top CoSE Ecosystem Navigation Bar -->
   <nav class="cose-top-bar" aria-label="CoSE Ecosystem Navigation">
@@ -52,12 +68,12 @@
   <div class="control-deck">
     <div class="wrap control-deck-inner">
       <div class="view-tabs-bar" role="tablist" aria-label="Comic Portal Views">
-        <button class="tab-btn active" data-tab-btn="novels" role="tab">⚡ Flagship Graphic Novels (10)</button>
-        <button class="tab-btn" data-tab-btn="astro-botanica" role="tab">🌱 AstroBotanical GeneLab Graphical Catalogue (90 Vols)</button>
-        <button class="tab-btn" data-tab-btn="newsstand" role="tab">📚 Research Archive (114)</button>
-        <button class="tab-btn" data-tab-btn="reader" role="tab">📖 Archive Reader &amp; Exporter</button>
-        <button class="tab-btn" data-tab-btn="constellation" role="tab">🌌 Concept Constellation</button>
-        <button class="tab-btn" data-tab-btn="educator" role="tab">👩‍🏫 Cast, Styles &amp; NGSS Guide</button>
+        <button class="tab-btn active" data-tab-btn="novels" role="tab" aria-selected="true" aria-controls="view-novels">⚡ Flagship Graphic Novels (10)</button>
+        <button class="tab-btn" data-tab-btn="astro-botanica" role="tab" aria-selected="false" aria-controls="view-astro-botanica">🌱 AstroBotanical GeneLab Graphical Catalogue (90 Vols)</button>
+        <button class="tab-btn" data-tab-btn="newsstand" role="tab" aria-selected="false" aria-controls="view-newsstand">📚 Research Archive (114)</button>
+        <button class="tab-btn" data-tab-btn="reader" role="tab" aria-selected="false" aria-controls="view-reader">📖 Archive Reader &amp; Exporter</button>
+        <button class="tab-btn" data-tab-btn="constellation" role="tab" aria-selected="false" aria-controls="view-constellation">🌌 Concept Constellation</button>
+        <button class="tab-btn" data-tab-btn="educator" role="tab" aria-selected="false" aria-controls="view-educator">👩‍🏫 Cast, Styles &amp; NGSS Guide</button>
       </div>
 
       <div class="right-controls-cluster">
@@ -67,6 +83,10 @@
           <button class="level-btn active" data-level-btn="ms" aria-pressed="true">🔬 6–8</button>
           <button class="level-btn" data-level-btn="hs" aria-pressed="false">🚀 9–12 + Teacher</button>
         </div>
+
+        <button id="spotlight-trigger-btn" class="theme-toggle-btn spotlight-trigger-btn" type="button" title="Search all 214 comics, 90 NASA OSDR studies &amp; 274 genes (⌘K or /)" aria-haspopup="dialog" aria-controls="spotlight-dialog">
+          🔍 Search <kbd id="spotlight-kbd-hint" class="spotlight-kbd">⌘K</kbd>
+        </button>
 
         <button id="random-comic-btn" class="theme-toggle-btn" type="button" title="Jump to a random space biology graphic novel">
           🎲 Surprise Me
@@ -80,23 +100,27 @@
     </div>
   </div>
 
+  <!-- Persistent "Continue Reading" Hub Strip (auto-revealed once user opens any comic/volume) -->
+  <div id="continue-reading-bar" class="continue-reading-bar" role="region" aria-label="Continue Reading" hidden></div>
+
+  <main id="main-content" tabindex="-1">
   <!-- ====================================================================
        VIEW 0 (HERO LANDING): 10 FLAGSHIP GRAPHIC NOVELS (MARVEL & MANGA)
        ==================================================================== -->
-  <main id="view-novels" class="view-section active" aria-label="10 Flagship Graphic Novels">
+  <section id="view-novels" class="view-section active" role="tabpanel" aria-label="10 Flagship Graphic Novels">
     <div class="wrap">
       <div id="graphic-novels-stage"></div>
     </div>
-  </main>
+  </section>
 
   <!-- ====================================================================
        VIEW 0.5: AstroBotanical GeneLab Graphical Catalogue (90-VOLUME SEINEN MANGA SERIES · NASA OSDR)
        ==================================================================== -->
-  <main id="view-astro-botanica" class="view-section" aria-label="AstroBotanical GeneLab Graphical Catalogue 90-Volume Manga Series">
+  <section id="view-astro-botanica" class="view-section" role="tabpanel" aria-label="AstroBotanical GeneLab Graphical Catalogue 90-Volume Manga Series">
     <div class="wrap">
       <div id="astro-botanica-stage"></div>
     </div>
-  </main>
+  </section>
 
   <!-- ====================================================================
        VIEW 1: RESEARCH ARCHIVE NEWSSTAND (All 114 Issues across 8 Series)
@@ -253,6 +277,7 @@
       </div>
     </div>
   </section>
+  </main>
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -261,19 +286,54 @@
         <strong>CoSE Science Comics: The Illustrated Space Biology Graphic Novel Anthology</strong> · Created by
         <a href="https://dr-richard-barker.github.io/">Dr. Richard J. Barker</a> (Director,
         <a href="https://cosecloud.com">Collaborative Science Environment</a> · Chair, NASA GeneLab Plant Analysis Working Group).<br>
-        All 114 comics are grounded in open-source repositories and FAIR datasets across
+        Uniting <strong>10 flagship graphic novels</strong>, <strong>90 NASA OSDR AstroBotanical manga volumes</strong>, and <strong>114 open-source research comics</strong> across
         <a href="https://github.com/dr-richard-barker">@dr-richard-barker</a> and the NASA Open Science Data Repository (OSDR).
       </p>
     </div>
   </footer>
 
+  <!-- Unified Cross-Collection Search Spotlight Dialog (Cmd/Ctrl+K or /) -->
+  <dialog id="spotlight-dialog" class="spotlight-dialog" closedby="any" aria-label="Search all CoSE Science Comics, NASA OSDR studies, and genes">
+    <div class="spotlight-shell">
+      <div class="spotlight-header">
+        <span class="spotlight-search-icon" aria-hidden="true">🔍</span>
+        <input
+          id="spotlight-input"
+          class="spotlight-input"
+          type="search"
+          role="combobox"
+          aria-expanded="true"
+          aria-controls="spotlight-results"
+          aria-autocomplete="list"
+          placeholder="Search 214 comics, OSD-7…OSD-971, genes (HY5, SOG1), Veggie, Lunar Regolith..."
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button id="spotlight-close-btn" class="spotlight-close-btn" type="button" aria-label="Close search dialog">ESC</button>
+      </div>
+      <div id="spotlight-filters" class="spotlight-filters" role="group" aria-label="Filter search results by collection">
+        <button type="button" class="spotlight-filter-pill active" data-sp-filter="all" aria-pressed="true">✨ All</button>
+        <button type="button" class="spotlight-filter-pill" data-sp-filter="novel" aria-pressed="false">⚡ Novels (10)</button>
+        <button type="button" class="spotlight-filter-pill" data-sp-filter="volume" aria-pressed="false">🌱 OSDR Manga (90)</button>
+        <button type="button" class="spotlight-filter-pill" data-sp-filter="gene" aria-pressed="false">🧬 Genes (274)</button>
+        <button type="button" class="spotlight-filter-pill" data-sp-filter="archive" aria-pressed="false">📚 Archive (114)</button>
+        <button type="button" class="spotlight-filter-pill" data-sp-filter="concept" aria-pressed="false">🌌 Concepts (16)</button>
+      </div>
+      <div id="spotlight-results" class="spotlight-results" role="listbox" aria-label="Search results"></div>
+      <div class="spotlight-footer">
+        <span id="spotlight-count">504 indexed entries</span>
+        <span class="spotlight-keys"><span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span> <span><kbd>↵</kbd> Open</span> <span><kbd>Esc</kbd> Close</span></span>
+      </div>
+    </div>
+  </dialog>
+
   <!-- Scripts -->
   <script src="data/comics_catalog.js?v=10"></script>
   <script src="data/graphic_novels.js?v=7"></script>
   <script src="data/astro_botanica/astro_botanica.js?v=15"></script>
-  <script src="js/svg-art-engine.js?v=9"></script>
+  <script src="js/svg-art-engine.js?v=10"></script>
   <script src="js/graphic-novel-art-studio.js"></script>
-  <script src="js/astro-botanica-art-studio.js?v=9"></script>
+  <script src="js/astro-botanica-art-studio.js?v=10"></script>
   <script src="js/astro-botanica-audio.js?v=4"></script>
   <script src="js/graphic-novel-export.js"></script>
   <script src="js/astro-botanica-export.js?v=9"></script>
@@ -282,5 +342,6 @@
   <script src="js/comic-reader.js?v=9"></script>
   <script src="js/graphic-novel-reader.js"></script>
   <script src="js/astro-botanica-reader.js?v=9"></script>
+  <script src="js/spotlight-search.js?v=1"></script>
 </body>
 </html>

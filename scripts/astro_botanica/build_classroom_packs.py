@@ -17,15 +17,19 @@ from __future__ import annotations
 
 import argparse
 import html
+import io
 import json
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
+from PIL import Image as PILImage
+
 ROOT = Path(__file__).resolve().parents[2]
 CORPUS_PATH = ROOT / "data" / "astro_botanica" / "astro_botanica.json"
 OUT_DIR = ROOT / "docs" / "astro-botanica" / "classroom_packs"
+HTML_REL_ROOT = "../../../"
 
 CHROME_CANDIDATES = [
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -81,10 +85,84 @@ def esc(s: str) -> str:
     return html.escape(str(s or ""), quote=True)
 
 
+def get_cover_rel_path(v: dict) -> str | None:
+    cov = v.get("cover") or {}
+    if cov.get("has_raster") and cov.get("path"):
+        rel = cov["path"]
+        if (ROOT / rel).exists():
+            return rel
+    return None
+
+
+def get_raster_acts(v: dict) -> list[tuple[dict, str]]:
+    out = []
+    for act in v.get("acts") or []:
+        art = act.get("art") or {}
+        if art.get("has_raster") and art.get("path") and (ROOT / art["path"]).exists():
+            out.append((act, art["path"]))
+    return out
+
+
+_JPEG_CACHE: dict[tuple[str, int], bytes] = {}
+
+
+def webp_to_jpeg_bytes(rel_path: str, max_px: int = 420, quality: int = 84) -> bytes:
+    key = (rel_path, max_px)
+    if key in _JPEG_CACHE:
+        return _JPEG_CACHE[key]
+    with PILImage.open(ROOT / rel_path) as im:
+        im = im.convert("RGB")
+        w, h = im.size
+        if max(w, h) > max_px:
+            scale = max_px / float(max(w, h))
+            im = im.resize((max(1, int(round(w * scale))), max(1, int(round(h * scale)))), PILImage.Resampling.LANCZOS)
+        buf = io.BytesIO()
+        im.save(buf, format="JPEG", quality=quality, optimize=True)
+        data = buf.getvalue()
+    _JPEG_CACHE[key] = data
+    return data
+
+
 def render_arc_pack_html(arc: dict, vols: list[dict]) -> str:
     v_start, v_end = arc["range"]
     total_samples = sum(v.get("sample_count", 0) for v in vols)
     verified_cnt = sum(1 for v in vols if v.get("osdr_verified") == "live")
+    ai_covers = [(v, p) for v in vols if (p := get_cover_rel_path(v))]
+    triptych_blocks = []
+    for v in vols:
+        racts = get_raster_acts(v)
+        if racts:
+            act_cards = "".join(
+                f"""
+                <figure class="act-card">
+                  <img src="{esc(HTML_REL_ROOT + apath)}" alt="Vol {v['volume']:02d} {esc(act.get('label', ''))}" loading="lazy">
+                  <figcaption><strong>{esc(act.get('title') or act.get('label', ''))}</strong><br><span>Pages {esc(act.get('page_range', ''))}</span></figcaption>
+                </figure>"""
+                for act, apath in racts
+            )
+            triptych_blocks.append(f"""
+            <section class="triptych-section">
+              <h2>🎬 Illustrated Story Architecture — Vol {v['volume']:02d} ({esc(v['accession'])}): {esc(v['title'])}</h2>
+              <div class="triptych-grid">{act_cards}</div>
+            </section>
+            """)
+
+    mosaic_html = ""
+    if ai_covers:
+        tiles = "".join(
+            f"""
+            <figure class="mosaic-tile">
+              <img src="{esc(HTML_REL_ROOT + cpath)}" alt="Vol {v['volume']:02d} {esc(v['accession'])} Cover" loading="lazy">
+              <figcaption><strong>Vol {v['volume']:02d}</strong> · {esc(v['accession'])}</figcaption>
+            </figure>"""
+            for v, cpath in ai_covers
+        )
+        mosaic_html = f"""
+        <section class="mosaic-section">
+          <h2>🎨 Illustrated Tankōbon Cover Gallery ({len(ai_covers)}/{len(vols)} AI Plates Live)</h2>
+          <div class="mosaic-grid">{tiles}</div>
+        </section>
+        """
 
     roster_rows = []
     vol_sections = []
@@ -95,6 +173,7 @@ def render_arc_pack_html(arc: dict, vols: list[dict]) -> str:
         vnum = v["volume"]
         acc = v["accession"]
         samples_str = f"n={v['sample_count']}" if v.get("sample_count") else "Archive"
+        cov_rel = get_cover_rel_path(v)
         roster_rows.append(
             f"<tr><td><strong>Vol {vnum:02d}</strong></td><td><code>{esc(acc)}</code></td>"
             f"<td>{esc(v['title'])}</td><td>{esc(v['world'])}</td>"
@@ -113,26 +192,35 @@ def render_arc_pack_html(arc: dict, vols: list[dict]) -> str:
             for m in (v.get("key_metrics") or [])[:3]
         )
 
+        cover_thumb = (
+            f"""<div class="vol-cover-col"><img class="vol-cover-img" src="{esc(HTML_REL_ROOT + cov_rel)}" alt="Vol {vnum:02d} Cover" loading="lazy"></div>"""
+            if cov_rel
+            else ""
+        )
+
         vol_sections.append(f"""
-        <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL {vnum:02d} · {esc(acc)}</span>
-              <span class="vol-domain">{esc(v.get('study_domain', 'Spaceflight Botany'))}</span>
-              <span class="vol-meta">{esc(v['world'])} · {esc(v['hardware_short'])}{f" · 🧪 {v['sample_count']} samples" if v.get('sample_count') else ""}</span>
+        <article class="vol-card{' has-cover' if cov_rel else ''}">
+          {cover_thumb}
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL {vnum:02d} · {esc(acc)}</span>
+                <span class="vol-domain">{esc(v.get('study_domain', 'Spaceflight Botany'))}</span>
+                <span class="vol-meta">{esc(v['world'])} · {esc(v['hardware_short'])}{f" · 🧪 {v['sample_count']} samples" if v.get('sample_count') else ""}</span>
+              </div>
+              <span class="verified-tag">{'✅ LIVE OSDR VERIFIED' if v.get('osdr_verified') == 'live' else '📚 ARCHIVE'}</span>
             </div>
-            <span class="verified-tag">{'✅ LIVE OSDR VERIFIED' if v.get('osdr_verified') == 'live' else '📚 ARCHIVE'}</span>
+            <h3>{esc(v['title'])}</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> {esc(v.get('official_title') or v['title'])}</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> {esc(edu.get('k5_mystery', ''))}</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> {esc(edu.get('ms_mechanism', ''))}</div>
+              <div><strong>🚀 9–12 Factors:</strong> {esc(factors_str)}</div>
+            </div>
+            {f"<div class='cast-row'><strong>Molecular Cast:</strong> {cast_pills}</div>" if cast_pills else ""}
+            {f"<ul class='findings-list'>{metrics_li}</ul>" if metrics_li else ""}
+            <p class="citation-line"><strong>Verified Reference:</strong> {esc(v['publication'])} · <a href="{esc(v['osdr_url'])}">{esc(v['osdr_url'])}</a></p>
           </div>
-          <h3>{esc(v['title'])}</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> {esc(v.get('official_title') or v['title'])}</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> {esc(edu.get('k5_mystery', ''))}</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> {esc(edu.get('ms_mechanism', ''))}</div>
-            <div><strong>🚀 9–12 Factors:</strong> {esc(factors_str)}</div>
-          </div>
-          {f"<div class='cast-row'><strong>Molecular Cast:</strong> {cast_pills}</div>" if cast_pills else ""}
-          {f"<ul class='findings-list'>{metrics_li}</ul>" if metrics_li else ""}
-          <p class="citation-line"><strong>Verified Reference:</strong> {esc(v['publication'])} · <a href="{esc(v['osdr_url'])}">{esc(v['osdr_url'])}</a></p>
         </article>
         """)
 
@@ -166,18 +254,30 @@ def render_arc_pack_html(arc: dict, vols: list[dict]) -> str:
     body {{ margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #0f172a; background: #ffffff; line-height: 1.45; }}
     .toolbar {{ position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: #09090b; color: #f8fafc; }}
     .btn-print {{ background: #059669; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 800; cursor: pointer; }}
-    .wrap {{ max-width: 920px; margin: 0 auto; padding: 24px 28px; }}
-    .cover {{ background: #09090b; color: #f8fafc; border-radius: 14px; padding: 28px 32px; margin-bottom: 22px; border-left: 8px solid #10b981; }}
+    .wrap {{ max-width: 960px; margin: 0 auto; padding: 24px 28px; }}
+    .cover {{ background: #09090b; color: #f8fafc; border-radius: 14px; padding: 26px 30px; margin-bottom: 18px; border-left: 8px solid #10b981; }}
     .eyebrow {{ font-family: monospace; font-size: 0.78rem; color: #34d399; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 6px; }}
     .cover h1 {{ margin: 0 0 10px; font-size: 1.85rem; line-height: 1.2; }}
     .cover p {{ margin: 6px 0; color: #cbd5e1; font-size: 0.92rem; }}
     .stats-row {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }}
     .stat {{ background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; color: #ecfdf5; }}
-    h2 {{ font-size: 1.2rem; color: #065f46; border-bottom: 2px solid #0f172a; padding-bottom: 5px; margin: 22px 0 12px; }}
+    .mosaic-section, .triptych-section {{ margin-bottom: 20px; break-inside: avoid; page-break-inside: avoid; }}
+    .mosaic-grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }}
+    .mosaic-tile {{ margin: 0; background: #09090b; border-radius: 8px; overflow: hidden; border: 1.5px solid #1e293b; box-shadow: 0 2px 6px rgba(15,23,42,0.12); }}
+    .mosaic-tile img {{ width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }}
+    .mosaic-tile figcaption {{ padding: 4px 6px; font-size: 0.66rem; color: #e2e8f0; text-align: center; font-family: monospace; }}
+    .triptych-grid {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }}
+    .act-card {{ margin: 0; background: #0f172a; border-radius: 8px; overflow: hidden; border: 1.5px solid #334155; }}
+    .act-card img {{ width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }}
+    .act-card figcaption {{ padding: 6px 8px; font-size: 0.72rem; color: #f1f5f9; line-height: 1.3; }}
+    .act-card figcaption span {{ color: #34d399; font-family: monospace; font-size: 0.68rem; }}
+    h2 {{ font-size: 1.18rem; color: #065f46; border-bottom: 2px solid #0f172a; padding-bottom: 5px; margin: 22px 0 12px; }}
     table {{ width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-bottom: 18px; }}
     th {{ background: #0f172a; color: #ffffff; padding: 6px 8px; text-align: left; }}
     td {{ padding: 5px 8px; border-bottom: 1px solid #e2e8f0; }}
-    .vol-card {{ border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 12px 15px; margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; background: #ffffff; }}
+    .vol-card {{ border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; background: #ffffff; }}
+    .vol-card.has-cover {{ display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: start; }}
+    .vol-cover-img {{ width: 112px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; border: 1.5px solid #0f172a; display: block; box-shadow: 0 3px 8px rgba(15,23,42,0.16); }}
     .vol-head {{ display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 5px; }}
     .vol-badge {{ background: #09090b; color: #34d399; font-family: monospace; font-size: 0.74rem; font-weight: 900; padding: 2px 7px; border-radius: 4px; }}
     .vol-domain {{ background: #ede9fe; color: #5b21b6; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; }}
@@ -197,9 +297,15 @@ def render_arc_pack_html(arc: dict, vols: list[dict]) -> str:
     .quiz-opts {{ display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; font-size: 0.76rem; }}
     .answer-box {{ page-break-before: always; break-before: page; background: #f0fdf4; border: 1.5px solid #10b981; border-radius: 10px; padding: 14px 18px; }}
     .answer-box ol, .answer-box ul {{ margin: 6px 0 0; padding-left: 18px; font-size: 0.78rem; line-height: 1.5; }}
+    @media (max-width: 680px) {{
+      .vol-card.has-cover {{ grid-template-columns: 1fr; }}
+      .vol-cover-img {{ width: 132px; }}
+      .edu-trio, .triptych-grid {{ grid-template-columns: 1fr; }}
+    }}
     @media print {{
       .toolbar {{ display: none !important; }}
       .wrap {{ padding: 0; max-width: none; }}
+      * {{ -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
     }}
   </style>
 </head>
@@ -216,11 +322,15 @@ def render_arc_pack_html(arc: dict, vols: list[dict]) -> str:
       <p><strong>NGSS Alignment:</strong> {esc(arc['ngss'])}</p>
       <div class="stats-row">
         <span class="stat">📚 Volumes {v_start:02d}–{v_end:02d} ({len(vols)} Missions)</span>
+        <span class="stat">🎨 {len(ai_covers)}/{len(vols)} AI Illustrated Covers</span>
         <span class="stat">✅ {verified_cnt}/{len(vols)} Live NASA OSDR Verified</span>
         <span class="stat">🧪 {total_samples:,} Verified Biological Samples</span>
         <span class="stat">🎓 K–5 · 6–8 · 9–12 Differentiated Guides</span>
       </div>
     </header>
+
+    {mosaic_html}
+    {"".join(triptych_blocks)}
 
     <h2>📋 Arc Mission Roster &amp; NASA OSDR Index</h2>
     <table>
@@ -306,6 +416,7 @@ def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
         from reportlab.lib.units import inch
         from reportlab.platypus import (
             HRFlowable,
+            Image as RLImage,
             KeepTogether,
             PageBreak,
             Paragraph,
@@ -320,63 +431,83 @@ def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
     v_start, v_end = arc["range"]
     total_samples = sum(v.get("sample_count", 0) for v in vols)
     verified_cnt = sum(1 for v in vols if v.get("osdr_verified") == "live")
+    ai_covers = [(v, p) for v in vols if (p := get_cover_rel_path(v))]
 
     styles = getSampleStyleSheet()
-    st_eyebrow = ParagraphStyle(
-        "Eyebrow",
+    st_eyebrow_inv = ParagraphStyle(
+        "EyebrowInv",
         parent=styles["Normal"],
         fontName="Helvetica-Bold",
-        fontSize=8.5,
-        leading=11,
-        textColor=colors.HexColor("#047857"),
+        fontSize=8.0,
+        leading=10.5,
+        textColor=colors.HexColor("#34d399"),
         spaceAfter=4,
     )
-    st_title = ParagraphStyle(
-        "ArcTitle",
+    st_title_inv = ParagraphStyle(
+        "ArcTitleInv",
         parent=styles["Heading1"],
         fontName="Helvetica-Bold",
-        fontSize=17,
-        leading=21,
-        textColor=colors.HexColor("#0f172a"),
-        spaceAfter=6,
+        fontSize=16.5,
+        leading=20.5,
+        textColor=colors.HexColor("#f8fafc"),
+        spaceAfter=5,
     )
-    st_sub = ParagraphStyle(
-        "ArcSub",
+    st_sub_inv = ParagraphStyle(
+        "ArcSubInv",
         parent=styles["Normal"],
         fontName="Helvetica",
-        fontSize=9.5,
-        leading=13.5,
-        textColor=colors.HexColor("#334155"),
-        spaceAfter=6,
+        fontSize=9.0,
+        leading=13.0,
+        textColor=colors.HexColor("#cbd5e1"),
+        spaceAfter=5,
+    )
+    st_meta_inv = ParagraphStyle(
+        "ArcMetaInv",
+        parent=styles["Normal"],
+        fontName="Helvetica",
+        fontSize=8.2,
+        leading=11.5,
+        textColor=colors.HexColor("#ecfdf5"),
+        spaceAfter=0,
     )
     st_h2 = ParagraphStyle(
         "SecH2",
         parent=styles["Heading2"],
         fontName="Helvetica-Bold",
-        fontSize=12.5,
-        leading=16,
+        fontSize=12.0,
+        leading=15.5,
         textColor=colors.HexColor("#065f46"),
         spaceBefore=10,
         spaceAfter=6,
+        keepWithNext=True,
     )
     st_h3 = ParagraphStyle(
         "VolH3",
         parent=styles["Heading3"],
         fontName="Helvetica-Bold",
-        fontSize=10.5,
-        leading=13.5,
+        fontSize=10.0,
+        leading=13.0,
         textColor=colors.HexColor("#0f172a"),
-        spaceBefore=4,
+        spaceBefore=0,
         spaceAfter=3,
     )
     st_body = ParagraphStyle(
         "BodySm",
         parent=styles["Normal"],
         fontName="Helvetica",
-        fontSize=8.6,
-        leading=12,
+        fontSize=8.3,
+        leading=11.5,
         textColor=colors.HexColor("#1e293b"),
-        spaceAfter=3,
+        spaceAfter=2.5,
+    )
+    st_cap = ParagraphStyle(
+        "CapSm",
+        parent=styles["Normal"],
+        fontName="Helvetica-Bold",
+        fontSize=7.0,
+        leading=9.0,
+        alignment=1,
+        textColor=colors.HexColor("#334155"),
     )
     st_cell = ParagraphStyle(
         "CellSm",
@@ -395,22 +526,105 @@ def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
         textColor=colors.HexColor("#0f172a"),
     )
 
+    def make_rl_img(rel_path: str, w_in: float, h_in: float, max_px: int = 380) -> RLImage:
+        raw = webp_to_jpeg_bytes(rel_path, max_px=max_px, quality=82)
+        return RLImage(io.BytesIO(raw), width=w_in * inch, height=h_in * inch)
+
     story = []
 
-    # Cover Header Card
-    story.append(Paragraph("COSE SCIENCE COMICS | ASTROBOTANICAL GENELAB GRAPHICAL CATALOGUE EDUCATOR PACK", st_eyebrow))
-    story.append(Paragraph(pdf_safe(arc["title"]), st_title))
-    story.append(Paragraph(pdf_safe(arc["summary"]), st_sub))
-    story.append(Paragraph(f"<b>NGSS Alignment:</b> {pdf_safe(arc['ngss'])}", st_body))
+    # Dark Hero Cover Header Card
     stats_line = (
-        f"<b>Volumes {v_start:02d}-{v_end:02d}:</b> {len(vols)} Missions &nbsp;&nbsp;|&nbsp;&nbsp; "
-        f"<b>Live NASA OSDR Verified:</b> {verified_cnt}/{len(vols)} &nbsp;&nbsp;|&nbsp;&nbsp; "
-        f"<b>Biological Samples:</b> {total_samples:,} &nbsp;&nbsp;|&nbsp;&nbsp; "
-        f"<b>Levels:</b> K-5, 6-8 &amp; 9-12"
+        f"<b>Volumes {v_start:02d}-{v_end:02d}:</b> {len(vols)} Missions &nbsp;|&nbsp; "
+        f"<b>AI Covers:</b> {len(ai_covers)}/{len(vols)} &nbsp;|&nbsp; "
+        f"<b>Live NASA OSDR:</b> {verified_cnt}/{len(vols)} &nbsp;|&nbsp; "
+        f"<b>Samples:</b> {total_samples:,}"
     )
-    story.append(Paragraph(stats_line, st_body))
-    story.append(Spacer(1, 6))
-    story.append(HRFlowable(width="100%", thickness=1.5, color=colors.HexColor("#10b981"), spaceAfter=8))
+    hero_tbl = Table(
+        [[[
+            Paragraph("COSE SCIENCE COMICS | ASTROBOTANICAL GENELAB GRAPHICAL CATALOGUE EDUCATOR PACK", st_eyebrow_inv),
+            Paragraph(pdf_safe(arc["title"]), st_title_inv),
+            Paragraph(pdf_safe(arc["summary"]), st_sub_inv),
+            Paragraph(f"<b>NGSS Alignment:</b> {pdf_safe(arc['ngss'])}", st_meta_inv),
+            Spacer(1, 3),
+            Paragraph(stats_line, st_meta_inv),
+        ]]],
+        colWidths=[7.4 * inch],
+    )
+    hero_tbl.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#09090b")),
+        ("LINEBEFORE", (0, 0), (0, -1), 5, colors.HexColor("#10b981")),
+        ("LEFTPADDING", (0, 0), (-1, -1), 14),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 14),
+        ("TOPPADDING", (0, 0), (-1, -1), 12),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 12),
+    ]))
+    story.append(hero_tbl)
+    story.append(Spacer(1, 8))
+
+    # Illustrated Arc Cover Mosaic Grid (5 covers per row)
+    if ai_covers:
+        story.append(Paragraph(
+            f"Illustrated Tankobon Cover Gallery ({len(ai_covers)}/{len(vols)} AI Plates Live)",
+            st_h2,
+        ))
+        cols = 5
+        col_w = 7.4 / cols
+        img_w = 1.24
+        img_h = img_w * (4.0 / 3.0)
+        mosaic_rows = []
+        for idx in range(0, len(ai_covers), cols):
+            chunk = ai_covers[idx : idx + cols]
+            row_cells = []
+            for v, cpath in chunk:
+                row_cells.append([
+                    make_rl_img(cpath, img_w, img_h, max_px=320),
+                    Spacer(1, 2),
+                    Paragraph(f"Vol {v['volume']:02d} | {pdf_safe(v['accession'])}", st_cap),
+                ])
+            while len(row_cells) < cols:
+                row_cells.append("")
+            mosaic_rows.append(row_cells)
+        mosaic_tbl = Table(mosaic_rows, colWidths=[col_w * inch] * cols)
+        mosaic_tbl.setStyle(TableStyle([
+            ("ALIGN", (0, 0), (-1, -1), "CENTER"),
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+            ("LEFTPADDING", (0, 0), (-1, -1), 3),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+            ("TOPPADDING", (0, 0), (-1, -1), 3),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
+        ]))
+        story.append(mosaic_tbl)
+        story.append(Spacer(1, 4))
+
+    # Flagship 3-Act Key-Art Triptych (e.g. Vol. 01 in Arc I)
+    for v in vols:
+        racts = get_raster_acts(v)
+        if racts:
+            trip_heading = Paragraph(
+                f"Illustrated Story Architecture - Vol. {v['volume']:02d} ({pdf_safe(v['accession'])}): {pdf_safe(v['title'])}",
+                st_h2,
+            )
+            n_acts = len(racts)
+            aw = 7.4 / max(n_acts, 1)
+            iw = min(2.26, aw - 0.16)
+            ih = iw * (9.0 / 16.0)
+            t_cells = []
+            for act, apath in racts:
+                t_cells.append([
+                    make_rl_img(apath, iw, ih, max_px=480),
+                    Spacer(1, 2),
+                    Paragraph(f"{pdf_safe(act.get('title') or act.get('label', ''))}", st_cap),
+                ])
+            trip_tbl = Table([t_cells], colWidths=[aw * inch] * n_acts)
+            trip_tbl.setStyle(TableStyle([
+                ("ALIGN", (0, 0), (-1, -1), "CENTER"),
+                ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                ("LEFTPADDING", (0, 0), (-1, -1), 4),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+                ("TOPPADDING", (0, 0), (-1, -1), 2),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
+            ]))
+            story.append(KeepTogether([trip_heading, trip_tbl]))
 
     # Roster Table
     story.append(Paragraph("Arc Mission Roster &amp; NASA OSDR Index", st_h2))
@@ -433,7 +647,7 @@ def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
             Paragraph(sc, st_cell),
         ])
 
-    roster_tbl = Table(roster_data, colWidths=[0.42 * inch, 0.80 * inch, 2.68 * inch, 0.95 * inch, 1.45 * inch, 0.65 * inch], repeatRows=1)
+    roster_tbl = Table(roster_data, colWidths=[0.42 * inch, 0.80 * inch, 3.08 * inch, 0.95 * inch, 1.50 * inch, 0.65 * inch], repeatRows=1)
     roster_tbl.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#ecfdf5")),
         ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#cbd5e1")),
@@ -445,7 +659,7 @@ def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
     story.append(roster_tbl)
     story.append(Spacer(1, 10))
 
-    # Per-Volume Study Sheets
+    # Per-Volume Illustrated Study Sheets
     story.append(Paragraph(f"Verified Mission Study Sheets (Volumes {v_start:02d}-{v_end:02d})", st_h2))
     quiz_items = []
     answer_items = []
@@ -459,8 +673,9 @@ def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
         cast_syms = ", ".join(pdf_safe(c["symbol"]) for c in (v.get("molecular_cast") or [])[:5]) or "Spaceflight Regulon"
         factors_str = ", ".join(pdf_safe(f) for f in (v.get("factors") or [])[:4]) or "Spaceflight vs Ground Control"
         sc_str = f"n={v.get('sample_count', 0)}" if v.get("sample_count") else "Archive"
+        cov_rel = get_cover_rel_path(v)
 
-        block = [
+        dossier_flow = [
             Paragraph(
                 f"Vol. {vnum:02d} ({pdf_safe(acc)}) - {pdf_safe(v['title'])}  "
                 f"<font size=8 color='#047857'>[{pdf_safe(v['world'])} | {pdf_safe(v['hardware_short'])} | {sc_str}]</font>",
@@ -473,15 +688,32 @@ def render_arc_pack_pdf(arc: dict, vols: list[dict], pdf_path: Path) -> bool:
                 st_body,
             ),
             Paragraph(
-                f"<b>Key Molecular Cast:</b> {cast_syms} &nbsp;|&nbsp; <b>Reference:</b> {pub_str[:140]}",
+                f"<b>Key Molecular Cast:</b> {cast_syms} &nbsp;|&nbsp; <b>Reference:</b> {pub_str[:135]}",
                 st_body,
             ),
             Paragraph(f"<b>[K-5 Discovery]:</b> {pdf_safe(edu.get('k5_discovery', ''))}", st_body),
             Paragraph(f"<b>[6-8 Mechanism]:</b> {pdf_safe(edu.get('ms_mechanism', ''))}", st_body),
             Paragraph(f"<b>[9-12 Methods]:</b> {pdf_safe(edu.get('hs_methods', ''))}", st_body),
-            HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#e2e8f0"), spaceBefore=3, spaceAfter=5),
         ]
-        story.append(KeepTogether(block))
+
+        if cov_rel:
+            cov_img = make_rl_img(cov_rel, 1.08, 1.44, max_px=340)
+            card_tbl = Table([[cov_img, dossier_flow]], colWidths=[1.22 * inch, 6.18 * inch])
+            card_tbl.setStyle(TableStyle([
+                ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                ("LEFTPADDING", (0, 0), (0, 0), 2),
+                ("RIGHTPADDING", (0, 0), (0, 0), 8),
+                ("LEFTPADDING", (1, 0), (1, 0), 4),
+                ("RIGHTPADDING", (1, 0), (1, 0), 2),
+                ("TOPPADDING", (0, 0), (-1, -1), 3),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+                ("BOX", (0, 0), (-1, -1), 0.5, colors.HexColor("#cbd5e1")),
+                ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#ffffff")),
+            ]))
+            story.append(KeepTogether([card_tbl, Spacer(1, 6)]))
+        else:
+            dossier_flow.append(HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#e2e8f0"), spaceBefore=3, spaceAfter=5))
+            story.append(KeepTogether(dossier_flow))
 
         qlist = v.get("quiz") or []
         if qlist:
@@ -592,18 +824,22 @@ def main() -> int:
         elif pdf_path.exists() and pdf_path.stat().st_size > 2000:
             pdf_rel = str(pdf_path.relative_to(ROOT)).replace("\\", "/")
 
+        ai_cov_cnt = sum(1 for v in arc_vols if get_cover_rel_path(v))
+        ai_act_cnt = sum(len(get_raster_acts(v)) for v in arc_vols)
         rec = {
             "id": arc["id"],
             "title": arc["title"],
             "range": f"Vols {v_start:02d}–{v_end:02d}",
             "volume_count": len(arc_vols),
+            "ai_cover_count": ai_cov_cnt,
+            "ai_act_count": ai_act_cnt,
             "sample_count": sum(v.get("sample_count", 0) for v in arc_vols),
             "ngss": arc["ngss"],
             "html_path": str(html_path.relative_to(ROOT)).replace("\\", "/"),
             "pdf_path": pdf_rel,
         }
         manifest.append(rec)
-        print(f"  [OK] {rec['html_path']} ({len(arc_vols)} vols{f', PDF: {pdf_rel}' if pdf_rel else ''})")
+        print(f"  [OK] {rec['html_path']} ({len(arc_vols)} vols, {ai_cov_cnt} AI covers, {ai_act_cnt} AI acts{f', PDF: {pdf_rel}' if pdf_rel else ''})")
 
     manifest_path = OUT_DIR / "packs_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")

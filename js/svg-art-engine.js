@@ -200,8 +200,19 @@
           <circle cx="24" cy="22" r="2.6" fill="${pal.accent2}" opacity="0.15"/>
         </pattern>
         <radialGradient id="glow-${uid}" cx="38%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="${pal.accent}" stop-opacity="${pal.theme === "light" ? "0.14" : "0.24"}"/>
+          <stop offset="0%" stop-color="${pal.accent}" stop-opacity="${pal.theme === "light" ? "0.18" : "0.28"}"/>
           <stop offset="100%" stop-color="${pal.bg1}" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="glow2-${uid}" cx="78%" cy="22%" r="42%">
+          <stop offset="0%" stop-color="${pal.accent2}" stop-opacity="${pal.theme === "light" ? "0.14" : "0.22"}"/>
+          <stop offset="100%" stop-color="${pal.bg2}" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="halftone-${uid}" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+          <circle cx="2.5" cy="2.5" r="1.25" fill="${pal.accent}" opacity="${pal.theme === "light" ? "0.10" : "0.14"}"/>
+        </pattern>
+        <radialGradient id="vig-${uid}" cx="50%" cy="50%" r="72%">
+          <stop offset="68%" stop-color="#000000" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#000000" stop-opacity="${pal.theme === "light" ? "0.08" : "0.34"}"/>
         </radialGradient>
       </defs>
     `;
@@ -225,7 +236,7 @@
     } else if (style === "cyber-genomics") {
       styleTexture = `
         <rect width="${w}" height="${h}" fill="url(#grid-${uid})"/>
-        <path d="M 24 140 L 120 140 L 144 164 M 24 298 L 160 298 L 184 274" fill="none" stroke="${pal.accent2}" stroke-opacity="0.22" stroke-width="1.3"/>
+        <path d="M 24 140 L 120 140 L 144 164 M 24 298 L 160 298 L 184 274" fill="none" stroke="${pal.accent2}" stroke-opacity="0.24" stroke-width="1.4"/>
       `;
     }
 
@@ -237,12 +248,22 @@
       ${defs}
       <rect width="${w}" height="${h}" fill="url(#bg-${uid})"/>
       <rect width="${w}" height="${h}" fill="url(#glow-${uid})"/>
+      <rect width="${w}" height="${h}" fill="url(#glow2-${uid})"/>
       ${styleTexture}
-      <line x1="12" y1="${horizonY}" x2="${w - 260}" y2="${horizonY}" stroke="${pal.accent}" stroke-opacity="0.32" stroke-width="1.3" stroke-dasharray="6 4"/>
+      <rect width="${w}" height="${h}" fill="url(#halftone-${uid})" opacity="0.55"/>
+      <rect width="${w}" height="${h}" fill="url(#vig-${uid})"/>
+      <line x1="12" y1="${horizonY}" x2="${w - 260}" y2="${horizonY}" stroke="${pal.accent}" stroke-opacity="0.34" stroke-width="1.3" stroke-dasharray="6 4"/>
       <g>${ticksTop.join("")}</g>
-      <g transform="translate(${arenaCx}, 216)" opacity="0.24">
-        <circle cx="0" cy="0" r="${pulseR + 62}" fill="none" stroke="${pal.accent}" stroke-width="1.1" stroke-dasharray="5 5"/>
-        <path d="M ${-115} 58 A 128 96 0 0 1 115 58" fill="none" stroke="${pal.accent2}" stroke-width="1" stroke-dasharray="3 4"/>
+      <!-- Technical Corner Registration Marks -->
+      <g stroke="${pal.accent}" stroke-width="1.4" stroke-opacity="0.52" fill="none">
+        <path d="M 8 20 L 8 8 L 20 8"/>
+        <path d="M ${w - 20} 8 L ${w - 8} 8 L ${w - 8} 20"/>
+        <path d="M 8 ${h - 20} L 8 ${h - 8} L 20 ${h - 8}"/>
+        <path d="M ${w - 20} ${h - 8} L ${w - 8} ${h - 8} L ${w - 8} ${h - 20}"/>
+      </g>
+      <g transform="translate(${arenaCx}, 216)" opacity="0.26">
+        <circle cx="0" cy="0" r="${pulseR + 62}" fill="none" stroke="${pal.accent}" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <path d="M ${-115} 58 A 128 96 0 0 1 115 58" fill="none" stroke="${pal.accent2}" stroke-width="1.1" stroke-dasharray="3 4"/>
       </g>
     `;
   }
@@ -989,6 +1010,39 @@
     }
   }
 
+  const CAST_PORTRAIT_META = {
+    "doc-b": { path: "assets/cast/doc-b.webp", label: "DOC B", ring: "#38bdf8" },
+    "sprout": { path: "assets/cast/sprout.webp", label: "SPROUT", ring: "#4ade80" },
+    "myco": { path: "assets/cast/myco.webp", label: "MYCO", ring: "#f59e0b" },
+    "statolith": { path: "assets/cast/statolith.webp", label: "STATOLITH", ring: "#a855f7" },
+    "pixel": { path: "assets/cast/pixel.webp", label: "PIXEL", ring: "#22d3ee" },
+    "astra": { path: "assets/cast/astra.webp", label: "ASTRA", ring: "#f43f5e" }
+  };
+
+  function renderCoverCastMedallion(charId, cx, cy, uid, pal, pose) {
+    const meta = CAST_PORTRAIT_META[charId];
+    if (!meta) {
+      return renderCharacter(charId, cx, cy, 0.98, pose || "wonder");
+    }
+    const r = 34;
+    const cid = `cm-${uid}-${charId}`;
+    return `
+      <g class="cover-cast-medallion">
+        <defs>
+          <clipPath id="${cid}"><circle cx="${cx}" cy="${cy - 4}" r="${r}"/></clipPath>
+        </defs>
+        <!-- Outer Comic Collector Sunburst Ring -->
+        <circle cx="${cx}" cy="${cy - 4}" r="${r + 7}" fill="${meta.ring}" fill-opacity="0.16" stroke="${meta.ring}" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <circle cx="${cx}" cy="${cy - 4}" r="${r + 2.5}" fill="${pal.plaqueBg}" stroke="${meta.ring}" stroke-width="2.6"/>
+        <image href="${meta.path}" x="${cx - r}" y="${cy - 4 - r}" width="${r * 2}" height="${r * 2}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${cid})"/>
+        <circle cx="${cx}" cy="${cy - 4}" r="${r}" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1"/>
+        <!-- Nameplate Pill -->
+        <rect x="${cx - 34}" y="${cy + r - 3}" width="68" height="15" rx="7.5" fill="${pal.plaqueBg}" stroke="${meta.ring}" stroke-width="1.3"/>
+        <text x="${cx}" y="${cy + r + 7.5}" font-size="7.8" font-weight="900" fill="${pal.ink}" text-anchor="middle" font-family="monospace" letter-spacing="0.5">${meta.label}</text>
+      </g>
+    `;
+  }
+
   /**
    * Renders a Clean, Zero-Collision Graphic Novel Cover SVG (440 × 300 viewBox)
    */
@@ -1010,8 +1064,11 @@
     return `
       <svg viewBox="0 0 ${w} ${h}" class="comic-cover-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(comic.comic_title)}">
         ${renderStyleBackdrop(style, w, h, "wonder", uid, pal, opts.phase || 0)}
+        <!-- Crisp Outer Comic Ink Double Frame -->
+        <rect x="2" y="2" width="${w - 4}" height="${h - 4}" rx="8" fill="none" stroke="${pal.accent}" stroke-width="2" stroke-opacity="0.72"/>
 
         <!-- Band 1 (y=8..36): Top Masthead Ribbon -->
+        <rect x="12" y="10" width="${w - 20}" height="28" rx="6" fill="#000000" fill-opacity="0.18"/>
         <rect x="10" y="8" width="${w - 20}" height="28" rx="6" fill="${pal.plaqueBg}" stroke="${pal.accent}" stroke-width="1.8"/>
         <text x="18" y="26" font-size="11" font-weight="800" fill="${pal.accent}" font-family="system-ui, sans-serif">
           COSE #${String(comic.issue_number).padStart(2, "0")} · ${esc(comic.series_title.toUpperCase())}
@@ -1022,6 +1079,7 @@
         </text>
 
         <!-- Band 2 (y=40..72): Full-Width Governing Equation Plaque (Zero Truncation) -->
+        <rect x="12" y="42" width="${w - 20}" height="32" rx="5" fill="#000000" fill-opacity="0.14"/>
         <rect x="10" y="40" width="${w - 20}" height="32" rx="5" fill="${pal.plaqueBg}" stroke="${pal.accent2}" stroke-width="1.4"/>
         ${renderMultiLineText(
           eqLines,
@@ -1035,12 +1093,13 @@
           "monospace"
         )}
 
-        <!-- Band 3 (y=78..252): Main Cover Arena (Left Cast, Center Apparatus, Right Cast) -->
+        <!-- Band 3 (y=78..252): Main Cover Arena (Left Cast Medallion, Center Apparatus, Right Cast Medallion) -->
         ${renderScientificMotifAt(comic.scene_motif, style, "discovery", w * 0.5, 165, pal, opts.phase || 0)}
-        ${renderCharacter(c1, 56, 178, 1.0, "wonder")}
-        ${renderCharacter(c2, w - 56, 180, 0.96, "discovery")}
+        ${renderCoverCastMedallion(c1, 56, 174, uid + "-l", pal, "wonder")}
+        ${renderCoverCastMedallion(c2, w - 56, 174, uid + "-r", pal, "discovery")}
 
         <!-- Band 4 (y=258..292): Full-Width Bottom Metric Ribbon (Zero Truncation) -->
+        <rect x="12" y="260" width="${w - 20}" height="34" rx="6" fill="#000000" fill-opacity="0.16"/>
         <rect x="10" y="258" width="${w - 20}" height="34" rx="6" fill="${pal.plaqueBg}" stroke="${pal.accent}" stroke-width="1.5"/>
         ${renderMultiLineText(
           badgeLines,

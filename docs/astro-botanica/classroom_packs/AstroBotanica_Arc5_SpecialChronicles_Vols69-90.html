@@ -9,18 +9,30 @@
     body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #0f172a; background: #ffffff; line-height: 1.45; }
     .toolbar { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: #09090b; color: #f8fafc; }
     .btn-print { background: #059669; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 800; cursor: pointer; }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 24px 28px; }
-    .cover { background: #09090b; color: #f8fafc; border-radius: 14px; padding: 28px 32px; margin-bottom: 22px; border-left: 8px solid #10b981; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px 28px; }
+    .cover { background: #09090b; color: #f8fafc; border-radius: 14px; padding: 26px 30px; margin-bottom: 18px; border-left: 8px solid #10b981; }
     .eyebrow { font-family: monospace; font-size: 0.78rem; color: #34d399; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 6px; }
     .cover h1 { margin: 0 0 10px; font-size: 1.85rem; line-height: 1.2; }
     .cover p { margin: 6px 0; color: #cbd5e1; font-size: 0.92rem; }
     .stats-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
     .stat { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; color: #ecfdf5; }
-    h2 { font-size: 1.2rem; color: #065f46; border-bottom: 2px solid #0f172a; padding-bottom: 5px; margin: 22px 0 12px; }
+    .mosaic-section, .triptych-section { margin-bottom: 20px; break-inside: avoid; page-break-inside: avoid; }
+    .mosaic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
+    .mosaic-tile { margin: 0; background: #09090b; border-radius: 8px; overflow: hidden; border: 1.5px solid #1e293b; box-shadow: 0 2px 6px rgba(15,23,42,0.12); }
+    .mosaic-tile img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+    .mosaic-tile figcaption { padding: 4px 6px; font-size: 0.66rem; color: #e2e8f0; text-align: center; font-family: monospace; }
+    .triptych-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .act-card { margin: 0; background: #0f172a; border-radius: 8px; overflow: hidden; border: 1.5px solid #334155; }
+    .act-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+    .act-card figcaption { padding: 6px 8px; font-size: 0.72rem; color: #f1f5f9; line-height: 1.3; }
+    .act-card figcaption span { color: #34d399; font-family: monospace; font-size: 0.68rem; }
+    h2 { font-size: 1.18rem; color: #065f46; border-bottom: 2px solid #0f172a; padding-bottom: 5px; margin: 22px 0 12px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-bottom: 18px; }
     th { background: #0f172a; color: #ffffff; padding: 6px 8px; text-align: left; }
     td { padding: 5px 8px; border-bottom: 1px solid #e2e8f0; }
-    .vol-card { border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 12px 15px; margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; background: #ffffff; }
+    .vol-card { border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; background: #ffffff; }
+    .vol-card.has-cover { display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: start; }
+    .vol-cover-img { width: 112px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; border: 1.5px solid #0f172a; display: block; box-shadow: 0 3px 8px rgba(15,23,42,0.16); }
     .vol-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 5px; }
     .vol-badge { background: #09090b; color: #34d399; font-family: monospace; font-size: 0.74rem; font-weight: 900; padding: 2px 7px; border-radius: 4px; }
     .vol-domain { background: #ede9fe; color: #5b21b6; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; }
@@ -40,9 +52,15 @@
     .quiz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; font-size: 0.76rem; }
     .answer-box { page-break-before: always; break-before: page; background: #f0fdf4; border: 1.5px solid #10b981; border-radius: 10px; padding: 14px 18px; }
     .answer-box ol, .answer-box ul { margin: 6px 0 0; padding-left: 18px; font-size: 0.78rem; line-height: 1.5; }
+    @media (max-width: 680px) {
+      .vol-card.has-cover { grid-template-columns: 1fr; }
+      .vol-cover-img { width: 132px; }
+      .edu-trio, .triptych-grid { grid-template-columns: 1fr; }
+    }
     @media print {
       .toolbar { display: none !important; }
       .wrap { padding: 0; max-width: none; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
 </head>
@@ -59,11 +77,36 @@
       <p><strong>NGSS Alignment:</strong> HS-LS3-2 · HS-PS4-4 · HS-LS1-3 (Parabolic 0g Flights, SOG1 DNA Repair, WGBS Methylomes &amp; Ethylene)</p>
       <div class="stats-row">
         <span class="stat">📚 Volumes 69–90 (22 Missions)</span>
+        <span class="stat">🎨 4/22 AI Illustrated Covers</span>
         <span class="stat">✅ 22/22 Live NASA OSDR Verified</span>
         <span class="stat">🧪 985 Verified Biological Samples</span>
         <span class="stat">🎓 K–5 · 6–8 · 9–12 Differentiated Guides</span>
       </div>
     </header>
+
+    
+        <section class="mosaic-section">
+          <h2>🎨 Illustrated Tankōbon Cover Gallery (4/22 AI Plates Live)</h2>
+          <div class="mosaic-grid">
+            <figure class="mosaic-tile">
+              <img src="../../../assets/astro_botanica/covers/vol-74.webp" alt="Vol 74 OSD-416 Cover" loading="lazy">
+              <figcaption><strong>Vol 74</strong> · OSD-416</figcaption>
+            </figure>
+            <figure class="mosaic-tile">
+              <img src="../../../assets/astro_botanica/covers/vol-78.webp" alt="Vol 78 OSD-450 Cover" loading="lazy">
+              <figcaption><strong>Vol 78</strong> · OSD-450</figcaption>
+            </figure>
+            <figure class="mosaic-tile">
+              <img src="../../../assets/astro_botanica/covers/vol-86.webp" alt="Vol 86 OSD-519 Cover" loading="lazy">
+              <figcaption><strong>Vol 86</strong> · OSD-519</figcaption>
+            </figure>
+            <figure class="mosaic-tile">
+              <img src="../../../assets/astro_botanica/covers/vol-90.webp" alt="Vol 90 OSD-782 Cover" loading="lazy">
+              <figcaption><strong>Vol 90</strong> · OSD-782</figcaption>
+            </figure></div>
+        </section>
+        
+    
 
     <h2>📋 Arc Mission Roster &amp; NASA OSDR Index</h2>
     <table>
@@ -74,465 +117,531 @@
     <h2>🔬 Verified Mission Study Sheets (Vols 69–90)</h2>
     
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 69 · OSD-193</span>
-              <span class="vol-domain">Light &amp; Phototropism</span>
-              <span class="vol-meta">ISS · ISS Veggie Facility · 🧪 32 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 69 · OSD-193</span>
+                <span class="vol-domain">Light &amp; Phototropism</span>
+                <span class="vol-meta">ISS · ISS Veggie Facility · 🧪 32 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Helical Skew: Tubulin Dynamics in Orbit</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> During development, the Sku6 mutant roots engage different genes than wild type Col-0 roots, either on the ground or in spaceflight</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside ISS Veggie Facility without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. Microtubule Linker (SKU6/SPR1): Governs cortical helix pitch &amp; epidermal twist</div>
+              <div><strong>🚀 9–12 Factors:</strong> Time, Genotype, Spaceflight</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>SKU6 / SPR1 (Molecular Actor)</span> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>sku6 (Plant / Mutant Line)</span> <span class='chip'>α/β-Tubulin (Enzyme / Remodeler)</span> <span class='chip'>XTH (Plant / Mutant Line)</span></div>
+            <ul class='findings-list'><li><strong>Microtubule Linker (SKU6/SPR1):</strong> Intact cortical array linker — Governs cortical helix pitch &amp; epidermal twist</li><li><strong>Root Skewing Geometry in 0g:</strong> Pronounced rightward orbital arc — Intrinsic cytoskeletal skewing persists without gravity</li><li><strong>Day 4 → Day 8 Transcriptome:</strong> Canonical orbital stress &amp; wall DEGs — Root-skewing genetics reshape global spaceflight expression</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Califar B, Sng NJ, Zupanska AK, Paul A-L, Ferl RJ. Root skewing-associated genes impact the spaceflight response of Arabidopsis thaliana (DOI: 10.3389/fpls.2020.00239 · PMID: 32194611) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-193">https://osdr.nasa.gov/bio/repo/data/studies/OSD-193</a></p>
           </div>
-          <h3>The Helical Skew: Tubulin Dynamics in Orbit</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> During development, the Sku6 mutant roots engage different genes than wild type Col-0 roots, either on the ground or in spaceflight</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside ISS Veggie Facility without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. Microtubule Linker (SKU6/SPR1): Governs cortical helix pitch &amp; epidermal twist</div>
-            <div><strong>🚀 9–12 Factors:</strong> Time, Genotype, Spaceflight</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>SKU6 / SPR1 (Molecular Actor)</span> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>sku6 (Plant / Mutant Line)</span> <span class='chip'>α/β-Tubulin (Enzyme / Remodeler)</span> <span class='chip'>XTH (Plant / Mutant Line)</span></div>
-          <ul class='findings-list'><li><strong>Microtubule Linker (SKU6/SPR1):</strong> Intact cortical array linker — Governs cortical helix pitch &amp; epidermal twist</li><li><strong>Root Skewing Geometry in 0g:</strong> Pronounced rightward orbital arc — Intrinsic cytoskeletal skewing persists without gravity</li><li><strong>Day 4 → Day 8 Transcriptome:</strong> Canonical orbital stress &amp; wall DEGs — Root-skewing genetics reshape global spaceflight expression</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Califar B, Sng NJ, Zupanska AK, Paul A-L, Ferl RJ. Root skewing-associated genes impact the spaceflight response of Arabidopsis thaliana (DOI: 10.3389/fpls.2020.00239 · PMID: 32194611) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-193">https://osdr.nasa.gov/bio/repo/data/studies/OSD-193</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 70 · OSD-282</span>
-              <span class="vol-domain">Atmosphere &amp; Hypobaria</span>
-              <span class="vol-meta">ISS · Sant&#x27;Anna School of Advanced Studies · 🧪 8 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 70 · OSD-282</span>
+                <span class="vol-domain">Atmosphere &amp; Hypobaria</span>
+                <span class="vol-meta">ISS · Sant&#x27;Anna School of Advanced Studies · 🧪 8 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>Submerged in Vacuum: The Anoxia Rescue</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> The Heat-Inducible Transcription Factor HsfA2 Enhances Anoxia Tolerance in Arabidopsis</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Sant&#x27;Anna School of Advanced Studies without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Atmosphere &amp; Hypobaria. Col-0 Direct Anoxia (22°C): Low survival (severe tissue collapse)</div>
+              <div><strong>🚀 9–12 Factors:</strong> Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>hsfa2 (Plant / Mutant Line)</span> <span class='chip'>HSP25.3-P (Molecular Actor)</span> <span class='chip'>ADH1 (Enzyme / Remodeler)</span> <span class='chip'>Dr. Banti (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Col-0 Direct Anoxia (22°C):</strong> Moderate late HSP induction — Low survival (severe tissue collapse)</li><li><strong>Col-0 Heat + Anoxia (38°C Pre):</strong> Massive HsfA2 &amp; HSP25.3-P surge — High cross-acclimated survival</li><li><strong>hsfa2 Knockout (Heat + Anoxia):</strong> Lost HsfA2 amplification — Cross-tolerance abolished</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Banti V, Mafessoni F, Loreti E, Alpi A, Perata P. The Heat-Inducible Transcription Factor HsfA2 Enhances Anoxia Tolerance in Arabidopsis (DOI: 10.1104/pp.109.149815) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-282">https://osdr.nasa.gov/bio/repo/data/studies/OSD-282</a></p>
           </div>
-          <h3>Submerged in Vacuum: The Anoxia Rescue</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> The Heat-Inducible Transcription Factor HsfA2 Enhances Anoxia Tolerance in Arabidopsis</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Sant&#x27;Anna School of Advanced Studies without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Atmosphere &amp; Hypobaria. Col-0 Direct Anoxia (22°C): Low survival (severe tissue collapse)</div>
-            <div><strong>🚀 9–12 Factors:</strong> Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>hsfa2 (Plant / Mutant Line)</span> <span class='chip'>HSP25.3-P (Molecular Actor)</span> <span class='chip'>ADH1 (Enzyme / Remodeler)</span> <span class='chip'>Dr. Banti (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Col-0 Direct Anoxia (22°C):</strong> Moderate late HSP induction — Low survival (severe tissue collapse)</li><li><strong>Col-0 Heat + Anoxia (38°C Pre):</strong> Massive HsfA2 &amp; HSP25.3-P surge — High cross-acclimated survival</li><li><strong>hsfa2 Knockout (Heat + Anoxia):</strong> Lost HsfA2 amplification — Cross-tolerance abolished</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Banti V, Mafessoni F, Loreti E, Alpi A, Perata P. The Heat-Inducible Transcription Factor HsfA2 Enhances Anoxia Tolerance in Arabidopsis (DOI: 10.1104/pp.109.149815) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-282">https://osdr.nasa.gov/bio/repo/data/studies/OSD-282</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 71 · OSD-329</span>
-              <span class="vol-domain">Radiation &amp; DNA Repair</span>
-              <span class="vol-meta">Ground Analog · Controlled Acute Gamma-Ray Irradiation… · 🧪 80 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 71 · OSD-329</span>
+                <span class="vol-domain">Radiation &amp; DNA Repair</span>
+                <span class="vol-meta">Ground Analog · Controlled Acute Gamma-Ray Irradiation… · 🧪 80 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Double-Strand Vanguard: ATM and ADM</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Transcription profiling of atm mutant, adm mutant and wild type whole plants and roots of Arabidopsis after gamma ray irradiation in a time series</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Controlled Acute Gamma-Ray Irradiation… without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Wild-Type Whole Seedlings: Intact ATM + ATR surveillance</div>
+              <div><strong>🚀 9–12 Factors:</strong> Genotype, Organism Part, Ionizing Radiation, Time of Sample Collection After Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>RAD51 (Plant / Mutant Line)</span> <span class='chip'>Organism Part (Plant / Mutant Line)</span> <span class='chip'>URGV (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Wild-Type Whole Seedlings:</strong> 0.75 h, 1.5 h, 3 h, 5 h — Intact ATM + ATR surveillance</li><li><strong>atm Mutant Whole Seedlings:</strong> 0.75 h, 1.5 h, 3 h, 5 h — ATM drives acute DSB transcription</li><li><strong>Dissected atm Roots:</strong> 1.0 h Root Meristem — Root checkpoint depends on ATM</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Official NASA OSDR Repository Record OSD-329: Transcription profiling of atm mutant, adm mutant and wild type whole plants and roots of Arabidopsis after gamma ray irradiation in a time series · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-329">https://osdr.nasa.gov/bio/repo/data/studies/OSD-329</a></p>
           </div>
-          <h3>The Double-Strand Vanguard: ATM and ADM</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Transcription profiling of atm mutant, adm mutant and wild type whole plants and roots of Arabidopsis after gamma ray irradiation in a time series</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Controlled Acute Gamma-Ray Irradiation… without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Wild-Type Whole Seedlings: Intact ATM + ATR surveillance</div>
-            <div><strong>🚀 9–12 Factors:</strong> Genotype, Organism Part, Ionizing Radiation, Time of Sample Collection After Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>RAD51 (Plant / Mutant Line)</span> <span class='chip'>Organism Part (Plant / Mutant Line)</span> <span class='chip'>URGV (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Wild-Type Whole Seedlings:</strong> 0.75 h, 1.5 h, 3 h, 5 h — Intact ATM + ATR surveillance</li><li><strong>atm Mutant Whole Seedlings:</strong> 0.75 h, 1.5 h, 3 h, 5 h — ATM drives acute DSB transcription</li><li><strong>Dissected atm Roots:</strong> 1.0 h Root Meristem — Root checkpoint depends on ATM</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Official NASA OSDR Repository Record OSD-329: Transcription profiling of atm mutant, adm mutant and wild type whole plants and roots of Arabidopsis after gamma ray irradiation in a time series · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-329">https://osdr.nasa.gov/bio/repo/data/studies/OSD-329</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 72 · OSD-346</span>
-              <span class="vol-domain">Lunar &amp; Martian Regolith</span>
-              <span class="vol-meta">Moon · EMCS Centrifuge (ISS) · 🧪 36 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 72 · OSD-346</span>
+                <span class="vol-domain">Lunar &amp; Martian Regolith</span>
+                <span class="vol-meta">Moon · EMCS Centrifuge (ISS) · 🧪 36 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>Spectral Shades: Phytochrome Fractional Gravity</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> RNAseq analysis of the response of Arabidopsis thaliana phytochrome mutants (PhyA, PhyB) to fractional gravity under blue-light stimulation during spaceflight</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside EMCS Centrifuge (ISS) without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Lunar &amp; Martian Regolith. Microgravity (μg): Blue light substitutes for missing gravity</div>
+              <div><strong>🚀 9–12 Factors:</strong> Genotype, Spaceflight, Altered Gravity, Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>EMCS (Plant / Mutant Line)</span> <span class='chip'>PHOT1 (Molecular Actor)</span> <span class='chip'>Dr. Herranz (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Microgravity (μg):</strong> Orbital Transit — Blue light substitutes for missing gravity</li><li><strong>Low Gravity (&lt;0.1 g):</strong> Sub-Lunar Threshold — Weak gravity clashes with blue phototropism</li><li><strong>Partial Gravity (~0.3 g):</strong> Mars (0.38 g) — Mars gravity suffices for normal root orientation</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Raul Herranz, Joshua P. Vandenbrink, Alicia Villacampa, Aranzazu Manzano, William L.…. RNAseq analysis of the response of Arabidopsis thaliana to fractional gravity under blue-light stimulation during spaceflight (DOI: 10.3389/fpls.2019.01529 · PMID: 31850027) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-346">https://osdr.nasa.gov/bio/repo/data/studies/OSD-346</a></p>
           </div>
-          <h3>Spectral Shades: Phytochrome Fractional Gravity</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> RNAseq analysis of the response of Arabidopsis thaliana phytochrome mutants (PhyA, PhyB) to fractional gravity under blue-light stimulation during spaceflight</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside EMCS Centrifuge (ISS) without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Lunar &amp; Martian Regolith. Microgravity (μg): Blue light substitutes for missing gravity</div>
-            <div><strong>🚀 9–12 Factors:</strong> Genotype, Spaceflight, Altered Gravity, Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>EMCS (Plant / Mutant Line)</span> <span class='chip'>PHOT1 (Molecular Actor)</span> <span class='chip'>Dr. Herranz (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Microgravity (μg):</strong> Orbital Transit — Blue light substitutes for missing gravity</li><li><strong>Low Gravity (&lt;0.1 g):</strong> Sub-Lunar Threshold — Weak gravity clashes with blue phototropism</li><li><strong>Partial Gravity (~0.3 g):</strong> Mars (0.38 g) — Mars gravity suffices for normal root orientation</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Raul Herranz, Joshua P. Vandenbrink, Alicia Villacampa, Aranzazu Manzano, William L.…. RNAseq analysis of the response of Arabidopsis thaliana to fractional gravity under blue-light stimulation during spaceflight (DOI: 10.3389/fpls.2019.01529 · PMID: 31850027) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-346">https://osdr.nasa.gov/bio/repo/data/studies/OSD-346</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 73 · OSD-411</span>
-              <span class="vol-domain">Light &amp; Phototropism</span>
-              <span class="vol-meta">ISS · NASA Kennedy Space Center · 🧪 64 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 73 · OSD-411</span>
+                <span class="vol-domain">Light &amp; Phototropism</span>
+                <span class="vol-meta">ISS · NASA Kennedy Space Center · 🧪 64 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Gravity Threshold: Plant Gravity Perception Pilot</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Plant Gravity Perception: Pilot (PGP Pilot)</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside NASA Kennedy Space Center without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. Amyloplast Statoliths (PGM1): Tests classical statolith requirement</div>
+              <div><strong>🚀 9–12 Factors:</strong> Genotype, Organism Part, Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>pgm-1 (Plant / Mutant Line)</span> <span class='chip'>Organism Part (Master Regulator)</span> <span class='chip'>LAZY (Signal / Sensor)</span> <span class='chip'>Dr. Wolverton (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Amyloplast Statoliths (PGM1):</strong> Dense sedimenting starch grains — Tests classical statolith requirement</li><li><strong>10-Min 90° Tilt Transcripts:</strong> Fast SAUR / IAA / TF spark — Hints at dual statolith + backup sensing</li><li><strong>Metabolic Background:</strong> Normal starch-sucrose cycling — Cleanly separates metabolism from gravity</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Official NASA OSDR Repository Record OSD-411: Plant Gravity Perception: Pilot (PGP Pilot) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-411">https://osdr.nasa.gov/bio/repo/data/studies/OSD-411</a></p>
           </div>
-          <h3>The Gravity Threshold: Plant Gravity Perception Pilot</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Plant Gravity Perception: Pilot (PGP Pilot)</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside NASA Kennedy Space Center without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. Amyloplast Statoliths (PGM1): Tests classical statolith requirement</div>
-            <div><strong>🚀 9–12 Factors:</strong> Genotype, Organism Part, Treatment</div>
+        </article>
+        
+        <article class="vol-card has-cover">
+          <div class="vol-cover-col"><img class="vol-cover-img" src="../../../assets/astro_botanica/covers/vol-74.webp" alt="Vol 74 Cover" loading="lazy"></div>
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 74 · OSD-416</span>
+                <span class="vol-domain">Epigenetics &amp; Methylome</span>
+                <span class="vol-meta">ISS · ISS Veggie Facility · 🧪 48 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            </div>
+            <h3>The Epigenetic Imprint: Bisulfite Methylomes in Orbit</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Characterizing Epigenetic Changes in Methylation Mutants (elp2-5 and met1-7) in Response to Spaceflight. [Bisulfite-Seq]</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside ISS Veggie Facility without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Epigenetics &amp; Methylome. Col-0 Wild-Type: Dynamic epigenetic tuning across leaves and roots</div>
+              <div><strong>🚀 9–12 Factors:</strong> Spaceflight, Genotype, Organism Part</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>elp2-5 (Plant / Mutant Line)</span> <span class='chip'>met1-7 (Plant / Mutant Line)</span> <span class='chip'>5mCyt (Enzyme / Remodeler)</span> <span class='chip'>Dr. Paul (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Col-0 Wild-Type:</strong> Organ-specific CG, CHG &amp; CHH DMR shifts — Dynamic epigenetic tuning across leaves and roots</li><li><strong>elp2-5 (Elongator Mutant):</strong> Disrupted stress-gene methylation &amp; chromatin… — ELP2 is required for healthy spaceflight acclimation</li><li><strong>met1-7 (CG Methyltransferase):</strong> Global CG methylation loss; compensatory… — Loss of CG maintenance alters—not breaks—space response</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Paul AL, Haveman N, Califar B, Ferl RJ. Epigenomic Regulators Elongator Complex Subunit 2 and Methyltransferase 1 Differentially Condition the Spaceflight Response in Arabidopsis. (DOI: 10.3389/fpls.2021.691790 · PMID: 34589093) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-416">https://osdr.nasa.gov/bio/repo/data/studies/OSD-416</a></p>
           </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>pgm-1 (Plant / Mutant Line)</span> <span class='chip'>Organism Part (Master Regulator)</span> <span class='chip'>LAZY (Signal / Sensor)</span> <span class='chip'>Dr. Wolverton (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Amyloplast Statoliths (PGM1):</strong> Dense sedimenting starch grains — Tests classical statolith requirement</li><li><strong>10-Min 90° Tilt Transcripts:</strong> Fast SAUR / IAA / TF spark — Hints at dual statolith + backup sensing</li><li><strong>Metabolic Background:</strong> Normal starch-sucrose cycling — Cleanly separates metabolism from gravity</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Official NASA OSDR Repository Record OSD-411: Plant Gravity Perception: Pilot (PGP Pilot) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-411">https://osdr.nasa.gov/bio/repo/data/studies/OSD-411</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 74 · OSD-416</span>
-              <span class="vol-domain">Epigenetics &amp; Methylome</span>
-              <span class="vol-meta">ISS · ISS Veggie Facility · 🧪 48 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 75 · OSD-428</span>
+                <span class="vol-domain">Microgravity &amp; Gravitropism</span>
+                <span class="vol-meta">Suborbital · F-104 Starfighter (Suborbital) · 🧪 9 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>Supersonic Parabola: Starfighter G-Transitions</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Profiling the response of Arabidopsis thaliana to altered gravity environments: Exposure of the 14-3-3k:GFP overexpression line on the F-104 Starfighter, second flight</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana ecotype Wassilewskija survive and grow inside F-104 Starfighter (Suborbital) without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Microgravity &amp; Gravitropism. Gravity Profile: Tests rapid dg/dt hyper-to-microgravity shock</div>
+              <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>WS (Plant / Mutant Line)</span> <span class='chip'>The F-104… (Molecular Actor)</span> <span class='chip'>Metabolic… (Molecular Actor)</span> <span class='chip'>Brandon… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Gravity Profile:</strong> 4g supersonic pull-up → 0g parabola → 3g… — Tests rapid dg/dt hyper-to-microgravity shock</li><li><strong>Reporter Line (14-3-3κ::GFP):</strong> Overexpressed phosphoprotein scaffold (WS) — Modulates metabolic &amp; proton-pump stress signaling</li><li><strong>Core Transcriptomic Shift:</strong> Shared metabolic remodeling &amp; redox surge — Rapid ATP/sugar triage conserved across suborbital vehicles</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-428">https://osdr.nasa.gov/bio/repo/data/studies/OSD-428</a></p>
           </div>
-          <h3>The Epigenetic Imprint: Bisulfite Methylomes in Orbit</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Characterizing Epigenetic Changes in Methylation Mutants (elp2-5 and met1-7) in Response to Spaceflight. [Bisulfite-Seq]</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside ISS Veggie Facility without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Epigenetics &amp; Methylome. Col-0 Wild-Type: Dynamic epigenetic tuning across leaves and roots</div>
-            <div><strong>🚀 9–12 Factors:</strong> Spaceflight, Genotype, Organism Part</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>elp2-5 (Plant / Mutant Line)</span> <span class='chip'>met1-7 (Plant / Mutant Line)</span> <span class='chip'>5mCyt (Enzyme / Remodeler)</span> <span class='chip'>Dr. Paul (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Col-0 Wild-Type:</strong> Organ-specific CG, CHG &amp; CHH DMR shifts — Dynamic epigenetic tuning across leaves and roots</li><li><strong>elp2-5 (Elongator Mutant):</strong> Disrupted stress-gene methylation &amp; chromatin… — ELP2 is required for healthy spaceflight acclimation</li><li><strong>met1-7 (CG Methyltransferase):</strong> Global CG methylation loss; compensatory… — Loss of CG maintenance alters—not breaks—space response</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Paul AL, Haveman N, Califar B, Ferl RJ. Epigenomic Regulators Elongator Complex Subunit 2 and Methyltransferase 1 Differentially Condition the Spaceflight Response in Arabidopsis. (DOI: 10.3389/fpls.2021.691790 · PMID: 34589093) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-416">https://osdr.nasa.gov/bio/repo/data/studies/OSD-416</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 75 · OSD-428</span>
-              <span class="vol-domain">Microgravity &amp; Gravitropism</span>
-              <span class="vol-meta">Suborbital · F-104 Starfighter (Suborbital) · 🧪 9 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 76 · OSD-434</span>
+                <span class="vol-domain">Microgravity &amp; Gravitropism</span>
+                <span class="vol-meta">Suborbital · F-104 Starfighter (Suborbital) · 🧪 9 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>Mach-Speed Signaling: The Starfighter Maiden Run</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Arabidopsis thaliana in altered gravity: the 14-3-3k:GFP overexpression line on the F-104 Starfighter, first flight</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside F-104 Starfighter (Suborbital) without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Microgravity &amp; Gravitropism. Flight Vehicle: Avoids multi-parabola cumulative lag</div>
+              <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>14-3-3κ (Master Regulator)</span> <span class='chip'>Lockheed F-104 Starfighter (Molecular Actor)</span> <span class='chip'>TCA Cycle (Molecular Actor)</span> <span class='chip'>KFT (Plant / Mutant Line)</span> <span class='chip'>Brandon… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Flight Vehicle:</strong> Lockheed TF-104G Starfighter (Flight 1) — Avoids multi-parabola cumulative lag</li><li><strong>G-Load Transition:</strong> 1 g → ~3 g Boost → 0 g Coast → Pull-Out — Models commercial suborbital rocket profiles</li><li><strong>Core Gene Module:</strong> Primary Carbon &amp; Energy Metabolism — Conserved across suborbital flights (Califar 2021)</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-434">https://osdr.nasa.gov/bio/repo/data/studies/OSD-434</a></p>
           </div>
-          <h3>Supersonic Parabola: Starfighter G-Transitions</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Profiling the response of Arabidopsis thaliana to altered gravity environments: Exposure of the 14-3-3k:GFP overexpression line on the F-104 Starfighter, second flight</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana ecotype Wassilewskija survive and grow inside F-104 Starfighter (Suborbital) without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Microgravity &amp; Gravitropism. Gravity Profile: Tests rapid dg/dt hyper-to-microgravity shock</div>
-            <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>WS (Plant / Mutant Line)</span> <span class='chip'>The F-104… (Molecular Actor)</span> <span class='chip'>Metabolic… (Molecular Actor)</span> <span class='chip'>Brandon… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Gravity Profile:</strong> 4g supersonic pull-up → 0g parabola → 3g… — Tests rapid dg/dt hyper-to-microgravity shock</li><li><strong>Reporter Line (14-3-3κ::GFP):</strong> Overexpressed phosphoprotein scaffold (WS) — Modulates metabolic &amp; proton-pump stress signaling</li><li><strong>Core Transcriptomic Shift:</strong> Shared metabolic remodeling &amp; redox surge — Rapid ATP/sugar triage conserved across suborbital vehicles</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-428">https://osdr.nasa.gov/bio/repo/data/studies/OSD-428</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 76 · OSD-434</span>
-              <span class="vol-domain">Microgravity &amp; Gravitropism</span>
-              <span class="vol-meta">Suborbital · F-104 Starfighter (Suborbital) · 🧪 9 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 77 · OSD-436</span>
+                <span class="vol-domain">Microgravity &amp; Gravitropism</span>
+                <span class="vol-meta">Suborbital · Parabolic Microgravity Flight · 🧪 21 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>Thirty Seconds of Weightlessness: The C-9 Parabolic Pulse</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Arabidopsis thaliana in altered gravity: WS in C-9 parabolic flight, 2015</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Parabolic Microgravity Flight without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Microgravity &amp; Gravitropism. Hangar &amp; 1 g Level Flight: Essential in-aircraft control</div>
+              <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>WS (Plant / Mutant Line)</span> <span class='chip'>TCH2 (Signal / Sensor)</span> <span class='chip'>Glycolysis (Molecular Actor)</span> <span class='chip'>Brandon… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Hangar &amp; 1 g Level Flight:</strong> Steady 1.0 g + Cabin Air — Essential in-aircraft control</li><li><strong>Early Parabola Block:</strong> 1.8 g ↔ 0 g (~25 s pulses) — Immediate perception of G-cycling</li><li><strong>Late Parabola Blocks:</strong> Cumulative 20–40 oscillations — Energetic &amp; redox adaptation to G-flux</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-436">https://osdr.nasa.gov/bio/repo/data/studies/OSD-436</a></p>
           </div>
-          <h3>Mach-Speed Signaling: The Starfighter Maiden Run</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Arabidopsis thaliana in altered gravity: the 14-3-3k:GFP overexpression line on the F-104 Starfighter, first flight</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside F-104 Starfighter (Suborbital) without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Microgravity &amp; Gravitropism. Flight Vehicle: Avoids multi-parabola cumulative lag</div>
-            <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
+        </article>
+        
+        <article class="vol-card has-cover">
+          <div class="vol-cover-col"><img class="vol-cover-img" src="../../../assets/astro_botanica/covers/vol-78.webp" alt="Vol 78 Cover" loading="lazy"></div>
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 78 · OSD-450</span>
+                <span class="vol-domain">Light &amp; Phototropism</span>
+                <span class="vol-meta">Suborbital · Parabolic Microgravity Flight · 🧪 15 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            </div>
+            <h3>The Parabolic Relay: Live Phosphoprotein Tracking</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Arabidopsis thaliana in altered gravity: the 14-3-3κ:GFP overexpression line in C-9 parabolic flight, 2013</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Parabolic Microgravity Flight without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. OSD-434 (Vol. 76): Single supersonic arc triggers acute metabolic shift</div>
+              <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>AHA1 / AHA2 (Molecular Actor)</span> <span class='chip'>PF2013 (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>OSD-434 (Vol. 76):</strong> F-104 Starfighter (Flight 1) — Single supersonic arc triggers acute metabolic shift</li><li><strong>OSD-436 (Vol. 77):</strong> C-9 Parabolic (2015) — Wild-type multi-parabola mechano-metabolic cascade</li><li><strong>OSD-450 (Vol. 78):</strong> C-9 Parabolic (PF2013) — Closes genotype × vehicle matrix; amplifies phospho-metabolic relay</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-450">https://osdr.nasa.gov/bio/repo/data/studies/OSD-450</a></p>
           </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>14-3-3κ (Master Regulator)</span> <span class='chip'>Lockheed F-104 Starfighter (Molecular Actor)</span> <span class='chip'>TCA Cycle (Molecular Actor)</span> <span class='chip'>KFT (Plant / Mutant Line)</span> <span class='chip'>Brandon… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Flight Vehicle:</strong> Lockheed TF-104G Starfighter (Flight 1) — Avoids multi-parabola cumulative lag</li><li><strong>G-Load Transition:</strong> 1 g → ~3 g Boost → 0 g Coast → Pull-Out — Models commercial suborbital rocket profiles</li><li><strong>Core Gene Module:</strong> Primary Carbon &amp; Energy Metabolism — Conserved across suborbital flights (Califar 2021)</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-434">https://osdr.nasa.gov/bio/repo/data/studies/OSD-434</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 77 · OSD-436</span>
-              <span class="vol-domain">Microgravity &amp; Gravitropism</span>
-              <span class="vol-meta">Suborbital · Parabolic Microgravity Flight · 🧪 21 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 79 · OSD-480</span>
+                <span class="vol-domain">Light &amp; Phototropism</span>
+                <span class="vol-meta">ISS · EMCS Centrifuge (ISS) · 🧪 400 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Gravi-Photo Nexus: Vector Competition on the ISS</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Plant Gravity Perception (PGP) Flight Study</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside EMCS Centrifuge (ISS) without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. System I (Fast Statolith): Canonical polar auxin (LAZY, PIN3, SAUR)</div>
+              <div><strong>🚀 9–12 Factors:</strong> Organism Part, Altered Gravity, Genotype, Spaceflight, Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>pgm-1 (Plant / Mutant Line)</span> <span class='chip'>Root Tip (Master Regulator)</span> <span class='chip'>Emma L. J.… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>System I (Fast Statolith):</strong> Col-0 Wild-Type — Canonical polar auxin (LAZY, PIN3, SAUR)</li><li><strong>System II (Non-Statolith Backup):</strong> Col-0 &amp; pgm-1 — Distinct mechanosensitive &amp; wall gene network</li><li><strong>Pure Microgravity (0.00 g):</strong> Both genotypes — Baseline spaceflight organ transcriptomes</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Canaday Emma L J, Meyers Alexander, Scinto-Madonich Nathan J, Wyatt Sarah E, Wolverton…. Physiological and transcriptomic assessment of Arabidopsis identifies two distinct gravity signaling systems (DOI: 10.1093/plphys/kiag095 · PMID: 41761687) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-480">https://osdr.nasa.gov/bio/repo/data/studies/OSD-480</a></p>
           </div>
-          <h3>Thirty Seconds of Weightlessness: The C-9 Parabolic Pulse</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Arabidopsis thaliana in altered gravity: WS in C-9 parabolic flight, 2015</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Parabolic Microgravity Flight without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Microgravity &amp; Gravitropism. Hangar &amp; 1 g Level Flight: Essential in-aircraft control</div>
-            <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>WS (Plant / Mutant Line)</span> <span class='chip'>TCH2 (Signal / Sensor)</span> <span class='chip'>Glycolysis (Molecular Actor)</span> <span class='chip'>Brandon… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Hangar &amp; 1 g Level Flight:</strong> Steady 1.0 g + Cabin Air — Essential in-aircraft control</li><li><strong>Early Parabola Block:</strong> 1.8 g ↔ 0 g (~25 s pulses) — Immediate perception of G-cycling</li><li><strong>Late Parabola Blocks:</strong> Cumulative 20–40 oscillations — Energetic &amp; redox adaptation to G-flux</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-436">https://osdr.nasa.gov/bio/repo/data/studies/OSD-436</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 78 · OSD-450</span>
-              <span class="vol-domain">Light &amp; Phototropism</span>
-              <span class="vol-meta">Suborbital · Parabolic Microgravity Flight · 🧪 15 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 80 · OSD-496</span>
+                <span class="vol-domain">Radiation &amp; DNA Repair</span>
+                <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 6 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Genome Sentinel: SOG1 ChIP-Seq Binding</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MyB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [SOG1 ChIP-seq]</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana carrying epitope-tagged… survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Master Activator (SOG1): Functional plant equivalent of mammalian p53</div>
+              <div><strong>🚀 9–12 Factors:</strong> Genotype, antibody, Ionizing Radiation, Time of Sample Collection After Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>MYB3R (Master Regulator)</span> <span class='chip'>RAD51 (Enzyme / Remodeler)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Master Activator (SOG1):</strong> &gt; 300 direct promoters (CTT(N)₇AAG) — Functional plant equivalent of mammalian p53</li><li><strong>DNA Repair Vanguard:</strong> RAD51, BRCA1, RAD54, PARP2 — Repairs ionizing double-strand breaks accurately</li><li><strong>Cell-Cycle Checkpoint:</strong> SMR5, SMR7, ANAC044, ANAC085 — Halts mitosis &amp; stabilizes MYB3R repressors</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-496">https://osdr.nasa.gov/bio/repo/data/studies/OSD-496</a></p>
           </div>
-          <h3>The Parabolic Relay: Live Phosphoprotein Tracking</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Arabidopsis thaliana in altered gravity: the 14-3-3κ:GFP overexpression line in C-9 parabolic flight, 2013</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Parabolic Microgravity Flight without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. OSD-434 (Vol. 76): Single supersonic arc triggers acute metabolic shift</div>
-            <div><strong>🚀 9–12 Factors:</strong> Altered Gravity, Time</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>AHA1 / AHA2 (Molecular Actor)</span> <span class='chip'>PF2013 (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>OSD-434 (Vol. 76):</strong> F-104 Starfighter (Flight 1) — Single supersonic arc triggers acute metabolic shift</li><li><strong>OSD-436 (Vol. 77):</strong> C-9 Parabolic (2015) — Wild-type multi-parabola mechano-metabolic cascade</li><li><strong>OSD-450 (Vol. 78):</strong> C-9 Parabolic (PF2013) — Closes genotype × vehicle matrix; amplifies phospho-metabolic relay</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas…. Shared Metabolic Remodeling Processes Characterize the Transcriptome of Arabidopsis thaliana within Various Suborbital Flight Environments (DOI: 10.2478/gsr-2021-0002) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-450">https://osdr.nasa.gov/bio/repo/data/studies/OSD-450</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 79 · OSD-480</span>
-              <span class="vol-domain">Light &amp; Phototropism</span>
-              <span class="vol-meta">ISS · EMCS Centrifuge (ISS) · 🧪 400 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 81 · OSD-498</span>
+                <span class="vol-domain">Radiation &amp; DNA Repair</span>
+                <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 16 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Radiation Checkpoint: Gamma versus Mock</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq gIR vs mock wt]</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Circadian Oscillators: Filtered out cleanly by paired Mock</div>
+              <div><strong>🚀 9–12 Factors:</strong> Time of Sample Collection after Treatment, Ionizing Radiation</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>CCA1 (Molecular Actor)</span> <span class='chip'>SOG1 (Master Regulator)</span> <span class='chip'>gIR vs. Mock (Molecular Actor)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Circadian Oscillators:</strong> CCA1, LHY, TOC1, PRR5 — Filtered out cleanly by paired Mock</li><li><strong>Direct Repair &amp; Brakes:</strong> RAD51, BRCA1, PARP2, SMR5/7 — Direct SOG1-activated genome repair</li><li><strong>HR-Specific Cyclin:</strong> CYCB1;1 — Assists homologous recombination</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-498">https://osdr.nasa.gov/bio/repo/data/studies/OSD-498</a></p>
           </div>
-          <h3>The Gravi-Photo Nexus: Vector Competition on the ISS</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Plant Gravity Perception (PGP) Flight Study</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside EMCS Centrifuge (ISS) without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. System I (Fast Statolith): Canonical polar auxin (LAZY, PIN3, SAUR)</div>
-            <div><strong>🚀 9–12 Factors:</strong> Organism Part, Altered Gravity, Genotype, Spaceflight, Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>pgm-1 (Plant / Mutant Line)</span> <span class='chip'>Root Tip (Master Regulator)</span> <span class='chip'>Emma L. J.… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>System I (Fast Statolith):</strong> Col-0 Wild-Type — Canonical polar auxin (LAZY, PIN3, SAUR)</li><li><strong>System II (Non-Statolith Backup):</strong> Col-0 &amp; pgm-1 — Distinct mechanosensitive &amp; wall gene network</li><li><strong>Pure Microgravity (0.00 g):</strong> Both genotypes — Baseline spaceflight organ transcriptomes</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Canaday Emma L J, Meyers Alexander, Scinto-Madonich Nathan J, Wyatt Sarah E, Wolverton…. Physiological and transcriptomic assessment of Arabidopsis identifies two distinct gravity signaling systems (DOI: 10.1093/plphys/kiag095 · PMID: 41761687) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-480">https://osdr.nasa.gov/bio/repo/data/studies/OSD-480</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 80 · OSD-496</span>
-              <span class="vol-domain">Radiation &amp; DNA Repair</span>
-              <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 6 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 82 · OSD-502</span>
+                <span class="vol-domain">Radiation &amp; DNA Repair</span>
+                <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 8 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Repressor Triple: myb3r135 Mutant Rescue</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq myb3r135 vs wt]</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Direct DNA Repair (RAD51, BRCA1): MYB3R is NOT required for repair induction</div>
+              <div><strong>🚀 9–12 Factors:</strong> Genotype, Ionizing Radiation</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>MYB3R1 (Master Regulator)</span> <span class='chip'>myb3r135 (Plant / Mutant Line)</span> <span class='chip'>ANAC044 (Master Regulator)</span> <span class='chip'>KNOLLE (Molecular Actor)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Direct DNA Repair (RAD51, BRCA1):</strong> Strongly upregulated — MYB3R is NOT required for repair induction</li><li><strong>CDK Brakes (SMR5/7, ANAC044/085):</strong> Strongly upregulated — SOG1 acts upstream to stabilize MYB3R</li><li><strong>G2/M Mitotic Genes (KNOLLE…:</strong> Deeply repressed (-3 to -4 log₂FC) — MYB3R1/3/5 execute G2/M DDR repression</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-502">https://osdr.nasa.gov/bio/repo/data/studies/OSD-502</a></p>
           </div>
-          <h3>The Genome Sentinel: SOG1 ChIP-Seq Binding</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MyB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [SOG1 ChIP-seq]</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana carrying epitope-tagged… survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Master Activator (SOG1): Functional plant equivalent of mammalian p53</div>
-            <div><strong>🚀 9–12 Factors:</strong> Genotype, antibody, Ionizing Radiation, Time of Sample Collection After Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>MYB3R (Master Regulator)</span> <span class='chip'>RAD51 (Enzyme / Remodeler)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Master Activator (SOG1):</strong> &gt; 300 direct promoters (CTT(N)₇AAG) — Functional plant equivalent of mammalian p53</li><li><strong>DNA Repair Vanguard:</strong> RAD51, BRCA1, RAD54, PARP2 — Repairs ionizing double-strand breaks accurately</li><li><strong>Cell-Cycle Checkpoint:</strong> SMR5, SMR7, ANAC044, ANAC085 — Halts mitosis &amp; stabilizes MYB3R repressors</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-496">https://osdr.nasa.gov/bio/repo/data/studies/OSD-496</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 81 · OSD-498</span>
-              <span class="vol-domain">Radiation &amp; DNA Repair</span>
-              <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 16 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 83 · OSD-508</span>
+                <span class="vol-domain">Radiation &amp; DNA Repair</span>
+                <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 36 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>Chronos of the Break: Temporal Repair Kinetics</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq t vs t0]</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. 20 min: ~100% SOG1-dependent</div>
+              <div><strong>🚀 9–12 Factors:</strong> Ionizing Radiation, Time of Sample Collection After Treatment, Genotype</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>sog1-1 (Plant / Mutant Line)</span> <span class='chip'>20-Minute (Molecular Actor)</span> <span class='chip'>sog1-1 (Molecular Actor)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>20 min:</strong> Immediate-early surge (PARP2, BRCA1) — ~100% SOG1-dependent</li><li><strong>1 h – 3 h:</strong> Peak HR surge + G2/M dive begins — &gt;95% SOG1-dependent</li><li><strong>8 h – 12 h:</strong> Sustained repair &amp; deep mitotic arrest — Primary wave SOG1-driven</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-508">https://osdr.nasa.gov/bio/repo/data/studies/OSD-508</a></p>
           </div>
-          <h3>The Radiation Checkpoint: Gamma versus Mock</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq gIR vs mock wt]</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Circadian Oscillators: Filtered out cleanly by paired Mock</div>
-            <div><strong>🚀 9–12 Factors:</strong> Time of Sample Collection after Treatment, Ionizing Radiation</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>CCA1 (Molecular Actor)</span> <span class='chip'>SOG1 (Master Regulator)</span> <span class='chip'>gIR vs. Mock (Molecular Actor)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Circadian Oscillators:</strong> CCA1, LHY, TOC1, PRR5 — Filtered out cleanly by paired Mock</li><li><strong>Direct Repair &amp; Brakes:</strong> RAD51, BRCA1, PARP2, SMR5/7 — Direct SOG1-activated genome repair</li><li><strong>HR-Specific Cyclin:</strong> CYCB1;1 — Assists homologous recombination</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-498">https://osdr.nasa.gov/bio/repo/data/studies/OSD-498</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 82 · OSD-502</span>
-              <span class="vol-domain">Radiation &amp; DNA Repair</span>
-              <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 8 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 84 · OSD-510</span>
+                <span class="vol-domain">Radiation &amp; DNA Repair</span>
+                <span class="vol-meta">ISS · Salk Institute for Biological Studies · 🧪 48 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>Dynamic Regulatory Events: The DREM Circuit Topology</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq DREMmodel]</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Paths D1 – D2 (Summit Up): Direct 1-hop HR repair &amp; checkpoint</div>
+              <div><strong>🚀 9–12 Factors:</strong> Ionizing Radiation, Time of Sample Collection After Treatment, Genotype</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>D1–D3 (Molecular Actor)</span> <span class='chip'>D4–D7 (Master Regulator)</span> <span class='chip'>D9–D11 (Master Regulator)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Paths D1 – D2 (Summit Up):</strong> 0 → 20 min — Direct 1-hop HR repair &amp; checkpoint</li><li><strong>Path D3 (Sustained Up):</strong> 20 min → 1 h — Fork repair &amp; chromatin restoration</li><li><strong>Paths D4 – D7 (Relay Up):</strong> 1 h → 3 h — 2-hop oxidative &amp; immune vigilance</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-510">https://osdr.nasa.gov/bio/repo/data/studies/OSD-510</a></p>
           </div>
-          <h3>The Repressor Triple: myb3r135 Mutant Rescue</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq myb3r135 vs wt]</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Direct DNA Repair (RAD51, BRCA1): MYB3R is NOT required for repair induction</div>
-            <div><strong>🚀 9–12 Factors:</strong> Genotype, Ionizing Radiation</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>MYB3R1 (Master Regulator)</span> <span class='chip'>myb3r135 (Plant / Mutant Line)</span> <span class='chip'>ANAC044 (Master Regulator)</span> <span class='chip'>KNOLLE (Molecular Actor)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Direct DNA Repair (RAD51, BRCA1):</strong> Strongly upregulated — MYB3R is NOT required for repair induction</li><li><strong>CDK Brakes (SMR5/7, ANAC044/085):</strong> Strongly upregulated — SOG1 acts upstream to stabilize MYB3R</li><li><strong>G2/M Mitotic Genes (KNOLLE…:</strong> Deeply repressed (-3 to -4 log₂FC) — MYB3R1/3/5 execute G2/M DDR repression</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-502">https://osdr.nasa.gov/bio/repo/data/studies/OSD-502</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 83 · OSD-508</span>
-              <span class="vol-domain">Radiation &amp; DNA Repair</span>
-              <span class="vol-meta">Ground Analog · Salk Institute for Biological Studies · 🧪 36 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 85 · OSD-518</span>
+                <span class="vol-domain">Hormones &amp; Metabolic Defense</span>
+                <span class="vol-meta">ISS · USDA-ARS Appalachian Fruit Research… · 🧪 21 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Branch Angle Duel: TAC1 versus LAZY1</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Opposing influences of TAC1 and LAZY1 on Lateral Shoot Orientation in Arabidopsis</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside USDA-ARS Appalachian Fruit Research… without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Hormones &amp; Metabolic Defense. Col-0 Wild-Type: Baseline shoot transcriptome (n = 21 total)</div>
+              <div><strong>🚀 9–12 Factors:</strong> Genotype, Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>LAZY1 (Researcher / Crew)</span> <span class='chip'>tac1 (Researcher / Crew)</span> <span class='chip'>lazy1 (Plant / Mutant Line)</span> <span class='chip'>Dr. A. (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Col-0 Wild-Type:</strong> Both LAZY1 &amp; TAC1 active — Baseline shoot transcriptome (n = 21 total)</li><li><strong>tac1 Mutant:</strong> TAC1 naturally lacks CCL — Light/flavonoid DEGs; LAZY1 mRNA unchanged</li><li><strong>lazy1 Mutant:</strong> Lost CCL-bearing LAZY1 — Polar auxin/wall DEGs; TAC1 mRNA unchanged</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Hollender CA, Hill JL, Waite J, Dardick C. Opposing influences of TAC1 and LAZY1 on Lateral Shoot Orientation in Arabidopsis. (DOI: 10.1038/s41598-020-62962-4 · PMID: 32269265) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-518">https://osdr.nasa.gov/bio/repo/data/studies/OSD-518</a></p>
           </div>
-          <h3>Chronos of the Break: Temporal Repair Kinetics</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq t vs t0]</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. 20 min: ~100% SOG1-dependent</div>
-            <div><strong>🚀 9–12 Factors:</strong> Ionizing Radiation, Time of Sample Collection After Treatment, Genotype</div>
+        </article>
+        
+        <article class="vol-card has-cover">
+          <div class="vol-cover-col"><img class="vol-cover-img" src="../../../assets/astro_botanica/covers/vol-86.webp" alt="Vol 86 Cover" loading="lazy"></div>
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 86 · OSD-519</span>
+                <span class="vol-domain">Hormones &amp; Metabolic Defense</span>
+                <span class="vol-meta">ISS · Université de Montpellier / IRD DIADE… · 🧪 36 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            </div>
+            <h3>The Lateral Brake: PUCHI Primordium Architecture</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> PUCHI represses early meristem formation in developing lateral roots of Arabidopsis thaliana</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Université de Montpellier / IRD DIADE… without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Hormones &amp; Metabolic Defense. Synchronized Assay: Aligns Stages I–VIII across 36 libraries</div>
+              <div><strong>🚀 9–12 Factors:</strong> Genotype, Organism Part, Treatment, Time</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>PUCHI (Master Regulator)</span> <span class='chip'>puchi-1 (Plant / Mutant Line)</span> <span class='chip'>VLCFA (Enzyme / Remodeler)</span> <span class='chip'>PLT3 (Master Regulator)</span> <span class='chip'>Dr. Bellande (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Synchronized Assay:</strong> 90° gravistimulation bend — Aligns Stages I–VIII across 36 libraries</li><li><strong>Phase 1 (Stages I–III):</strong> Disciplined 4-layer build — Prevents swollen primordium bases</li><li><strong>VLCFA Lipid Synthesis:</strong> High KCS1/2/20, PAS2 — Focuses PIN1 auxin peak to 1 center</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Bellande K, Trinh DC, Gonzalez AA, Dubois E, Petitot AS, Lucas M, Champion A, Gantet P…. PUCHI represses early meristem formation in developing lateral roots of Arabidopsis thaliana. (DOI: 10.1093/jxb/erac079 · PMID: 35224628) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-519">https://osdr.nasa.gov/bio/repo/data/studies/OSD-519</a></p>
           </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>Col-0 (Plant / Mutant Line)</span> <span class='chip'>sog1-1 (Plant / Mutant Line)</span> <span class='chip'>20-Minute (Molecular Actor)</span> <span class='chip'>sog1-1 (Molecular Actor)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>20 min:</strong> Immediate-early surge (PARP2, BRCA1) — ~100% SOG1-dependent</li><li><strong>1 h – 3 h:</strong> Peak HR surge + G2/M dive begins — &gt;95% SOG1-dependent</li><li><strong>8 h – 12 h:</strong> Sustained repair &amp; deep mitotic arrest — Primary wave SOG1-driven</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-508">https://osdr.nasa.gov/bio/repo/data/studies/OSD-508</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 84 · OSD-510</span>
-              <span class="vol-domain">Radiation &amp; DNA Repair</span>
-              <span class="vol-meta">ISS · Salk Institute for Biological Studies · 🧪 48 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 87 · OSD-531</span>
+                <span class="vol-domain">Hormones &amp; Metabolic Defense</span>
+                <span class="vol-meta">ISS · Nagoya University &amp; Nara Institute of… · 🧪 8 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Bending Stalk: Inflorescence Gravity Tracers</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Identification of gravitropic response indicator genes in Arabidopsis inflorescence stems</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Nagoya University &amp; Nara Institute of… without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Hormones &amp; Metabolic Defense. Vertical Col-0 Control (0 min): Straight vertical elongation</div>
+              <div><strong>🚀 9–12 Factors:</strong> Treatment, Time, Tissue segment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>SGR1 / SCARECROW (Signal / Sensor)</span> <span class='chip'>Dr. Taniguchi (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Vertical Col-0 Control (0 min):</strong> Resting at cell base — Straight vertical elongation</li><li><strong>Horizontal Col-0 (30–60 min):</strong> Sedimented to lower flank — Strong upward bend (negative gravitropism)</li><li><strong>Horizontal sgr1 (scr) Mutant:</strong> Missing endodermis — Agravitropic (stays horizontal)</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Taniguchi Masatoshi, Nakamura Moritaka, Tasaka Masao, Morita Miyo Terao. Identification of gravitropic response indicator genes in Arabidopsis inflorescence stems (DOI: 10.4161/psb.29570 · PMID: 25763694) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-531">https://osdr.nasa.gov/bio/repo/data/studies/OSD-531</a></p>
           </div>
-          <h3>Dynamic Regulatory Events: The DREM Circuit Topology</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq DREMmodel]</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Salk Institute for Biological Studies without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Paths D1 – D2 (Summit Up): Direct 1-hop HR repair &amp; checkpoint</div>
-            <div><strong>🚀 9–12 Factors:</strong> Ionizing Radiation, Time of Sample Collection After Treatment, Genotype</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>D1–D3 (Molecular Actor)</span> <span class='chip'>D4–D7 (Master Regulator)</span> <span class='chip'>D9–D11 (Master Regulator)</span> <span class='chip'>Clara… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Paths D1 – D2 (Summit Up):</strong> 0 → 20 min — Direct 1-hop HR repair &amp; checkpoint</li><li><strong>Path D3 (Sustained Up):</strong> 20 min → 1 h — Fork repair &amp; chromatin restoration</li><li><strong>Paths D4 – D7 (Relay Up):</strong> 1 h → 3 h — 2-hop oxidative &amp; immune vigilance</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Bourbousse C, Vegesna N, Law JA. SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis. (DOI: 10.1073/pnas.1810582115 · PMID: 30541889) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-510">https://osdr.nasa.gov/bio/repo/data/studies/OSD-510</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 85 · OSD-518</span>
-              <span class="vol-domain">Hormones &amp; Metabolic Defense</span>
-              <span class="vol-meta">ISS · USDA-ARS Appalachian Fruit Research… · 🧪 21 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 88 · OSD-622</span>
+                <span class="vol-domain">Light &amp; Phototropism</span>
+                <span class="vol-meta">ISS · KSC Fixation Tubes (KFT) · 🧪 11 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Orbital Breadbasket: PESTO Dwarf Wheat on the ISS</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Microgravity effects on leaf morphology, cell structure, carbon metabolism and mRNA expression of dwarf wheat</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Triticum aestivum survive and grow inside KSC Fixation Tubes (KFT) without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. Net Canopy Photosynthesis: Microgravity does NOT impair C3 photosynthesis</div>
+              <div><strong>🚀 9–12 Factors:</strong> Spaceflight, Age at sample harvest, Gravity environment at imbibition, duration</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>KFT (Researcher / Crew)</span> <span class='chip'>Rubisco / rbcL (Signal / Sensor)</span> <span class='chip'>Dr. W. (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Net Canopy Photosynthesis:</strong> Baseline 1.0× CO₂ assimilation — Microgravity does NOT impair C3 photosynthesis</li><li><strong>Chloroplast Ultrastructure (TEM):</strong> Lens-shaped plastids — Intact thylakoids &amp; normal carbon partitioning</li><li><strong>Cell-Wall Lignin &amp; Cellulose:</strong> Normal structural wall — Dwarf wheat maintains sturdy leaf walls in 0 g</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Stutte GW, Monje O, Hatfield RD, Paul A-, Ferl RJ, Simone CG. Microgravity effects on leaf morphology, cell structure, carbon metabolism and mRNA expression of dwarf wheat (DOI: 10.1007/s00425-006-0290-4) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-622">https://osdr.nasa.gov/bio/repo/data/studies/OSD-622</a></p>
           </div>
-          <h3>The Branch Angle Duel: TAC1 versus LAZY1</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Opposing influences of TAC1 and LAZY1 on Lateral Shoot Orientation in Arabidopsis</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside USDA-ARS Appalachian Fruit Research… without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Hormones &amp; Metabolic Defense. Col-0 Wild-Type: Baseline shoot transcriptome (n = 21 total)</div>
-            <div><strong>🚀 9–12 Factors:</strong> Genotype, Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>LAZY1 (Researcher / Crew)</span> <span class='chip'>tac1 (Researcher / Crew)</span> <span class='chip'>lazy1 (Plant / Mutant Line)</span> <span class='chip'>Dr. A. (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Col-0 Wild-Type:</strong> Both LAZY1 &amp; TAC1 active — Baseline shoot transcriptome (n = 21 total)</li><li><strong>tac1 Mutant:</strong> TAC1 naturally lacks CCL — Light/flavonoid DEGs; LAZY1 mRNA unchanged</li><li><strong>lazy1 Mutant:</strong> Lost CCL-bearing LAZY1 — Polar auxin/wall DEGs; TAC1 mRNA unchanged</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Hollender CA, Hill JL, Waite J, Dardick C. Opposing influences of TAC1 and LAZY1 on Lateral Shoot Orientation in Arabidopsis. (DOI: 10.1038/s41598-020-62962-4 · PMID: 32269265) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-518">https://osdr.nasa.gov/bio/repo/data/studies/OSD-518</a></p>
         </article>
         
         <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 86 · OSD-519</span>
-              <span class="vol-domain">Hormones &amp; Metabolic Defense</span>
-              <span class="vol-meta">ISS · Université de Montpellier / IRD DIADE… · 🧪 36 samples</span>
+          
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 89 · OSD-655</span>
+                <span class="vol-domain">Atmosphere &amp; Hypobaria</span>
+                <span class="vol-meta">ISS · ISS Veggie Facility · 🧪 37 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <h3>The Orbital Harvest: Multi-Elemental Mizuna</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Pick-and-eat space crop production flight testing on the International Space Station (Elemental Analysis, ORAC, Phenolic Content)</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Brassica rapa var. nipposinica cv. &#x27;Extra… survive and grow inside ISS Veggie Facility without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Atmosphere &amp; Hypobaria. Elemental Ionome (ICP-OES): Validates bioavailable mineral nutrition in orbit</div>
+              <div><strong>🚀 9–12 Factors:</strong> Light Color, Payload, Harvest, Spaceflight, Treatment</div>
+            </div>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>90% Red / 10% Blue (Plant / Mutant Line)</span> <span class='chip'>50% Red / 50% Blue (Molecular Actor)</span> <span class='chip'>K (Molecular Actor)</span> <span class='chip'>ORAC (Researcher / Crew)</span> <span class='chip'>Jess Bunchek… (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Elemental Ionome (ICP-OES):</strong> Rich K, Ca, Mg, P, S, Fe, Zn — Validates bioavailable mineral nutrition in orbit</li><li><strong>Antioxidant Capacity (ORAC):</strong> Robust free-radical scavenging — Dietary countermeasure against space oxidative stress</li><li><strong>Total Phenolic Content:</strong> High protective phytochemicals — Enhances both antioxidant density and peppery flavor</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Bunchek Jess M., Hummerick Mary E., Spencer LaShelle E., Romeyn Matthew W., Young…. Pick-and-eat space crop production flight testing on the International Space Station (DOI: 10.1080/17429145.2023.2292220) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-655">https://osdr.nasa.gov/bio/repo/data/studies/OSD-655</a></p>
           </div>
-          <h3>The Lateral Brake: PUCHI Primordium Architecture</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> PUCHI represses early meristem formation in developing lateral roots of Arabidopsis thaliana</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Université de Montpellier / IRD DIADE… without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Hormones &amp; Metabolic Defense. Synchronized Assay: Aligns Stages I–VIII across 36 libraries</div>
-            <div><strong>🚀 9–12 Factors:</strong> Genotype, Organism Part, Treatment, Time</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>PUCHI (Master Regulator)</span> <span class='chip'>puchi-1 (Plant / Mutant Line)</span> <span class='chip'>VLCFA (Enzyme / Remodeler)</span> <span class='chip'>PLT3 (Master Regulator)</span> <span class='chip'>Dr. Bellande (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Synchronized Assay:</strong> 90° gravistimulation bend — Aligns Stages I–VIII across 36 libraries</li><li><strong>Phase 1 (Stages I–III):</strong> Disciplined 4-layer build — Prevents swollen primordium bases</li><li><strong>VLCFA Lipid Synthesis:</strong> High KCS1/2/20, PAS2 — Focuses PIN1 auxin peak to 1 center</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Bellande K, Trinh DC, Gonzalez AA, Dubois E, Petitot AS, Lucas M, Champion A, Gantet P…. PUCHI represses early meristem formation in developing lateral roots of Arabidopsis thaliana. (DOI: 10.1093/jxb/erac079 · PMID: 35224628) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-519">https://osdr.nasa.gov/bio/repo/data/studies/OSD-519</a></p>
         </article>
         
-        <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 87 · OSD-531</span>
-              <span class="vol-domain">Hormones &amp; Metabolic Defense</span>
-              <span class="vol-meta">ISS · Nagoya University &amp; Nara Institute of… · 🧪 8 samples</span>
+        <article class="vol-card has-cover">
+          <div class="vol-cover-col"><img class="vol-cover-img" src="../../../assets/astro_botanica/covers/vol-90.webp" alt="Vol 90 Cover" loading="lazy"></div>
+          <div class="vol-body-col">
+            <div class="vol-head">
+              <div>
+                <span class="vol-badge">VOL 90 · OSD-782</span>
+                <span class="vol-domain">Radiation &amp; DNA Repair</span>
+                <span class="vol-meta">ISS · University of Florida Ground Analog… · 🧪 36 samples</span>
+              </div>
+              <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
-          </div>
-          <h3>The Bending Stalk: Inflorescence Gravity Tracers</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Identification of gravitropic response indicator genes in Arabidopsis inflorescence stems</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana survive and grow inside Nagoya University &amp; Nara Institute of… without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Hormones &amp; Metabolic Defense. Vertical Col-0 Control (0 min): Straight vertical elongation</div>
-            <div><strong>🚀 9–12 Factors:</strong> Treatment, Time, Tissue segment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>SGR1 / SCARECROW (Signal / Sensor)</span> <span class='chip'>Dr. Taniguchi (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Vertical Col-0 Control (0 min):</strong> Resting at cell base — Straight vertical elongation</li><li><strong>Horizontal Col-0 (30–60 min):</strong> Sedimented to lower flank — Strong upward bend (negative gravitropism)</li><li><strong>Horizontal sgr1 (scr) Mutant:</strong> Missing endodermis — Agravitropic (stays horizontal)</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Taniguchi Masatoshi, Nakamura Moritaka, Tasaka Masao, Morita Miyo Terao. Identification of gravitropic response indicator genes in Arabidopsis inflorescence stems (DOI: 10.4161/psb.29570 · PMID: 25763694) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-531">https://osdr.nasa.gov/bio/repo/data/studies/OSD-531</a></p>
-        </article>
-        
-        <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 88 · OSD-622</span>
-              <span class="vol-domain">Light &amp; Phototropism</span>
-              <span class="vol-meta">ISS · KSC Fixation Tubes (KFT) · 🧪 11 samples</span>
+            <h3>The Planetary Hormone: Ethylene and Epigenetic Resilience</h3>
+            <p class="official-line"><strong>Official NASA OSDR Study:</strong> Multi-omics profiling reveals ethylene signalling as a key pathway underlying both genetic and epigenetic responses to low-dose ionizing radiation in Arabidopsis</p>
+            <div class="edu-trio">
+              <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana seedlings profiled across… survive and grow inside University of Florida Ground Analog… without normal Earth conditions?</div>
+              <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Master Signaling Hub: Coordinates both genetic &amp; epigenetic radiation acclimation</div>
+              <div><strong>🚀 9–12 Factors:</strong> Ionizing Radiation, Absorbed Radiation Dose, Time of Sample Collection After Treatment</div>
             </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
+            <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>EIN3 (Master Regulator)</span> <span class='chip'>MAPit (Enzyme / Remodeler)</span> <span class='chip'>MET1 (Enzyme / Remodeler)</span> <span class='chip'>Dr. Newman (Researcher / Crew)</span></div>
+            <ul class='findings-list'><li><strong>Master Signaling Hub:</strong> Ethylene signaling (EIN2/EIN3/ERF) — Coordinates both genetic &amp; epigenetic radiation acclimation</li><li><strong>Chromatin Accessibility (MAPit):</strong> Targeted promoter opening at stress loci — Single-molecule M.CviPI footprinting reveals nucleosome shifts</li><li><strong>Endogenous Methylation (5mC):</strong> Synchronized promoter remodeling — Couples cytosine methylation state directly to gene expression</li></ul>
+            <p class="citation-line"><strong>Verified Reference:</strong> Newman Jeremy R B, Zhou Mingqi, Pires J. Chris, Bacher Rhonda L, Kladde Michael…. Multi-omics profiling reveals ethylene signalling as a key pathway underlying both genetic and epigenetic responses to low-dose ionizing radiation in Arabidopsis (DOI: 10.1101/2023.10.14.562363) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-782">https://osdr.nasa.gov/bio/repo/data/studies/OSD-782</a></p>
           </div>
-          <h3>The Orbital Breadbasket: PESTO Dwarf Wheat on the ISS</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Microgravity effects on leaf morphology, cell structure, carbon metabolism and mRNA expression of dwarf wheat</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Triticum aestivum survive and grow inside KSC Fixation Tubes (KFT) without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Light &amp; Phototropism. Net Canopy Photosynthesis: Microgravity does NOT impair C3 photosynthesis</div>
-            <div><strong>🚀 9–12 Factors:</strong> Spaceflight, Age at sample harvest, Gravity environment at imbibition, duration</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>KFT (Researcher / Crew)</span> <span class='chip'>Rubisco / rbcL (Signal / Sensor)</span> <span class='chip'>Dr. W. (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Net Canopy Photosynthesis:</strong> Baseline 1.0× CO₂ assimilation — Microgravity does NOT impair C3 photosynthesis</li><li><strong>Chloroplast Ultrastructure (TEM):</strong> Lens-shaped plastids — Intact thylakoids &amp; normal carbon partitioning</li><li><strong>Cell-Wall Lignin &amp; Cellulose:</strong> Normal structural wall — Dwarf wheat maintains sturdy leaf walls in 0 g</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Stutte GW, Monje O, Hatfield RD, Paul A-, Ferl RJ, Simone CG. Microgravity effects on leaf morphology, cell structure, carbon metabolism and mRNA expression of dwarf wheat (DOI: 10.1007/s00425-006-0290-4) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-622">https://osdr.nasa.gov/bio/repo/data/studies/OSD-622</a></p>
-        </article>
-        
-        <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 89 · OSD-655</span>
-              <span class="vol-domain">Atmosphere &amp; Hypobaria</span>
-              <span class="vol-meta">ISS · ISS Veggie Facility · 🧪 37 samples</span>
-            </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
-          </div>
-          <h3>The Orbital Harvest: Multi-Elemental Mizuna</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Pick-and-eat space crop production flight testing on the International Space Station (Elemental Analysis, ORAC, Phenolic Content)</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Brassica rapa var. nipposinica cv. &#x27;Extra… survive and grow inside ISS Veggie Facility without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Atmosphere &amp; Hypobaria. Elemental Ionome (ICP-OES): Validates bioavailable mineral nutrition in orbit</div>
-            <div><strong>🚀 9–12 Factors:</strong> Light Color, Payload, Harvest, Spaceflight, Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>90% Red / 10% Blue (Plant / Mutant Line)</span> <span class='chip'>50% Red / 50% Blue (Molecular Actor)</span> <span class='chip'>K (Molecular Actor)</span> <span class='chip'>ORAC (Researcher / Crew)</span> <span class='chip'>Jess Bunchek… (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Elemental Ionome (ICP-OES):</strong> Rich K, Ca, Mg, P, S, Fe, Zn — Validates bioavailable mineral nutrition in orbit</li><li><strong>Antioxidant Capacity (ORAC):</strong> Robust free-radical scavenging — Dietary countermeasure against space oxidative stress</li><li><strong>Total Phenolic Content:</strong> High protective phytochemicals — Enhances both antioxidant density and peppery flavor</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Bunchek Jess M., Hummerick Mary E., Spencer LaShelle E., Romeyn Matthew W., Young…. Pick-and-eat space crop production flight testing on the International Space Station (DOI: 10.1080/17429145.2023.2292220) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-655">https://osdr.nasa.gov/bio/repo/data/studies/OSD-655</a></p>
-        </article>
-        
-        <article class="vol-card">
-          <div class="vol-head">
-            <div>
-              <span class="vol-badge">VOL 90 · OSD-782</span>
-              <span class="vol-domain">Radiation &amp; DNA Repair</span>
-              <span class="vol-meta">ISS · University of Florida Ground Analog… · 🧪 36 samples</span>
-            </div>
-            <span class="verified-tag">✅ LIVE OSDR VERIFIED</span>
-          </div>
-          <h3>The Planetary Hormone: Ethylene and Epigenetic Resilience</h3>
-          <p class="official-line"><strong>Official NASA OSDR Study:</strong> Multi-omics profiling reveals ethylene signalling as a key pathway underlying both genetic and epigenetic responses to low-dose ionizing radiation in Arabidopsis</p>
-          <div class="edu-trio">
-            <div><strong>🌱 K–5 Mystery:</strong> How does Arabidopsis thaliana seedlings profiled across… survive and grow inside University of Florida Ground Analog… without normal Earth conditions?</div>
-            <div><strong>🔬 6–8 Mechanism:</strong> Focus pathway: Radiation &amp; DNA Repair. Master Signaling Hub: Coordinates both genetic &amp; epigenetic radiation acclimation</div>
-            <div><strong>🚀 9–12 Factors:</strong> Ionizing Radiation, Absorbed Radiation Dose, Time of Sample Collection After Treatment</div>
-          </div>
-          <div class='cast-row'><strong>Molecular Cast:</strong> <span class='chip'>EIN3 (Master Regulator)</span> <span class='chip'>MAPit (Enzyme / Remodeler)</span> <span class='chip'>MET1 (Enzyme / Remodeler)</span> <span class='chip'>Dr. Newman (Researcher / Crew)</span></div>
-          <ul class='findings-list'><li><strong>Master Signaling Hub:</strong> Ethylene signaling (EIN2/EIN3/ERF) — Coordinates both genetic &amp; epigenetic radiation acclimation</li><li><strong>Chromatin Accessibility (MAPit):</strong> Targeted promoter opening at stress loci — Single-molecule M.CviPI footprinting reveals nucleosome shifts</li><li><strong>Endogenous Methylation (5mC):</strong> Synchronized promoter remodeling — Couples cytosine methylation state directly to gene expression</li></ul>
-          <p class="citation-line"><strong>Verified Reference:</strong> Newman Jeremy R B, Zhou Mingqi, Pires J. Chris, Bacher Rhonda L, Kladde Michael…. Multi-omics profiling reveals ethylene signalling as a key pathway underlying both genetic and epigenetic responses to low-dose ionizing radiation in Arabidopsis (DOI: 10.1101/2023.10.14.562363) · <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-782">https://osdr.nasa.gov/bio/repo/data/studies/OSD-782</a></p>
         </article>
         
 
