@@ -7,9 +7,9 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ## ✅ All Major Roadmap Initiatives Completed
 
 ### Option 2: Iconic AI Manga Cover Plates for AstroBotanical GeneLab Graphical Catalogue
-- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (54/90 AI Tankōbon WebP Covers Live at 900×1200 — 100% of Vols. 01–46 Complete! + 36 v4 Character-Driven Vector Covers)`
+- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (61/90 AI Tankōbon WebP Covers Live at 900×1200 — 100% of Arcs I, II & III (Vols. 01–52) Complete! + 29 v5 Character-Driven Vector Covers)`
 - **Completed Assets (`assets/astro_botanica/covers/`):**
-  - **100% of `Vols. 01–46` (`OSD-7` through `OSD-520` — 100% of Arc I, 100% of Arc II, and 11/15 of Arc III!)** + anchor covers `Vol. 50` (`OSD-594`), `Vol. 51` (`OSD-615`), `Vol. 58` (`OSD-745`), `Vol. 66` (`OSD-883`), `Vol. 74` (`OSD-416`), `Vol. 78` (`OSD-450`), `Vol. 86` (`OSD-519`), and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`36` remaining covers queued in priority order starting at `Vol. 47`).
+  - **100% of `Vols. 01–52` (`OSD-7` through `OSD-624` — 100% of Arc I, 100% of Arc II, and 100% of Arc III!)** + Arc IV/V covers `Vol. 54` (`OSD-658`), `Vol. 55` (`OSD-670`), `Vol. 56` (`OSD-678`), `Vol. 58` (`OSD-745`), `Vol. 66` (`OSD-883`), `Vol. 74` (`OSD-416`), `Vol. 78` (`OSD-450`), `Vol. 86` (`OSD-519`), and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`29` remaining covers queued in priority order starting at `Vol. 53`).
 
 ---
 
