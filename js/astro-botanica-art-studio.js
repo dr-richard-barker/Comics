@@ -122,6 +122,19 @@
         <pattern id="hatch-${uid}" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
           <line x1="0" y1="0" x2="0" y2="10" stroke="#ffffff" stroke-width="0.9" opacity="0.08" />
         </pattern>
+        <pattern id="dense-${uid}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <circle cx="3" cy="3" r="1.4" fill="#09090b" opacity="0.34" />
+        </pattern>
+        <linearGradient id="cel-shade-${uid}" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="${pal.glow}" stop-opacity="0.14" />
+          <stop offset="48%" stop-color="#000000" stop-opacity="0" />
+          <stop offset="100%" stop-color="#020617" stop-opacity="0.46" />
+        </linearGradient>
+        <radialGradient id="rim-light-${uid}" cx="24%" cy="22%" r="78%">
+          <stop offset="0%" stop-color="${pal.glow}" stop-opacity="0.22" />
+          <stop offset="55%" stop-color="${pal.accent2}" stop-opacity="0.05" />
+          <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+        </radialGradient>
         <radialGradient id="vignette-${uid}" cx="50%" cy="46%" r="68%">
           <stop offset="55%" stop-color="#000000" stop-opacity="0" />
           <stop offset="100%" stop-color="#020617" stop-opacity="0.58" />
@@ -132,6 +145,15 @@
           <stop offset="100%" stop-color="#020617" stop-opacity="0.78" />
         </linearGradient>
       </defs>
+    `;
+  }
+
+  function renderComicSFX(x, y, text, color, rot) {
+    return `
+      <g transform="translate(${x}, ${y}) rotate(${rot || -9})" pointer-events="none">
+        <text x="0" y="0" font-family="'Impact', 'Arial Black', system-ui, sans-serif" font-size="22" font-weight="900" letter-spacing="1.4" fill="${color || "#fde047"}" stroke="#09090b" stroke-width="6" paint-order="stroke" text-anchor="middle">${esc(text)}</text>
+        <text x="-1.5" y="-1.5" font-family="'Impact', 'Arial Black', system-ui, sans-serif" font-size="22" font-weight="900" letter-spacing="1.4" fill="#ffffff" opacity="0.28" text-anchor="middle">${esc(text)}</text>
+      </g>
     `;
   }
 
@@ -478,9 +500,27 @@
     const cast1 = (volume.molecular_cast && volume.molecular_cast[1] && volume.molecular_cast[1].symbol) || "HY5";
     const hwShort = trunc(volume.hardware_short || volume.hardware || "ISS Flight Chamber", 28);
 
+    const SCENE_SFX = {
+      rocket_launch: ["IGNITION!", "#fb923c", -11],
+      jet_parabola: ["0.00g APEX!", "#fde047", -8],
+      astronaut_kft: ["KFT FIX!", "#34d399", 7],
+      centrifuge_rotor: ["SPIN 1.0g!", "#fbbf24", -7],
+      atmosphere_chamber: ["kPa DROP!", "#38bdf8", 8],
+      regolith_horizon: ["ROOT-GRIP!", "#4ade80", -6],
+      dna_chromatin_repair: ["SOG1 SHIELD!", "#c084fc", -9],
+      omics_sequencer: ["SEQ-LOCK!", "#2dd4bf", 6],
+      root_statoliths: ["STATOLITH!", "#fde047", -7],
+      cytoskeleton_wall: ["TUBULIN!", "#38bdf8", 6],
+      photobiology_leds: ["660nm LED!", "#f472b6", -8],
+      organelle_metabolism: ["ROS CLEAR!", "#4ade80", 7],
+      crop_canopy_harvest: ["HARVEST!", "#34d399", -8],
+      mission_control_lab: ["TELEMETRY!", "#38bdf8", -6],
+    };
+
+    let sceneMarkup = "";
     switch (sceneKey) {
       case "rocket_launch": {
-        return `
+        sceneMarkup = `
           <rect width="${W}" height="${H}" fill="url(#sky-${uid})" />
           ${renderStarfield(W, H * 0.65, 38, seed)}
           ${renderClippedSpeedLines(W, H, fx, fy, 42, seed, "#f97316", minDim * 0.28)}
@@ -505,7 +545,7 @@
       }
 
       case "jet_parabola": {
-        return `
+        sceneMarkup = `
           ${renderWorldBackdrop("Suborbital", W, H, uid, pal, seed)}
           ${renderClippedSpeedLines(W, H, fx, fy, 36, seed + 5, "#38bdf8", minDim * 0.25)}
           <!-- Parabolic Zero-G Trajectory Arc -->
@@ -528,7 +568,7 @@
       }
 
       case "astronaut_kft": {
-        return `
+        sceneMarkup = `
           ${renderWorldBackdrop(volume.world || "ISS", W, H, uid, pal, seed)}
           <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.28" />
           <!-- Astronaut Executing On-Orbit KFT RNAlater Fixation -->
@@ -551,7 +591,7 @@
       }
 
       case "centrifuge_rotor": {
-        return `
+        sceneMarkup = `
           <rect width="${W}" height="${H}" fill="url(#sky-${uid})" />
           <rect width="${W}" height="${H}" fill="url(#grid-hud-${uid})" />
           ${renderClippedSpeedLines(W, H, fx, fy, 32, seed + 21, pal.accent2, minDim * 0.34)}
@@ -580,7 +620,7 @@
       }
 
       case "atmosphere_chamber": {
-        return `
+        sceneMarkup = `
           ${renderWorldBackdrop(volume.world || "Ground Analog", W, H, uid, pal, seed)}
           <!-- Low-Pressure Hypobaric / Submergence Bell Dome -->
           <g transform="translate(${fx}, ${fy + 16 * sc}) scale(${sc * 1.06})">
@@ -606,7 +646,7 @@
 
       case "regolith_horizon": {
         const regWorld = volume.world === "Mars" ? "Mars" : "Moon";
-        return `
+        sceneMarkup = `
           ${renderWorldBackdrop(regWorld, W, H, uid, pal, seed)}
           <!-- Jagged Regolith Simulant / Apollo Basalt Cutaway with Glowing Roots -->
           <g transform="translate(${fx}, ${fy + 22 * sc}) scale(${sc * 1.05})">
@@ -628,7 +668,7 @@
       }
 
       case "dna_chromatin_repair": {
-        return `
+        sceneMarkup = `
           <rect width="${W}" height="${H}" fill="url(#sky-${uid})" />
           ${renderStarfield(W, H, 36, seed + 9)}
           ${renderKirbyKrackle(fx, fy, 165 * sc, 18, seed, pal.accent)}
@@ -644,7 +684,7 @@
       }
 
       case "omics_sequencer": {
-        return `
+        sceneMarkup = `
           <rect width="${W}" height="${H}" fill="#070c17" />
           <rect width="${W}" height="${H}" fill="url(#grid-hud-${uid})" />
           <!-- Space Biologist Inspecting Holographic Volcano Plot & RNA-Seq Heatmap -->
@@ -668,7 +708,7 @@
       }
 
       case "root_statoliths": {
-        return `
+        sceneMarkup = `
           ${renderWorldBackdrop(volume.world || "ISS", W, H, uid, pal, seed)}
           <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.22" />
           <g transform="translate(${fx}, ${fy + 6 * sc})">
@@ -687,7 +727,7 @@
       }
 
       case "cytoskeleton_wall": {
-        return `
+        sceneMarkup = `
           <rect width="${W}" height="${H}" fill="#051314" />
           <rect width="${W}" height="${H}" fill="url(#grid-hud-${uid})" />
           <!-- Bioluminescent Cellulose / Xylan / Cortical Microtubule Lattice -->
@@ -711,7 +751,7 @@
       }
 
       case "photobiology_leds": {
-        return `
+        sceneMarkup = `
           <rect width="${W}" height="${H}" fill="#0d061a" />
           <!-- Red (660nm) & Blue (450nm) Narrowband LED Array -->
           <g transform="translate(${fx}, ${fy}) scale(${sc * 1.05})">
@@ -733,7 +773,7 @@
       }
 
       case "organelle_metabolism": {
-        return `
+        sceneMarkup = `
           <rect width="${W}" height="${H}" fill="#041210" />
           ${renderKirbyKrackle(fx, fy, 155 * sc, 16, seed + 44, "#34d399")}
           <!-- Chloroplast Thylakoid Stacks + ROS / Polyamine Scavenger Shield -->
@@ -760,7 +800,7 @@
       }
 
       case "crop_canopy_harvest": {
-        return `
+        sceneMarkup = `
           ${renderWorldBackdrop(volume.world || "ISS", W, H, uid, pal, seed + 17)}
           <!-- Astronaut & Lush Orbital Veggie / APH Crop Harvest -->
           <g transform="translate(${fx - 102 * sc}, ${fy + 38 * sc})">
@@ -774,7 +814,7 @@
 
       case "mission_control_lab":
       default: {
-        return `
+        sceneMarkup = `
           ${renderWorldBackdrop(volume.world || "ISS", W, H, uid, pal, seed + 63)}
           <rect width="${W}" height="${H}" fill="url(#grid-hud-${uid})" />
           <!-- Principal Investigator + Flight Hardware Telemetry Compare -->
@@ -790,8 +830,22 @@
             </g>
           </g>
         `;
+        break;
       }
     }
+
+    const sfxCfg = SCENE_SFX[sceneKey] || SCENE_SFX.mission_control_lab;
+    const sfxX = slotHint === "splash" ? W * 0.20 : Math.min(W - 95, Math.max(95, fx + (shiftLeft ? 135 * sc : -125 * sc)));
+    const sfxY = Math.max(58, Math.min(H - 58, H * 0.24));
+
+    return `
+      ${sceneMarkup}
+      <!-- Track 1 Seinen Comic Finishing Pass: Cel Shadow, Rim Light, Halftone Vignette & SFX -->
+      <rect width="${W}" height="${H}" fill="url(#dense-${uid})" opacity="0.22" pointer-events="none" />
+      <rect width="${W}" height="${H}" fill="url(#cel-shade-${uid})" pointer-events="none" />
+      <rect width="${W}" height="${H}" fill="url(#rim-light-${uid})" pointer-events="none" />
+      ${slotHint !== "left" ? renderComicSFX(sfxX, sfxY, sfxCfg[0], sfxCfg[1], sfxCfg[2]) : ""}
+    `;
   }
 
   /**
@@ -1028,12 +1082,25 @@
 
     // Left cinematic action arena + Right character/molecular montage
     const splitX = 835;
+    const domainLow = (volume.study_domain || "").toLowerCase();
+    const cameoId =
+      actNum === 1
+        ? volume.world === "Ground Analog"
+          ? "doc-b"
+          : "astra"
+        : actNum === 2
+        ? domainLow.includes("regolith") || domainLow.includes("fungi")
+          ? "myco"
+          : domainLow.includes("gravity") || domainLow.includes("root")
+          ? "statolith"
+          : "sprout"
+        : "pixel";
     const rightHero =
       actNum === 1
-        ? `<g transform="translate(1110, 465)">${renderAstronautRig(uid, pal, 1.95, "fixation")}</g>`
+        ? `<g transform="translate(1110, 445)">${renderAstronautRig(uid, pal, 1.92, "fixation")}</g>`
         : actNum === 2
-        ? `<g transform="translate(1115, 420)">${renderBotanicalHero(volume, uid, pal, 1.05)}</g>`
-        : `<g transform="translate(1095, 475)">${renderScientistRig(uid, pal, 2.02)}</g>`;
+        ? `<g transform="translate(1115, 405)">${renderBotanicalHero(volume, uid, pal, 1.02)}</g>`
+        : `<g transform="translate(1095, 455)">${renderScientistRig(uid, pal, 1.98)}</g>`;
 
     const symPills = syms
       .slice(0, 3)
@@ -1053,6 +1120,7 @@
         <defs>
           <clipPath id="act-left-${uid}"><polygon points="18,18 ${splitX + 55},18 ${splitX - 55},${H - 18} 18,${H - 18}" /></clipPath>
           <clipPath id="act-right-${uid}"><polygon points="${splitX + 67},18 ${W - 18},18 ${W - 18},${H - 18} ${splitX - 43},${H - 18}" /></clipPath>
+          <clipPath id="act-cameo-${uid}"><circle cx="1272" cy="642" r="78" /></clipPath>
         </defs>
         <rect width="${W}" height="${H}" fill="#09090b" />
 
@@ -1068,6 +1136,13 @@
           <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.38" />
           ${renderKirbyKrackle(1115, 420, 215, 16, seed + 55, pal.accent)}
           ${rightHero}
+          <rect width="${W}" height="${H}" fill="url(#vignette-${uid})" pointer-events="none" />
+          <!-- Bespoke Collector Cast Portrait Cameo -->
+          <circle cx="1272" cy="642" r="84" fill="#09090b" stroke="${pal.glow}" stroke-width="3.5" />
+          <g clip-path="url(#act-cameo-${uid})">
+            <image href="assets/cast/${cameoId}.webp" x="1194" y="564" width="156" height="156" preserveAspectRatio="xMidYMid slice" />
+          </g>
+          <circle cx="1272" cy="642" r="78" fill="none" stroke="${pal.accent}" stroke-width="2.5" />
         </g>
 
         <!-- Diagonal Sumi-Ink Lightning Divider -->
@@ -1106,13 +1181,14 @@
   }
 
   function renderPanelDropShadow(x, y, w, h) {
-    return `<rect x="${x + 5}" y="${y + 5}" width="${w}" height="${h}" fill="rgba(9,9,11,0.16)" />`;
+    return `<rect x="${x + 6}" y="${y + 6}" width="${w}" height="${h}" fill="rgba(9,9,11,0.22)" />`;
   }
 
   function renderPanelInkFrame(w, h) {
     return `
-      <rect width="${w}" height="${h}" fill="none" stroke="#09090b" stroke-width="5" />
-      <rect x="3.5" y="3.5" width="${w - 7}" height="${h - 7}" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2" />
+      <rect width="${w}" height="${h}" fill="none" stroke="#09090b" stroke-width="5.5" />
+      <rect x="4" y="4" width="${w - 8}" height="${h - 8}" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.3" />
+      <path d="M 10 26 L 10 10 L 26 10 M ${w - 26} 10 L ${w - 10} 10 L ${w - 10} 26 M 10 ${h - 26} L 10 ${h - 10} L 26 ${h - 10} M ${w - 26} ${h - 10} L ${w - 10} ${h - 10} L ${w - 10} ${h - 26}" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" />
     `;
   }
 
