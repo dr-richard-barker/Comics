@@ -598,5 +598,93 @@
     "bytes": 280084,
     "kb": 273.5,
     "has_raster": true
+  },
+  "71": {
+    "path": "assets/astro_botanica/covers/vol-71.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 262660,
+    "kb": 256.5,
+    "has_raster": true
+  },
+  "72": {
+    "path": "assets/astro_botanica/covers/vol-72.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 268328,
+    "kb": 262.0,
+    "has_raster": true
+  },
+  "73": {
+    "path": "assets/astro_botanica/covers/vol-73.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 273700,
+    "kb": 267.3,
+    "has_raster": true
+  },
+  "75": {
+    "path": "assets/astro_botanica/covers/vol-75.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 167078,
+    "kb": 163.2,
+    "has_raster": true
+  },
+  "76": {
+    "path": "assets/astro_botanica/covers/vol-76.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 288232,
+    "kb": 281.5,
+    "has_raster": true
+  },
+  "77": {
+    "path": "assets/astro_botanica/covers/vol-77.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 238426,
+    "kb": 232.8,
+    "has_raster": true
+  },
+  "79": {
+    "path": "assets/astro_botanica/covers/vol-79.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 254396,
+    "kb": 248.4,
+    "has_raster": true
+  },
+  "80": {
+    "path": "assets/astro_botanica/covers/vol-80.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 316090,
+    "kb": 308.7,
+    "has_raster": true
+  },
+  "82": {
+    "path": "assets/astro_botanica/covers/vol-82.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 238736,
+    "kb": 233.1,
+    "has_raster": true
+  },
+  "83": {
+    "path": "assets/astro_botanica/covers/vol-83.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 291442,
+    "kb": 284.6,
+    "has_raster": true
+  },
+  "84": {
+    "path": "assets/astro_botanica/covers/vol-84.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 279992,
+    "kb": 273.4,
+    "has_raster": true
   }
 }
