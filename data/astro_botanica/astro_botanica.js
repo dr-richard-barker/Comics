@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 13,
+  "raster_act_count": 27,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -11122,7 +11122,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Time 90.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-05/act-2.webp",
             "width": 1400,
             "height": 788
@@ -11142,14 +11142,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "No RNAlater soak this time. No orbital delay. Instant cryogenic arrest.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-05/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 1
+      "raster_act_count": 3
     },
     {
       "volume": 6,
@@ -12751,7 +12751,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "One species. Four continents of evolutionary memory. In OSD-37, four natural ecotypes of Arabidopsis thaliana enter the dark together.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-06/act-1.webp",
             "width": 1400,
             "height": 788
@@ -12771,7 +12771,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Four glowing holographic networks float in the dark BRIC vault: Col-0, Ws-2, Ler-0, and Cvi-0.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-06/act-2.webp",
             "width": 1400,
             "height": 788
@@ -12791,14 +12791,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "PRX39 and downregulated peroxidases reveal the hidden vulnerability of dark, stagnant flight canisters: ROS accumulation without convective gas exchange.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-06/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 7,
@@ -14330,7 +14330,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Vol. 6 flew four ecotypes for eight days. OSD-38 packs nearly nine hundred Col-0 seeds per plate for a seventy-six-hour sprint—and interrogates both RNA and protein.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-07/act-1.webp",
             "width": 1400,
             "height": 788
@@ -14350,7 +14350,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Deep in the nucleus, 16 differentially phosphorylated peptides (P <= 0.1) glow on the Orbitrap HUD.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-07/act-2.webp",
             "width": 1400,
             "height": 788
@@ -14370,14 +14370,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "ATPIN3 + AtLAZY1 + TUA4/6/TUB1/5 link auxin polarity directly to cortical microtubule remodeling in 3-day seedlings.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-07/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 8,
@@ -15742,7 +15742,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Before SpaceX Dragon, before RNA-seq—the same BRIC-16 flight that carried OSD-17 also carried a second vault: OSD-44.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-08/act-1.webp",
             "width": 1400,
             "height": 788
@@ -15762,7 +15762,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Inside the 14-day dark-grown BRIC-16 seedlings, plastid and mitochondrial genome transcripts flare upward (GLDS-44 organelle signature, PMC7830483), echoing OSD-38.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-08/act-2.webp",
             "width": 1400,
             "height": 788
@@ -15782,14 +15782,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Comparing Col-0 (SW) and act2-3 (SA) separates two mechanisms: class III peroxidase (PRX44/PRX57) repression is actin-independent, whereas phosphoinositide…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-08/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 9,
@@ -16992,7 +16992,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Spaceflight is rare. Before returning to orbit, OSD-45 builds a mechanical illusion on Earth: two wheels spinning side by side.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-09/act-1.webp",
             "width": 1400,
             "height": 788
@@ -17012,7 +17012,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Cy3-dCTP (Green, 532 nm) and Cy5-dCTP (Red, 635 nm) coat the cDNA couriers, purified via QIAquick, and denatured 3 min at 95°C before racing onto…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-09/act-2.webp",
             "width": 1400,
             "height": 788
@@ -17032,14 +17032,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Rich MS10 + 10% sucrose agar at 100% hygrometry buffers carbon demand across 12 days while highlighting sugar-responsive root remodeling.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-09/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 10,
