@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 27,
+  "raster_act_count": 32,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -18418,7 +18418,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "BNL CONTROLLED ENVIRONMENT FACILITY — 08:25 AM. GENOME SIZE: 135 Mb.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-10/act-1.webp",
             "width": 1400,
             "height": 788
@@ -18438,7 +18438,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "In Cluster E (1,248 transcripts), S-phase and M-phase cyclins are slammed into lockdown across both radiations—except CYCB1;1, standing alone like a glowing flare…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-10/act-2.webp",
             "width": 1400,
             "height": 788
@@ -18458,14 +18458,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "30–40 whole seedlings per condition are plucked from 1 × MS Phytoagar and plunged into liquid nitrogen (-80°C).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-10/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 11,
@@ -19462,7 +19462,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "DAY -7 TO 0: DARK IMBIBITION (29°C). SYNCHRONIZING THE GERMINATION CLOCK.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-11/act-1.webp",
             "width": 1400,
             "height": 788
@@ -19482,7 +19482,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Stationed along the outer membrane and cell wall, Apyrase ecto-enzymes (CrAPY) patrol the boundary—hydrolyzing excess extracellular ATP so the single cell can read…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-11/act-2.webp",
             "width": 1400,
             "height": 788
@@ -19509,7 +19509,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 2
     },
     {
       "volume": 12,
