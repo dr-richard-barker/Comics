@@ -24,5 +24,93 @@
       "kb": 271.9,
       "has_raster": true
     }
+  },
+  "2": {
+    "1": {
+      "path": "assets/astro_botanica/acts/vol-02/act-1.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 240550,
+      "kb": 234.9,
+      "has_raster": true
+    },
+    "2": {
+      "path": "assets/astro_botanica/acts/vol-02/act-2.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 289672,
+      "kb": 282.9,
+      "has_raster": true
+    },
+    "3": {
+      "path": "assets/astro_botanica/acts/vol-02/act-3.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 239194,
+      "kb": 233.6,
+      "has_raster": true
+    }
+  },
+  "3": {
+    "1": {
+      "path": "assets/astro_botanica/acts/vol-03/act-1.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 250328,
+      "kb": 244.5,
+      "has_raster": true
+    },
+    "2": {
+      "path": "assets/astro_botanica/acts/vol-03/act-2.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 239112,
+      "kb": 233.5,
+      "has_raster": true
+    },
+    "3": {
+      "path": "assets/astro_botanica/acts/vol-03/act-3.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 199516,
+      "kb": 194.8,
+      "has_raster": true
+    }
+  },
+  "4": {
+    "1": {
+      "path": "assets/astro_botanica/acts/vol-04/act-1.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 192714,
+      "kb": 188.2,
+      "has_raster": true
+    },
+    "2": {
+      "path": "assets/astro_botanica/acts/vol-04/act-2.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 272588,
+      "kb": 266.2,
+      "has_raster": true
+    },
+    "3": {
+      "path": "assets/astro_botanica/acts/vol-04/act-3.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 217878,
+      "kb": 212.8,
+      "has_raster": true
+    }
+  },
+  "5": {
+    "1": {
+      "path": "assets/astro_botanica/acts/vol-05/act-1.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 259384,
+      "kb": 253.3,
+      "has_raster": true
+    }
   }
 }

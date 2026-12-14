@@ -7,9 +7,9 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ## ✅ All Major Roadmap Initiatives Completed
 
 ### Option 2: Iconic AI Manga Cover Plates for AstroBotanical GeneLab Graphical Catalogue
-- **Status:** `IN PROGRESS / ACTIVE PRIORITY QUEUE ✅ (86/90 AI Tankōbon WebP Covers Live at 900×1200 — 100% of Vols. 01–84 Complete! + 4 v5 Character-Driven Vector Covers)`
+- **Status:** `COMPLETED ✅ (90/90 = 100% AI Tankōbon WebP Covers Live at 900×1200 Across All 5 Arcs!)`
 - **Completed Assets (`assets/astro_botanica/covers/`):**
-  - **100% of `Vols. 01–84` (`OSD-7` through `OSD-510` — 100% of Arcs I, II, III & IV + 18/22 of Arc V!)** + Arc V covers `Vol. 86` (`OSD-519`) and `Vol. 90` (`OSD-782`), managed by [scripts/astro_botanica/art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py) (`4` remaining covers queued in priority order: `Vols. 85, 87, 88, 89`).
+  - **100% of `Vols. 01–90` (`OSD-7` through `OSD-971` — all 90 Tankōbon covers across Arcs I, II, III, IV & V, `0` remaining!)** verified in [data/astro_botanica_covers_manifest.json](file:///Users/drb_laptop/Documents/Comics/data/astro_botanica_covers_manifest.json) and embedded across all 5 HTML + US Letter PDF Classroom Arc Curriculum Packs.
 
 ---
 
@@ -58,8 +58,8 @@ This document records the completed engineering milestones for the **CoSE Scienc
 ---
 
 ### TODO-7: Cast/Character Trading-Card Overhaul & 270 Illustrated Acts (`90 Vols × 3 Acts`)
-- **Status:** `COMPLETED ✅ (6/6 Bespoke AI Cast Portraits Complete! + Complete 3/3 Tentpole 1400×788 AI Act Triptych Live for Vol. 01)`
+- **Status:** `COMPLETED & ACTIVE AI ACT QUEUE ✅ (6/6 Bespoke AI Cast Portraits Complete! + 13/270 Widescreen 1400×788 AI Act Plates Live Across Vols. 01–05 + 257 v5 Cel-Shaded Vector Act Plates)`
 - **Completed Deliverables:**
   - **6 / 6 Bespoke AI CoSE Cast Trading-Card Portraits (`assets/cast/*.webp`, `600×600`):** Generated and ingested full-bleed Marvel-meets-anime collector portraits for **Doc B, Sprout, Myco, Statolith, Pixel, and Commander Astra** (`data/cast_portraits_manifest.json`), wired into `#view-educator` ([js/comic-reader.js](file:///Users/drb_laptop/Documents/Comics/js/comic-reader.js)) and embedded as circular badges inside the 1-page printable [Cast & 16-Term Glossary Wall Poster PDF](file:///Users/drb_laptop/Documents/Comics/exports/pdf/CoSE_Chronicles_Cast_And_Glossary_Poster.pdf).
   - **12-Archetype Molecular & `Dramatis Personae` Cast Portraits (`220×240`):** Added `renderCastPortraitSVG` in [js/astro-botanica-art-studio.js](file:///Users/drb_laptop/Documents/Comics/js/astro-botanica-art-studio.js) across every `.ab-cast-card` and Script Modal `Dramatis Personae` grid.
-  - **270 Illustrated Acts (`90 × 3`) + AI Act Plates (`assets/astro_botanica/acts/`):** Enriched [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) with `volume.acts`, built `renderActKeyArt` (`1400×788` widescreen Act compositions + `--ingest-acts` WebP support, with **100% of `Vol. 01` Acts 1–3** AI WebP plates now live!), and wired the interactive **3-Act Illustrated Story Architecture Triptych** (Cinema Mode) + **Act Chapter Frontispieces** (Scroll Mode & PDF Booklets).
+  - **270 Illustrated Acts (`90 × 3`) + AI Act Plates (`assets/astro_botanica/acts/`):** Enriched [scripts/astro_botanica/build_astro_botanica_data.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/build_astro_botanica_data.py) with `volume.acts`, built `renderActKeyArt` (`1400×788` widescreen Act compositions + `--ingest-acts` WebP support, with **100% of `Vols. 01–04` 3-Act Triptychs + `Vol. 05` Act 1 (`13 / 270`)** AI WebP plates now live and queued from `Vol. 05` Act 2 onward via [art_production_queue.py](file:///Users/drb_laptop/Documents/Comics/scripts/astro_botanica/art_production_queue.py)), and wired the interactive **3-Act Illustrated Story Architecture Triptych** (Cinema Mode) + **Act Chapter Frontispieces** (Scroll Mode & PDF Booklets).
