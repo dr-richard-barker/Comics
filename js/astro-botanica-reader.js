@@ -222,11 +222,46 @@
 
   function renderShowcase(root) {
     const filtered = getFilteredVolumes();
-    const rasterCount = (AB_DATA.volumes || []).filter((v) => v.cover && v.cover.has_raster).length;
+    const allVols = AB_DATA.volumes || [];
+    const rasterCount = allVols.filter((v) => v.cover && v.cover.has_raster).length;
     const rasterPageCount = AB_DATA.raster_page_count || 0;
+    const rasterActCount = AB_DATA.raster_act_count || allVols.reduce((sum, v) => sum + (v.raster_act_count || 0), 0);
     const verifiedCount = AB_DATA.osdr_verified_count || 88;
     const totalSamples = AB_DATA.total_samples_verified || 3787;
     const masteredSet = loadMasteredSet();
+
+    const arcPacks = [
+      { id: "arc1", label: "Arc I · Foundations", range: [1, 15], color: "#10b981", base: "docs/astro-botanica/classroom_packs/AstroBotanica_Arc1_Foundations_Vols01-15" },
+      { id: "arc2", label: "Arc II · Deep Space Ag", range: [16, 35], color: "#38bdf8", base: "docs/astro-botanica/classroom_packs/AstroBotanica_Arc2_DeepSpaceAg_Vols16-35" },
+      { id: "arc3", label: "Arc III · Multi-Omics", range: [36, 50], color: "#a855f7", base: "docs/astro-botanica/classroom_packs/AstroBotanica_Arc3_MultiOmics_Vols36-50" },
+      { id: "arc4", label: "Arc IV · Frontier", range: [51, 68], color: "#f59e0b", base: "docs/astro-botanica/classroom_packs/AstroBotanica_Arc4_Frontier_Vols51-68" },
+      { id: "arc5", label: "Arc V · Chronicles", range: [69, 90], color: "#f43f5e", base: "docs/astro-botanica/classroom_packs/AstroBotanica_Arc5_SpecialChronicles_Vols69-90" }
+    ];
+
+    const arcPacksHtml = arcPacks
+      .map((ap) => {
+        const subset = allVols.filter((v) => v.volume >= ap.range[0] && v.volume <= ap.range[1]);
+        const covDone = subset.filter((v) => v.cover && v.cover.has_raster).length;
+        const actDone = subset.reduce((s, v) => s + (v.raster_act_count || 0), 0);
+        const actTot = subset.length * 3;
+        return `
+          <div class="ab-pack-card" style="--arc-col:${ap.color}">
+            <div class="ab-pack-meta">
+              <span class="ab-pack-title">${ap.label}</span>
+              <span class="ab-pack-range">Vols ${String(ap.range[0]).padStart(2, "0")}–${String(ap.range[1]).padStart(2, "0")}</span>
+            </div>
+            <div class="ab-pack-badges">
+              <span class="ab-pack-badge ab-pack-done">🎨 ${covDone}/${subset.length} Covers</span>
+              <span class="ab-pack-badge ${actDone === actTot ? "ab-pack-done" : ""}">🎬 ${actDone}/${actTot} Acts</span>
+            </div>
+            <div class="ab-pack-actions">
+              <a class="ab-pack-btn ab-pack-pdf" href="${ap.base}.pdf" target="_blank" rel="noopener">📄 PDF</a>
+              <a class="ab-pack-btn ab-pack-html" href="${ap.base}.html" target="_blank" rel="noopener">🌐 HTML</a>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
 
     const worldEmoji = {
       ISS: "🛰️",
@@ -310,13 +345,26 @@
           <div class="ab-banner-stats">
             <span class="ab-stat-pill ab-stat-highlight">✅ ${verifiedCount}/90 NASA OSDR API Verified</span>
             <span class="ab-stat-pill">🧪 ${totalSamples.toLocaleString()} Verified Biological Samples</span>
-            <span class="ab-stat-pill">✨ ${rasterCount} Tankōbon Covers${rasterPageCount ? ` + ${rasterPageCount} AI Splash Plates` : ""}</span>
-            <span class="ab-stat-pill">🎭 270 Illustrated Acts (90 × 3)</span>
+            <span class="ab-stat-pill">✨ ${rasterCount}/90 AI Tankōbon Covers${rasterPageCount ? ` + ${rasterPageCount} AI Splash Plates` : ""}</span>
+            <span class="ab-stat-pill">🎭 ${rasterActCount}/270 AI Act Plates (90 × 3)</span>
             <span class="ab-stat-pill">🎬 2,713 Multi-Layout Comic Pages</span>
             <span class="ab-stat-pill">🧬 ${Object.keys(AB_DATA.gene_index || {}).length} Indexed Molecular Actors</span>
             <span class="ab-stat-pill ab-stat-mastery">🏆 ${masteredSet.size} / 90 Missions Mastered</span>
           </div>
         </div>
+      </section>
+
+      <section class="ab-packs-hub" aria-label="Classroom Arc Curriculum Packs and Master Collector Wall Poster">
+        <div class="ab-packs-hub-head">
+          <div>
+            <h3>📚 Printable Classroom Arc Packs &amp; 90-Volume Collector Wall Poster</h3>
+            <p>Download illustrated US Letter Educator Packs (OSDR dossiers, K–12 guides, student quizzes &amp; answer keys) or print the full 18&quot;×24&quot; 90-cover gallery poster.</p>
+          </div>
+          <a class="ab-poster-cta" href="exports/pdf/AstroBotanical_GeneLab_90_Volume_Wall_Poster.pdf" target="_blank" rel="noopener">
+            🖼️ Download 90-Vol Wall Poster PDF (18&quot;×24&quot;)
+          </a>
+        </div>
+        <div class="ab-packs-grid">${arcPacksHtml}</div>
       </section>
 
       <div class="ab-filter-deck" aria-label="Filter AstroBotanical GeneLab Graphical Catalogue Volumes">

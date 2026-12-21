@@ -2145,3 +2145,163 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==========================================================================
+   Printable Classroom Arc Packs Quick-Download Bar & 90-Vol Wall Poster CTA
+   ========================================================================== */
+.ab-packs-hub {
+  margin: 16px 0 18px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-line);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.ab-packs-hub-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ab-packs-hub-head h3 {
+  margin: 0 0 3px;
+  font-size: 1.02rem;
+  color: var(--fg-primary);
+}
+
+.ab-packs-hub-head p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--fg-muted);
+}
+
+.ab-poster-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #059669, #0284c7);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.28);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.ab-poster-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+.ab-packs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ab-pack-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 10px 11px;
+  border-radius: 10px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-line);
+  border-top: 3.5px solid var(--arc-col, #10b981);
+}
+
+.ab-pack-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ab-pack-title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--fg-primary);
+}
+
+.ab-pack-range {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.7rem;
+  color: var(--fg-muted);
+}
+
+.ab-pack-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.ab-pack-badge {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--fg-secondary);
+}
+
+.ab-pack-badge.ab-pack-done {
+  background: light-dark(#d1fae5, rgba(16, 185, 129, 0.2));
+  color: light-dark(#065f46, #34d399);
+}
+
+.ab-pack-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.ab-pack-btn {
+  flex: 1;
+  text-align: center;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-decoration: none;
+  border: 1px solid var(--border-line);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.ab-pack-pdf {
+  background: light-dark(#0f172a, #1e293b);
+  color: #f8fafc;
+  border-color: transparent;
+}
+
+.ab-pack-pdf:hover {
+  background: #059669;
+}
+
+.ab-pack-html {
+  background: var(--bg-surface);
+  color: var(--fg-primary);
+}
+
+.ab-pack-html:hover {
+  border-color: var(--cose-cyan);
+}
+
+@media (max-width: 1020px) {
+  .ab-packs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .ab-packs-grid {
+    grid-template-columns: 1fr;
+  }
+}

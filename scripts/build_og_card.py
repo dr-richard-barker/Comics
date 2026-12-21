@@ -119,13 +119,13 @@ def main() -> int:
     draw.arc([500, -140, 1340, 700], start=130, end=295, fill=(56, 189, 248, 70), width=2)
     draw.arc([560, -80, 1280, 640], start=125, end=280, fill=(52, 211, 153, 80), width=2)
 
-    # Right-side fanned AI cover collage (5 flagship & tankobon covers)
+    # Right-side fanned AI cover collage (5 iconic flagship & tankobon covers)
     covers = [
-        (ROOT / "assets/novels/vol-04-kirbys-quantum-shield/cover.webp", 758, 200, 170, 227, -10, (245, 158, 11)),
-        (ROOT / "assets/astro_botanica/covers/vol-46.webp", 1078, 196, 170, 227, 9, (56, 189, 248)),
-        (ROOT / "assets/astro_botanica/covers/vol-51.webp", 770, 444, 174, 232, -6, (16, 185, 129)),
-        (ROOT / "assets/novels/vol-01-breathless-in-zero-g/cover.webp", 1064, 444, 174, 232, 6, (251, 191, 36)),
-        (ROOT / "assets/astro_botanica/covers/vol-01.webp", 922, 316, 220, 293, 0, (52, 211, 153)),
+        (ROOT / "assets/astro_botanica/covers/vol-67.webp", 758, 200, 170, 227, -10, (34, 211, 238)),
+        (ROOT / "assets/astro_botanica/covers/vol-60.webp", 1078, 196, 170, 227, 9, (244, 63, 94)),
+        (ROOT / "assets/novels/vol-01-breathless-in-zero-g/cover.webp", 770, 444, 174, 232, -6, (251, 191, 36)),
+        (ROOT / "assets/astro_botanica/covers/vol-01.webp", 1064, 444, 174, 232, 6, (16, 185, 129)),
+        (ROOT / "assets/astro_botanica/covers/vol-68.webp", 922, 316, 220, 293, 0, (52, 211, 153)),
     ]
     for path, cx, cy, cw, ch, ang, bcol in covers:
         paste_cover_card(canvas, path, cx, cy, cw, ch, ang, bcol)
@@ -133,7 +133,7 @@ def main() -> int:
     draw = ImageDraw.Draw(canvas)
 
     # Left typography & brand column
-    f_eyebrow = load_font(17, bold=True)
+    f_eyebrow = load_font(16, bold=True)
     f_title = load_font(51, bold=True)
     f_sub = load_font(27, bold=True)
     f_desc = load_font(19, bold=False)
@@ -142,8 +142,8 @@ def main() -> int:
     f_footer = load_font(16, bold=True)
 
     # Eyebrow pill
-    draw.rounded_rectangle([54, 48, 560, 84], radius=18, fill=(6, 78, 59, 220), outline=(52, 211, 153, 255), width=2)
-    draw.text((74, 56), "OPEN SCIENCE GRAPHIC NOVELS · NASA OSDR", font=f_eyebrow, fill=(236, 253, 245, 255))
+    draw.rounded_rectangle([54, 48, 598, 84], radius=18, fill=(6, 78, 59, 220), outline=(52, 211, 153, 255), width=2)
+    draw.text((72, 57), "90/90 AI COVERS COMPLETE · NASA OSDR PORTAL", font=f_eyebrow, fill=(236, 253, 245, 255))
 
     # Main Title
     draw.text((54, 104), "CoSE Science Comics", font=f_title, fill=(248, 250, 252, 255))
