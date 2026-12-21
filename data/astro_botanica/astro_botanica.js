@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 45,
+  "raster_act_count": 57,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -26342,7 +26342,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Experiment 1 tested ten-day-old veterans at 50 and 25 kPa. Experiment 2 (OSD-136) asks a sharper question: does a five-day-old root hear the same sky?",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-16/act-1.webp",
             "width": 1400,
             "height": 788
@@ -26362,7 +26362,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "The two columns look like strangers.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-16/act-2.webp",
             "width": 1400,
             "height": 788
@@ -26382,14 +26382,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Nine .CEL.gz files (12671Ferl5d-101-A through 12682Ferl5d-OX1-C) enter GEO (GSE87868) and NASA OSDR as OSD-136 (DOI: 10.26030/byyr-sh46).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-16/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 17,
@@ -27791,7 +27791,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Whole seedlings mix dividing meristems with mature leaves. To catch microgravity red-handed inside the cell cycle, you have to freeze the whole army at T0.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-17/act-1.webp",
             "width": 1400,
             "height": 788
@@ -27811,7 +27811,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Mapix lasers (532 nm & 635 nm) scan the slides; loess normalization flattens the log₂ ratios.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-17/act-2.webp",
             "width": 1400,
             "height": 788
@@ -27831,14 +27831,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Au13-11Gravity lands in GEO (GSE60473), ArrayExpress (E-GEOD-60473), and NASA OSDR (OSD-144 / GLDS-144, DOI: 10.26030/x0c3-9p86).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-17/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 18,
@@ -29421,7 +29421,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "No root cap. No statoliths. Just undifferentiated Col-0 callus—and a single missing J-domain protein called ARG1.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-18/act-1.webp",
             "width": 1400,
             "height": 788
@@ -29441,7 +29441,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Caption: \"Don't just ask what changes in WT.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-18/act-2.webp",
             "width": 1400,
             "height": 788
@@ -29461,14 +29461,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Figure 6 maps the full 180-gene Important landscape (78 WT + 102 Corrected) alongside the 107 Compensated genes.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-18/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 19,
@@ -30794,7 +30794,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Splash page.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-19/act-1.webp",
             "width": 1400,
             "height": 788
@@ -30814,7 +30814,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Split-panel contrast: WT (78 DEGs) glides through a surgical adjustment; HSFA2 KO (221 DEGs) thrashes across defense, starvation, and morphogenesis networks just to…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-19/act-2.webp",
             "width": 1400,
             "height": 788
@@ -30834,14 +30834,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Day 10 on orbit.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-19/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 20,
