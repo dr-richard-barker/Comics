@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 57,
+  "raster_act_count": 66,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -32154,7 +32154,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Splash page.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-20/act-1.webp",
             "width": 1400,
             "height": 788
@@ -32174,7 +32174,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "At the very tip of Zone 1, gravity and touch sensors stand watch: NPY4 (-5.40 / -6.26) routes auxin-gravitropism cues while mechanosensitive ion channel MSL9 (-4.39…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-20/act-2.webp",
             "width": 1400,
             "height": 788
@@ -32194,14 +32194,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Archival upload: raw CEL files and NextSeq 500 FASTQs enter GEO (GSE115555) and NASA GeneLab (GLDS-208 / OSD-208) as a permanent cross-platform Rosetta Stone.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-20/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 21,
@@ -33719,7 +33719,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Beyond Low Earth Orbit, Galactic Cosmic Rays don't negotiate. One percent of them are HZE ions—stripped nuclei from lithium to iron—tearing straight through…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-21/act-1.webp",
             "width": 1400,
             "height": 788
@@ -33739,7 +33739,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Liquid nitrogen vapor erupts as stunted mutants (10–20 mg fresh weight) are flash-frozen in tubes and stored at -80 °C.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-21/act-2.webp",
             "width": 1400,
             "height": 788
@@ -33759,14 +33759,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "OSDR curation terminal (20-Dec-2018): GSE121111 and GLDS-210 (OSD-210, 1.93 GB) go live with PacBio BAM/FASTQ runs SRR8003570–SRR8003574.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-21/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 22,
@@ -35158,7 +35158,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "In parabolic flights and sounding rockets, Arabidopsis cells panic within seconds—calcium spikes, hydrogen peroxide surges, transcription factors flare.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-22/act-1.webp",
             "width": 1400,
             "height": 788
@@ -35178,7 +35178,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Then the neighbour-joining clustering tree (Figure 8) renders—and the Tübingen team freezes.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-22/act-2.webp",
             "width": 1400,
             "height": 788
@@ -35198,14 +35198,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Lesson 1 — Energy Demand: Even when microgravity stops stressing the genome by Day 5, plastid translation and mitochondrial ATP synthesis stay elevated.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-22/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 23,
