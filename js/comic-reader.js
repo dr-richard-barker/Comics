@@ -14,6 +14,7 @@
   let activeConceptFilter = "all";
   let activeCastFilter = "all";
   let searchQuery = "";
+  const panelSchematicOverrides = {};
 
   const LEVEL_LABELS = {
     k5: "🌱 Elementary (Grades K–5 Explorer)",
@@ -246,8 +247,12 @@
     const container = document.getElementById("scope-filter-bar");
     if (!container) return;
 
+    const illustratedCount = DATA.comics.filter((c) => Boolean(c.cover_webp)).length;
     const scopes = [
       { id: "all", label: `🌐 All CoSE Projects (${DATA.comics.length})` },
+      ...(illustratedCount > 0
+        ? [{ id: "illustrated", label: `🎨 MLX Illustrated (${illustratedCount})` }]
+        : []),
       {
         id: "astrobotany",
         label: `🌱 AstroBotany Hub (${DATA.comics.filter((c) => (c.cose_scopes || []).includes("astrobotany")).length})`
@@ -385,7 +390,8 @@
 
   function getFilteredComics() {
     return DATA.comics.filter((c) => {
-      if (activeScopeFilter !== "all" && !(c.cose_scopes || []).includes(activeScopeFilter)) return false;
+      if (activeScopeFilter === "illustrated" && !c.cover_webp) return false;
+      if (activeScopeFilter !== "all" && activeScopeFilter !== "illustrated" && !(c.cose_scopes || []).includes(activeScopeFilter)) return false;
       if (activeSeriesFilter !== "all" && c.series_id !== activeSeriesFilter) return false;
       if (activeConceptFilter !== "all" && !c.concepts.includes(activeConceptFilter)) return false;
       if (activeCastFilter !== "all" && !c.characters.includes(activeCastFilter)) return false;
@@ -477,6 +483,7 @@
                       <div class="comic-card-body">
                         <div class="comic-card-meta">
                           <span class="issue-pill" style="background:${comic.series_color}">Issue #${String(comic.issue_number).padStart(2, "0")}</span>
+                          ${comic.cover_webp ? `<span class="mlx-art-pill">🎨 MLX Illustrated</span>` : ""}
                           <span class="style-pill">${esc(comic.title)}</span>
                         </div>
                         <h3 class="comic-card-title">${esc(comic.comic_title)}</h3>
@@ -707,15 +714,23 @@
         const lvlData = panel[currentLevel] || panel.ms;
         const isWide = panel.number === 1 || panel.number === 4 || panel.number === 5 || panel.layout === "wide-hero" || panel.layout === "wide-finale";
         const panelForArt = isWide && panel.layout === "standard" ? Object.assign({}, panel, { layout: "wide-hero" }) : panel;
-        const svgArt = window.CoSEArtEngine.renderPanelSVG(comic, panelForArt);
+        const artKey = `${comic.id}:${panel.number}`;
+        const useSchematic = Boolean(panelSchematicOverrides[artKey]);
+        const svgArt = window.CoSEArtEngine.renderPanelSVG(comic, panelForArt, {
+          forceSchematic: useSchematic
+        });
         const speakerChar = castById[panel.speaker] || castById["doc-b"];
         const anns = panel.annotations || [];
+        const artToggleBtn = panel.panel_webp
+          ? `<button class="btn-panel-artmode no-print" type="button" data-toggle-artmode="${panel.number}" title="Switch between Local MLX Comic Art and Vector Technical Schematic">${useSchematic ? "🎨 Comic Art" : "📐 Schematic"}</button>`
+          : "";
 
         return `
           <div class="comic-panel-card ${isWide ? "panel-wide" : "panel-std"} style-${comic.art_style}" data-panel-num="${panel.number}">
             <div class="panel-top-caption">
               <span class="panel-num-circle" style="background:${comic.series_color}">${panel.number}</span>
               <span class="panel-caption-text">${esc(lvlData.caption)}</span>
+              ${artToggleBtn}
               <button class="btn-panel-speak no-print" type="button" data-speak-panel="${panel.number}" title="Read this panel aloud">🔊</button>
             </div>
 
@@ -842,6 +857,7 @@
             <span class="masthead-series-tag" style="background:${comic.series_color}">
               ISSUE #${String(comic.issue_number).padStart(2, "0")} OF ${DATA.comics.length} · SERIES 0${comic.series_number}: ${esc(comic.series_title.toUpperCase())}
             </span>
+            ${comic.cover_webp ? `<span class="mlx-art-pill">🎨 Local MLX FLUX.2 Illustrated</span>` : ""}
             <span class="masthead-style-tag">🎨 Art Style: ${esc(comic.art_style_name)}</span>
             <span class="masthead-level-tag">${LEVEL_LABELS[currentLevel]}</span>
           </div>
@@ -1007,6 +1023,27 @@
       btn.addEventListener("click", () => {
         const pNum = Number(btn.getAttribute("data-speak-panel"));
         speakSinglePanel(comic, pNum);
+      });
+    });
+
+    readerRoot.querySelectorAll("[data-toggle-artmode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const pNum = Number(btn.getAttribute("data-toggle-artmode"));
+        const panel = comic.panels.find((p) => p.number === pNum);
+        if (!panel) return;
+        const artKey = `${comic.id}:${pNum}`;
+        panelSchematicOverrides[artKey] = !panelSchematicOverrides[artKey];
+        const useSchematic = Boolean(panelSchematicOverrides[artKey]);
+        const isWide = panel.number === 1 || panel.number === 4 || panel.number === 5 || panel.layout === "wide-hero" || panel.layout === "wide-finale";
+        const panelForArt = isWide && panel.layout === "standard" ? Object.assign({}, panel, { layout: "wide-hero" }) : panel;
+        const card = btn.closest("[data-panel-num]");
+        const viewport = card ? card.querySelector(".panel-art-viewport") : null;
+        if (viewport) {
+          viewport.innerHTML = window.CoSEArtEngine.renderPanelSVG(comic, panelForArt, {
+            forceSchematic: useSchematic
+          });
+        }
+        btn.textContent = useSchematic ? "🎨 Comic Art" : "📐 Schematic";
       });
     });
 

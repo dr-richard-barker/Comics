@@ -960,6 +960,37 @@ body {
   font-weight: 700;
   color: #fde047;
   letter-spacing: 0.01em;
+  flex: 1;
+}
+
+.mlx-art-pill {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #ecfdf5;
+  background: linear-gradient(135deg, #059669, #0284c7);
+  padding: 2px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.btn-panel-artmode {
+  margin-left: auto;
+  background: rgba(15, 23, 42, 0.85);
+  color: #e2e8f0;
+  border: 1.4px solid #38bdf8;
+  border-radius: 6px;
+  padding: 3px 9px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.btn-panel-artmode:hover {
+  background: #0284c7;
+  color: #ffffff;
 }
 
 .panel-art-viewport {

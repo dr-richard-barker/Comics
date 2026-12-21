@@ -82,6 +82,7 @@ Every volume of *The CoSE Chronicles* is pre-compiled into publication-grade **8
 
 - **3-Ring Concept Constellation (`js/constellation.js`)**: Interactive HTML5 Canvas radial graph connecting **16 Core Scientific Concepts**, all **90 AstroBotanical OSDR Volumes**, and all **114 Open-Source Research Comics**.
 - **8 Research Archive Series**: Gas Transport & CFD (12), Spaceflight Multi-Omics (17), Radiation & Magnetobiology (12), Seeds, Roots & Signaling (13), Regolith, Fungi & BLSS (13), Astronaut Health & Food (9), Open Phenomics & AI Tools (21), and Serious Simulations & Games (17).
+- **🎨 Local Apple Silicon MLX (`mflux` FLUX.2-klein-4B) Art Pipeline ([generate_archive_mflux.py](scripts/generate_archive_mflux.py))**: Runs offline on Apple Silicon Metal GPU (`--pilot`, `--series`, `--next N`) in parallel with cloud `AstroBotanical` Act generation without sharing weekly cloud quota—with **3 pilot issues (`#01 LunarLeaf-CFD`, `#30 Plant_response_to_radiation`, `#55 LunarFarm-BLSS` · `18` WebP plates across `blueprint-manga`, `cosmic-kirby`, and `solarpunk-woodcut`)** live in [archive_art_manifest.json](data/archive_art_manifest.json), plus an instant `📐 Schematic` / `🎨 Comic Art` toggle on every panel.
 
 ---
 

@@ -3560,8 +3560,18 @@ def main():
     series_order = {s["id"]: s["number"] for s in concepts_meta["series"]}
     deduped.sort(key=lambda x: (series_order.get(x["series_id"], 99), all_projects.index(x)))
 
+    archive_manifest_path = DATA_DIR / "archive_art_manifest.json"
+    archive_manifest = {}
+    if archive_manifest_path.exists():
+        try:
+            archive_manifest = json.loads(archive_manifest_path.read_text(encoding="utf-8"))
+        except Exception:
+            archive_manifest = {}
+
     catalog_comics = []
     series_counts = {}
+    mlx_covers_count = 0
+    mlx_panels_count = 0
 
     for idx, p in enumerate(deduped, start=1):
         sid = p["series_id"]
@@ -3569,6 +3579,14 @@ def main():
         s_meta = series_by_id[sid]
 
         panels = build_panels_for_project(p, concepts_by_id, cast_by_id)
+        am = archive_manifest.get(str(idx)) or {}
+        pnl_map = am.get("panels") or {}
+        for pnl in panels:
+            pi = pnl_map.get(str(pnl["number"]))
+            if pi and (ROOT / pi.get("path", "")).exists():
+                pnl["panel_webp"] = pi["path"]
+                mlx_panels_count += 1
+
         v_tel = get_project_visual_telemetry(p)
         concept_objs = [concepts_by_id[cid] for cid in p["concepts"] if cid in concepts_by_id]
         ngss_codes = sorted(list({c["ngss"] for c in concept_objs if "ngss" in c}))
@@ -3614,6 +3632,12 @@ def main():
             "ngss": " · ".join(ngss_codes),
             "panels": panels
         }
+        cov_info = am.get("cover")
+        if cov_info and (ROOT / cov_info.get("path", "")).exists():
+            comic_obj["cover_webp"] = cov_info["path"]
+            comic_obj["art_engine"] = am.get("model", "mflux-flux2")
+            mlx_covers_count += 1
+
         catalog_comics.append(comic_obj)
 
     cast_manifest_path = DATA_DIR / "cast_portraits_manifest.json"
@@ -3656,6 +3680,7 @@ def main():
     )
 
     print(f"Built {len(catalog_comics)} comic issues across {len(concepts_meta['series'])} series and {len(concepts_meta['concepts'])} core concepts.")
+    print(f"  ({mlx_covers_count} MLX-illustrated covers + {mlx_panels_count} MLX-illustrated panels wired)")
     for s in concepts_meta["series"]:
         cnt = series_counts.get(s["id"], 0)
         print(f"  - Series {s['number']} ({s['short_title']} · {s['art_style_name']}): {cnt} issues")
@@ -3665,9 +3690,13 @@ def main():
         for c in catalog_comics:
             assert len(c["panels"]) == 5, f"{c['id']} does not have 5 panels"
             assert c.get("equation") and c.get("scale_bar") and c.get("mini_plot"), f"Missing graphic novel telemetry in {c['id']}"
+            if c.get("cover_webp"):
+                assert (ROOT / c["cover_webp"]).exists(), f"Missing cover_webp: {c['cover_webp']}"
             for pnl in c["panels"]:
                 assert len(pnl.get("annotations", [])) == 4, f"Expected 4 annotations in {c['id']} panel {pnl['number']}"
                 assert pnl.get("equation") and pnl.get("mini_plot"), f"Missing panel telemetry in {c['id']}"
+                if pnl.get("panel_webp"):
+                    assert (ROOT / pnl["panel_webp"]).exists(), f"Missing panel_webp: {pnl['panel_webp']}"
                 for lvl in ("k5", "ms", "hs"):
                     assert lvl in pnl and pnl[lvl]["dialogue"], f"Missing {lvl} dialogue in {c['id']}"
             assert c["take_home"], f"Missing take_home in {c['id']}"

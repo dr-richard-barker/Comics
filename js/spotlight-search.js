@@ -193,7 +193,7 @@
           title: c.title || c.id,
           subtitle: c.tagline || c.summary || "",
           meta: `${c.series_title || c.series || "CoSE Research Archive"} · ${c.world || "Open Science"}`,
-          thumb: "",
+          thumb: c.cover_webp || "",
           accent: "#8b5cf6",
           searchExact: [(c.id || "").toLowerCase()],
           searchBlob: [
@@ -626,7 +626,7 @@
             badge: `ARCHIVE #${c.issue_number || c.id}`,
             title: c.title,
             meta: c.series_title || c.series || "CoSE Archive",
-            thumb: "",
+            thumb: c.cover_webp || "",
             accent: "#8b5cf6"
           });
         }

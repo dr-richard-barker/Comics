@@ -18,6 +18,40 @@
       .replace(/"/g, "&quot;");
   }
 
+  const inlinedDataUrlCache = new Map();
+
+  function blobToDataUrl(blob) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = (err) => reject(err);
+      reader.readAsDataURL(blob);
+    });
+  }
+
+  async function inlineSvgImages(svgString) {
+    const matches = Array.from(String(svgString || "").matchAll(/href="(assets\/[^"]+)"/g));
+    if (!matches.length) return svgString;
+    const uniquePaths = Array.from(new Set(matches.map((m) => m[1])));
+    await Promise.all(
+      uniquePaths.map(async (relPath) => {
+        if (inlinedDataUrlCache.has(relPath)) return;
+        try {
+          const resp = await fetch(relPath);
+          if (!resp.ok) return;
+          const dataUrl = await blobToDataUrl(await resp.blob());
+          inlinedDataUrlCache.set(relPath, dataUrl);
+        } catch (_) {
+          // Leave relative path as-is if offline/blocked
+        }
+      })
+    );
+    return svgString.replace(/href="(assets\/[^"]+)"/g, (full, relPath) => {
+      const cached = inlinedDataUrlCache.get(relPath);
+      return cached ? `href="${cached}"` : full;
+    });
+  }
+
   function svgToDataUrl(svgString) {
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgString);
   }
@@ -25,7 +59,8 @@
   /**
    * Renders an SVG string onto a Canvas at (targetW, targetH) and resolves with the canvas
    */
-  function renderSvgToCanvas(svgString, targetW, targetH) {
+  async function renderSvgToCanvas(svgString, targetW, targetH) {
+    const resolvedSvg = await inlineSvgImages(svgString);
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.decoding = "async";
@@ -38,7 +73,7 @@
         resolve(canvas);
       };
       img.onerror = (err) => reject(err);
-      img.src = svgToDataUrl(svgString);
+      img.src = svgToDataUrl(resolvedSvg);
     });
   }
 

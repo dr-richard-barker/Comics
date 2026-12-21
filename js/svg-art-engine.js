@@ -497,7 +497,7 @@
    * - Bottom Scale Bar: (12, 390, arenaW, 30)
    * - Bottom QC Badge: (dockX, 390, dockW, 30)
    */
-  function renderTechnicalAnnotations(panel, w, h, isWide, pal, arenaW, dockX, dockW, motifCx, motifCy) {
+  function renderTechnicalAnnotations(panel, w, h, isWide, pal, arenaW, dockX, dockW, motifCx, motifCy, skipArenaCallouts) {
     const anns = (panel && panel.annotations) || [];
     const eq = "∑ " + ((panel && panel.equation) || "");
     const scaleBar = (panel && panel.scale_bar) || "Scale: 100 µm";
@@ -569,7 +569,7 @@
       </g>
 
       <!-- Zone C Upper & Lower Bands: 4 Auto-Wrapped Leader-Line Callouts -->
-      ${calloutSvg.join("")}
+      ${skipArenaCallouts ? "" : calloutSvg.join("")}
 
       <!-- Zone D Left: Calibrated Scale Bar Plaque (y=390..420) -->
       <g transform="translate(12, 390)" class="scale-bar-plaque">
@@ -1053,6 +1053,54 @@
     const uid = `cov-${comic.issue_number}-${pal.theme}`;
     const w = 440;
     const h = 300;
+    const hasWebp = Boolean(comic.cover_webp && !opts.forceSchematic);
+
+    if (hasWebp) {
+      const badgeLines = splitTextLines(comic.emoji + " " + comic.metric_badge, 62);
+      return `
+      <svg viewBox="0 0 ${w} ${h}" class="comic-cover-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(comic.comic_title)}">
+        <defs>
+          <clipPath id="${uid}-covclip"><rect x="3" y="3" width="${w - 6}" height="${h - 6}" rx="7"/></clipPath>
+          <linearGradient id="${uid}-covgrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#020617" stop-opacity="0.72"/>
+            <stop offset="22%" stop-color="#020617" stop-opacity="0.0"/>
+            <stop offset="74%" stop-color="#020617" stop-opacity="0.0"/>
+            <stop offset="100%" stop-color="#020617" stop-opacity="0.82"/>
+          </linearGradient>
+        </defs>
+        <image href="${esc(comic.cover_webp)}" x="3" y="3" width="${w - 6}" height="${h - 6}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${uid}-covclip)"/>
+        <rect x="3" y="3" width="${w - 6}" height="${h - 6}" rx="7" fill="url(#${uid}-covgrad)"/>
+        <!-- Crisp Outer Comic Ink Double Frame -->
+        <rect x="2" y="2" width="${w - 4}" height="${h - 4}" rx="8" fill="none" stroke="${pal.accent}" stroke-width="2" stroke-opacity="0.82"/>
+
+        <!-- Band 1 (y=8..36): Top Masthead Ribbon -->
+        <rect x="12" y="10" width="${w - 20}" height="28" rx="6" fill="#000000" fill-opacity="0.22"/>
+        <rect x="10" y="8" width="${w - 20}" height="28" rx="6" fill="${pal.plaqueBg}" stroke="${pal.accent}" stroke-width="1.8"/>
+        <text x="18" y="26" font-size="11" font-weight="800" fill="${pal.accent}" font-family="system-ui, sans-serif">
+          COSE #${String(comic.issue_number).padStart(2, "0")} · ${esc(comic.series_title.toUpperCase())}
+        </text>
+        <rect x="${w - 96}" y="12" width="80" height="20" rx="4" fill="#059669"/>
+        <text x="${w - 56}" y="25.5" font-size="9.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-family="monospace">
+          ✨ MLX ART
+        </text>
+
+        <!-- Band 4 (y=258..292): Full-Width Bottom Metric Ribbon -->
+        <rect x="12" y="260" width="${w - 20}" height="34" rx="6" fill="#000000" fill-opacity="0.22"/>
+        <rect x="10" y="258" width="${w - 20}" height="34" rx="6" fill="${pal.plaqueBg}" stroke="${pal.accent}" stroke-width="1.5"/>
+        ${renderMultiLineText(
+          badgeLines,
+          w / 2,
+          badgeLines.length === 1 ? 279 : 272,
+          12.5,
+          "9.8",
+          pal.ink,
+          "middle",
+          "800",
+          "monospace"
+        )}
+      </svg>
+      `;
+    }
 
     const chars = comic.characters || ["doc-b", "sprout"];
     const c1 = chars[0] || "doc-b";
@@ -1159,6 +1207,47 @@
       `PANEL ${panel.number} · ${panel.callout || panel.stage}`,
       stampMaxChars
     );
+    const hasWebp = Boolean(panel.panel_webp && !opts.forceSchematic);
+
+    const arenaArtLayer = hasWebp
+      ? `
+        <defs>
+          <clipPath id="${uid}-arenaclip"><rect x="12" y="54" width="${arenaW}" height="330" rx="8"/></clipPath>
+        </defs>
+        <image href="${esc(panel.panel_webp)}" x="12" y="54" width="${arenaW}" height="330" preserveAspectRatio="xMidYMid slice" clip-path="url(#${uid}-arenaclip)"/>
+        <rect x="12" y="54" width="${arenaW}" height="330" rx="8" fill="none" stroke="${stageStroke}" stroke-width="2.4"/>
+        ${[
+          { cx: 20, cy: 62, idx: 1 },
+          { cx: 12 + arenaW - 26, cy: 62, idx: 2 },
+          { cx: 20, cy: 358, idx: 3 },
+          { cx: 12 + arenaW - 26, cy: 358, idx: 4 }
+        ]
+          .map(
+            (m) => `
+            <g>
+              <rect x="${m.cx}" y="${m.cy}" width="18" height="18" rx="4" fill="${pal.plaqueBg}" stroke="${pal.accent}" stroke-width="1.3"/>
+              <text x="${m.cx + 9}" y="${m.cy + 12.5}" font-size="9.5" font-weight="900" fill="${pal.ink}" text-anchor="middle" font-family="monospace">${m.idx}</text>
+            </g>`
+          )
+          .join("")}
+      `
+      : `
+        <!-- LAYER 2A: Central Scientific Apparatus Motif (Inside Main Arena y=98..338) -->
+        ${renderScientificMotifAt(comic.scene_motif, style, panel.scene_type, motifCx, motifCy, pal, phase)}
+      `;
+
+    const characterRigsLayer = hasWebp
+      ? ""
+      : `
+        <!-- LAYER 5: Character Rigs in Left & Right Arena Alcoves (y=158..295) -->
+        ${renderCharacter(speaker, 64, 224, 1.15, panel.scene_type)}
+        ${renderCharacter(buddy, 12 + arenaW - 56, 226, 1.08, panel.scene_type)}
+        ${
+          isWide && chars.length > 2
+            ? renderCharacter(chars[2], 12 + arenaW - 165, 232, 1.0, panel.scene_type)
+            : ""
+        }
+      `;
 
     return `
       <svg viewBox="0 0 ${w} ${h}" class="comic-panel-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Panel ${panel.number}: ${esc(panel.stage)}">
@@ -1166,14 +1255,13 @@
         ${renderStyleBackdrop(style, w, h, panel.scene_type, uid, pal, phase)}
         <rect x="2.5" y="2.5" width="${w - 5}" height="${h - 5}" rx="10" fill="none" stroke="${stageStroke}" stroke-width="3"/>
 
-        <!-- LAYER 2A: Central Scientific Apparatus Motif (Inside Main Arena y=98..338) -->
-        ${renderScientificMotifAt(comic.scene_motif, style, panel.scene_type, motifCx, motifCy, pal, phase)}
+        ${arenaArtLayer}
 
         <!-- LAYER 2B: Dedicated Top-Right Subcellular Zoom Lens Card (dockX, y=54..198) -->
         ${renderZoomInsetCard(comic, panel, dockX, 54, dockW, 144, pal, phase, motifCx, motifCy)}
 
-        <!-- LAYER 3: 4 Auto-Wrapped Leader-Line Callouts + Equation Plaque + Scale Bar + QC Stamp -->
-        ${renderTechnicalAnnotations(panel, w, h, isWide, pal, arenaW, dockX, dockW, motifCx, motifCy)}
+        <!-- LAYER 3: Equation Plaque + Scale Bar + QC Stamp (plus Callouts when Schematic) -->
+        ${renderTechnicalAnnotations(panel, w, h, isWide, pal, arenaW, dockX, dockW, motifCx, motifCy, hasWebp)}
 
         <!-- LAYER 4: Dedicated Bottom-Right Quantitative Mini-Plot Card (dockX, y=204..384) -->
         ${renderMiniPlotHUD(
@@ -1186,14 +1274,7 @@
           phase
         )}
 
-        <!-- LAYER 5: Character Rigs in Left & Right Arena Alcoves (y=158..295) -->
-        ${renderCharacter(speaker, 64, 224, 1.15, panel.scene_type)}
-        ${renderCharacter(buddy, 12 + arenaW - 56, 226, 1.08, panel.scene_type)}
-        ${
-          isWide && chars.length > 2
-            ? renderCharacter(chars[2], 12 + arenaW - 165, 232, 1.0, panel.scene_type)
-            : ""
-        }
+        ${characterRigsLayer}
 
         <!-- Zone A Right: Stage Telemetry Stamp Plaque (y=8..46) -->
         <g transform="translate(${stampX}, 8)" class="stage-stamp-plaque">

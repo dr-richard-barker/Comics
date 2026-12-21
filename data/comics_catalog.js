@@ -494,7 +494,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — Lunar LEAF — Gas Exchange CFD (Lattice-Boltzmann CFD · 0g vs 0.166g vs 1g)",
             "dialogue": "\"On Earth, warm moist air rises off a leaf like an invisible chimney. What happens to a leaf's breath when gravity disappears? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (MS-PS2-4 / HS-PS2-4): As gravitational acceleration g approaches 0, the Grashof and Rayleigh numbers collapse, eliminating buoyant natural convection."
-          }
+          },
+          "panel_webp": "assets/archive/issue-001/panel-1.webp"
         },
         {
           "number": 2,
@@ -552,7 +553,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"In microgravity (0g) and even weak lunar gravity (0.166g), natural buoyancy slows down! A thick 'pillow' of stagnant air (the boundary layer) traps oxygen right against the leaf. If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#BoundaryLayer): Computational Fluid Dynamics (Lattice-Boltzmann & OpenFOAM) quantifies diffusive boundary-layer resistance (rb) scaling as g decreases."
-          }
+          },
+          "panel_webp": "assets/archive/issue-001/panel-2.webp"
         },
         {
           "number": 3,
@@ -610,7 +612,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Pixel fires up an in-browser Lattice-Boltzmann Computational Fluid Dynamics (CFD) wind tunnel to simulate airflow around an Arabidopsis leaf from single stomata up to a whole canopy. Specifically: Couples 2D/3D Lattice-Boltzmann D2Q9 boundary-layer scaling (Grashof/Rayleigh collapse as g -> 0) directly to Farquhar-von Caemmerer-Berry (FvCB) Rubisco carboxylation vs. oxygenation kinetics.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/LunarLeaf-CFD with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-001/panel-3.webp"
         },
         {
           "number": 4,
@@ -668,7 +671,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"Without gentle fan airflow, the boundary layer in 0g thickens more than 2.5x! Oxygen builds up while CO2 starves, forcing the leaf into energy-wasting photorespiration.\"",
             "note": "Technical Result: Couples 2D/3D Lattice-Boltzmann D2Q9 boundary-layer scaling (Grashof/Rayleigh collapse as g -> 0) directly to Farquhar-von Caemmerer-Berry (FvCB) Rubisco carboxylation vs. oxygenation kinetics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-001/panel-4.webp"
         },
         {
           "number": 5,
@@ -726,9 +730,12 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"When you can't see the problem, model the invisible! Even the smallest breeze can be a breath of life for astronauts' gardens on the Moon.\"",
             "note": "Lab Investigation Protocol: Open LunarLeaf-CFD, drag the gravity slider from Earth (1g) to Moon (0.166g) and ISS (0g), and find the minimum fan wind speed needed to blow away the stagnant oxygen blanket!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-001/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-001/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 2,
@@ -10899,7 +10906,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — Plant Radiation Kinetic Landscape (OSDR Review) (10 NASA OSDR Radiation Studies · Kinetic Trajectory Atlas)",
             "dialogue": "\"Plants can't run indoors when a solar storm hits! How do plants survive radiation levels that would be dangerous to humans? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (MS-LS3-1 / HS-LS3-2): High-LET ionizing radiation (GCR/SPE) induces double-strand breaks, activating SOG1-dependent DNA damage response and antioxidant networks."
-          }
+          },
+          "panel_webp": "assets/archive/issue-030/panel-1.webp"
         },
         {
           "number": 2,
@@ -10957,7 +10965,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"Deep space is filled with Galactic Cosmic Rays (heavy atomic nuclei zooming near light speed) and solar protons that smash into DNA strands. If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#MultiOmics): Meta-analysis across NASA Open Science Data Repository (OSDR) harmonizes bulk/single-cell RNA-seq, proteome, and metabolome contrasts."
-          }
+          },
+          "panel_webp": "assets/archive/issue-030/panel-2.webp"
         },
         {
           "number": 3,
@@ -11015,7 +11024,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Doc B and Pixel synthesized 10 NASA OSDR plant radiation studies across different doses, radiation types (gamma, protons, heavy HZE ions), and timepoints after exposure. Specifically: Resolves dose- and LET-dependent transcriptional kinetics across 10 OSDR ionizing-radiation studies, tracking SOG1/ATM/ATR homologous recombination (RAD51, BRCA1) and late phenylpropanoid shielding.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/Plant_response_to_radiation with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-030/panel-3.webp"
         },
         {
           "number": 4,
@@ -11073,7 +11083,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"Plants deploy a two-stage kinetic defense: an immediate SOG1-guided DNA repair blitz within hours, followed by long-term antioxidant armor (anthocyanins) and cell-cycle shields!\"",
             "note": "Technical Result: Resolves dose- and LET-dependent transcriptional kinetics across 10 OSDR ionizing-radiation studies, tracking SOG1/ATM/ATR homologous recombination (RAD51, BRCA1) and late phenylpropanoid shielding."
-          }
+          },
+          "panel_webp": "assets/archive/issue-030/panel-4.webp"
         },
         {
           "number": 5,
@@ -11131,9 +11142,12 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"Because plants are rooted in place, evolution made them master engineers of resilience. Their DNA repair tricks could one day help protect astronauts too!\"",
             "note": "Lab Investigation Protocol: Slide the time-after-irradiation control on the Radiation Landscape site to watch the first-responder DNA repair wave hand off to long-term metabolic shielding!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-030/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-030/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 31,
@@ -19935,7 +19949,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — Lunar Farm BLSS Closed Loop Study (8x8 Lunar Grow Halls · Human-in-the-Loop Carbon & Water Balance)",
             "dialogue": "\"On Earth, giant oceans and forests recycle our air and water automatically. On the Moon, how many square meters of crops does it take to keep an astronaut breathing and fed? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (5-LS2-1 / HS-LS2-4): Stoichiometric carbon/water/energy balance modeling and historical agro-ecosystem datasets (Rothamsted/EDEN ISS) quantify BLSS resilience."
-          }
+          },
+          "panel_webp": "assets/archive/issue-055/panel-1.webp"
         },
         {
           "number": 2,
@@ -19993,7 +20008,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"If you plant only fast salad greens, astronauts run out of calories. If you plant only slow wheat or potatoes, a single crop failure or power dip can crash the oxygen and water loop! If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#Mycoponics): Mycoponic co-cultivation and curated MIBiG biosynthetic gene clusters (BGCs) enable solid-state biomanufacturing and nutrient cycling."
-          }
+          },
+          "panel_webp": "assets/archive/issue-055/panel-2.webp"
         },
         {
           "number": 3,
@@ -20051,7 +20067,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Doc B and Astra built the LunarFarm-BLSS study and interactive simulator—modeling closed-loop carbon, water, LED electricity, and crop diversity inside 8x8 lunar agricultural bays. Specifically: Models stoichiometric mass-balance dynamics (CO2, O2, H2O transpiration, kcal yield, and kW LED demand) and biodiversity portfolio resilience in a closed human-in-the-loop lunar BLSS.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/LunarFarm-BLSS with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-055/panel-3.webp"
         },
         {
           "number": 4,
@@ -20109,7 +20126,8 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"Biodiversity isn't a luxury—it's an engineering shield! Mixing fast microgreens, staple tubers/grains, and fungal decomposers buffers carbon spikes and prevents life-support crashes!\"",
             "note": "Technical Result: Models stoichiometric mass-balance dynamics (CO2, O2, H2O transpiration, kcal yield, and kW LED demand) and biodiversity portfolio resilience in a closed human-in-the-loop lunar BLSS."
-          }
+          },
+          "panel_webp": "assets/archive/issue-055/panel-4.webp"
         },
         {
           "number": 5,
@@ -20167,9 +20185,12 @@ window.COSE_COMICS_DATA = {
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"In space and on Earth, diversity is stability. A balanced ecosystem takes care of every member in the circle!\"",
             "note": "Lab Investigation Protocol: Launch the LunarFarm-BLSS simulator and try to balance crop diversity, water recycling, and LED power so your crew survives 365 lunar days!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-055/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-055/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 56,
