@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 32,
+  "raster_act_count": 45,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -19502,14 +19502,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "In October 2012 (print January 2013), Bushart, Cannon, Clark, Porterfield, and Roux publish the Ceratopteris 10 h spore atlas in American Journal of Botany…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-11/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 2
+      "raster_act_count": 3
     },
     {
       "volume": 12,
@@ -20536,7 +20536,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "ISS ZVEZDA MODULE // LADA-VPU-P3R. 24.3°C. 4,303 PPM CO2. CONTINUOUS LIGHT.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-12/act-1.webp",
             "width": 1400,
             "height": 788
@@ -20556,7 +20556,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Phosphorylation sparks cascade down MKK4 straight onto MPK3, arming Mizuna's leaf nuclei for 27 continuous days without night or gravity inside Zvezda.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-12/act-2.webp",
             "width": 1400,
             "height": 788
@@ -20576,14 +20576,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "SFX: ガシャン (GASHAN — MELFI vault seal)",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-12/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 13,
@@ -21583,7 +21583,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "SPACEX CRS-3 // PAYLOAD: CARA (\"PETRI PLANTS\"). 18 PLATES. 3 GENOTYPES. DORMANT AT 4°C.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-13/act-1.webp",
             "width": 1400,
             "height": 788
@@ -21603,7 +21603,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Left Page (Col-0 Light-Grown Root Tip — 297 DEGs): A chaotic war room packed with 217 dispensable transcripts—defense sirens blaring, ROS alarms flashing…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-13/act-2.webp",
             "width": 1400,
             "height": 788
@@ -21623,14 +21623,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Day 11 harvest: seedlings are sealed into KFTs with RNAlater (12–18 h ambient perfusion), frozen in MELFI (-80°C), and returned aboard Dragon (May 18, 2014) via…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-13/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 14,
@@ -23268,7 +23268,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Same shuttle. Same dark aluminum. Three teams—and zero agreement on what the genes will say.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-14/act-1.webp",
             "width": 1400,
             "height": 788
@@ -23288,7 +23288,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Act I ends at the blade. Inside the shoot—and inside the discarded wall—two separate wars are about to be read.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-14/act-2.webp",
             "width": 1400,
             "height": 788
@@ -23308,14 +23308,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Side-by-side silhouettes of Ler-0 (dissected shoot) and Col-0 (whole seedling).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-14/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 15,
@@ -24894,7 +24894,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "On Earth, thinning air always steals oxygen. Only inside a steel chamber can you pull the sky apart.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-15/act-1.webp",
             "width": 1400,
             "height": 788
@@ -24914,7 +24914,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "On the limma workstation, Benjamini-Hochberg FDR correction wipes the 50 kPa and NormOx comparisons completely blank (0 genes!).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-15/act-2.webp",
             "width": 1400,
             "height": 788
@@ -24934,14 +24934,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "A Venn diagram splits hypobaria into three forces: (1) Hypoxia (the dominant driver at 25 kPa, rescued by NormOx), (2) Evapotranspiration / Water-flux sensing…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-15/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 16,
