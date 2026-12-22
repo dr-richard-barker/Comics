@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 66,
+  "raster_act_count": 77,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -36641,7 +36641,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "On Earth, plants rewrite their DNA methylation when drought, salt, or pathogens strike—leaving epigenetic bookmarks for the next cell division.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-23/act-1.webp",
             "width": 1400,
             "height": 788
@@ -36661,7 +36661,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Quality check: Trimmomatic drops < 0.01% low-quality reads (22.45M–39.07M reads/sample), cscall removes 0.05–0.08% incomplete conversions, chloroplast DNA shows…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-23/act-2.webp",
             "width": 1400,
             "height": 788
@@ -36681,14 +36681,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "March 2, 2017 — GSE95646 and OSD-217 (GLDS-217, 429.19 GB) are submitted; March 20, 2019 — public release alongside Zhou et al.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-23/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 24,
@@ -38057,7 +38057,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "For decades, textbooks taught that root skewing—that helical, sideways drift across an agar plate—needed gravity to exist.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-24/act-1.webp",
             "width": 1400,
             "height": 788
@@ -38077,7 +38077,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "TOAST (PMC7076552) cross-examines GLDS-218 Col-0: 533 4d root DEGs (and 295 at 8d) belong to the \"high light early\" ROS clade—even though roots sit on agar in…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-24/act-2.webp",
             "width": 1400,
             "height": 788
@@ -38104,7 +38104,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 2
     },
     {
       "volume": 25,
@@ -39878,7 +39878,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "(Splash Page): Full-bleed orbital view of China's Shijian-10 (SJ-10) recoverable satellite gliding over the Gobi Desert at 01:38 on April 6, 2016 (PMC6043569).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-25/act-1.webp",
             "width": 1400,
             "height": 788
@@ -39898,7 +39898,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Split-screen silhouette of a Col-0 seedling root and expanding leaf against orbital starlight.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-25/act-2.webp",
             "width": 1400,
             "height": 788
@@ -39918,14 +39918,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Summary of the three-tier cytosine architecture (CpG in gene bodies/TEs, CHG in promoters/5'UTR/TEs, CHH in UTRs/TEs).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-25/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 26,
@@ -41712,7 +41712,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "(Splash Page): Full-bleed dawn liftoff of STS-135 (Atlantis)—the final Space Shuttle launch in July 2011—carrying 80 dry-mounted TROPI-like seed cassettes toward…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-26/act-1.webp",
             "width": 1400,
             "height": 788
@@ -41732,7 +41732,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Split-frame: root cassettes on the left, shoot tissues from PS (OSD-223) and its successor PRR (OSD-437) on the right.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-26/act-2.webp",
             "width": 1400,
             "height": 788
@@ -41752,14 +41752,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Root vs.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-26/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 27,
