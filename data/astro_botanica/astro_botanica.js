@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 77,
+  "raster_act_count": 81,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -38097,14 +38097,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "OSD-217 (Vol.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-24/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 2
+      "raster_act_count": 3
     },
     {
       "volume": 25,
@@ -43546,7 +43546,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "(Splash Page): Split-orbit view of SpaceX Dragon capsules (CRS-2 through CRS-5) docking with the ISS while inside the Columbus Module, EMCS twin rotors spin at…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-27/act-1.webp",
             "width": 1400,
             "height": 788
@@ -43566,7 +43566,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "A lone Arabidopsis Ler seedling suspended between a lateral blue-light beam and a faint 0.09g vector arrow.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-27/act-2.webp",
             "width": 1400,
             "height": 788
@@ -43586,14 +43586,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Three Thresholds of Gravity: (1) < 0.1g (0.09g) = tropism conflict & 568-gene stress spike; (2) Moon (0.18g) = cell-wall/membrane graviresistance (123 DEGs); (3)…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-27/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 28,
