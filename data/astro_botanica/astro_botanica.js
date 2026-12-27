@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 84,
+  "raster_act_count": 92,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -45300,7 +45300,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Split-frame: microscopic Burkholderia and Alternaria filaments clinging to a red romaine leaf vein.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-28/act-2.webp",
             "width": 1400,
             "height": 788
@@ -45327,7 +45327,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 2
+      "raster_act_count": 3
     },
     {
       "volume": 29,
@@ -46236,7 +46236,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "The UF ICBR NextSeq500 sequencing core.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-29/act-2.webp",
             "width": 1400,
             "height": 788
@@ -46256,14 +46256,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Side-by-side comparison of the 70.3% context-unique sku5 DEGs against the 63 core DEGs shared across Col-0/spr1.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-29/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 1
+      "raster_act_count": 3
     },
     {
       "volume": 30,
@@ -47141,7 +47141,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Orbit strips away Earth's atmosphere—and its ozone shield. Before plants can survive beyond it, we have to know how they read a single sliver of ultraviolet light.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-30/act-1.webp",
             "width": 1400,
             "height": 788
@@ -47160,7 +47160,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Western blot (Figure 3C) confirms 47 kDa UVR8 protein levels are unchanged in cop1-4 and hy5-215.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-30/act-2.webp",
             "width": 1400,
             "height": 788
@@ -47179,14 +47179,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Catherine Cloix and Gareth Jenkins review the UVR8 chromatin-association data (Supplementary Figure S3): UVR8 binds the HY5 locus even in cop1-4, proving COP1 isn't…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-30/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 31,
@@ -48062,7 +48062,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Not every plant experiment needs LEDs or hydroponics. Sometimes the hardest question in space biology is simpler: what happens to a seed while it's just waiting to…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-31/act-1.webp",
             "width": 1400,
             "height": 788
@@ -48081,7 +48081,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "The dose-response curve (Figure 2B) splits apart.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-31/act-2.webp",
             "width": 1400,
             "height": 788
@@ -48107,7 +48107,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 2
     },
     {
       "volume": 32,
