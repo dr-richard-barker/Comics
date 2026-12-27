@@ -4764,7 +4764,8 @@
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — Circadian Decoder (ChronoGauge Deep Learning · NASA OSDR Meta-Analysis)",
             "dialogue": "\"The International Space Station orbits Earth every 90 minutes—that's 16 sunrises every single day! How does a plant know what time it is? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (MS-LS1-8 / HS-LS1-3): ChronoGauge phase decoding, CVAE redox kinetics, and GCaMP fluorescence quantification resolve systemic stress signaling dynamics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-013/panel-1.webp"
         },
         {
           "number": 2,
@@ -4822,7 +4823,8 @@
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"Even inside artificial 24-hour lighting cabinets, spaceflight samples often show weird gene shifts. Were the plants stressed by zero-G, or was their internal biological clock just jet-lagged? If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#MultiOmics): Meta-analysis across NASA Open Science Data Repository (OSDR) harmonizes bulk/single-cell RNA-seq, proteome, and metabolome contrasts."
-          }
+          },
+          "panel_webp": "assets/archive/issue-013/panel-2.webp"
         },
         {
           "number": 3,
@@ -4880,7 +4882,8 @@
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Pixel used ChronoGauge deep learning to read 'clock genes' (like CCA1, LHY, and TOC1) and predict the exact internal biological hour of hundreds of NASA OSDR plant samples. Specifically: Applies neural circadian phase inference (ChronoGauge) across OSDR Arabidopsis transcriptomes, quantifying phase dispersion and amplitude damping of the CCA1/LHY-TOC1 transcriptional-translational feedback loop.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/Circadian_decoder with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-013/panel-3.webp"
         },
         {
           "number": 4,
@@ -4938,7 +4941,8 @@
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"Spaceflight scrambles circadian phase synchronization between roots and shoots—and many genes previously blamed on 'microgravity' were actually harvested at different internal clock times!\"",
             "note": "Technical Result: Applies neural circadian phase inference (ChronoGauge) across OSDR Arabidopsis transcriptomes, quantifying phase dispersion and amplitude damping of the CCA1/LHY-TOC1 transcriptional-translational feedback loop."
-          }
+          },
+          "panel_webp": "assets/archive/issue-013/panel-4.webp"
         },
         {
           "number": 5,
@@ -4996,9 +5000,12 @@
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"Timing is everything in biology! Respecting the rhythm of life keeps both plants and astronauts in sync on long journeys through space.\"",
             "note": "Lab Investigation Protocol: Spin the Circadian Clock wheel on the project site to see which spaceflight experiments had synchronized biological clocks versus space jet-lag!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-013/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-013/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 14,
@@ -15247,7 +15254,8 @@
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — Deep Space Seed Twin (3D Cellular Digital Twin · 0 to 120 Hours Germination)",
             "dialogue": "\"A dry seed can sleep for years, waiting for a single drop of water. What happens inside its thousands of tiny cells during the first 5 days it wakes up in space? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (MS-LS1-2 / HS-LS1-2): Single-nucleus deconvolution and 3D biophysical digital twins resolve cell-type-specific trajectories from bulk spaceflight omics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-042/panel-1.webp"
         },
         {
           "number": 2,
@@ -15305,7 +15313,8 @@
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"Inside flight hardware, water creeps around a seed differently without gravity, sometimes trapping the baby root in a water bubble with too little oxygen and too much ethylene gas! If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#Gravitropism): Amyloplast sedimentation kinetics and PIN-mediated polar auxin transport govern root gravitropic curvature across altered gravity vectors."
-          }
+          },
+          "panel_webp": "assets/archive/issue-042/panel-2.webp"
         },
         {
           "number": 3,
@@ -15363,7 +15372,8 @@
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Doc B and Pixel created the Deep Space Seed Twin—a living 3D cellular digital twin of an Arabidopsis seed from dry dormancy through seed-coat rupture to a 5-day green seedling. Specifically: Simulates 3D cellular Arabidopsis germination mechanics (0-120h): Lucas-Washburn water imbibition, endosperm weakening, ABA:GA ratio antagonism, O2/ethylene diffusion, and radicle emergence.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/deepspace-seed-twin with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-042/panel-3.webp"
         },
         {
           "number": 4,
@@ -15421,7 +15431,8 @@
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"You can watch water imbibition waves, ABA-to-gibberellin hormone flips, oxygen diffusion, and cell-by-cell expansion unfold in 3D across Earth, Moon, and ISS conditions!\"",
             "note": "Technical Result: Simulates 3D cellular Arabidopsis germination mechanics (0-120h): Lucas-Washburn water imbibition, endosperm weakening, ABA:GA ratio antagonism, O2/ethylene diffusion, and radicle emergence."
-          }
+          },
+          "panel_webp": "assets/archive/issue-042/panel-4.webp"
         },
         {
           "number": 5,
@@ -15479,9 +15490,12 @@
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"Every tiny seed is a self-assembling biological spacecraft, packed with the blueprint, fuel, and sensors to start a new world!\"",
             "note": "Lab Investigation Protocol: Scrub the 120-hour timeline in the Deep Space Seed Twin and toggle between hormone view (ABA/GA) and oxygen diffusion view as the root tip breaks through!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-042/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-042/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 43,
@@ -24655,7 +24669,8 @@
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — Muscle Atrophy Multi-Omics & Plant Countermeasures (Cross-Species Muscle Atrophy · Plant Countermeasure Screen)",
             "dialogue": "\"On Earth, your leg muscles work all day just holding you up against gravity. When you float in space, why do muscles shrink—and can plant nutrients help protect them? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (MS-LS1-3 / HS-LS1-3): Cross-species muscle atrophy meta-analysis, LINCS L1000 transcriptomic reversal, and LSDA mineral analytics identify dietary countermeasures."
-          }
+          },
+          "panel_webp": "assets/archive/issue-068/panel-1.webp"
         },
         {
           "number": 2,
@@ -24713,7 +24728,8 @@
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"In microgravity, slow-twitch posture muscles (like the calf soleus) turn on protein-breakdown switches within days, risking weakness when astronauts land on Mars! If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#MultiOmics): Meta-analysis across NASA Open Science Data Repository (OSDR) harmonizes bulk/single-cell RNA-seq, proteome, and metabolome contrasts."
-          }
+          },
+          "panel_webp": "assets/archive/issue-068/panel-2.webp"
         },
         {
           "number": 3,
@@ -24771,7 +24787,8 @@
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Commander Astra and Pixel analyzed multi-species muscle atrophy datasets in NASA OSDR and matched the spaceflight muscle-loss genes against protective bioactive compounds found in space crops. Specifically: Cross-species transcriptomic meta-analysis of spaceflight/hindlimb-unloading skeletal muscle (soleus vs. EDL) mapped against phytochemical bioactivity profiles for atrophy countermeasure design.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/Muscle-Atrophy-Multi-Omics-OSDR with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-068/panel-3.webp"
         },
         {
           "number": 4,
@@ -24829,7 +24846,8 @@
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"Spaceflight activates conserved ubiquitin-proteasome (Atrogin-1/MuRF1) and mitochondrial stress pathways in muscle—which can be targeted by specific plant-derived polyphenols, amino acids, and resistance exercise!\"",
             "note": "Technical Result: Cross-species transcriptomic meta-analysis of spaceflight/hindlimb-unloading skeletal muscle (soleus vs. EDL) mapped against phytochemical bioactivity profiles for atrophy countermeasure design."
-          }
+          },
+          "panel_webp": "assets/archive/issue-068/panel-4.webp"
         },
         {
           "number": 5,
@@ -24887,9 +24905,12 @@
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"Your body is built to rise against challenges! Pairing daily exercise with smart space-grown nutrition keeps explorers ready to walk on new worlds.\"",
             "note": "Lab Investigation Protocol: Compare slow-twitch vs. fast-twitch muscle gene shifts in the Muscle Atrophy dashboard and see which crop nutrients target those pathways!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-068/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-068/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 69,
@@ -27907,7 +27928,8 @@
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — AstroRoot — In-Browser Root Phenotyping (Zero-Install WebAssembly · Classroom Root Phenomics)",
             "dialogue": "\"How do you measure the exact length and curve angle of 50 wiggly seedling roots without going cross-eyed with a plastic ruler? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (MS-ETS1-2 / HS-ETS1-4): ArUco/Munsell color calibration, photon-transfer noise modeling, Cellpose/RootPainter segmentation, and browser WebAssembly ImageJ democratize phenomics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-077/panel-1.webp"
         },
         {
           "number": 2,
@@ -27965,7 +27987,8 @@
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"School Chromebooks often can't install heavy scientific software, leaving classrooms out of real plant image analysis! If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#Gravitropism): Amyloplast sedimentation kinetics and PIN-mediated polar auxin transport govern root gravitropic curvature across altered gravity vectors."
-          }
+          },
+          "panel_webp": "assets/archive/issue-077/panel-2.webp"
         },
         {
           "number": 3,
@@ -28023,7 +28046,8 @@
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Doc B and Pixel created AstroRoot—an install-free web tool that traces root architectures, calculates tip angles, and exports clean science tables directly inside any browser tab. Specifically: Client-side JavaScript/WebAssembly root skeletonization, RSML spline fitting, tortuosity, and gravitropic tip-angle quantification with zero server data upload.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/astroroot with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-077/panel-3.webp"
         },
         {
           "number": 4,
@@ -28081,7 +28105,8 @@
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"Thousands of students can photograph their classroom Petri dishes, trace root curvature in seconds, and compare their Earth seedlings directly against NASA spaceflight roots!\"",
             "note": "Technical Result: Client-side JavaScript/WebAssembly root skeletonization, RSML spline fitting, tortuosity, and gravitropic tip-angle quantification with zero server data upload."
-          }
+          },
+          "panel_webp": "assets/archive/issue-077/panel-4.webp"
         },
         {
           "number": 5,
@@ -28139,9 +28164,12 @@
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"World-class science shouldn't be locked behind expensive computers. If you have a web browser and a seedling, your desk is a space biology lab!\"",
             "note": "Lab Investigation Protocol: Open AstroRoot, load a sample spaceflight Petri dish photo, and trace a seedling root from hypocotyl junction to tip!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-077/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-077/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 78,
@@ -35488,7 +35516,8 @@
             "caption": "PANEL 1 · HYPOTHESIS & FRAMING — CoSE Academy Portal (9 Serious Game Modules · Pre/Post Hypothesis Split-Screen)",
             "dialogue": "\"What if playing a space colony video game actually helped scientists measure how people learn to solve complex life-support puzzles? Let's formulate a testable systems-level hypothesis grounded in empirical data.\"",
             "note": "Theoretical Prior (MS-ETS1-4 / HS-ETS1-4): Pre/post-hypothesis serious games, LLM game-theory environments, and FAIR Jupyter curricula evaluate systems thinking in space architecture."
-          }
+          },
+          "panel_webp": "assets/archive/issue-098/panel-1.webp"
         },
         {
           "number": 2,
@@ -35546,7 +35575,8 @@
             "caption": "PANEL 2 · BIOPHYSICAL / EXPERIMENTAL BOTTLENECK",
             "dialogue": "\"Most educational games are either fun with fake science, or accurate textbooks with zero gameplay—and rarely measure what the player actually learned! If we don't control for this confounding variable, our interpretation breaks down.\"",
             "note": "Mechanism (#ClosedLoop): Stoichiometric carbon/water/energy balance modeling and historical agro-ecosystem datasets (Rothamsted/EDEN ISS) quantify BLSS resilience."
-          }
+          },
+          "panel_webp": "assets/archive/issue-098/panel-2.webp"
         },
         {
           "number": 3,
@@ -35604,7 +35634,8 @@
             "caption": "PANEL 3 · COMPUTATIONAL & EXPERIMENTAL METHODOLOGY",
             "dialogue": "\"Doc B built the CoSE Academy Portal: 9 playable lunar and Martian simulators wrapped in a split-screen scientific method loop (1. Write your baseline hypothesis -> 2. Play the simulation -> 3. Record your data-driven conclusion!). Specifically: Implements a 9-module interactive educational impact assessment architecture pairing real-time WebGL/Canvas aerospace simulations with structured pre/post-hypothesis evaluation telemetry.\"",
             "note": "Implementation & FAIR Data: Hosted at https://github.com/dr-richard-barker/dr-richard-barker with reproducible scripts and visual analytics."
-          }
+          },
+          "panel_webp": "assets/archive/issue-098/panel-3.webp"
         },
         {
           "number": 4,
@@ -35662,7 +35693,8 @@
             "caption": "PANEL 4 · QUANTITATIVE FINDING & SYSTEMS INSIGHT",
             "dialogue": "\"When students see their own lunar habitat run out of water or power in real time, their post-simulation conclusions leap from simple guesses to multi-variable systems engineering!\"",
             "note": "Technical Result: Implements a 9-module interactive educational impact assessment architecture pairing real-time WebGL/Canvas aerospace simulations with structured pre/post-hypothesis evaluation telemetry."
-          }
+          },
+          "panel_webp": "assets/archive/issue-098/panel-4.webp"
         },
         {
           "number": 5,
@@ -35720,9 +35752,12 @@
             "caption": "PANEL 5 · TRANSLATIONAL SIGNIFICANCE & NEXT STEPS",
             "dialogue": "\"Play is the highest form of research! Every time you test a strategy in a simulation, you're practicing the scientific method.\"",
             "note": "Lab Investigation Protocol: Enter the CoSE Academy Portal, pick Module 01 (Lunar Habitat) or Module 03 (Lunar Farm), log your starting hypothesis, and launch the split-screen simulator!"
-          }
+          },
+          "panel_webp": "assets/archive/issue-098/panel-5.webp"
         }
-      ]
+      ],
+      "cover_webp": "assets/archive/issue-098/cover.webp",
+      "art_engine": "mflux-flux2-klein-4b-q8"
     },
     {
       "issue_number": 99,

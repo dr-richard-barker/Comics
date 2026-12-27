@@ -88,8 +88,14 @@ MOTIF_DESCRIPTIONS = {
     "fvcb-carbon-cycle": "radiant photosynthesis chloroplasts exchanging cyan CO2 and golden O2 streams inside an orbital plant chamber",
     "hardware-chambers-cfd": "modular orbital plant growth chambers bathed in precision magenta and cyan LED telemetry beams",
     "solar-radiation-shield": "a spacefaring plant habitat shielded from crackling cosmic radiation arcs by glowing emerald-gold repair beams",
+    "cosmic-ray-shield": "glowing sapphire-and-gold magnetospheric energy arcs deflecting cosmic rays around luminous emerald spaceflight seedlings",
     "closed-loop-dome": "a sunlit geodesic lunar regolith greenhouse dome built with sintered terracotta regolith bricks and golden mycelium webs",
     "regolith-sinter-brick": "interlocking lunar basalt bricks fused by luminous golden fungal hyphae supporting sprouting green crops",
+    "circadian-clock-ring": "a luminous concentric ring of bioluminescent violet, teal, and golden light pulses orbiting a glowing plant leaf inside a dark space station lab",
+    "seed-digital-twin": "a delicate translucent glowing emerald Arabidopsis seed suspended beside its shimmering golden holographic wireframe projection in zero gravity",
+    "astronaut-muscle-vitals": "crimson-and-cyan glowing cellular energy ribbons linking a weightless astronaut suit with thriving vibrant green space-grown crops",
+    "aruco-color-card": "vibrant green plant roots branching gracefully through a clear illuminated hydroponic tray under colorful coral, teal, and golden optical studio lamps",
+    "isometric-lunar-city": "a bustling glowing isometric lunar academy colony of domed glass greenhouses, solar arrays, and tiny hydroponic modules nestled in blue-indigo crater terrain",
 }
 
 ZERO_TEXT_SUFFIX = (

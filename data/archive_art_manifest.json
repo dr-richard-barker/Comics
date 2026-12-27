@@ -49,6 +49,56 @@
     },
     "series_number": 1
   },
+  "13": {
+    "art_style": "cyber-genomics",
+    "cover": {
+      "height": 600,
+      "path": "assets/archive/issue-013/cover.webp",
+      "seed": 1300,
+      "size_kb": 130.9,
+      "width": 880
+    },
+    "id": "Circadian_decoder",
+    "model": "mflux-flux2-klein-4b-q8",
+    "panels": {
+      "1": {
+        "height": 576,
+        "path": "assets/archive/issue-013/panel-1.webp",
+        "seed": 1301,
+        "size_kb": 112.0,
+        "width": 1024
+      },
+      "2": {
+        "height": 576,
+        "path": "assets/archive/issue-013/panel-2.webp",
+        "seed": 1302,
+        "size_kb": 116.7,
+        "width": 1024
+      },
+      "3": {
+        "height": 576,
+        "path": "assets/archive/issue-013/panel-3.webp",
+        "seed": 1303,
+        "size_kb": 120.8,
+        "width": 1024
+      },
+      "4": {
+        "height": 576,
+        "path": "assets/archive/issue-013/panel-4.webp",
+        "seed": 1304,
+        "size_kb": 127.3,
+        "width": 1024
+      },
+      "5": {
+        "height": 576,
+        "path": "assets/archive/issue-013/panel-5.webp",
+        "seed": 1305,
+        "size_kb": 184.7,
+        "width": 1024
+      }
+    },
+    "series_number": 2
+  },
   "30": {
     "art_style": "cosmic-kirby",
     "cover": {
@@ -99,6 +149,56 @@
     },
     "series_number": 3
   },
+  "42": {
+    "art_style": "botanical-ghibli",
+    "cover": {
+      "height": 600,
+      "path": "assets/archive/issue-042/cover.webp",
+      "seed": 4200,
+      "size_kb": 183.2,
+      "width": 880
+    },
+    "id": "deepspace-seed-twin",
+    "model": "mflux-flux2-klein-4b-q8",
+    "panels": {
+      "1": {
+        "height": 576,
+        "path": "assets/archive/issue-042/panel-1.webp",
+        "seed": 4201,
+        "size_kb": 137.8,
+        "width": 1024
+      },
+      "2": {
+        "height": 576,
+        "path": "assets/archive/issue-042/panel-2.webp",
+        "seed": 4202,
+        "size_kb": 138.4,
+        "width": 1024
+      },
+      "3": {
+        "height": 576,
+        "path": "assets/archive/issue-042/panel-3.webp",
+        "seed": 4203,
+        "size_kb": 114.0,
+        "width": 1024
+      },
+      "4": {
+        "height": 576,
+        "path": "assets/archive/issue-042/panel-4.webp",
+        "seed": 4204,
+        "size_kb": 146.7,
+        "width": 1024
+      },
+      "5": {
+        "height": 576,
+        "path": "assets/archive/issue-042/panel-5.webp",
+        "seed": 4205,
+        "size_kb": 210.9,
+        "width": 1024
+      }
+    },
+    "series_number": 4
+  },
   "55": {
     "art_style": "solarpunk-woodcut",
     "cover": {
@@ -148,5 +248,155 @@
       }
     },
     "series_number": 5
+  },
+  "68": {
+    "art_style": "bio-action",
+    "cover": {
+      "height": 600,
+      "path": "assets/archive/issue-068/cover.webp",
+      "seed": 6800,
+      "size_kb": 182.3,
+      "width": 880
+    },
+    "id": "Muscle-Atrophy-Multi-Omics-OSDR",
+    "model": "mflux-flux2-klein-4b-q8",
+    "panels": {
+      "1": {
+        "height": 576,
+        "path": "assets/archive/issue-068/panel-1.webp",
+        "seed": 6801,
+        "size_kb": 134.2,
+        "width": 1024
+      },
+      "2": {
+        "height": 576,
+        "path": "assets/archive/issue-068/panel-2.webp",
+        "seed": 6802,
+        "size_kb": 163.2,
+        "width": 1024
+      },
+      "3": {
+        "height": 576,
+        "path": "assets/archive/issue-068/panel-3.webp",
+        "seed": 6803,
+        "size_kb": 183.4,
+        "width": 1024
+      },
+      "4": {
+        "height": 576,
+        "path": "assets/archive/issue-068/panel-4.webp",
+        "seed": 6804,
+        "size_kb": 203.7,
+        "width": 1024
+      },
+      "5": {
+        "height": 576,
+        "path": "assets/archive/issue-068/panel-5.webp",
+        "seed": 6805,
+        "size_kb": 206.6,
+        "width": 1024
+      }
+    },
+    "series_number": 6
+  },
+  "77": {
+    "art_style": "maker-risograph",
+    "cover": {
+      "height": 600,
+      "path": "assets/archive/issue-077/cover.webp",
+      "seed": 7700,
+      "size_kb": 267.0,
+      "width": 880
+    },
+    "id": "astroroot",
+    "model": "mflux-flux2-klein-4b-q8",
+    "panels": {
+      "1": {
+        "height": 576,
+        "path": "assets/archive/issue-077/panel-1.webp",
+        "seed": 7701,
+        "size_kb": 176.8,
+        "width": 1024
+      },
+      "2": {
+        "height": 576,
+        "path": "assets/archive/issue-077/panel-2.webp",
+        "seed": 7702,
+        "size_kb": 253.8,
+        "width": 1024
+      },
+      "3": {
+        "height": 576,
+        "path": "assets/archive/issue-077/panel-3.webp",
+        "seed": 7703,
+        "size_kb": 242.5,
+        "width": 1024
+      },
+      "4": {
+        "height": 576,
+        "path": "assets/archive/issue-077/panel-4.webp",
+        "seed": 7704,
+        "size_kb": 307.1,
+        "width": 1024
+      },
+      "5": {
+        "height": 576,
+        "path": "assets/archive/issue-077/panel-5.webp",
+        "seed": 7705,
+        "size_kb": 305.1,
+        "width": 1024
+      }
+    },
+    "series_number": 7
+  },
+  "98": {
+    "art_style": "pixel-isometric",
+    "cover": {
+      "height": 600,
+      "path": "assets/archive/issue-098/cover.webp",
+      "seed": 9800,
+      "size_kb": 151.5,
+      "width": 880
+    },
+    "id": "dr-richard-barker",
+    "model": "mflux-flux2-klein-4b-q8",
+    "panels": {
+      "1": {
+        "height": 576,
+        "path": "assets/archive/issue-098/panel-1.webp",
+        "seed": 9801,
+        "size_kb": 115.5,
+        "width": 1024
+      },
+      "2": {
+        "height": 576,
+        "path": "assets/archive/issue-098/panel-2.webp",
+        "seed": 9802,
+        "size_kb": 142.2,
+        "width": 1024
+      },
+      "3": {
+        "height": 576,
+        "path": "assets/archive/issue-098/panel-3.webp",
+        "seed": 9803,
+        "size_kb": 135.7,
+        "width": 1024
+      },
+      "4": {
+        "height": 576,
+        "path": "assets/archive/issue-098/panel-4.webp",
+        "seed": 9804,
+        "size_kb": 144.6,
+        "width": 1024
+      },
+      "5": {
+        "height": 576,
+        "path": "assets/archive/issue-098/panel-5.webp",
+        "seed": 9805,
+        "size_kb": 120.5,
+        "width": 1024
+      }
+    },
+    "series_number": 8
   }
 }
