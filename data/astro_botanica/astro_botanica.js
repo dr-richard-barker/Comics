@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 81,
+  "raster_act_count": 84,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -45280,7 +45280,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "(Splash Page): Full-bleed interior of the International Space Station (ISS), where Veggie glows vivid magenta (12 red 630 nm : 3 blue 455 nm : 1 green 530 nm LEDs)…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-28/act-1.webp",
             "width": 1400,
             "height": 788
@@ -45320,14 +45320,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Food Safety Verdict: Zero E.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-28/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 2
     },
     {
       "volume": 29,
@@ -46216,7 +46216,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "For decades, botanists swore roots skewed because gravity dragged them against the agar. Then spaceflight proved roots curve even when weightless.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-29/act-1.webp",
             "width": 1400,
             "height": 788
@@ -46263,7 +46263,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 1
     },
     {
       "volume": 30,
