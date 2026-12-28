@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 116,
+  "raster_act_count": 118,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -59957,7 +59957,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Thawed overnight at 4°C, RNAlater-fixed seedlings are disentangled and roots are dissected cleanly from shoots.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-39/act-2.webp",
             "width": 1400,
             "height": 788
@@ -59977,14 +59977,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Three bulleted truths etched onto the mission slate:",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-39/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 1
+      "raster_act_count": 3
     },
     {
       "volume": 40,
