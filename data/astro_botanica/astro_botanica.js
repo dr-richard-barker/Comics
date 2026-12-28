@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 99,
+  "raster_act_count": 102,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -51605,7 +51605,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Brookhaven National Laboratory. To understand what cosmic rays do to a living plant beyond Earth's magnetosphere, you first have to split the radiation in two.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-34/act-1.webp",
             "width": 1400,
             "height": 788
@@ -51625,7 +51625,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Yet 15 additional DNA-metabolism genes—including LIG4 (NHEJ), XRCC1 (BER), XPC (NER), RAD23-3, and DRM2—ignite at 1.5 h only under HZE, many still firing even in…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-34/act-2.webp",
             "width": 1400,
             "height": 788
@@ -51645,14 +51645,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Britt sketches an evolutionary timeline: plants never evolved in 30 Gy 56Fe beams, yet they carry ancient, modular stress programs—one for broken chromosomes, one…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-34/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 35,
