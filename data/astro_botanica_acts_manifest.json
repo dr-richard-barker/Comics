@@ -1064,5 +1064,23 @@
       "kb": 242.6,
       "has_raster": true
     }
+  },
+  "42": {
+    "1": {
+      "path": "assets/astro_botanica/acts/vol-42/act-1.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 253040,
+      "kb": 247.1,
+      "has_raster": true
+    },
+    "2": {
+      "path": "assets/astro_botanica/acts/vol-42/act-2.webp",
+      "width": 1400,
+      "height": 788,
+      "bytes": 205234,
+      "kb": 200.4,
+      "has_raster": true
+    }
   }
 }

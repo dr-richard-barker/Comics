@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 123,
+  "raster_act_count": 125,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -64774,7 +64774,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Same crew. Same ISS air and water. Three days offset—and four years of chamber history.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-42/act-1.webp",
             "width": 1400,
             "height": 788
@@ -64793,7 +64793,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Red Romaine (OL) leaf APC in VEG-03F averages 6.1 × 10⁶ CFU/g—virtually identical to VEG-03D (6.9 × 10⁶ CFU/g, also in SN 002) and three orders of magnitude higher…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-42/act-2.webp",
             "width": 1400,
             "height": 788
@@ -64819,7 +64819,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 2
     },
     {
       "volume": 43,
