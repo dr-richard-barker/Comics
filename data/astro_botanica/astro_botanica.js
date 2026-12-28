@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 113,
+  "raster_act_count": 116,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -58336,14 +58336,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "On the lab whiteboard, two columns compare 1.0 CFU/seed (unsanitized) vs.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-38/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 2
+      "raster_act_count": 3
     },
     {
       "volume": 39,
@@ -59937,7 +59937,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Three minutes of weightlessness. Two completely different ways to get there—and come back.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-39/act-1.webp",
             "width": 1400,
             "height": 788
@@ -59984,7 +59984,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 1
     },
     {
       "volume": 40,
@@ -61600,7 +61600,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "3M Petrifilm (E.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-40/act-2.webp",
             "width": 1400,
             "height": 788
@@ -61627,7 +61627,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 1
     },
     {
       "volume": 41,
