@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 104,
+  "raster_act_count": 110,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -53310,14 +53310,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "In microgravity, surface tension and random orientation press hypocotyls and petioles directly onto the sucrose-rich Phytagel, erasing the ground…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-35/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 2
+      "raster_act_count": 3
     },
     {
       "volume": 36,
@@ -54929,7 +54929,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "April 2018. Almost every spaceflight transcriptome in history belonged to one dicot weed: Arabidopsis. Now, a monocot grass—cousin to wheat, barley, oats, and…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-36/act-1.webp",
             "width": 1400,
             "height": 788
@@ -54949,7 +54949,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Venn diagrams (Fig.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-36/act-2.webp",
             "width": 1400,
             "height": 788
@@ -54969,14 +54969,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Su compares APEX-06 (Veggie, continuous light, foam + Nitex mesh) with Kwon et al.'s BRIC Arabidopsis study (total darkness, agar): root-hair length flips from…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-36/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 37,
@@ -56568,7 +56568,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Every seed bound for the International Space Station must first pass through a cloud of chlorine gas. The goal is simple: keep hitchhiking pathogens off the crew's…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-37/act-1.webp",
             "width": 1400,
             "height": 788
@@ -56588,7 +56588,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "The team loads 100 16S V4 libraries (250-bp paired-end) onto the Illumina MiSeq, harvesting 16,518,574 raw reads—filtered through DADA2 and SILVA 132 to 3,713,493…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-37/act-2.webp",
             "width": 1400,
             "height": 788
@@ -56615,7 +56615,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 2
     },
     {
       "volume": 38,
