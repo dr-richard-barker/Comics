@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 127,
+  "raster_act_count": 132,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -66208,7 +66208,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Return via Dragon splashdown to Long Beach, JSC, KSC, and Gainesville.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-43/act-2.webp",
             "width": 1400,
             "height": 788
@@ -66228,14 +66228,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Split-screen revelation: MET1 guards the leaf spaceflight transcriptome (226 DEGs, 6,114 DMRs), yet losing MET1 does not break root navigation or rosette vigor.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-43/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 1
+      "raster_act_count": 3
     },
     {
       "volume": 44,
@@ -67617,7 +67617,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "NASA Ames Research Center.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-44/act-1.webp",
             "width": 1400,
             "height": 788
@@ -67637,7 +67637,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Novogene sequences 150 bp paired-end mRNA (17.42M–34.29M reads, 0.29%–1.37% rRNA) alongside a dedicated small-RNA (sRNA) fraction retained by the modified RNAqueous…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-44/act-2.webp",
             "width": 1400,
             "height": 788
@@ -67657,14 +67657,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Day 4 vs.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-44/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 45,
