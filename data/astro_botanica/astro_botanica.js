@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 92,
+  "raster_act_count": 99,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -48100,14 +48100,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Leubner-Metzger and Fraser trace the mission takeaway for future Moon and Mars voyages: six months in LEO barely dents total viability, but multi-year deep-space…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-31/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 2
+      "raster_act_count": 3
     },
     {
       "volume": 32,
@@ -48984,7 +48984,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "In orbit, every mutant slot on a centrifuge is precious. Before you fly nucleolin mutants to the Space Station, you have to know what Earth's gravity and a simple…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-32/act-1.webp",
             "width": 1400,
             "height": 788
@@ -49004,7 +49004,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "When nuc2-2 knocks out NUC2, seedlings look normal on the outside—until red light asks the ribosome factory to accelerate.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-32/act-2.webp",
             "width": 1400,
             "height": 788
@@ -49024,14 +49024,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Team roundtable in Madrid.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-32/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 33,
@@ -49910,7 +49910,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "We know what weightlessness does to a root. We know what Earth's 1g does. Between them lies 0.34 g—and no one knew if Mars gravity is just 'mild microgravity' or a…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-33/act-1.webp",
             "width": 1400,
             "height": 788
@@ -49930,7 +49930,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Venn diagrams (Figure 2B) reveal the shock: across all four FLT vs.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-33/act-2.webp",
             "width": 1400,
             "height": 788
@@ -49950,14 +49950,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Herranz and Medina synthesize the blueprint for Martian greenhouses: 0.34 g provides enough gravity vector for roots to orient (Figure 6B) and keeps organelles…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-33/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 34,
