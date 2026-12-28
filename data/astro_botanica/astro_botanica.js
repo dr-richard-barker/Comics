@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 110,
+  "raster_act_count": 113,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -56608,14 +56608,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Dixit sketches a new paradigm for NASA's Veggie and Advanced Plant Habitat teams: instead of scorched-earth sterilization alone, pair seed sanitization with…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-37/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 2
+      "raster_act_count": 3
     },
     {
       "volume": 38,
@@ -58298,7 +58298,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Same chamber. Same chlorine jar. Different host.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-38/act-1.webp",
             "width": 1400,
             "height": 788
@@ -58317,7 +58317,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "A ghosted panel recalls Volume 37 (OSD-385): unsanitized red Romaine lettuce leaves clearing E.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-38/act-2.webp",
             "width": 1400,
             "height": 788
@@ -58343,7 +58343,7 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 2
     },
     {
       "volume": 39,
