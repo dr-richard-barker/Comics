@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 132,
+  "raster_act_count": 138,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -69035,7 +69035,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "1969–1972 archival flashback: Apollo astronauts in quarantine, Lunar Receiving Laboratory gloveboxes, and Walkinshaw's early tests sprinkling lunar fines onto…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-45/act-1.webp",
             "width": 1400,
             "height": 788
@@ -69055,7 +69055,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "50 ng RNA libraries (NEBNext Ultra II Directional + FAB blocking) run on one Illumina NovaSeq 6000 S4 lane (2 × 151 PE, 57.67M–65.47M reads/sample).",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-45/act-2.webp",
             "width": 1400,
             "height": 788
@@ -69075,14 +69075,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Blueprint for Artemis lunar greenhouses: lunar regolith works as a physical matrix—no pathogen, no toxin blocks germination—but it is not a benign substrate.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-45/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 46,
@@ -70767,7 +70767,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Mol, Belgium. Three generations of seed—one never touched by radiation, one born of a single exposed spring, one carrying two winters of gamma memory.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-46/act-1.webp",
             "width": 1400,
             "height": 788
@@ -70787,7 +70787,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "The baseline is rock-solid. Every mark in S2γ30 belongs to radiation and inheritance.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-46/act-2.webp",
             "width": 1400,
             "height": 788
@@ -70807,14 +70807,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Looking back across the SCK CEN greenhouses and out toward spaceflight: Arabidopsis in OSD-427 (APEX-04-EpEx) used MET1 and ELP2 to steer roots in microgravity…",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-46/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 47,
