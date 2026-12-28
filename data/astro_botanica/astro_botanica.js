@@ -8,7 +8,7 @@ window.ASTRO_BOTANICA_DATA = {
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 118,
+  "raster_act_count": 123,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -61580,7 +61580,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Six pillows. Three species. One closed loop of air, water, and microbes.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-40/act-1.webp",
             "width": 1400,
             "height": 788
@@ -61620,14 +61620,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Mixed cropping works in Veggie, crops are microbiologically safe (E.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-40/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 1
+      "raster_act_count": 3
     },
     {
       "volume": 41,
@@ -63192,7 +63192,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "Same seeds. Same ISS air and water. Brand-new walls.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-41/act-1.webp",
             "width": 1400,
             "height": 788
@@ -63212,7 +63212,7 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "3M Petrifilm (E.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-41/act-2.webp",
             "width": 1400,
             "height": 788
@@ -63232,14 +63232,14 @@ window.ASTRO_BOTANICA_DATA = {
           ],
           "summary": "By staggering VEG-03E (2/6/18) and VEG-03F (2/9/18) across two Veggie units, astronauts enjoyed overlapping fresh harvests without waiting 59 days between trays.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-41/act-3.webp",
             "width": 1400,
             "height": 788
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 3
     },
     {
       "volume": 42,
