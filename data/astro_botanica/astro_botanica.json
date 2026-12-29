@@ -7,7 +7,7 @@
   "vector_cover_count": 0,
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
-  "raster_act_count": 138,
+  "raster_act_count": 139,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -72433,7 +72433,7 @@
           ],
           "summary": "Until now, BRIC canisters were dark tombs. BRIC-LED-001 brings 85% red and 15% blue diodes into microgravity.",
           "art": {
-            "has_raster": false,
+            "has_raster": true,
             "path": "assets/astro_botanica/acts/vol-47/act-1.webp",
             "width": 1400,
             "height": 788
@@ -72480,7 +72480,7 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 1
     },
     {
       "volume": 48,
