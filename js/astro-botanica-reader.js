@@ -25,6 +25,126 @@
   let searchQuery = "";
   let activeGeneFocus = null; // symbol string for inline cross-mission gene drawer
 
+  const ARC_BANDS = [
+    { id: 1, label: "Arc I", name: "Foundations", lo: 1, hi: 15, color: "#10b981" },
+    { id: 2, label: "Arc II", name: "Deep Space Ag", lo: 16, hi: 35, color: "#38bdf8" },
+    { id: 3, label: "Arc III", name: "Multi-Omics", lo: 36, hi: 50, color: "#a855f7" },
+    { id: 4, label: "Arc IV", name: "Frontier", lo: 51, hi: 68, color: "#f59e0b" },
+    { id: 5, label: "Arc V", name: "Chronicles", lo: 69, hi: 90, color: "#f43f5e" }
+  ];
+
+  function getArcForVol(volNum) {
+    return ARC_BANDS.find((a) => volNum >= a.lo && volNum <= a.hi) || ARC_BANDS[0];
+  }
+
+  function resolveGeneMatch(query) {
+    const q = (query || "").trim();
+    if (!q || !AB_DATA || !AB_DATA.gene_index) return null;
+    if (AB_DATA.gene_index[q]) return q;
+    const lc = q.toLowerCase();
+    return Object.keys(AB_DATA.gene_index).find((k) => k.toLowerCase() === lc) || null;
+  }
+
+  function renderGeneTimelineDrawer(symbol, currentVolNum, opts) {
+    const options = opts || {};
+    const geneIdx = (AB_DATA && AB_DATA.gene_index) || {};
+    const entries = geneIdx[symbol];
+    if (!entries || !entries.length) return "";
+
+    const sorted = entries.slice().sort((a, b) => a.volume - b.volume);
+    const counts = { up: 0, down: 0, dual: 0, neutral: 0 };
+    sorted.forEach((e) => {
+      const d = (e.direction || "neutral").toLowerCase();
+      if (d === "up") counts.up += 1;
+      else if (d === "down") counts.down += 1;
+      else if (d === "dual") counts.dual += 1;
+      else counts.neutral += 1;
+    });
+
+    const total = sorted.length;
+    const dirMeta = {
+      up: { label: "↑ Up", cls: "dir-up" },
+      down: { label: "↓ Down", cls: "dir-down" },
+      dual: { label: "⇄ Dual", cls: "dir-dual" },
+      neutral: { label: "• Tracked", cls: "dir-neutral" }
+    };
+
+    const pct = (n) => ((n / total) * 100).toFixed(1);
+    const barSegments = ["up", "down", "dual", "neutral"]
+      .filter((k) => counts[k] > 0)
+      .map(
+        (k) =>
+          `<div class="ab-gt-seg ${dirMeta[k].cls}" style="width:${pct(counts[k])}%" title="${dirMeta[k].label}: ${counts[k]} mission${counts[k] === 1 ? "" : "s"}"></div>`
+      )
+      .join("");
+
+    const arcBgHtml = ARC_BANDS.map((a) => {
+      const left = (((a.lo - 1) / 90) * 100).toFixed(2);
+      const width = (((a.hi - a.lo + 1) / 90) * 100).toFixed(2);
+      return `<div class="ab-gt-arc-band" style="left:${left}%;width:${width}%;--arc-col:${a.color}"><span>${a.label}</span></div>`;
+    }).join("");
+
+    const nodeTicksHtml = sorted
+      .map((e) => {
+        const dKey = dirMeta[e.direction] ? e.direction : "neutral";
+        const leftPct = (((e.volume - 0.5) / 90) * 100).toFixed(2);
+        const isCurr = currentVolNum && e.volume === currentVolNum;
+        return `<button type="button" class="ab-gt-node ${dirMeta[dKey].cls} ${isCurr ? "is-current" : ""}" style="left:${leftPct}%" data-ab-jump-vol="${e.volume}" title="Vol. ${String(e.volume).padStart(2, "0")} (${esc(e.accession)}): ${esc(e.title)} — ${dirMeta[dKey].label}" aria-label="Open Volume ${e.volume} ${esc(e.accession)} (${dirMeta[dKey].label})"></button>`;
+      })
+      .join("");
+
+    const cardsHtml = sorted
+      .map((entry) => {
+        const dKey = dirMeta[entry.direction] ? entry.direction : "neutral";
+        const arc = getArcForVol(entry.volume);
+        const isCurr = currentVolNum && entry.volume === currentVolNum;
+        return `
+          <button type="button" class="ab-xref-item ${isCurr ? "current" : ""}" data-ab-jump-vol="${entry.volume}">
+            <div class="ab-xref-top-row">
+              <span class="ab-xref-vol" style="color:${arc.color}">VOL ${String(entry.volume).padStart(2, "0")} · ${esc(entry.accession)}</span>
+              <span class="ab-gt-dir-pill ${dirMeta[dKey].cls}">${dirMeta[dKey].label}</span>
+            </div>
+            <strong>${esc(entry.title)}</strong>
+            <span class="ab-xref-meta">${arc.label} · ${esc(entry.world)} · ${esc(entry.role)}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    const closeBtnId = options.closeBtnId || "btn-ab-close-xref";
+    const closeLabel = options.closeLabel || "✕ Close";
+
+    return `
+      <div class="ab-xref-drawer ab-gene-network-drawer" role="region" aria-label="Cross-mission gene network for ${esc(symbol)}">
+        <div class="ab-xref-head">
+          <div class="ab-gt-title-group">
+            <span class="ab-gt-heading">🧬 Cross-Mission Gene Tracker: <strong>${esc(symbol)}</strong></span>
+            <span class="ab-gt-count-pill">${total} NASA OSDR Mission${total === 1 ? "" : "s"}</span>
+            ${counts.up ? `<span class="ab-gt-dir-pill dir-up">↑ ${counts.up} Up</span>` : ""}
+            ${counts.down ? `<span class="ab-gt-dir-pill dir-down">↓ ${counts.down} Down</span>` : ""}
+            ${counts.dual ? `<span class="ab-gt-dir-pill dir-dual">⇄ ${counts.dual} Dual</span>` : ""}
+            ${counts.neutral ? `<span class="ab-gt-dir-pill dir-neutral">• ${counts.neutral} Tracked</span>` : ""}
+          </div>
+          <button type="button" class="ab-tool-btn" id="${closeBtnId}">${esc(closeLabel)}</button>
+        </div>
+
+        <div class="ab-gt-timeline-wrap">
+          <div class="ab-gt-timeline-caption">
+            <span>90-Volume Orbital Timeline (Vol. 01 → Vol. 90)</span>
+            <span>Click any node to open that volume</span>
+          </div>
+          <div class="ab-gt-track">
+            <div class="ab-gt-arc-bands">${arcBgHtml}</div>
+            <div class="ab-gt-nodes-layer">${nodeTicksHtml}</div>
+          </div>
+          <div class="ab-gt-dist-bar" role="img" aria-label="Expression direction breakdown across ${total} missions">${barSegments}</div>
+        </div>
+
+        <div class="ab-xref-grid">${cardsHtml}</div>
+      </div>
+    `;
+  }
+
   // Quiz session answers: { "vol:qIdx": chosenOptionIdx }
   const quizAnswers = {};
   const MASTERY_KEY = "cose_ab_mastered_vols_v1";
@@ -416,8 +536,20 @@
 
       <div class="ab-results-bar">
         <span>Showing <strong>${filtered.length}</strong> of <strong>${(AB_DATA.volumes || []).length}</strong> NASA OSDR Manga Volumes${searchQuery ? ` matching “<strong>${esc(searchQuery)}</strong>”` : ""}</span>
-        <span class="ab-results-hint">Tip: Click any gene pill (e.g. HY5, MET1, RAD51) to trace that gene across NASA missions</span>
+        <span class="ab-results-hint">Tip: Click any gene pill (e.g. HY5, MET1, RAD51) to open its 90-volume timeline</span>
       </div>
+
+      ${
+        (() => {
+          const matchedGene = resolveGeneMatch(searchQuery);
+          return matchedGene
+            ? renderGeneTimelineDrawer(matchedGene, null, {
+                closeBtnId: "btn-ab-close-shelf-gene",
+                closeLabel: "✕ Clear Gene Filter"
+              })
+            : "";
+        })()
+      }
 
       ${
         filtered.length
@@ -467,6 +599,25 @@
         filterIllustratedOnly = false;
         playSfx("telemetry");
         render();
+      })
+    );
+
+    const closeShelfGeneBtn = root.querySelector("#btn-ab-close-shelf-gene");
+    if (closeShelfGeneBtn) {
+      closeShelfGeneBtn.addEventListener("click", () => {
+        searchQuery = "";
+        playSfx("click");
+        render();
+      });
+    }
+
+    root.querySelectorAll(".ab-gene-network-drawer [data-ab-jump-vol]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        const target = parseInt(btn.getAttribute("data-ab-jump-vol"), 10);
+        if (!Number.isNaN(target)) {
+          playSfx("page");
+          openVolume(target, 1);
+        }
       })
     );
 
@@ -665,30 +816,13 @@
       .join("");
 
     // Render Cross-Mission Gene Comparison Drawer if a gene is focused
-    let xrefDrawer = "";
-    if (activeGeneFocus && geneIdx[activeGeneFocus] && geneIdx[activeGeneFocus].length > 1) {
-      const items = geneIdx[activeGeneFocus]
-        .map(
-          (entry) => `
-          <button type="button" class="ab-xref-item ${entry.volume === volume.volume ? "current" : ""}" data-ab-jump-vol="${entry.volume}">
-            <span class="ab-xref-vol">VOL ${String(entry.volume).padStart(2, "0")} · ${esc(entry.accession)}</span>
-            <strong>${esc(entry.title)}</strong>
-            <span class="ab-xref-meta">${esc(entry.world)} · ${esc(entry.role)}</span>
-          </button>
-        `
-        )
-        .join("");
-
-      xrefDrawer = `
-        <div class="ab-xref-drawer" role="region" aria-label="Cross-mission gene comparison">
-          <div class="ab-xref-head">
-            <span>🧬 Cross-Mission Gene Tracker: <strong>${esc(activeGeneFocus)}</strong> appears in ${geneIdx[activeGeneFocus].length} NASA OSDR Volumes</span>
-            <button type="button" class="ab-tool-btn" id="btn-ab-close-xref">✕ Close</button>
-          </div>
-          <div class="ab-xref-grid">${items}</div>
-        </div>
-      `;
-    }
+    const xrefDrawer =
+      activeGeneFocus && geneIdx[activeGeneFocus] && geneIdx[activeGeneFocus].length > 1
+        ? renderGeneTimelineDrawer(activeGeneFocus, volume.volume, {
+            closeBtnId: "btn-ab-close-xref",
+            closeLabel: "✕ Close"
+          })
+        : "";
 
     return `
       <section class="ab-cast-section" aria-label="Molecular Cast and Study Characters">

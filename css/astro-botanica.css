@@ -2305,3 +2305,187 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==========================================================================
+   Interactive Cross-Mission Gene-Network & 90-Volume Timeline Drawer
+   ========================================================================== */
+.ab-gene-network-drawer {
+  margin: 12px 0 18px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--bg-surface);
+  border: 1.5px solid color-mix(in srgb, var(--border-line) 50%, #10b981 50%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+.ab-gt-title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.ab-gt-heading {
+  font-size: 0.96rem;
+  color: var(--fg-primary);
+}
+
+.ab-gt-count-pill {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--fg-primary);
+}
+
+.ab-gt-dir-pill {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.ab-gt-dir-pill.dir-up {
+  background: light-dark(#d1fae5, rgba(16, 185, 129, 0.22));
+  color: light-dark(#065f46, #34d399);
+}
+
+.ab-gt-dir-pill.dir-down {
+  background: light-dark(#ffe4e6, rgba(244, 63, 94, 0.22));
+  color: light-dark(#9f1239, #fb7185);
+}
+
+.ab-gt-dir-pill.dir-dual {
+  background: light-dark(#fef3c7, rgba(245, 158, 11, 0.22));
+  color: light-dark(#92400e, #fbbf24);
+}
+
+.ab-gt-dir-pill.dir-neutral {
+  background: light-dark(#e0f2fe, rgba(56, 189, 248, 0.22));
+  color: light-dark(#075985, #38bdf8);
+}
+
+.ab-gt-timeline-wrap {
+  margin: 12px 0 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ab-gt-timeline-caption {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--fg-muted);
+}
+
+.ab-gt-track {
+  position: relative;
+  height: 44px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-line);
+  background: var(--bg-card);
+}
+
+.ab-gt-arc-bands {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.ab-gt-arc-band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-right: 1px dashed var(--border-line);
+  background: color-mix(in srgb, var(--arc-col, #10b981) 11%, transparent);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 3px;
+}
+
+.ab-gt-arc-band:last-child {
+  border-right: none;
+}
+
+.ab-gt-arc-band span {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: var(--arc-col, var(--fg-muted));
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.ab-gt-nodes-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ab-gt-node {
+  position: absolute;
+  top: 40%;
+  transform: translate(-50%, -50%);
+  width: 13px;
+  height: 13px;
+  border-radius: 999px;
+  border: 2px solid var(--bg-surface);
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  padding: 0;
+}
+
+.ab-gt-node:hover,
+.ab-gt-node:focus-visible {
+  transform: translate(-50%, -50%) scale(1.45);
+  z-index: 4;
+  outline: 2px solid var(--fg-primary);
+  outline-offset: 2px;
+}
+
+.ab-gt-node.dir-up { background: #10b981; }
+.ab-gt-node.dir-down { background: #f43f5e; }
+.ab-gt-node.dir-dual { background: #f59e0b; }
+.ab-gt-node.dir-neutral { background: #38bdf8; }
+
+.ab-gt-node.is-current {
+  width: 17px;
+  height: 17px;
+  border-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.55);
+  z-index: 5;
+}
+
+.ab-gt-dist-bar {
+  display: flex;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+
+.ab-gt-seg.dir-up { background: #10b981; }
+.ab-gt-seg.dir-down { background: #f43f5e; }
+.ab-gt-seg.dir-dual { background: #f59e0b; }
+.ab-gt-seg.dir-neutral { background: #38bdf8; }
+
+.ab-xref-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
