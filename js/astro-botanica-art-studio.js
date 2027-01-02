@@ -979,16 +979,106 @@
   }
 
   /* ============================================================================
-   * 12-ARCHETYPE MOLECULAR & DRAMATIS CAST PORTRAIT CARDS (220x240)
+   * 12-ARCHETYPE MOLECULAR & DRAMATIS CAST PORTRAIT CARDS (220x220 Square WebP)
    * ============================================================================ */
+
+  function resolveCastPortraitAsset(actor, volume) {
+    const arch = (actor && actor.archetype) || "omics_sentinel";
+    const sym = String((actor && (actor.symbol || actor.name)) || "");
+    const role = String((actor && actor.role) || "");
+    const desc = String((actor && actor.description) || "");
+    const text = (sym + " " + role).toLowerCase();
+    const full = (sym + " " + role + " " + desc).toLowerCase();
+
+    // 1. Specific scientific gene/actor semantic overrides for crisp portrait diversity
+    if (/biologist|geologist|researcher|investigator|professor|\(uf\)|dr\.|author/i.test(sym + " " + role + " " + desc.slice(0, 80))) {
+      return "assets/astro_botanica/cast_archetypes/crew_botanist.webp";
+    }
+    if (/astronaut|commander|payload specialist|flight engineer|crew\b/i.test(text)) {
+      return "assets/astro_botanica/cast_archetypes/crew_astronaut.webp";
+    }
+    if (/^(hy5|phy[a-e]|cry[12]|phot[12]|uvr8|pif\d)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/photoreceptor.webp";
+    }
+    if (/^(dreb|hsf|hsp|cor\d|rd29|cold|heat)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/chaperone_shield.webp";
+    }
+    if (/^(tch\d|xth|exp[a-z]|cesa|csla|prx|per\d|cell wall)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/cellwall_architect.webp";
+    }
+    if (/^(jaz|coi1|myc2|ein|etr|abf|abi|npr|gid|della|arf|iaa)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/hormone_herald.webp";
+    }
+    if (/^(pgp|pin\d|abcb|aux1|lax|arg1|statolith)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/auxin_navigator.webp";
+    }
+    if (/^(sog1|atm|atr|rad\d|brca|ku\d|xrcc|lig4|parp)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/guardian_repair.webp";
+    }
+    if (/^(rbohd|zat\d|sod|cat|apx|gpx|gst|ros)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/ros_alchemist.webp";
+    }
+    if (/^(pdc|adh|tip\d|pip\d|hre|erfvii|aox)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/hypoxia_channel.webp";
+    }
+    if (/^(met1|cmt\d|drm\d|ros1|dme|5mc|5-mc|hdac|kyp)/i.test(sym.trim())) {
+      return "assets/astro_botanica/cast_archetypes/epigenome_weaver.webp";
+    }
+    if (/apollo\s*1[12]|mare dust|mature/i.test(text)) {
+      return "assets/astro_botanica/cast_archetypes/ros_alchemist.webp";
+    }
+    if (/apollo\s*17|immature|jsc-1a|simulant|regolith/i.test(text)) {
+      return "assets/astro_botanica/cast_archetypes/cellwall_architect.webp";
+    }
+
+    // 2. Archetype-level mapping
+    if (arch === "scientist_crew") {
+      return /astronaut|crew|commander|specialist|flight|pilot/i.test(full)
+        ? "assets/astro_botanica/cast_archetypes/crew_astronaut.webp"
+        : "assets/astro_botanica/cast_archetypes/crew_botanist.webp";
+    }
+    if (arch === "crop_cultivar") {
+      const fam = String((volume && volume.plant_family) || "").toLowerCase();
+      const org = String((volume && volume.organism) || "").toLowerCase();
+      const domain = String((volume && volume.study_domain) || "").toLowerCase();
+      if (fam.includes("asteraceae") || /lactuca|lettuce|romaine|zinnia/i.test(org + " " + text)) {
+        return "assets/astro_botanica/cast_archetypes/crop_lettuce.webp";
+      }
+      if (fam.includes("poaceae") || /brachypodium|triticum|wheat|oryza|rice|barley|zea|grass/i.test(org + " " + text)) {
+        return "assets/astro_botanica/cast_archetypes/crop_cereal.webp";
+      }
+      if (fam.includes("solan") || /solanum|tomato|pepper|capsicum|potato/i.test(org + " " + text)) {
+        return "assets/astro_botanica/cast_archetypes/crop_solanum.webp";
+      }
+      if (fam.includes("pterid") || domain.includes("spore") || domain.includes("fern") || /ceratopteris|fern|moss|physcomitrium/i.test(org + " " + text)) {
+        return "assets/astro_botanica/cast_archetypes/crop_fern.webp";
+      }
+      return "assets/astro_botanica/cast_archetypes/crop_arabidopsis.webp";
+    }
+    const MAP = {
+      photoreceptor: "photoreceptor",
+      guardian_repair: "guardian_repair",
+      omics_sentinel: "omics_sentinel",
+      auxin_navigator: "auxin_navigator",
+      epigenome_weaver: "epigenome_weaver",
+      hypoxia_channel: "hypoxia_channel",
+      hormone_herald: "hormone_herald",
+      ros_alchemist: "ros_alchemist",
+      cellwall_architect: "cellwall_architect",
+      chaperone_shield: "chaperone_shield",
+    };
+    const key = MAP[arch] || "omics_sentinel";
+    return `assets/astro_botanica/cast_archetypes/${key}.webp`;
+  }
 
   function renderCastPortraitSVG(actor, volume) {
     const W = 220;
-    const H = 240;
+    const H = 220;
     const pal = getPalette(volume || {});
     const sym = (actor && (actor.symbol || actor.name)) || "ACTOR";
     const arch = (actor && actor.archetype) || "omics_sentinel";
     const uid = "cp_" + hashStr(sym + "_" + arch + "_" + (volume ? volume.volume : 0));
+    const assetHref = resolveCastPortraitAsset(actor, volume);
 
     const archMeta = {
       scientist_crew: { bg: "#07192b", ring: "#38bdf8", badge: "CREW / PI" },
@@ -1005,63 +1095,18 @@
       omics_sentinel: { bg: "#0b1329", ring: "#818cf8", badge: "OMICS SENTINEL" },
     }[arch] || { bg: "#0b1329", ring: pal.accent, badge: "STUDY ACTOR" };
 
-    let portraitBody = "";
-    if (arch === "scientist_crew") {
-      const isAstro = /astronaut|crew|commander|specialist/i.test(sym + " " + (actor.role || ""));
-      portraitBody = `<g transform="translate(110, 152)">${isAstro ? renderAstronautRig(uid, pal, 1.05, "fixation") : renderScientistRig(uid, pal, 1.12)}</g>`;
-    } else if (arch === "crop_cultivar") {
-      portraitBody = `<g transform="translate(110, 134)">${renderBotanicalHero(volume || {}, uid, pal, 0.44)}</g>`;
-    } else if (arch === "guardian_repair") {
-      portraitBody = `
-        <line x1="18" y1="42" x2="96" y2="120" stroke="#f43f5e" stroke-width="4" />
-        <g transform="translate(110, 132)">${renderGeneSentinelRig(sym, uid, { accent: "#a855f7", accent2: "#fde047", glow: "#e9d5ff" }, 0.92)}</g>
-      `;
-    } else if (arch === "epigenome_weaver") {
-      portraitBody = `
-        <path d="M 48,205 C 152,165 48,105 172,65" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" />
-        <path d="M 172,205 C 68,165 172,105 48,65" fill="none" stroke="#c084fc" stroke-width="6" stroke-linecap="round" />
-        <g transform="translate(110, 134)">${renderGeneSentinelRig(sym, uid, { accent: "#38bdf8", accent2: "#c084fc", glow: "#7dd3fc" }, 0.78)}</g>
-      `;
-    } else if (arch === "photoreceptor") {
-      portraitBody = `
-        <polygon points="110,36 188,210 32,210" fill="rgba(244,114,182,0.2)" stroke="#f472b6" stroke-width="2" stroke-dasharray="6 4" />
-        <circle cx="110" cy="56" r="14" fill="#fde047" stroke="#ffffff" stroke-width="2.5" />
-        <g transform="translate(110, 142)">${renderGeneSentinelRig(sym, uid, { accent: "#ec4899", accent2: "#38bdf8", glow: "#f9a8d4" }, 0.82)}</g>
-      `;
-    } else if (arch === "auxin_navigator") {
-      portraitBody = `
-        <circle cx="110" cy="132" r="68" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="8 5" />
-        <polygon points="110,58 164,112 142,188 78,188 56,112" fill="#4c1d95" stroke="#fde047" stroke-width="3.5" />
-        <circle cx="94" cy="126" r="7" fill="#ffffff" /><circle cx="126" cy="126" r="7" fill="#ffffff" />
-        <path d="M 96,148 Q 110,160 124,148" fill="none" stroke="#fde047" stroke-width="3" stroke-linecap="round" />
-      `;
-    } else if (arch === "cellwall_architect") {
-      portraitBody = `
-        <g stroke="#2dd4bf" stroke-width="3" opacity="0.65">
-          <line x1="30" y1="75" x2="190" y2="185" /><line x1="30" y1="185" x2="190" y2="75" />
-          <line x1="30" y1="130" x2="190" y2="130" />
-        </g>
-        <g transform="translate(110, 134)">${renderGeneSentinelRig(sym, uid, { accent: "#14b8a6", accent2: "#fde047", glow: "#99f6e4" }, 0.84)}</g>
-      `;
-    } else {
-      portraitBody = `
-        <circle cx="110" cy="134" r="66" fill="none" stroke="${archMeta.ring}" stroke-width="2.2" stroke-dasharray="6 4" />
-        <g transform="translate(110, 136)">${renderGeneSentinelRig(sym, uid, { accent: archMeta.ring, accent2: pal.accent2, glow: "#ffffff" }, 0.86)}</g>
-      `;
-    }
-
     return `
       <svg viewBox="0 0 ${W} ${H}" class="ab-cast-portrait-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(sym)} character portrait">
         ${buildDefs(uid, pal)}
-        <clipPath id="clip-${uid}"><rect x="6" y="6" width="${W - 12}" height="${H - 12}" rx="12" /></clipPath>
+        <clipPath id="clip-${uid}"><rect x="4" y="4" width="${W - 8}" height="${H - 8}" rx="12" /></clipPath>
         <g clip-path="url(#clip-${uid})">
           <rect width="${W}" height="${H}" fill="${archMeta.bg}" />
-          <rect width="${W}" height="${H}" fill="url(#dots-light-${uid})" opacity="0.4" />
-          ${portraitBody}
-          <rect x="14" y="14" width="132" height="22" rx="4" fill="rgba(6,9,15,0.88)" stroke="${archMeta.ring}" stroke-width="1.5" />
-          <text x="22" y="29" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="900" fill="#ffffff">${esc(archMeta.badge)}</text>
+          <image href="${assetHref}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice" />
+          <rect x="0" y="0" width="${W}" height="${H}" fill="url(#scrim-bot-${uid})" opacity="0.45" />
+          <rect x="10" y="10" width="${Math.min(148, archMeta.badge.length * 7.6 + 24)}" height="21" rx="5" fill="rgba(6,9,15,0.86)" stroke="${archMeta.ring}" stroke-width="1.4" />
+          <text x="19" y="24" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="900" fill="#f8fafc" letter-spacing="0.4">${esc(archMeta.badge)}</text>
         </g>
-        <rect x="6" y="6" width="${W - 12}" height="${H - 12}" rx="12" fill="none" stroke="${archMeta.ring}" stroke-width="3.2" />
+        <rect x="4" y="4" width="${W - 8}" height="${H - 8}" rx="12" fill="none" stroke="${archMeta.ring}" stroke-width="3" />
       </svg>
     `;
   }

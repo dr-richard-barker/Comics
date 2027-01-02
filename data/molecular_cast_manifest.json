@@ -1,0 +1,155 @@
+{
+  "auxin_navigator": {
+    "archetype": "auxin_navigator",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 114.8,
+    "path": "assets/astro_botanica/cast_archetypes/auxin_navigator.webp",
+    "seed": 1304,
+    "width": 600
+  },
+  "cellwall_architect": {
+    "archetype": "cellwall_architect",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 156.6,
+    "path": "assets/astro_botanica/cast_archetypes/cellwall_architect.webp",
+    "seed": 1309,
+    "width": 600
+  },
+  "chaperone_shield": {
+    "archetype": "chaperone_shield",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 103.9,
+    "path": "assets/astro_botanica/cast_archetypes/chaperone_shield.webp",
+    "seed": 1310,
+    "width": 600
+  },
+  "crew_astronaut": {
+    "archetype": "scientist_crew",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 108.2,
+    "path": "assets/astro_botanica/cast_archetypes/crew_astronaut.webp",
+    "seed": 1101,
+    "width": 600
+  },
+  "crew_botanist": {
+    "archetype": "scientist_crew",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 127.4,
+    "path": "assets/astro_botanica/cast_archetypes/crew_botanist.webp",
+    "seed": 1102,
+    "width": 600
+  },
+  "crop_arabidopsis": {
+    "archetype": "crop_cultivar",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 111.4,
+    "path": "assets/astro_botanica/cast_archetypes/crop_arabidopsis.webp",
+    "seed": 1201,
+    "width": 600
+  },
+  "crop_cereal": {
+    "archetype": "crop_cultivar",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 139.3,
+    "path": "assets/astro_botanica/cast_archetypes/crop_cereal.webp",
+    "seed": 1203,
+    "width": 600
+  },
+  "crop_fern": {
+    "archetype": "crop_cultivar",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 129.5,
+    "path": "assets/astro_botanica/cast_archetypes/crop_fern.webp",
+    "seed": 1205,
+    "width": 600
+  },
+  "crop_lettuce": {
+    "archetype": "crop_cultivar",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 126.6,
+    "path": "assets/astro_botanica/cast_archetypes/crop_lettuce.webp",
+    "seed": 1202,
+    "width": 600
+  },
+  "crop_solanum": {
+    "archetype": "crop_cultivar",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 170.2,
+    "path": "assets/astro_botanica/cast_archetypes/crop_solanum.webp",
+    "seed": 1204,
+    "width": 600
+  },
+  "epigenome_weaver": {
+    "archetype": "epigenome_weaver",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 111.7,
+    "path": "assets/astro_botanica/cast_archetypes/epigenome_weaver.webp",
+    "seed": 1305,
+    "width": 600
+  },
+  "guardian_repair": {
+    "archetype": "guardian_repair",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 102.7,
+    "path": "assets/astro_botanica/cast_archetypes/guardian_repair.webp",
+    "seed": 1302,
+    "width": 600
+  },
+  "hormone_herald": {
+    "archetype": "hormone_herald",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 156.4,
+    "path": "assets/astro_botanica/cast_archetypes/hormone_herald.webp",
+    "seed": 1307,
+    "width": 600
+  },
+  "hypoxia_channel": {
+    "archetype": "hypoxia_channel",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 148.4,
+    "path": "assets/astro_botanica/cast_archetypes/hypoxia_channel.webp",
+    "seed": 1306,
+    "width": 600
+  },
+  "omics_sentinel": {
+    "archetype": "omics_sentinel",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 126.6,
+    "path": "assets/astro_botanica/cast_archetypes/omics_sentinel.webp",
+    "seed": 1303,
+    "width": 600
+  },
+  "photoreceptor": {
+    "archetype": "photoreceptor",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 112.7,
+    "path": "assets/astro_botanica/cast_archetypes/photoreceptor.webp",
+    "seed": 1301,
+    "width": 600
+  },
+  "ros_alchemist": {
+    "archetype": "ros_alchemist",
+    "engine": "mflux-flux2-klein-4b",
+    "height": 600,
+    "kb": 119.3,
+    "path": "assets/astro_botanica/cast_archetypes/ros_alchemist.webp",
+    "seed": 1308,
+    "width": 600
+  }
+}

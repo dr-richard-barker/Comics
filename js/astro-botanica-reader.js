@@ -1330,7 +1330,7 @@
                           .map((dc) => {
                             const pSvg =
                               window.AstroBotanicaArtStudio && typeof window.AstroBotanicaArtStudio.renderCastPortraitSVG === "function"
-                                ? window.AstroBotanicaArtStudio.renderCastPortraitSVG({ symbol: dc.name, name: dc.name, archetype: dc.archetype }, volume)
+                                ? window.AstroBotanicaArtStudio.renderCastPortraitSVG({ symbol: dc.name, name: dc.name, archetype: dc.archetype, description: dc.description }, volume)
                                 : "";
                             return `
                               <div class="ab-dramatis-card">

@@ -2078,15 +2078,17 @@
 }
 
 .ab-cast-portrait-wrap {
-  width: 92px;
+  width: 100px;
+  height: 100px;
   flex-shrink: 0;
 }
 
 .ab-cast-portrait-svg {
-  width: 92px;
+  width: 100px;
   height: 100px;
   display: block;
-  border-radius: 8px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
 }
 
 .ab-cast-card-copy {
@@ -2116,14 +2118,16 @@
 }
 
 .ab-dramatis-portrait {
-  width: 72px;
+  width: 76px;
+  height: 76px;
   flex-shrink: 0;
 }
 
 .ab-dramatis-portrait svg {
-  width: 72px;
-  height: 78px;
+  width: 76px;
+  height: 76px;
   display: block;
+  border-radius: 8px;
 }
 
 .ab-dramatis-copy strong {
