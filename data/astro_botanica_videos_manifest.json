@@ -1,0 +1,32 @@
+{
+  "1": {
+    "title": "THE SILENT CANOPY, THE SCREAMING ROOT — Studio Ghibli–Style Animated Short (Pilot)",
+    "accession": "OSD-7",
+    "duration_sec": 187.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "style": "Studio Ghibli × Sci-Fi Manga (Gemini 3.8 TTS + 2.5D Ghibli Science)",
+    "path": "assets/astro_botanica/videos/vol-01-osd-7.mp4",
+    "poster": "assets/astro_botanica/videos/vol-01-osd-7-poster.webp",
+    "subtitles_vtt": "assets/astro_botanica/videos/vol-01-osd-7.vtt",
+    "citation": "Paul AL, Zupanska AK, Schultz ER, Ferl RJ (2013) BMC Plant Biology 13:112 · DOI: 10.1186/1471-2229-13-112",
+    "chapters": [
+      {
+        "act": 1,
+        "label": "Act I · Awakening in Zero-G",
+        "start_sec": 0.0
+      },
+      {
+        "act": 2,
+        "label": "Act II · The Molecular Siege",
+        "start_sec": 63.0
+      },
+      {
+        "act": 3,
+        "label": "Act III · Cryo-Stasis & 26-Gene Core",
+        "start_sec": 143.5
+      }
+    ]
+  }
+}

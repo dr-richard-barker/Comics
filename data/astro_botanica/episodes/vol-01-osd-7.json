@@ -1,0 +1,324 @@
+{
+  "volume": 1,
+  "slug": "vol-01-osd-7",
+  "accession": "OSD-7",
+  "title": "THE SILENT CANOPY, THE SCREAMING ROOT",
+  "subtitle": "NASA OSDR OSD-7 · Arabidopsis Spaceflight Organ Transcriptomics",
+  "citation": "Paul AL, Zupanska AK, Schultz ER, Ferl RJ (2013) BMC Plant Biology 13:112 · DOI: 10.1186/1471-2229-13-112",
+  "style_bible": "Hand-painted Studio Ghibli cel-animated theatrical sci-fi anime film style inspired by Nausicaa of the Valley of the Wind, Castle in the Sky, and Planetes. Lush watercolor and gouache backgrounds, soft volumetric light rays, painterly spacecraft metal with tactile warmth, translucent emerald phytagel, delicate hand-drawn cel linework, bioluminescent cyan-emerald botanical magic, cinematic 16:9 widescreen framing. No text, no watermarks, no UI overlays, no speech bubbles in the base painting.",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-01-osd-7.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-01-osd-7-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-01-osd-7.vtt",
+  "music_prompt": "Create a 155-second purely instrumental Studio Ghibli inspired cinematic anime film score in D major and B minor, 82 BPM, evoking wonder in outer space and delicate living plants. Begin 0:00-0:45 with delicate solo acoustic grand piano arpeggios, shimmering celesta, and airy warm high strings evoking weightless orbital sunrise. Build 0:45-1:38 into an emotionally stirring orchestral adventure theme with lyrical cello melody, rhythmic pizzicato strings, warm French horn, and soft woodwind flourishes representing microscopic plant roots rebuilding their walls in microgravity. Quiet down 1:38-2:05 into crystalline solo piano and soft harp harmonics for sub-zero scientific stillness. Resolve 2:05-2:35 with a soaring, deeply heartwarming nostalgic orchestral piano-and-strings sunrise finale fading gently on a sustained D major ninth chord. Purely instrumental, zero vocals, zero singing, zero percussion harshness.",
+  "voices": {
+    "narrator": { "voice": "Sulafat", "default_style": "warm, poetic, documentary storyteller with gentle awe and clear pacing" },
+    "astronaut": { "voice": "Kore", "default_style": "calm, crisp mission specialist speaking softly in orbit" },
+    "seedling": { "voice": "Aoede", "default_style": "delicate, curious, crystalline wonder" },
+    "root_cmd": { "voice": "Charon", "default_style": "quiet, resolute, steady commander voice" }
+  },
+  "scenes": [
+    {
+      "id": "s01_orbital_approach",
+      "act": 1,
+      "act_label": "Act I · Awakening in Zero-G",
+      "backend": "omni_video",
+      "local_plate": "assets/astro_botanica/pages/vol-01/page-01.webp",
+      "plate_crop": [0.0, 0.0, 0.72, 0.92],
+      "hero_fx": "orbital_sunrise",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.04, "pan_y": -0.01 },
+      "target_duration": 10,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-7 · STS-131 DISCOVERY · ISS",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 01 · NASA OSDR OSD-7",
+        "main": "THE SILENT CANOPY, THE SCREAMING ROOT",
+        "sub": "A Studio Ghibli–Inspired Space Botany Short · Paul et al. (2013)"
+      },
+      "keyframe_prompt": "Wide establishing cinematic anime shot of Space Shuttle Discovery docked gracefully to the International Space Station gliding high above Earth's glowing turquoise atmosphere and sunlit cumulus cloud decks, golden sunrise rim lighting along cream-and-slate hand-painted spacecraft tiles, soft drifting cosmic dust motes, deep indigo starry cosmos.",
+      "motion_prompt": "Use this image as the starting frame. Continuous unbroken slow cinematic anime camera glide past Space Shuttle Discovery docked to the ISS above slowly drifting sunlit turquoise Earth clouds. Golden sunrise light softly blooms across the orbital modules and radiator panels in painterly Studio Ghibli cel animation. Gentle weightless atmosphere, calm subtle cosmic hum, no dialogue, no scene cuts.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Two hundred thirty miles above Earth, sealed in darkness aboard Space Shuttle Discovery, tiny Arabidopsis seeds wait for a single photon to break their sleep."
+        }
+      ],
+      "subtitle_note": "STS-129 / STS-130 / STS-131 · Arabidopsis thaliana (WS & Col-0)"
+    },
+    {
+      "id": "s02_abrs_awakening",
+      "act": 1,
+      "act_label": "Act I · Awakening in Zero-G",
+      "backend": "omni_video",
+      "local_plate": "assets/astro_botanica/acts/vol-01/act-1.webp",
+      "plate_crop": [0.04, 0.02, 0.96, 0.98],
+      "hero_fx": "abrs_droplets",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.13, "pan_x": -0.02, "pan_y": 0.01 },
+      "target_duration": 12,
+      "sfx_stamp": "カチッ",
+      "hud_tag": "ABRS + GFP IMAGING SYSTEM · 6 VERTICAL 10 cm² PLATES · 23°C",
+      "keyframe_prompt": "Warm intimate Studio Ghibli anime medium shot inside the ISS US Lab: an astronaut's gloved hands carefully unwrap matte-black Duvatyne cloth from clear square Petri plates filled with translucent emerald-tinted phytagel holding tiny germinating Arabidopsis seedlings, sliding them into the glowing white-LED chamber of the Advanced Biological Research System, tiny condensation droplets floating like pearls in soft warm cyan-white light.",
+      "motion_prompt": "Use this image as the starting frame. Continuous unbroken anime shot: the astronaut's gloved hands gently finish locking the vertical translucent phytagel plate into the glowing ABRS chamber as warm white LED light softly illuminates the tiny green Arabidopsis seedlings and microscopic condensation droplets shimmer and drift in microgravity. Subtle mechanical latch click and soft orbital hum, no dialogue, no scene cuts.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear, inviting",
+          "text": "Inside the Advanced Biological Research System, clean scrubbed air and white light wake both Wassilewskija and Columbia-zero seedlings."
+        },
+        {
+          "speaker": "seedling",
+          "style": "soft, hushed, curious wonder",
+          "text": "Light at last... wait. Where is down?"
+        }
+      ],
+      "subtitle_note": "0.5x MS Phytagel · VOC-Scrubbed Air · 22–24°C (Mean 23°C)"
+    },
+    {
+      "id": "s03_oes_statocytes",
+      "act": 1,
+      "act_label": "Act I · Awakening in Zero-G",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-01.webp",
+      "plate_crop": [0.0, 0.16, 1.0, 0.74],
+      "viz_mode": "statocytes_split",
+      "target_duration": 11,
+      "sfx_stamp": "フワ...",
+      "hud_tag": "ISS MICROGRAVITY vs. KSC OES 1g CONTROL (48h DELAY)",
+      "keyframe_prompt": "Painterly Studio Ghibli anime poetic cross-section of a luminous translucent emerald Arabidopsis root tip magnified like a stained-glass botanical lantern: glowing translucent plant cell chambers arranged symmetrically like jade honeycombs, with soft golden-amber glowing starch spheres suspended gently inside dark-teal fluid, warm rim light and delicate ink outlines, clean dark margins on left and right for composition.",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.02, "pan_y": -0.015 },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, measured scientific clarity",
+          "text": "Back at Kennedy Space Center, an identical ground chamber mirrors every breath of air and degree of heat. Yet in orbit, the root's gravity-sensing amyloplasts simply float."
+        }
+      ],
+      "subtitle_note": "KSC Orbital Environmental Simulator (OES) matches CO₂, temp & RH"
+    },
+    {
+      "id": "s04_gfp_sentinels",
+      "act": 1,
+      "act_label": "Act I · Awakening in Zero-G",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/pages/vol-01/page-01.webp",
+      "plate_crop": [0.34, 0.12, 0.96, 0.88],
+      "viz_mode": "gfp_reporters",
+      "target_duration": 12,
+      "sfx_stamp": "ボワッ",
+      "hud_tag": "GIS PLATE 1 · 35s::GFP · Adh::GFP (DARK) · DR5r::GFP (DAY 10 SURGE)",
+      "keyframe_prompt": "Atmospheric Studio Ghibli anime close-up of a transparent square agar growth plate illuminated by soft blue-emerald excitation light inside a dark optical chamber, three rows of delicate tiny translucent Arabidopsis seedlings growing vertically across glistening gel, the left seedlings glowing vivid emerald green, center seedlings quiet in deep twilight blue, right seedlings shimmering with ethereal firefly-like green bioluminescence in their stems.",
+      "camera": { "zoom_start": 1.02, "zoom_end": 1.10, "pan_x": -0.02, "pan_y": 0.01 },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, engaged storytelling",
+          "text": "Every six hours, fluorescent imaging reveals the truth. The hypoxia sensor Adh stays completely dark—these plants are not suffocating."
+        },
+        {
+          "speaker": "seedling",
+          "style": "bright, amazed, energetic",
+          "text": "After day ten, the auxin reporter DR5r surges—brighter than on Earth!"
+        }
+      ],
+      "subtitle_note": "Run 3A Imaging: Adh::GFP dark (no anoxia); DR5r::GFP rebounds >1g after Day 10"
+    },
+    {
+      "id": "s05_whole_plant_trap",
+      "act": 2,
+      "act_label": "Act II · The Molecular Siege",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-01/act-3.webp",
+      "plate_crop": [0.46, 0.04, 1.0, 0.96],
+      "viz_mode": "whole_plant_trap",
+      "target_duration": 12,
+      "sfx_stamp": "ビビビッ",
+      "hud_tag": "480 ORGAN DEGs (p < 0.01, ≥1.9×) · 58 ≥7× · ONLY 26 SHARED",
+      "keyframe_prompt": "Magical Studio Ghibli anime botanical sanctuary inside a giant translucent plant cell: a single luminous Arabidopsis seedling suspended vertically at center like a glowing tree of life inside a deep starry indigo-and-teal observatory, soft emerald light swirling gently around its quiet upper leaves while fierce golden-cyan energy threads begin awakening deep within its roots, painterly gouache atmosphere.",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.08, "pan_x": 0.0, "pan_y": 0.01 },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "revelatory, warm authority",
+          "text": "Grind the whole plant together, and the spaceflight signal almost vanishes. Dissect it by organ, and four hundred eighty genes ignite—with only twenty-six obeyed everywhere."
+        }
+      ],
+      "subtitle_note": "Organ dissection unmasks 480 DEGs hidden by whole-plant averaging"
+    },
+    {
+      "id": "s06_silent_canopy_pgp18",
+      "act": 2,
+      "act_label": "Act II · The Molecular Siege",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-01/act-2.webp",
+      "plate_crop": [0.02, 0.0, 0.98, 1.0],
+      "viz_mode": "pgp18_polarity",
+      "target_duration": 11,
+      "sfx_stamp": "ガシャン",
+      "hud_tag": "LEAF DEFENSE PRIMED · HYPOCOTYL SAUR 1.5–4× · PGP18 DUAL POLARITY",
+      "keyframe_prompt": "Vertical split-mood Studio Ghibli anime painting of an Arabidopsis plant: upper half shows lush serene emerald-green rosette leaves bathed in soft white sunlight with floating golden-green shield motes like calm forest guardians; lower half plunges beneath the translucent agar line into shadowy deep-teal subterranean root caverns where iron-blue crystalline gates stand closed and quiet, rich gouache depth.",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.10, "pan_x": 0.0, "pan_y": 0.03 },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "poetic, dramatic contrast",
+          "text": "Above, the leaf canopy quiets its growth hormones while arming defense alarms. Meanwhile, a single gatekeeper—PGP18—blazes open in the leaves and slams shut underground."
+        }
+      ],
+      "subtitle_note": "PGP18 strongly upregulated in leaves, strongly repressed in roots"
+    },
+    {
+      "id": "s07_hy5_starlight_compass",
+      "act": 2,
+      "act_label": "Act II · The Molecular Siege",
+      "backend": "omni_video",
+      "local_plate": "assets/astro_botanica/acts/vol-01/act-2.webp",
+      "plate_crop": [0.08, 0.34, 0.92, 1.0],
+      "hero_fx": "hy5_photon_compass",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.14, "pan_x": -0.03, "pan_y": 0.02 },
+      "target_duration": 12,
+      "sfx_stamp": "ピピピ",
+      "hud_tag": "NEGATIVE PHOTOTROPISM · HY5 & RHL41 (3× UP IN ROOTS)",
+      "keyframe_prompt": "Breathtaking Studio Ghibli anime subterranean macro world inside translucent emerald phytagel: slender silvery-white Arabidopsis roots curving gracefully sideways across crystal agar in microgravity, guided by a luminous ethereal forest-spirit commander of blue-white starlight representing HY5 casting delicate shimmering photon compass beams downward away from bright overhead white LED rays, painterly watercolor glow.",
+      "motion_prompt": "Use this image as the starting frame. Continuous unbroken painterly Studio Ghibli anime shot: luminous blue-white starlight compass rays sweep gently downward through translucent emerald gel as delicate glowing white Arabidopsis root tips slowly curve and glide sideways across the shimmering surface, escaping overhead white LED shafts. Ethereal floating light motes, gentle crystalline chimes, no dialogue, no scene cuts.",
+      "dialogue": [
+        {
+          "speaker": "root_cmd",
+          "style": "quiet, resolute, calm determination",
+          "text": "If we cannot feel down... we will steer by light."
+        },
+        {
+          "speaker": "narrator",
+          "style": "warm, admiring clarity",
+          "text": "Hijacking photoreceptor pathways like HY5 and RHL41, spaceflight roots turn overhead photons into an orbital compass."
+        }
+      ],
+      "subtitle_note": "Roots co-opt HY5 / RHL41 (3-fold up) to steer away from white ABRS LEDs"
+    },
+    {
+      "id": "s08_tch4_cell_wall_siege",
+      "act": 2,
+      "act_label": "Act II · The Molecular Siege",
+      "backend": "omni_video",
+      "local_plate": "assets/astro_botanica/acts/vol-01/act-2.webp",
+      "plate_crop": [0.0, 0.48, 1.0, 1.0],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "camera": { "zoom_start": 1.02, "zoom_end": 1.16, "pan_x": 0.04, "pan_y": -0.01 },
+      "target_duration": 13,
+      "sfx_stamp": "ギギギッ",
+      "hud_tag": "20 OF 31 HIGH-MAGNITUDE GENES IN ROOTS · TCH4 · DREB2A · DDF1 · JAZ7",
+      "keyframe_prompt": "Climax Studio Ghibli anime sweeping cross-section of a skewing Arabidopsis root tip gliding across gleaming translucent emerald agar: inside glowing jade cell walls, an intricate luminous botanical spirit-artisan representing TCH4 weaves radiant golden-emerald xyloglucan light ribbons with delicate glowing molecular shears, surrounded by rising aurora-like streams of warm amber and cyan gene energy while one quiet violet plastid lantern dims softly in the corner.",
+      "motion_prompt": "Use this image as the starting frame. Continuous unbroken dynamic Studio Ghibli anime dolly shot along the glowing Arabidopsis root tip: the luminous spirit-artisan weaves shimmering golden-emerald xyloglucan light ribbons into the translucent jade cell wall while vibrant amber and cyan bioluminescent currents pulse and flow dynamically along the curving root cortex. Rich painterly motion, gentle dramatic swells, no dialogue, no scene cuts.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Twenty of the thirty-one most fiercely induced genes belong to the roots. Engineer TCH4 cuts and re-stitches xyloglucan walls mid-flight while DREB2A, DDF1, and JAZ7 command the siege."
+        }
+      ],
+      "subtitle_note": "TCH4 (At5g57560), DREB2A, DDF1, JAZ7, WRKY48 up; ELIP1 repressed"
+    },
+    {
+      "id": "s09_three_runs_rtqpcr",
+      "act": 2,
+      "act_label": "Act II · The Molecular Siege",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-01/act-1.webp",
+      "plate_crop": [0.0, 0.05, 0.72, 0.90],
+      "viz_mode": "rtqpcr_runs",
+      "target_duration": 10,
+      "sfx_stamp": "ピッ",
+      "hud_tag": "TAQMAN RT-qPCR VALIDATION · RUNS 1B, 2A & 2B · UBQ11 REF",
+      "keyframe_prompt": "Warm retro-futuristic Studio Ghibli anime orbital laboratory background: soft dusk-indigo starry sky viewed past softly painted brass-and-teal scientific glass gauges and warm glowing amber light tubes inside a quiet spaceflight observatory, dark serene central expanse ideal for crisp glowing waveform overlays, painterly gouache brushwork.",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.07, "pan_x": 0.015, "pan_y": 0.0 },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Across three separate Shuttle runs—validated against reference gene UBQ11—the same root commanders surge and ELIP1 falls. Not noise, but repeatable orbital biology."
+        }
+      ],
+      "subtitle_note": "STS-129 Run 1B + STS-131 Runs 2A & 2B lockstep RT-qPCR confirmation"
+    },
+    {
+      "id": "s10_rnalater_melfi_stasis",
+      "act": 3,
+      "act_label": "Act III · Cryo-Stasis & 26-Gene Core",
+      "backend": "omni_video",
+      "local_plate": "assets/astro_botanica/acts/vol-01/act-3.webp",
+      "plate_crop": [0.0, 0.02, 0.60, 0.98],
+      "hero_fx": "melfi_cryo_stasis",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.13, "pan_x": 0.02, "pan_y": 0.01 },
+      "target_duration": 11,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "DAY 12 HARVEST · KFT RNAlater FIXATION · MELFI FREEZER (<-40°C)",
+      "keyframe_prompt": "Serene luminous Studio Ghibli anime close-up inside the ISS US Lab: an astronaut's delicate gloved fingers use stainless forceps to lower a tiny glistening green Arabidopsis seedling into a clear cylindrical KSC Fixation Tube filled with softly glowing amber-clear RNAlater liquid, delicate silver-blue cryogenic vapor mist curling gently from an open MELFI freezer drawer behind, quiet painterly winter light.",
+      "motion_prompt": "Use this image as the starting frame. Continuous unbroken tranquil Studio Ghibli anime shot: the tiny green Arabidopsis seedling settles gracefully inside the softly glowing amber-clear RNAlater tube as delicate crystalline frost motes and cool pale-blue cryogenic mist drift slowly across the background in weightless silence. Hushed crystalline stillness, no dialogue, no scene cuts.",
+      "dialogue": [
+        {
+          "speaker": "astronaut",
+          "style": "calm, focused, hushed mission voice",
+          "text": "Day twelve. Seedlings sealed in RNAlater."
+        },
+        {
+          "speaker": "narrator",
+          "style": "gentle, crystalline calm",
+          "text": "Inside MELFI below minus forty degrees, every genetic decision freezes in glass-like stasis."
+        }
+      ],
+      "subtitle_note": "Harvested Day 12 (14.5d Run 3A) → RNAlater KFT → MELFI <-40°C"
+    },
+    {
+      "id": "s11_atlantis_26_core",
+      "act": 3,
+      "act_label": "Act III · Cryo-Stasis & 26-Gene Core",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/pages/vol-01/page-29-30.webp",
+      "plate_crop": [0.22, 0.0, 1.0, 0.95],
+      "viz_mode": "venn_heatmap",
+      "target_duration": 12,
+      "sfx_stamp": "ゴォォ",
+      "hud_tag": "STS-132 ATLANTIS RETURN · AFFYMETRIX ATH1 (E-MTAB-1264) · 26-GENE CORE",
+      "keyframe_prompt": "Atmospheric Studio Ghibli anime twilight panorama: Space Shuttle Atlantis gliding gracefully as a warm golden-amber meteor across Earth's curved cerulean dawn horizon far above a quiet botanical research laboratory sky, rich indigo-to-gold gouache sky gradient with clean dark upper-center space for luminous constellation charts, delicate painterly clouds.",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.09, "pan_x": -0.02, "pan_y": -0.01 },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, synthesizing insight",
+          "text": "Returned aboard Atlantis and dissected organ by organ, Affymetrix arrays reveal the core lesson: each tissue fights with its own genes toward one shared goal—remodeling the cell wall."
+        }
+      ],
+      "subtitle_note": "26 Coordinately Regulated Genes Across All Organs (17 Up · 9 Down)"
+    },
+    {
+      "id": "s12_orbital_sunrise_coda",
+      "act": 3,
+      "act_label": "Act III · Cryo-Stasis & 26-Gene Core",
+      "backend": "omni_video",
+      "local_plate": "assets/astro_botanica/pages/vol-01/page-29-30.webp",
+      "plate_crop": [0.0, 0.0, 1.0, 1.0],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": { "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.01, "pan_y": -0.02 },
+      "target_duration": 13,
+      "sfx_stamp": "",
+      "hud_tag": "PAUL ET AL. (2013) BMC PLANT BIOLOGY 13:112 · NASA OSDR OSD-7",
+      "end_card": {
+        "kicker": "END OF VOL. 01 · NASA OSDR OSD-7 (GLDS-7)",
+        "main": "THE SILENT CANOPY, THE SCREAMING ROOT",
+        "citation": "Paul AL, Zupanska AK, Schultz ER, Ferl RJ (2013) BMC Plant Biology 13:112 · osdr.nasa.gov"
+      },
+      "keyframe_prompt": "Poetic Studio Ghibli anime closing shot inside the dark ISS Cupola observatory window looking out at a breathtaking golden-amber orbital sunrise cresting over turquoise-blue Earth and billowing white clouds: floating weightlessly in the sunlit foreground is a single delicate translucent Arabidopsis thaliana seedling, its serene green leaves catching warm gold dawn rays while its trailing silver-emerald roots glow softly like starry constellations.",
+      "motion_prompt": "Use this image as the starting frame. Continuous unbroken deeply poetic Studio Ghibli anime shot: the solitary Arabidopsis seedling floats slowly and weightlessly in the foreground of the ISS Cupola as golden orbital sunrise rays bloom softly over Earth's turquoise horizon, and delicate bioluminescent starlight pulses gently down its trailing translucent roots. Deep warmth and wonder, soft fading peace, no dialogue, no scene cuts.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "To grow living farms on the Moon and Mars, we must listen to every organ—both the silent canopy, and the screaming root."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 02 (OSD-8) & Vol. 06 (OSD-37 — Four Ecotypes in the Dark)"
+    }
+  ]
+}

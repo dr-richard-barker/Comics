@@ -8,6 +8,7 @@
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
   "raster_act_count": 139,
+  "animated_episode_count": 1,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -4886,7 +4887,37 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": {
+        "title": "THE SILENT CANOPY, THE SCREAMING ROOT — Studio Ghibli–Style Animated Short (Pilot)",
+        "accession": "OSD-7",
+        "duration_sec": 187.7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Gemini 3.8 TTS + 2.5D Ghibli Science)",
+        "path": "assets/astro_botanica/videos/vol-01-osd-7.mp4",
+        "poster": "assets/astro_botanica/videos/vol-01-osd-7-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-01-osd-7.vtt",
+        "citation": "Paul AL, Zupanska AK, Schultz ER, Ferl RJ (2013) BMC Plant Biology 13:112 · DOI: 10.1186/1471-2229-13-112",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Awakening in Zero-G",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · The Molecular Siege",
+            "start_sec": 63.0
+          },
+          {
+            "act": 3,
+            "label": "Act III · Cryo-Stasis & 26-Gene Core",
+            "start_sec": 143.5
+          }
+        ]
+      }
     },
     {
       "volume": 2,
@@ -6492,7 +6523,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 3,
@@ -8030,7 +8062,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 4,
@@ -9389,7 +9422,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 5,
@@ -11148,7 +11182,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 6,
@@ -12797,7 +12832,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 7,
@@ -14376,7 +14412,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 8,
@@ -15788,7 +15825,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 9,
@@ -17038,7 +17076,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 10,
@@ -18464,7 +18503,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 11,
@@ -19508,7 +19548,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 12,
@@ -20582,7 +20623,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 13,
@@ -21629,7 +21671,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 14,
@@ -23314,7 +23357,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 15,
@@ -24940,7 +24984,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 16,
@@ -26388,7 +26433,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 17,
@@ -27837,7 +27883,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 18,
@@ -29467,7 +29514,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 19,
@@ -30840,7 +30888,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 20,
@@ -32200,7 +32249,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 21,
@@ -33765,7 +33815,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 22,
@@ -35204,7 +35255,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 23,
@@ -36687,7 +36739,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 24,
@@ -38103,7 +38156,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 25,
@@ -39924,7 +39978,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 26,
@@ -41758,7 +41813,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 27,
@@ -43592,7 +43648,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 28,
@@ -45326,7 +45383,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 29,
@@ -46262,7 +46320,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 30,
@@ -47185,7 +47244,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 31,
@@ -48106,7 +48166,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 32,
@@ -49030,7 +49091,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 33,
@@ -49956,7 +50018,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 34,
@@ -51651,7 +51714,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 35,
@@ -53316,7 +53380,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 36,
@@ -54975,7 +55040,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 37,
@@ -56614,7 +56680,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 38,
@@ -58342,7 +58409,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 39,
@@ -59983,7 +60051,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 40,
@@ -61626,7 +61695,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 41,
@@ -63238,7 +63308,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 42,
@@ -64818,7 +64889,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 43,
@@ -66234,7 +66306,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 44,
@@ -67663,7 +67736,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 45,
@@ -69081,7 +69155,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 46,
@@ -70813,7 +70888,8 @@
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 47,
@@ -72480,7 +72556,8 @@
           }
         }
       ],
-      "raster_act_count": 1
+      "raster_act_count": 1,
+      "video": null
     },
     {
       "volume": 48,
@@ -74102,7 +74179,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 49,
@@ -75763,7 +75841,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 50,
@@ -77239,7 +77318,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 51,
@@ -78704,7 +78784,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 52,
@@ -80172,7 +80253,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 53,
@@ -81942,7 +82024,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 54,
@@ -83628,7 +83711,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 55,
@@ -85281,7 +85365,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 56,
@@ -86952,7 +87037,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 57,
@@ -88685,7 +88771,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 58,
@@ -90366,7 +90453,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 59,
@@ -91977,7 +92065,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 60,
@@ -93593,7 +93682,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 61,
@@ -95203,7 +95293,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 62,
@@ -96800,7 +96891,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 63,
@@ -98445,7 +98537,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 64,
@@ -100120,7 +100213,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 65,
@@ -101756,7 +101850,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 66,
@@ -103413,7 +103508,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 67,
@@ -105099,7 +105195,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 68,
@@ -106762,7 +106859,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 69,
@@ -108519,7 +108617,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 70,
@@ -110228,7 +110327,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 71,
@@ -111870,7 +111970,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 72,
@@ -113546,7 +113647,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 73,
@@ -115207,7 +115309,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 74,
@@ -117037,7 +117140,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 75,
@@ -118755,7 +118859,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 76,
@@ -120431,7 +120536,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 77,
@@ -122068,7 +122174,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 78,
@@ -123681,7 +123788,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 79,
@@ -125326,7 +125434,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 80,
@@ -127000,7 +127109,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 81,
@@ -128632,7 +128742,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 82,
@@ -130298,7 +130409,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 83,
@@ -131944,7 +132056,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 84,
@@ -133577,7 +133690,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 85,
@@ -135208,7 +135322,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 86,
@@ -136855,7 +136970,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 87,
@@ -138473,7 +138589,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 88,
@@ -140139,7 +140256,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 89,
@@ -141841,7 +141959,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 90,
@@ -143623,7 +143742,8 @@
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     }
   ]
 }

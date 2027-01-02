@@ -13,6 +13,7 @@
   const INITIAL_HASH_SNAPSHOT = window.location.hash || "";
   let activeVolNum = null; // null = Showcase Grid; number 1..90 = Open Volume
   let activePageNum = 1;
+  let readerExperience = "anime"; // 'anime' | 'storyboard' (when volume.video exists)
   let readerLayout = "cinema"; // 'cinema' | 'scroll'
   let showLettering = true;
   let showDataHud = true;
@@ -421,7 +422,9 @@
               <div class="ab-cover-bottom-bar">
                 <span class="ab-style-ribbon">🌱 ${esc(v.plant_family.split("(")[0].trim())}</span>
                 ${
-                  isMastered
+                  v.video && v.video.path
+                    ? `<span class="ab-art-badge ab-badge-anime">🎬 ANIME SHORT</span>`
+                    : isMastered
                     ? `<span class="ab-art-badge ab-badge-mastered">🏆 MASTERED</span>`
                     : v.cover && v.cover.has_raster
                     ? `<span class="ab-art-badge ab-badge-illustrated">✨ TANKŌBON COVER</span>`
@@ -1008,7 +1011,82 @@
       .join("");
   }
 
+  function formatDurationMMSS(sec) {
+    const s = Math.max(0, Math.round(Number(sec) || 0));
+    const m = Math.floor(s / 60);
+    const rem = s % 60;
+    return `${m}:${String(rem).padStart(2, "0")}`;
+  }
+
+  function renderExperienceSwitcher(volume) {
+    if (!volume.video || !volume.video.path) return "";
+    const durLabel = formatDurationMMSS(volume.video.duration_sec);
+    const isAnime = readerExperience === "anime";
+    return `
+      <div class="ab-experience-bar" role="tablist" aria-label="Volume viewing format">
+        <button type="button" role="tab" class="ab-exp-tab ${isAnime ? "active" : ""}" aria-selected="${isAnime ? "true" : "false"}" data-ab-exp="anime">
+          🎬 Watch Anime Short <span class="ab-exp-meta">${esc(durLabel)} · Ghibli Sci-Fi Pilot</span>
+        </button>
+        <button type="button" role="tab" class="ab-exp-tab ${!isAnime ? "active" : ""}" aria-selected="${!isAnime ? "true" : "false"}" data-ab-exp="storyboard">
+          📖 ${volume.pages.length}-Page Storyboard <span class="ab-exp-meta">Panel-by-Panel Reader</span>
+        </button>
+      </div>
+    `;
+  }
+
+  function renderAnimeCinemaTheatre(volume) {
+    const vid = volume.video;
+    if (!vid || !vid.path) return "";
+    const chapters = vid.chapters || [];
+    const chapBtns = chapters
+      .map(
+        (ch, idx) => `
+        <button type="button" class="ab-cinema-chap-btn ${idx === 0 ? "active" : ""}" data-ab-seek="${Number(ch.start_sec) || 0}" data-ab-chap-act="${ch.act}">
+          <span class="ab-chap-time">${formatDurationMMSS(ch.start_sec)}</span>
+          <span class="ab-chap-label">${esc(ch.label)}</span>
+        </button>
+      `
+      )
+      .join("");
+
+    return `
+      <section class="ab-anime-theatre" id="ab-anime-theatre" aria-label="Studio Ghibli Style Animated Episode Player">
+        <div class="ab-cinema-head">
+          <div class="ab-cinema-title-wrap">
+            <span class="ab-cinema-pill">🎬 STUDIO GHIBLI × SCI-FI PILOT</span>
+            <h3>${esc(vid.title || volume.title)}</h3>
+            <p class="ab-cinema-sub">${esc(vid.style || "Animated Space Botany Short")} · ${formatDurationMMSS(vid.duration_sec)} · ${vid.width || 1920}×${vid.height || 1080} HD</p>
+          </div>
+          <div class="ab-cinema-head-actions">
+            <a class="ab-tool-btn" href="${esc(vid.path)}" download>⬇ Download MP4</a>
+          </div>
+        </div>
+
+        <div class="ab-cinema-stage">
+          <video id="ab-anime-video" class="ab-cinema-video" controls playsinline preload="metadata"${vid.poster ? ` poster="${esc(vid.poster)}"` : ""}>
+            <source src="${esc(vid.path)}" type="video/mp4">
+            ${vid.subtitles_vtt ? `<track kind="subtitles" srclang="en" label="English + Science Notes" src="${esc(vid.subtitles_vtt)}" default>` : ""}
+            Your browser does not support HTML5 video playback.
+          </video>
+        </div>
+
+        ${
+          chapBtns
+            ? `<div class="ab-cinema-chapters" role="group" aria-label="Jump to Act chapter">${chapBtns}</div>`
+            : ""
+        }
+
+        <div class="ab-cinema-foot">
+          <span>🔬 <strong>Scientific Fidelity:</strong> ${esc(vid.citation || volume.publication)}</span>
+          <span class="ab-cinema-tip">Tip: Toggle CC in the player for narration + NASA OSDR data notes, or switch tabs above to compare with the ${volume.pages.length}-page storyboard.</span>
+        </div>
+      </section>
+    `;
+  }
+
   function renderVolumeReader(root, volume) {
+    const hasVideo = Boolean(volume.video && volume.video.path);
+    const showingAnime = hasVideo && readerExperience === "anime";
     const safePageIdx = Math.max(0, Math.min(volume.pages.length - 1, activePageNum - 1));
     const currentPageObj = volume.pages[safePageIdx] || volume.pages[0] || {};
     const activeActNum = currentPageObj.act_num || 1;
@@ -1102,43 +1180,53 @@
         ${renderEduBriefingCard(volume)}
 
         <!-- 3-Act Illustrated Story Architecture Triptych (Cinema Mode) -->
-        ${readerLayout === "cinema" ? renderActsTriptych(volume, activeActNum) : ""}
+        ${readerLayout === "cinema" || showingAnime ? renderActsTriptych(volume, activeActNum) : ""}
 
-        <!-- Filmstrip Page Navigation (Cinema Mode) -->
+        <!-- Format Switcher (Anime Short vs 32-Page Storyboard, when video exists) -->
+        ${renderExperienceSwitcher(volume)}
+
+        <!-- Studio Ghibli Style Animated Episode Cinema Theatre OR Manga Storyboard -->
         ${
-          readerLayout === "cinema"
-            ? `
-          <nav class="ab-filmstrip-nav" aria-label="Manga Page Navigation">
-            <button class="ab-tool-btn" type="button" id="btn-ab-prev-page" ${activePageNum <= 1 ? "disabled" : ""}>← Prev</button>
-            <div class="ab-filmstrip-thumbs">
-              ${volume.pages
-                .map(
-                  (p, i) =>
-                    `<button class="ab-thumb-btn ${i + 1 === activePageNum ? "active" : ""}" type="button" data-ab-page="${i + 1}" title="${esc(p.page_title || p.act || "")}">P${esc(p.page_label)} · ${esc(shortActLabel(p.act, p.act_num))}</button>`
-                )
-                .join("")}
-            </div>
-            <button class="ab-tool-btn" type="button" id="btn-ab-next-page" ${activePageNum >= volume.pages.length ? "disabled" : ""}>Next →</button>
-          </nav>
-        `
-            : ""
-        }
+          showingAnime
+            ? renderAnimeCinemaTheatre(volume)
+            : `
+          <!-- Filmstrip Page Navigation (Cinema Mode) -->
+          ${
+            readerLayout === "cinema"
+              ? `
+            <nav class="ab-filmstrip-nav" aria-label="Manga Page Navigation">
+              <button class="ab-tool-btn" type="button" id="btn-ab-prev-page" ${activePageNum <= 1 ? "disabled" : ""}>← Prev</button>
+              <div class="ab-filmstrip-thumbs">
+                ${volume.pages
+                  .map(
+                    (p, i) =>
+                      `<button class="ab-thumb-btn ${i + 1 === activePageNum ? "active" : ""}" type="button" data-ab-page="${i + 1}" title="${esc(p.page_title || p.act || "")}">P${esc(p.page_label)} · ${esc(shortActLabel(p.act, p.act_num))}</button>`
+                  )
+                  .join("")}
+              </div>
+              <button class="ab-tool-btn" type="button" id="btn-ab-next-page" ${activePageNum >= volume.pages.length ? "disabled" : ""}>Next →</button>
+            </nav>
+          `
+              : ""
+          }
 
-        <!-- Manga Spreads Stream -->
-        <div class="ab-pages-stream">
-          ${streamHtml}
-        </div>
-
-        ${
-          readerLayout === "cinema"
-            ? `
-          <div class="ab-filmstrip-nav">
-            <button class="ab-tool-btn" type="button" id="btn-ab-prev-page-btm" ${activePageNum <= 1 ? "disabled" : ""}>← Previous Page</button>
-            <span class="ab-pager-hint">Page ${activePageNum} of ${volume.pages.length} · Use ← / → arrow keys or switch to 📜 Scroll</span>
-            <button class="ab-tool-btn" type="button" id="btn-ab-next-page-btm" ${activePageNum >= volume.pages.length ? "disabled" : ""}>Next Page →</button>
+          <!-- Manga Spreads Stream -->
+          <div class="ab-pages-stream">
+            ${streamHtml}
           </div>
+
+          ${
+            readerLayout === "cinema"
+              ? `
+            <div class="ab-filmstrip-nav">
+              <button class="ab-tool-btn" type="button" id="btn-ab-prev-page-btm" ${activePageNum <= 1 ? "disabled" : ""}>← Previous Page</button>
+              <span class="ab-pager-hint">Page ${activePageNum} of ${volume.pages.length} · Use ← / → arrow keys or switch to 📜 Scroll</span>
+              <button class="ab-tool-btn" type="button" id="btn-ab-next-page-btm" ${activePageNum >= volume.pages.length ? "disabled" : ""}>Next Page →</button>
+            </div>
+          `
+              : ""
+          }
         `
-            : ""
         }
 
         <!-- Interactive Molecular Cast & Cross-Mission Gene Tracker -->
@@ -1305,9 +1393,56 @@
       if (e.target === dlg) dlg.close();
     });
 
-    // Cross-mission gene focus buttons & 3-Act Triptych jump buttons
-    root.querySelectorAll("[data-ab-jump-act-page]").forEach((btn) =>
+    // Experience format switcher (Anime Short vs 32-Page Storyboard)
+    root.querySelectorAll("[data-ab-exp]").forEach((btn) =>
       btn.addEventListener("click", () => {
+        const nextExp = btn.getAttribute("data-ab-exp");
+        if (nextExp && nextExp !== readerExperience) {
+          readerExperience = nextExp;
+          playSfx("click");
+          render();
+        }
+      })
+    );
+
+    // Anime Cinema Theatre chapter seek & live active highlight
+    const animeVideoEl = document.getElementById("ab-anime-video");
+    if (animeVideoEl) {
+      const chapBtns = Array.from(root.querySelectorAll("[data-ab-seek]"));
+      chapBtns.forEach((btn) =>
+        btn.addEventListener("click", () => {
+          const sec = Number(btn.getAttribute("data-ab-seek")) || 0;
+          animeVideoEl.currentTime = sec;
+          if (animeVideoEl.paused) {
+            animeVideoEl.play().catch(() => {});
+          }
+          playSfx("click");
+        })
+      );
+      animeVideoEl.addEventListener("timeupdate", () => {
+        const cur = animeVideoEl.currentTime || 0;
+        let activeIdx = 0;
+        chapBtns.forEach((btn, i) => {
+          const start = Number(btn.getAttribute("data-ab-seek")) || 0;
+          if (cur >= start - 0.25) activeIdx = i;
+        });
+        chapBtns.forEach((btn, i) => btn.classList.toggle("active", i === activeIdx));
+      });
+    }
+
+    // Cross-mission gene focus buttons & 3-Act Triptych jump buttons
+    root.querySelectorAll("[data-ab-jump-act-page]").forEach((btn, idx) =>
+      btn.addEventListener("click", () => {
+        if (showingAnime && animeVideoEl && volume.video && Array.isArray(volume.video.chapters)) {
+          const ch = volume.video.chapters[idx];
+          if (ch) {
+            animeVideoEl.currentTime = Number(ch.start_sec) || 0;
+            animeVideoEl.play().catch(() => {});
+            document.getElementById("ab-anime-theatre")?.scrollIntoView({ behavior: "smooth", block: "center" });
+            playSfx("click");
+            return;
+          }
+        }
         const targetIdx = Number(btn.getAttribute("data-ab-jump-act-page")) || 1;
         activePageNum = Math.max(1, Math.min(volume.pages.length, targetIdx));
         playSfx("page");

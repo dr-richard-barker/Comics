@@ -1120,6 +1120,14 @@ def build(verify: bool) -> int:
         except Exception:
             acts_manifest = {}
 
+    videos_manifest_path = ROOT / "data" / "astro_botanica_videos_manifest.json"
+    videos_manifest = {}
+    if videos_manifest_path.exists():
+        try:
+            videos_manifest = json.loads(videos_manifest_path.read_text(encoding="utf-8"))
+        except Exception:
+            videos_manifest = {}
+
     live_meta_path = DATA_DIR / "osdr_live_metadata.json"
     live_studies = {}
     live_fetched_at = None
@@ -1135,6 +1143,7 @@ def build(verify: bool) -> int:
     raster_cover_count = 0
     raster_page_count = 0
     raster_act_count = 0
+    animated_episode_count = 0
     verified_api_count = 0
     gene_index: dict[str, list[dict]] = {}
 
@@ -1246,6 +1255,19 @@ def build(verify: bool) -> int:
         vol_data["raster_act_count"] = v_raster_acts
         raster_act_count += v_raster_acts
 
+        # Attach Animated Episode Video metadata if present (local file or external URL)
+        vid_info = videos_manifest.get(v_num_str)
+        if vid_info and vid_info.get("path"):
+            v_path = str(vid_info["path"])
+            is_remote = v_path.startswith("http://") or v_path.startswith("https://")
+            if is_remote or (ROOT / v_path).exists():
+                vol_data["video"] = vid_info
+                animated_episode_count += 1
+            else:
+                vol_data["video"] = None
+        else:
+            vol_data["video"] = None
+
         # Populate Cross-Volume Gene Index (clean biological symbols only)
         skip_syms = {"the", "the…", "squad", "root", "leaf", "plant", "nasa", "iss", "ksc", "uf", "ground", "flight", "wild", "control", "crew", "brandon…", "space"}
         for c in vol_data.get("molecular_cast") or []:
@@ -1284,6 +1306,7 @@ def build(verify: bool) -> int:
         "raster_page_count": raster_page_count,
         "total_acts_cataloged": len(compiled_volumes) * 3,
         "raster_act_count": raster_act_count,
+        "animated_episode_count": animated_episode_count,
         "osdr_verified_count": verified_api_count,
         "osdr_verified_at": live_fetched_at,
         "total_samples_verified": sum(v.get("sample_count", 0) for v in compiled_volumes),

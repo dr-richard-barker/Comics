@@ -9,6 +9,7 @@ window.ASTRO_BOTANICA_DATA = {
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
   "raster_act_count": 139,
+  "animated_episode_count": 1,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -4887,7 +4888,37 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": {
+        "title": "THE SILENT CANOPY, THE SCREAMING ROOT — Studio Ghibli–Style Animated Short (Pilot)",
+        "accession": "OSD-7",
+        "duration_sec": 187.7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Gemini 3.8 TTS + 2.5D Ghibli Science)",
+        "path": "assets/astro_botanica/videos/vol-01-osd-7.mp4",
+        "poster": "assets/astro_botanica/videos/vol-01-osd-7-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-01-osd-7.vtt",
+        "citation": "Paul AL, Zupanska AK, Schultz ER, Ferl RJ (2013) BMC Plant Biology 13:112 · DOI: 10.1186/1471-2229-13-112",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Awakening in Zero-G",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · The Molecular Siege",
+            "start_sec": 63.0
+          },
+          {
+            "act": 3,
+            "label": "Act III · Cryo-Stasis & 26-Gene Core",
+            "start_sec": 143.5
+          }
+        ]
+      }
     },
     {
       "volume": 2,
@@ -6493,7 +6524,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 3,
@@ -8031,7 +8063,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 4,
@@ -9390,7 +9423,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 5,
@@ -11149,7 +11183,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 6,
@@ -12798,7 +12833,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 7,
@@ -14377,7 +14413,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 8,
@@ -15789,7 +15826,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 9,
@@ -17039,7 +17077,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 10,
@@ -18465,7 +18504,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 11,
@@ -19509,7 +19549,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 12,
@@ -20583,7 +20624,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 13,
@@ -21630,7 +21672,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 14,
@@ -23315,7 +23358,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 15,
@@ -24941,7 +24985,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 16,
@@ -26389,7 +26434,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 17,
@@ -27838,7 +27884,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 18,
@@ -29468,7 +29515,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 19,
@@ -30841,7 +30889,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 20,
@@ -32201,7 +32250,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 21,
@@ -33766,7 +33816,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 22,
@@ -35205,7 +35256,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 23,
@@ -36688,7 +36740,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 24,
@@ -38104,7 +38157,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 25,
@@ -39925,7 +39979,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 26,
@@ -41759,7 +41814,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 27,
@@ -43593,7 +43649,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 28,
@@ -45327,7 +45384,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 29,
@@ -46263,7 +46321,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 30,
@@ -47186,7 +47245,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 31,
@@ -48107,7 +48167,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 32,
@@ -49031,7 +49092,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 33,
@@ -49957,7 +50019,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 34,
@@ -51652,7 +51715,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 35,
@@ -53317,7 +53381,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 36,
@@ -54976,7 +55041,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 37,
@@ -56615,7 +56681,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 38,
@@ -58343,7 +58410,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 39,
@@ -59984,7 +60052,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 40,
@@ -61627,7 +61696,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 41,
@@ -63239,7 +63309,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 42,
@@ -64819,7 +64890,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 43,
@@ -66235,7 +66307,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 44,
@@ -67664,7 +67737,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 45,
@@ -69082,7 +69156,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 46,
@@ -70814,7 +70889,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 3
+      "raster_act_count": 3,
+      "video": null
     },
     {
       "volume": 47,
@@ -72481,7 +72557,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 1
+      "raster_act_count": 1,
+      "video": null
     },
     {
       "volume": 48,
@@ -74103,7 +74180,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 49,
@@ -75764,7 +75842,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 50,
@@ -77240,7 +77319,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 51,
@@ -78705,7 +78785,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 52,
@@ -80173,7 +80254,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 53,
@@ -81943,7 +82025,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 54,
@@ -83629,7 +83712,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 55,
@@ -85282,7 +85366,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 56,
@@ -86953,7 +87038,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 57,
@@ -88686,7 +88772,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 58,
@@ -90367,7 +90454,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 59,
@@ -91978,7 +92066,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 60,
@@ -93594,7 +93683,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 61,
@@ -95204,7 +95294,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 62,
@@ -96801,7 +96892,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 63,
@@ -98446,7 +98538,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 64,
@@ -100121,7 +100214,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 65,
@@ -101757,7 +101851,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 66,
@@ -103414,7 +103509,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 67,
@@ -105100,7 +105196,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 68,
@@ -106763,7 +106860,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 69,
@@ -108520,7 +108618,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 70,
@@ -110229,7 +110328,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 71,
@@ -111871,7 +111971,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 72,
@@ -113547,7 +113648,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 73,
@@ -115208,7 +115310,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 74,
@@ -117038,7 +117141,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 75,
@@ -118756,7 +118860,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 76,
@@ -120432,7 +120537,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 77,
@@ -122069,7 +122175,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 78,
@@ -123682,7 +123789,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 79,
@@ -125327,7 +125435,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 80,
@@ -127001,7 +127110,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 81,
@@ -128633,7 +128743,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 82,
@@ -130299,7 +130410,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 83,
@@ -131945,7 +132057,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 84,
@@ -133578,7 +133691,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 85,
@@ -135209,7 +135323,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 86,
@@ -136856,7 +136971,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 87,
@@ -138474,7 +138590,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 88,
@@ -140140,7 +140257,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 89,
@@ -141842,7 +141960,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     },
     {
       "volume": 90,
@@ -143624,7 +143743,8 @@ window.ASTRO_BOTANICA_DATA = {
           }
         }
       ],
-      "raster_act_count": 0
+      "raster_act_count": 0,
+      "video": null
     }
   ]
 };
