@@ -1,0 +1,339 @@
+{
+  "volume": 13,
+  "slug": "vol-13-osd-120",
+  "accession": "OSD-120",
+  "world": "ISS",
+  "study_domain": "Microgravity & Gravitropism",
+  "title": "The Dispensable Alarm",
+  "subtitle": "NASA OSDR OSD-120 · Arabidopsis thaliana root tips · Microgravity & Gravitropism",
+  "citation": "Paul AL, Sng NJ, Zupanska AK, Krishnamurthy A, Schultz ER, Ferl RJ. Genetic dissection of the Arabidopsis",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-13-osd-120.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-13-osd-120-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-13-osd-120.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-13/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-120 · ISS · MICROGRAVITY & GRAVITROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 13 OF 90 · NASA OSDR OSD-120",
+        "main": "THE DISPENSABLE ALARM",
+        "sub": "Arabidopsis thaliana root tips · - 18 Phytagel Petri plates"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 13: The Dispensable Alarm. Inside - 18 Phytagel Petri plates, NASA Open Science study OSD-120 follows Arabidopsis thaliana root tips into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-120 · ISS · - 18 Phytagel Petri plates"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-13/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-120",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana root tips",
+        "hardware": "- 18 Phytagel Petri plates",
+        "domain": "Microgravity & Gravitropism",
+        "sample_count": 90,
+        "factors": [
+          "Ecotype",
+          "Spaceflight",
+          "Treatment"
+        ],
+        "assays": [
+          "transcription profiling · RNA",
+          "Image Analysis · Photography · CARA"
+        ],
+        "mission": "SpaceX-3"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · - 18 Phytagel Petri plates · n=90",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Experimentation on the International Space Station has reached the stage where repeated and nuanced transcriptome studies are beginning to illuminate the structural and metabolic differences between plants grown in space compared to plants on the Earth."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana root tips | Hardware: - 18 Phytagel Petri"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-13/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-120",
+        "domain": "Microgravity & Gravitropism",
+        "cast": [
+          {
+            "symbol": "Col-0",
+            "direction": "down",
+            "role": "Plant / Mutant Line",
+            "desc": "Mounts a massive 297-DEG response in dim ISS light-217 of which turn out"
+          },
+          {
+            "symbol": "WS",
+            "direction": "down",
+            "role": "Plant / Mutant Line",
+            "desc": "Naturally carries a PHYD deletion; adapts to Destiny's dim light with"
+          },
+          {
+            "symbol": "phyD",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Col-0 stripped of a single red/far-red shade-avoidance sensor"
+          },
+          {
+            "symbol": "ATARD3",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "The lone survivor-the single gene coordinately expressed across all 3"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-120)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Col-0, WS, phyD coordinate how Arabidopsis thaliana root tips adapts to microgravity & gravitropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Col-0, WS, phyD, ATARD3"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-13/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Microgravity & Gravitropism",
+        "nodes": [
+          {
+            "title": "Col-0 (DOWN)",
+            "sub": "Plant / Mutant Line",
+            "dir": "down"
+          },
+          {
+            "title": "WS (DOWN)",
+            "sub": "Plant / Mutant Line",
+            "dir": "down"
+          },
+          {
+            "title": "phyD (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "ATARD3 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · MICROGRAVITY & GRAVITROPISM · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Header Banner: OSD-120 // CARA (\"PETRI PLANTS\") — SPACEX CRS-3 (n = 36 RNA-SEQ / 90 TOTAL ROWS)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Microgravity & Gravitropism (OSD-120)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-13.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-120",
+        "title": "Genetic dissection of the Arabidopsis spaceflight transcriptome: Are",
+        "sample_count": 90,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header Banner",
+            "detail": "OSD-120 // CARA (\"PETRI PLANTS\") - SPACEX CRS-3 (n = 36 RNA-SEQ / 90 TOTAL",
+            "trend": "neutral"
+          },
+          {
+            "label": "Plates",
+            "detail": "18 flight + 18 ground (6/genotype: Col-0, WS, Col-0 phyD SALK027956C) on",
+            "trend": "neutral"
+          },
+          {
+            "label": "Orbital Deployment",
+            "detail": "Mounted on open Destiny US Lab wall (4-6 umol m^-2 s^-1 dim light measured",
+            "trend": "neutral"
+          },
+          {
+            "label": "Ground Control",
+            "detail": "KSC ISSES chamber, 24 h delayed replay (\"pseudonaut\" + Panasonic camera",
+            "trend": "neutral"
+          },
+          {
+            "label": "Fixation",
+            "detail": "KFT + RNAlater (12-18 h ambient) ->\\rightarrow-> MELFI -80°C",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-120 · 10.26030/0w7t-3128",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Plates: 18 flight + 18 ground (6/genotype: Col-0, WS, Col-0 phyD SALK027956C) on Phytagel, stored in double-layer Duvetyne Black-Out cloth at 4°C."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-120 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-13/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-120 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 13 · NASA OSDR OSD-120 (ISS)",
+        "main": "THE DISPENSABLE ALARM",
+        "citation": "Paul AL, Sng NJ, Zupanska AK, Krishnamurthy A, Schultz ER, Ferl RJ. Genetic dissection of the"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Orbital Deployment: Mounted on open Destiny US Lab wall (4 to 6 μmol m^-2 s^-1 dim light measured via iPad3 Light Meter HD); dark plates unwrapped 4 h then re-wrapped for 11 d (13 d in one OSDR protocol note)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 14 (OSD-121 — The Three Canisters and the)"
+    }
+  ]
+}

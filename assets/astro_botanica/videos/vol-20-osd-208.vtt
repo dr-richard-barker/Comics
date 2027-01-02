@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:06.590
+Volume 20: Two Millimeters of Destiny: Zone 1, Zone 2 & the Dual-Lens.
+
+2
+00:00:06.940 --> 00:00:13.600
+🔬 OSD-208 · ISS · Ground-Based Spaceflight Methodology &
+
+3
+00:00:13.900 --> 00:00:23.393
+Premise of the study: The root apex is an important region involved in environmental sensing, but comprises a very small part of the root.
+
+4
+00:00:23.743 --> 00:00:27.950
+🔬 Organism: Arabidopsis thaliana | Hardware: Ground-Based Spaceflight
+
+5
+00:00:28.250 --> 00:00:43.610
+Beneath the surface, the genome shifts into action. Molecular actors including 0.5 mm, 1.5 mm, ATH1 coordinate how Arabidopsis thaliana adapts to epigenetics & methylome.
+
+6
+00:00:44.610 --> 00:01:07.991
+Experimental Design: Arabidopsis thaliana (Col-0), 8 d vertical Phytagel (0.5 times MS, 0.5% sucrose, 19 °C, 80 to 100 µmol s^-2 m^-2 continuous light), n = 3 single-root replicates preserved in RNAlater (-20 °C).
+
+7
+00:01:08.991 --> 00:01:22.431
+Zones: Zone 1 (0.5 mm root cap + meristematic zone) vs. Zone 2 (1.5 mm transition, elongation, + growth-terminating zone).
+
+8
+00:01:23.431 --> 00:01:35.933
+Microarray: Ovation Pico WTA V2 → Affymetrix ATH1 (R/Limma RMA, FC at least 2, FDR < 0.01).
+
+9
+00:01:36.283 --> 00:01:38.481
+🔬 Next: Vol. 21 (OSD-210 — Seeds Under the Polar Sky)

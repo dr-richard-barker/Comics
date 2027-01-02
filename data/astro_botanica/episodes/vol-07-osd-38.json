@@ -1,0 +1,338 @@
+{
+  "volume": 7,
+  "slug": "vol-07-osd-38",
+  "accession": "OSD-38",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "The Uncoupled Proteome",
+  "subtitle": "NASA OSDR OSD-38 · Arabidopsis thaliana Col-0 · Light & Phototropism",
+  "citation": "Kruse CPS, Basu P, Luesse DR, Wyatt SE. Transcriptome and proteome responses in RNAlater preserved tissue",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-07-osd-38.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-07-osd-38-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-07-osd-38.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-07/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-38 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 07 OF 90 · NASA OSDR OSD-38",
+        "main": "THE UNCOUPLED PROTEOME",
+        "sub": "Arabidopsis thaliana Col-0 · BRIC Flight Canisters"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Vol. 6 flew four ecotypes for eight days. OSD-38 packs nearly nine hundred Col-0 seeds per plate for a seventy-six-hour sprint — and interrogates both RNA and protein."
+        }
+      ],
+      "subtitle_note": "OSD-38 · ISS · BRIC Flight Canisters"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-07/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-38",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana Col-0",
+        "hardware": "BRIC Flight Canisters",
+        "domain": "Light & Phototropism",
+        "sample_count": 36,
+        "factors": [
+          "Spaceflight",
+          "Sample Preservation Method"
+        ],
+        "assays": [
+          "protein expression profiling · mass",
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-5"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · BRIC Flight Canisters · n=36",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "On Earth plants are constantly exposed to a gravitational field of 1G. Gravity affects a plant in every step of its development."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Col-0 | Hardware: BRIC Flight Canisters"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-07/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-38",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Col-0",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "800-900 densely packed seedlings per dish-younger and denser than"
+          },
+          {
+            "symbol": "TIP3",
+            "direction": "up",
+            "role": "Master Regulator",
+            "desc": "Tonoplast aquaporin whose protein abundance surges in spaceflight even"
+          },
+          {
+            "symbol": "AT5G04120",
+            "direction": "neutral",
+            "role": "Master Regulator",
+            "desc": "Rare concordant anchors: glycolytic cofactor-dependent phosphoglycerate"
+          },
+          {
+            "symbol": "GRP7",
+            "direction": "dual",
+            "role": "Molecular Actor",
+            "desc": "Glycine-rich RNA-binding proteins differentially phosphorylated at"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-38)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "RNA-seq, iTRAQ proteomics, and phosphopeptides each tell a different truth. Microgravity doesn't just turn genes on — it rewires splicing, translation, and protein turnover."
+        }
+      ],
+      "subtitle_note": "Key Actors: Col-0, TIP3, AT5G04120, GRP7"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-07/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Col-0 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "TIP3 (UP)",
+            "sub": "Master Regulator",
+            "dir": "up"
+          },
+          {
+            "title": "AT5G04120 (KEY)",
+            "sub": "Master Regulator",
+            "dir": "neutral"
+          },
+          {
+            "title": "GRP7 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "dual"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Between BRIC-19 and BRIC-20, the core signature holds — even as post-transcriptional layers diverge."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-38)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-07.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-38",
+        "title": "Proteomics and Transcriptomics analysis of Arabidopsis Seedlings in",
+        "sample_count": 36,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header",
+            "detail": "OSD-38 MISSION DEBRIEF: MULTI-OMIC UNCOUPLING IN BRIC-20",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel A - Multi-Omic",
+            "detail": "968 DEGs (480 up, 488 down, L2FC >= ±1), 107 soluble proteins (21 up, 86",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel B",
+            "detail": "Only 17 loci overlapped between RNA and protein (p = 9.7e-4), and ~30%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel C - Alternative",
+            "detail": "GRP7 (-0.39) and GRP8 (-0.54) showed reduced S118 phosphorylation in",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel D - Plastids",
+            "detail": ">25% of upregulated transcripts were plastid-localized despite total",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-38 · 10.26030/p03c-xa96",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Panel A — Multi-Omic Scale (76 h, Col-0, SpaceX CRS-5): 968 DEGs (480 up, 488 down, L2FC >= ±1), 107 soluble proteins (21 up, 86 down), 103 membrane proteins (45 up, 58 down, L2FC."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-38 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-07/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-38 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 07 · NASA OSDR OSD-38 (ISS)",
+        "main": "THE UNCOUPLED PROTEOME",
+        "citation": "Kruse CPS, Basu P, Luesse DR, Wyatt SE. Transcriptome and proteome responses in RNAlater"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Panel B — Post-Transcriptional Uncoupling: Only 17 loci overlapped between RNA and protein (p = 9.7e-4), and ~30% inverted direction (e.g., TIP3;2 protein up despite >4-fold mRNA drop), while dPGM (AT5G04120) rose in both and AT1G19530 fell in both."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 08 (OSD-44 — The Ruptured Tip)"
+    }
+  ]
+}

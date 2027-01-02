@@ -1,0 +1,337 @@
+{
+  "volume": 20,
+  "slug": "vol-20-osd-208",
+  "accession": "OSD-208",
+  "world": "ISS",
+  "study_domain": "Epigenetics & Methylome",
+  "title": "Two Millimeters of Destiny: Zone 1, Zone 2 & the Dual-Lens",
+  "subtitle": "NASA OSDR OSD-208 · Arabidopsis thaliana · Epigenetics & Methylome",
+  "citation": "Krishnamurthy A, Ferl RJ, Paul AL. Comparing RNA-Seq and microarray gene expression data in two zones of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-20-osd-208.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-20-osd-208-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-20-osd-208.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-20/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-208 · ISS · EPIGENETICS & METHYLOME",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 20 OF 90 · NASA OSDR OSD-208",
+        "main": "TWO MILLIMETERS OF DESTINY: ZONE 1, ZONE 2 & THE DUAL-LENS",
+        "sub": "Arabidopsis thaliana · Ground-Based Spaceflight Methodology &"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 20: Two Millimeters of Destiny: Zone 1, Zone 2 & the Dual-Lens."
+        }
+      ],
+      "subtitle_note": "OSD-208 · ISS · Ground-Based Spaceflight Methodology &"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-20/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-208",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "Ground-Based Spaceflight Methodology &",
+        "domain": "Epigenetics & Methylome",
+        "sample_count": 6,
+        "factors": [
+          "Tissue"
+        ],
+        "assays": [
+          "transcription profiling · RNA",
+          "transcription profiling · DNA"
+        ],
+        "mission": "Molecular Biology of Growth and Cell"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Ground-Based Spaceflight Methodology &",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Premise of the study: The root apex is an important region involved in environmental sensing, but comprises a very small part of the root."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: Ground-Based Spaceflight"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-20/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-208",
+        "domain": "Epigenetics & Methylome",
+        "cast": [
+          {
+            "symbol": "0.5 mm",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "The \"diffuse brain-like organ\" Darwin described-packed with dividing"
+          },
+          {
+            "symbol": "1.5 mm",
+            "direction": "neutral",
+            "role": "Enzyme / Remodeler",
+            "desc": "Immediately behind Zone 1, where cells stretch, sprout root hairs, and"
+          },
+          {
+            "symbol": "ATH1",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "The veteran spaceflight workhorse (Vol. 1-Vol. 19). Though fluorescence"
+          },
+          {
+            "symbol": "NextSeq 500",
+            "direction": "dual",
+            "role": "Molecular Actor",
+            "desc": "The high-dynamic-range newcomer, reading 5 ng ultra-low-input cDNA to"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-208)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including 0.5 mm, 1.5 mm, ATH1 coordinate how Arabidopsis thaliana adapts to epigenetics & methylome."
+        }
+      ],
+      "subtitle_note": "Key Actors: 0.5 mm, 1.5 mm, ATH1, NextSeq 500"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-20/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "botanical_energy_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Epigenetics & Methylome",
+        "nodes": [
+          {
+            "title": "0.5 mm (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "1.5 mm (KEY)",
+            "sub": "Enzyme / Remodeler",
+            "dir": "neutral"
+          },
+          {
+            "title": "ATH1 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "NextSeq 500 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "dual"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · EPIGENETICS & METHYLOME · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Experimental Design: Arabidopsis thaliana (Col-0), 8 d vertical Phytagel (0.5 times MS, 0.5% sucrose, 19 °C, 80 to 100 µmol s^-2 m^-2 continuous light), n = 3 single-root replicates preserved in RNAlater (-20 °C)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Epigenetics & Methylome (OSD-208)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-20.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-208",
+        "title": "Comparing RNA-Seq and microarray gene expression data in two zones",
+        "sample_count": 6,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Experimental Design",
+            "detail": "Arabidopsis thaliana (Col-0), 8 d vertical Phytagel (0.5x MS, 0.5%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Zones",
+            "detail": "Zone 1 (0.5 mm root cap + meristematic zone) vs. Zone 2 (1.5 mm",
+            "trend": "neutral"
+          },
+          {
+            "label": "Microarray",
+            "detail": "Ovation Pico WTA V2 -> Affymetrix ATH1 (R/Limma RMA, FC >= 2, FDR < 0.01).",
+            "trend": "neutral"
+          },
+          {
+            "label": "RNA-Seq",
+            "detail": "SMART-Seq V4 + Nextera -> Illumina NextSeq 500 (2 x 150 bp, ~40 M",
+            "trend": "neutral"
+          },
+          {
+            "label": "Detection Totals",
+            "detail": "~22,700 expressed (ATH1) vs. ~33,500 expressed (RNA-Seq).",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-208 · 10.26030/560z-gz62",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Zones: Zone 1 (0.5 mm root cap + meristematic zone) vs. Zone 2 (1.5 mm transition, elongation, + growth-terminating zone)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-208 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-20/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-208 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 20 · NASA OSDR OSD-208 (ISS)",
+        "main": "TWO MILLIMETERS OF DESTINY: ZONE 1, ZONE 2 & THE DUAL-LENS",
+        "citation": "Krishnamurthy A, Ferl RJ, Paul AL. Comparing RNA-Seq and microarray gene expression data in"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Microarray: Ovation Pico WTA V2 → Affymetrix ATH1 (R/Limma RMA, FC at least 2, FDR < 0.01)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 21 (OSD-210 — Seeds Under the Polar Sky)"
+    }
+  ]
+}

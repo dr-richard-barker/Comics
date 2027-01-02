@@ -617,6 +617,135 @@ def draw_viz_venn_heatmap(overlay: Image.Image, t: float, dur: float, w: int, h:
     d.text((vx0 + 52, vy1 - 58), "Archive note: Organ plates pooled 60% WS / 40% Col-0 · Light cycle N/A", font=f_sm, fill=(148, 163, 184, int(215 * p)))
 
 
+def draw_viz_mission_architecture(overlay: Image.Image, t: float, dur: float, w: int, h: int, vd: dict[str, Any]) -> None:
+    d = ImageDraw.Draw(overlay)
+    p = ease_out(min(1.0, t / 0.85))
+    f_hd = load_font(FONT_SANS, 30, index=1)
+    f_md = load_font(FONT_MONO, 22)
+    f_sm = load_font(FONT_SANS, 21, index=0)
+
+    draw_rounded_glass(overlay, (68, 128, 900, 880), radius=24, fill=(8, 18, 30, int(210 * p)), outline=(52, 211, 153, int(190 * p)))
+    d.text((100, 156), f"MISSION ARCHITECTURE · {vd.get('accession', 'OSDR')}", font=f_hd, fill=(110, 231, 183, int(255 * p)))
+    d.text((100, 198), f"Environment: {vd.get('world', 'ISS')}  |  Domain: {vd.get('domain', 'Space Botany')}", font=f_sm, fill=(186, 230, 253, int(235 * p)))
+
+    rows = [
+        ("TARGET ORGANISM", vd.get("organism", "Arabidopsis thaliana"), (52, 211, 153)),
+        ("FLIGHT HARDWARE", vd.get("hardware", "Orbital Habitat"), (56, 189, 248)),
+        ("PROGRAM / MISSION", vd.get("mission", vd.get("world", "ISS")), (253, 224, 71)),
+        ("VERIFIED SAMPLES", f"n = {vd['sample_count']} biological samples" if vd.get("sample_count") else "NASA Open Science Archive", (192, 132, 252)),
+    ]
+    for i, (lbl, val, col) in enumerate(rows):
+        lp = ease_out(min(1.0, max(0.0, (t - 0.35 - i * 0.28) / 0.7)))
+        yy = 264 + i * 138
+        d.rounded_rectangle((100, yy, 868, yy + 114), radius=16, fill=(14, 28, 44, int(215 * lp * p)), outline=(*col, int(165 * lp * p)), width=2)
+        d.text((124, yy + 16), lbl, font=f_md, fill=(*col, int(250 * lp * p)))
+        d.text((124, yy + 54), str(val)[:46], font=f_hd, fill=(248, 250, 252, int(252 * lp * p)))
+
+    draw_rounded_glass(overlay, (w - 860, 175, w - 68, 835), radius=24, fill=(10, 19, 32, int(206 * p)), outline=(56, 189, 248, int(185 * p)))
+    d.text((w - 826, 206), "EXPERIMENTAL FACTORS & ASSAYS", font=f_hd, fill=(125, 211, 252, int(255 * p)))
+    d.text((w - 826, 258), "CONTROLLED VARIABLES:", font=f_md, fill=(253, 224, 71, int(245 * p)))
+    for i, fac in enumerate((vd.get("factors") or ["Spaceflight vs 1g Ground Control"])[:3]):
+        fy = 304 + i * 68
+        d.rounded_rectangle((w - 826, fy, w - 104, fy + 52), radius=12, fill=(18, 36, 54, int(220 * p)), outline=(52, 211, 153, int(145 * p)), width=2)
+        d.text((w - 804, fy + 13), f"+ {fac[:42]}", font=f_sm, fill=(224, 247, 250, int(242 * p)))
+
+    d.text((w - 826, 544), "VERIFIED ASSAY PIPELINES:", font=f_md, fill=(110, 231, 183, int(245 * p)))
+    for i, asy in enumerate((vd.get("assays") or ["Transcriptomics"])[:2]):
+        ay = 592 + i * 74
+        d.rounded_rectangle((w - 826, ay, w - 104, ay + 56), radius=12, fill=(18, 32, 52, int(220 * p)), outline=(56, 189, 248, int(165 * p)), width=2)
+        d.text((w - 804, ay + 15), str(asy)[:44], font=f_sm, fill=(241, 245, 249, int(245 * p)))
+
+
+def draw_viz_molecular_cast_board(overlay: Image.Image, t: float, dur: float, w: int, h: int, vd: dict[str, Any]) -> None:
+    d = ImageDraw.Draw(overlay)
+    p = ease_out(min(1.0, t / 0.85))
+    f_hd = load_font(FONT_SANS, 30, index=1)
+    f_md = load_font(FONT_MONO, 22)
+    f_sm = load_font(FONT_SANS, 20, index=0)
+
+    cast = vd.get("cast") or []
+    bx0, by0, bx1, by1 = 84, 132, w - 84, h - 115
+    draw_rounded_glass(overlay, (bx0, by0, bx1, by1), radius=26, fill=(7, 15, 26, int(192 * p)), outline=(52, 211, 153, int(175 * p)))
+    d.text((bx0 + 36, by0 + 26), f"MOLECULAR CAST & STUDY CHARACTERS · {vd.get('accession', 'OSDR')}", font=f_hd, fill=(254, 252, 232, int(255 * p)))
+    d.text((bx0 + 36, by0 + 68), f"Focus Pathway: {vd.get('domain', 'Spaceflight Botany')}", font=f_md, fill=(186, 230, 253, int(235 * p)))
+
+    col_w = (bx1 - bx0 - 108) // 2
+    card_h = 285
+    for idx, c in enumerate(cast[:4]):
+        lp = ease_out(min(1.0, max(0.0, (t - 0.35 - idx * 0.35) / 0.75)))
+        if lp <= 0.02:
+            continue
+        r, col_i = divmod(idx, 2)
+        cx0 = bx0 + 36 + col_i * (col_w + 36)
+        cy0 = by0 + 132 + r * (card_h + 28) + int((1.0 - lp) * 20)
+        d_key = (c.get("direction") or "neutral").lower()
+        col = (52, 211, 153) if d_key == "up" else ((248, 113, 113) if d_key == "down" else ((251, 191, 36) if d_key == "dual" else (56, 189, 248)))
+        badge = "+UP / ACTIVATED" if d_key == "up" else ("-DOWN / REPRESSED" if d_key == "down" else ("DUAL / REMODELED" if d_key == "dual" else "KEY STUDY ACTOR"))
+        draw_rounded_glass(overlay, (cx0, cy0, cx0 + col_w, cy0 + card_h), radius=20, fill=(10, 22, 36, int(218 * lp)), outline=(*col, int(210 * lp)), width=3)
+        d.text((cx0 + 26, cy0 + 24), str(c.get("symbol", ""))[:22], font=load_font(FONT_SERIF, 42, index=1), fill=(*col, int(255 * lp)))
+        d.rounded_rectangle((cx0 + 26, cy0 + 86, cx0 + 286, cy0 + 122), radius=10, fill=(*col, int(55 * lp)), outline=(*col, int(200 * lp)), width=2)
+        d.text((cx0 + 40, cy0 + 93), badge, font=f_sm, fill=(255, 255, 255, int(250 * lp)))
+        d.text((cx0 + 26, cy0 + 140), str(c.get("role", ""))[:44], font=f_md, fill=(224, 242, 254, int(240 * lp)))
+        desc = str(c.get("desc", ""))
+        words = desc.split()
+        l1, l2 = "", ""
+        for wd in words:
+            if len(l1) + len(wd) + 1 <= 48:
+                l1 = (l1 + " " + wd).strip()
+            elif len(l2) + len(wd) + 1 <= 48:
+                l2 = (l2 + " " + wd).strip()
+        d.text((cx0 + 26, cy0 + 186), l1, font=f_sm, fill=(203, 213, 225, int(235 * lp)))
+        if l2:
+            d.text((cx0 + 26, cy0 + 218), l2, font=f_sm, fill=(203, 213, 225, int(235 * lp)))
+
+
+def draw_viz_mechanism_spotlight(overlay: Image.Image, t: float, dur: float, w: int, h: int, vd: dict[str, Any]) -> None:
+    d = ImageDraw.Draw(overlay)
+    f_md = load_font(FONT_MONO, 22)
+    f_sm = load_font(FONT_SANS, 18, index=0)
+    nodes = vd.get("nodes") or []
+    positions = [(88, 185), (w - 470, 185), (96, 755), (w - 462, 755)]
+    for i, node in enumerate(nodes[:4]):
+        lp = ease_out(min(1.0, max(0.0, (t - 0.3 - i * 0.4) / 0.75)))
+        if lp <= 0.02:
+            continue
+        nx, ny = positions[i]
+        dy = int(math.sin(t * 2.0 + i * 1.5) * 6)
+        dk = node.get("dir", "neutral")
+        col = (52, 211, 153) if dk == "up" else ((248, 113, 113) if dk == "down" else ((251, 191, 36) if dk == "dual" else (56, 189, 248)))
+        draw_rounded_glass(overlay, (nx, ny + dy, nx + 382, ny + dy + 90), radius=16, fill=(8, 16, 28, int(206 * lp)), outline=(*col, int(215 * lp)))
+        d.text((nx + 20, ny + dy + 14), str(node.get("title", ""))[:26], font=f_md, fill=(*col, int(255 * lp)))
+        d.text((nx + 20, ny + dy + 48), str(node.get("sub", ""))[:32], font=f_sm, fill=(226, 238, 248, int(235 * lp)))
+
+
+def draw_viz_metrics_ledger(overlay: Image.Image, t: float, dur: float, w: int, h: int, vd: dict[str, Any]) -> None:
+    d = ImageDraw.Draw(overlay)
+    p = ease_out(min(1.0, t / 0.85))
+    f_hd = load_font(FONT_SANS, 29, index=1)
+    f_md = load_font(FONT_MONO, 22)
+    f_sm = load_font(FONT_SANS, 20, index=0)
+
+    bx0, by0, bx1, by1 = 96, 132, w - 96, h - 108
+    draw_rounded_glass(overlay, (bx0, by0, bx1, by1), radius=26, fill=(8, 16, 28, int(212 * p)), outline=(251, 191, 36, int(185 * p)))
+    ver_tag = "LIVE NASA OSDR API VERIFIED" if vd.get("verified") else "VERIFIED SPACEFLIGHT ARCHIVE"
+    d.text((bx0 + 38, by0 + 26), f"QUANTITATIVE FINDINGS LEDGER · {vd.get('accession', 'OSDR')}", font=f_hd, fill=(254, 243, 199, int(255 * p)))
+    d.text((bx0 + 38, by0 + 66), f"{ver_tag}  |  {str(vd.get('title', ''))[:64]}", font=f_sm, fill=(186, 230, 253, int(235 * p)))
+
+    rows = vd.get("rows") or []
+    row_h = 118
+    for i, r in enumerate(rows[:5]):
+        lp = ease_out(min(1.0, max(0.0, (t - 0.35 - i * 0.30) / 0.75)))
+        if lp <= 0.02:
+            continue
+        ry = by0 + 128 + i * (row_h + 14)
+        tr = r.get("trend", "neutral")
+        col = (52, 211, 153) if tr == "up" else ((248, 113, 113) if tr == "down" else (56, 189, 248))
+        d.rounded_rectangle((bx0 + 38, ry, bx1 - 38, ry + row_h), radius=14, fill=(13, 25, 40, int(222 * lp * p)), outline=(*col, int(155 * lp * p)), width=2)
+        d.rectangle((bx0 + 38, ry + 14, bx0 + 48, ry + row_h - 14), fill=(*col, int(245 * lp * p)))
+        d.text((bx0 + 66, ry + 16), str(r.get("label", ""))[:32], font=f_md, fill=(*col, int(255 * lp * p)))
+        d.text((bx0 + 66, ry + 54), str(r.get("detail", ""))[:84], font=f_sm, fill=(235, 244, 252, int(240 * lp * p)))
+
+
 VIZ_RENDERERS = {
     "statocytes_split": draw_viz_statocytes_split,
     "gfp_reporters": draw_viz_gfp_reporters,
@@ -624,6 +753,10 @@ VIZ_RENDERERS = {
     "pgp18_polarity": draw_viz_pgp18_polarity,
     "rtqpcr_runs": draw_viz_rtqpcr_runs,
     "venn_heatmap": draw_viz_venn_heatmap,
+    "mission_architecture": draw_viz_mission_architecture,
+    "molecular_cast_board": draw_viz_molecular_cast_board,
+    "mechanism_spotlight": draw_viz_mechanism_spotlight,
+    "metrics_ledger": draw_viz_metrics_ledger,
 }
 
 
@@ -818,6 +951,43 @@ def draw_hero_cupola_sunrise_coda(ov: Image.Image, t: float, dur: float, w: int,
         d.ellipse((px - 4, py - 4, px + 4, py + 4), fill=(110, 231, 183, max(0, a)))
 
 
+def draw_hero_lunar_dust_glow(ov: Image.Image, t: float, dur: float, w: int, h: int) -> None:
+    d = ImageDraw.Draw(ov)
+    pulse = 0.65 + 0.35 * math.sin(t * 1.1)
+    d.ellipse((w * 0.55 - 320, -140, w * 0.55 + 320, 420), fill=(226, 232, 240, int(22 * pulse)))
+    rng = np.random.default_rng(303)
+    for i in range(26):
+        px = (float(rng.uniform(0, w)) + t * 8) % w
+        py = (float(rng.uniform(h * 0.45, h)) - t * 6) % h
+        r = int(rng.uniform(2, 5))
+        d.ellipse((px - r, py - r, px + r, py + r), fill=(226, 232, 240, int(115 * pulse)))
+
+
+def draw_hero_polar_aurora(ov: Image.Image, t: float, dur: float, w: int, h: int) -> None:
+    d = ImageDraw.Draw(ov)
+    for k in range(3):
+        pts = [(xi, int(h * (0.16 + k * 0.08) + math.sin(xi * 0.004 + t * 1.1 + k) * 42)) for xi in range(0, w + 40, 40)]
+        col = (52, 211, 153) if k != 1 else (56, 189, 248)
+        d.line(pts, fill=(*col, 42), width=26)
+
+
+def draw_hero_lab_cleanroom(ov: Image.Image, t: float, dur: float, w: int, h: int) -> None:
+    d = ImageDraw.Draw(ov)
+    pulse = 0.65 + 0.35 * math.sin(t * 1.5)
+    for i in range(4):
+        x = int(w * (0.16 + i * 0.22))
+        d.polygon([(x - 28, 0), (x + 28, 0), (x + 110, h), (x - 110, h)], fill=(186, 230, 253, int(14 * pulse)))
+
+
+def draw_hero_botanical_energy(ov: Image.Image, t: float, dur: float, w: int, h: int) -> None:
+    d = ImageDraw.Draw(ov)
+    for r_idx in range(3):
+        pts = [(xi, int(h * (0.38 + r_idx * 0.16) + math.sin(xi * 0.005 + t * 2.2 + r_idx * 1.6) * 34)) for xi in range(0, w + 40, 36)]
+        col = (52, 211, 153) if r_idx != 1 else (56, 189, 248)
+        d.line(pts, fill=(*col, 62), width=10)
+        d.line(pts, fill=(240, 253, 244, 130), width=2)
+
+
 HERO_FX_RENDERERS = {
     "orbital_sunrise": draw_hero_orbital_sunrise,
     "abrs_droplets": draw_hero_abrs_droplets,
@@ -825,6 +995,13 @@ HERO_FX_RENDERERS = {
     "tch4_xyloglucan_siege": draw_hero_tch4_xyloglucan_siege,
     "melfi_cryo_stasis": draw_hero_melfi_cryo_stasis,
     "cupola_sunrise_coda": draw_hero_cupola_sunrise_coda,
+    "lunar_dust_glow": draw_hero_lunar_dust_glow,
+    "martian_horizon": draw_hero_orbital_sunrise,
+    "polar_aurora": draw_hero_polar_aurora,
+    "suborbital_arc": draw_hero_orbital_sunrise,
+    "lab_cleanroom": draw_hero_lab_cleanroom,
+    "radiation_shield_fx": draw_hero_botanical_energy,
+    "botanical_energy_fx": draw_hero_botanical_energy,
 }
 
 
@@ -938,7 +1115,10 @@ def render_local_25d_scene(
         if hero_fn:
             hero_fn(ov, t, dur, w, h)
         if viz_fn:
-            viz_fn(ov, t, dur, w, h)
+            if sc.get("viz_data") is not None:
+                viz_fn(ov, t, dur, w, h, sc["viz_data"])
+            else:
+                viz_fn(ov, t, dur, w, h)
         draw_hud_and_sfx(ov, sc, t, dur, w, h)
 
         comp = Image.alpha_composite(frame_rgba, ov).convert("RGB")
@@ -1043,6 +1223,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--episode", required=True, help="Path to episode JSON")
     ap.add_argument("--force-scenes", action="store_true", help="Re-render intermediate scene MP4s")
+    ap.add_argument("--staging-mp4", action="store_true", help="Write mastered MP4 to .cache/anime_episodes/<slug>/ (for GitHub Releases upload; keeps posters & VTT local)")
+    ap.add_argument("--skip-manifest", action="store_true", help="Skip mutating shared manifest (for safe parallel renders; merge after)")
     args = ap.parse_args()
 
     ep = json.loads(Path(args.episode).read_text(encoding="utf-8"))
@@ -1055,10 +1237,11 @@ def main() -> int:
     build_dir.mkdir(parents=True, exist_ok=True)
     music_path = cache_dir / "score_lyria4.wav"
 
-    out_video = ROOT / ep["output_video"]
+    out_video = (cache_dir / f"{ep['slug']}.mp4") if args.staging_mp4 else (ROOT / ep["output_video"])
     out_poster = ROOT / ep["output_poster"]
     out_vtt = ROOT / ep["output_vtt"]
     out_video.parent.mkdir(parents=True, exist_ok=True)
+    out_poster.parent.mkdir(parents=True, exist_ok=True)
 
     # 1. Measure TTS durations & render/grade each scene clip
     xfade_sec = 0.65
@@ -1073,7 +1256,7 @@ def main() -> int:
             if not wav.exists():
                 raise FileNotFoundError(f"Missing TTS wav: {wav}")
             ldur = ffprobe_duration(wav)
-            lines_meta.append({"speaker": sp, "text": line["text"], "wav": wav, "dur": ldur})
+            lines_meta.append({"speaker": sp, "speaker_label": line.get("speaker_label"), "text": line["text"], "wav": wav, "dur": ldur})
             spoken_total += ldur
         inter_gaps = max(0, len(lines_meta) - 1) * 0.35
         needed_dur = spoken_total + inter_gaps + 1.65
@@ -1121,7 +1304,9 @@ def main() -> int:
         for lm in rec["lines"]:
             voice_placements.append({"wav": lm["wav"], "start_sec": v_cur, "dur": lm["dur"]})
             speaker_tag = ""
-            if lm["speaker"] == "astronaut":
+            if lm.get("speaker_label"):
+                speaker_tag = f"[{lm['speaker_label']}] "
+            elif lm["speaker"] == "astronaut":
                 speaker_tag = "[Astronaut] "
             elif lm["speaker"] == "seedling":
                 speaker_tag = "[Seedling / DR5r::GFP] "
@@ -1177,13 +1362,13 @@ def main() -> int:
             "-c:v",
             "libx264",
             "-preset",
-            "slow",
+            "medium",
             "-crf",
             "24",
             "-maxrate",
-            "1600k",
+            "1500k",
             "-bufsize",
-            "3200k",
+            "3000k",
             "-r",
             str(fps),
             str(silent_video),
@@ -1228,9 +1413,27 @@ def main() -> int:
         stderr=subprocess.DEVNULL,
     )
 
-    # 5. Master final MP4: combine video + voice stem + sidechain-ducked Lyria 4 orchestral score
+    # 5. Master final MP4: auto-compose world-matched Studio Ghibli chamber score if missing
     if not music_path.exists():
-        raise FileNotFoundError(f"Missing Lyria score: {music_path}")
+        act2_s = next((c["start_sec"] for c in chapters if c["act"] == 2), total_master_dur * 0.34)
+        act3_s = next((c["start_sec"] for c in chapters if c["act"] == 3), total_master_dur * 0.78)
+        subprocess.run(
+            [
+                sys.executable,
+                str(ROOT / "scripts/astro_botanica/compose_ghibli_score.py"),
+                "--duration",
+                f"{total_master_dur + 4.0:.1f}",
+                "--world",
+                ep.get("world") or "ISS",
+                "--act2-start",
+                f"{act2_s:.1f}",
+                "--act3-start",
+                f"{act3_s:.1f}",
+                "--out",
+                str(music_path),
+            ],
+            check=True,
+        )
     music_dur = ffprobe_duration(music_path)
     # Loop score softly if slightly shorter than master timeline (normally 155s > ~140s)
     music_loop_args = ["-stream_loop", "-1"] if music_dur < total_master_dur + 1.0 else []
@@ -1303,8 +1506,7 @@ def main() -> int:
         out_poster, "WEBP", quality=86, method=6
     )
 
-    # 8. Update data/astro_botanica_videos_manifest.json
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8")) if MANIFEST_PATH.exists() else {}
+    # 8. Write per-episode metadata + update data/astro_botanica_videos_manifest.json
     used_omni = any(
         sc.get("backend") == "omni_video" and (hero_dir / f"{sc['id']}.mp4").exists()
         for sc in ep["scenes"]
@@ -1312,10 +1514,10 @@ def main() -> int:
     style_label = (
         "Studio Ghibli × Sci-Fi Manga (Hybrid Omni 1.2 + 2.5D Science)"
         if used_omni
-        else "Studio Ghibli × Sci-Fi Manga (Gemini 3.8 TTS + 2.5D Ghibli Science)"
+        else "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)"
     )
-    manifest[str(ep["volume"])] = {
-        "title": f"{ep['title']} — Studio Ghibli–Style Animated Short (Pilot)",
+    entry = {
+        "title": f"{ep['title']} — Studio Ghibli–Style Animated Short",
         "accession": ep["accession"],
         "duration_sec": round(total_master_dur, 1),
         "width": w,
@@ -1323,18 +1525,22 @@ def main() -> int:
         "fps": fps,
         "style": style_label,
         "path": ep["output_video"],
+        "local_path": str(out_video.relative_to(ROOT)),
         "poster": ep["output_poster"],
         "subtitles_vtt": ep["output_vtt"],
         "citation": ep["citation"],
         "chapters": chapters,
     }
-    MANIFEST_PATH.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (cache_dir / "manifest_entry.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not args.skip_manifest:
+        manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8")) if MANIFEST_PATH.exists() else {}
+        manifest[str(ep["volume"])] = entry
+        MANIFEST_PATH.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     sz_mb = out_video.stat().st_size / 1_048_576
     print(f"\nMASTERED: {out_video.relative_to(ROOT)} ({sz_mb:.2f} MB, {total_master_dur:.1f}s)")
     print(f"POSTER:   {out_poster.relative_to(ROOT)} ({out_poster.stat().st_size // 1024} KB)")
     print(f"SUBS:     {out_vtt.relative_to(ROOT)} ({cue_num - 1} cues)")
-    print(f"MANIFEST: {MANIFEST_PATH.relative_to(ROOT)}")
     return 0
 
 

@@ -1,0 +1,326 @@
+{
+  "volume": 16,
+  "slug": "vol-16-osd-136",
+  "accession": "OSD-136",
+  "world": "Ground Analog",
+  "study_domain": "Atmosphere & Hypobaria",
+  "title": "Five Days Old in Thin Air",
+  "subtitle": "NASA OSDR OSD-136 · Arabidopsis thaliana Wassilewskija · Atmosphere & Hypobaria",
+  "citation": "Zhou M, Callaham JB, Reyes M, Stasiak M, Riva A, Zupanska AK, Dixon MA, Paul AL, Ferl RJ. Dissecting Low",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-16-osd-136.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-16-osd-136-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-16-osd-136.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-16/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "lab_cleanroom",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-136 · GROUND ANALOG · ATMOSPHERE & HYPOBARIA",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 16 OF 90 · NASA OSDR OSD-136",
+        "main": "FIVE DAYS OLD IN THIN AIR",
+        "sub": "Arabidopsis thaliana Wassilewskija · Low-Pressure Chambers (LPGC)"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 16: Five Days Old in Thin Air. Inside Low-Pressure Chambers (LPGC), NASA Open Science study OSD-136 follows Arabidopsis thaliana Wassilewskija into Ground Analog, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-136 · Ground Analog · Low-Pressure Chambers (LPGC)"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-16/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-136",
+        "world": "Ground Analog",
+        "organism": "Arabidopsis thaliana Wassilewskija",
+        "hardware": "Low-Pressure Chambers (LPGC)",
+        "domain": "Atmosphere & Hypobaria",
+        "sample_count": 9,
+        "factors": [
+          "Atmospheric Pressure"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "Hypobaric Plant Biology - Molecular"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Low-Pressure Chambers (LPGC) · n=9",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Controlled hypobaria presents biology with an environment that is never encountered in terrestrial ecology, yet the apparent components of hypobaria are stresses typical of terrestrial ecosystems."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Wassilewskija | Hardware: Low-Pressure"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-16/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-136",
+        "domain": "Atmosphere & Hypobaria",
+        "cast": [
+          {
+            "symbol": "WS",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Five-day-old Arabidopsis WS primary root-half the age of Vol. 15's WS-10"
+          },
+          {
+            "symbol": "AT3G48740",
+            "direction": "down",
+            "role": "Molecular Actor",
+            "desc": "A bidirectional sugar transporter-and the sole gene repressed in both 5"
+          },
+          {
+            "symbol": "AT1G34245",
+            "direction": "up",
+            "role": "Master Regulator",
+            "desc": "Epidermal Patterning Factor 2-a water-use-efficiency and"
+          },
+          {
+            "symbol": "AT3G22120",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Cell wall-plasma membrane linker protein-protecting water content in 5 d"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-136)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including WS, AT3G48740, AT1G34245 coordinate how Arabidopsis thaliana Wassilewskija adapts to atmosphere & hypobaria."
+        }
+      ],
+      "subtitle_note": "Key Actors: WS, AT3G48740, AT1G34245, AT3G22120"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-16/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "botanical_energy_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Atmosphere & Hypobaria",
+        "nodes": [
+          {
+            "title": "WS (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "AT3G48740 (DOWN)",
+            "sub": "Molecular Actor",
+            "dir": "down"
+          },
+          {
+            "title": "AT1G34245 (UP)",
+            "sub": "Master Regulator",
+            "dir": "up"
+          },
+          {
+            "title": "AT3G22120 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · ATMOSPHERE & HYPOBARIA · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Design: 5-day-old Arabidopsis WS (Ws-0) Plant Roots | 24 h in LPGC (22 to 24°C, carbon dioxide = 0.05 kPa, RH at least 95%, 24 h light) | Affymetrix ATH1 121501 (|FC| at least 2, P < 0.01)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Atmosphere & Hypobaria (OSD-136)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-16.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-136",
+        "title": "Dissecting Low Atmospheric Pressure Stress: Transcriptome Responses",
+        "sample_count": 9,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Design",
+            "detail": "5-day-old Arabidopsis WS (Ws-0) Plant Roots | 24 h in LPGC (22-24°C, CO₂ =",
+            "trend": "neutral"
+          },
+          {
+            "label": "Total 50 kPa-Associated",
+            "detail": "103 in 5 d roots vs. 129 in 10 d roots.",
+            "trend": "neutral"
+          },
+          {
+            "label": "> 1.8-Fold 50 kPa vs. 50",
+            "detail": "23 unique to 5 d roots (enriched for lipid, sugar, water metabolism, e.g.",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-136 · 10.26030/byyr-sh46",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Total 50 kPa-Associated Root DEGs (221 union): 103 in 5 d roots vs. 129 in 10 d roots."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-136 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-16/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-136 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 16 · NASA OSDR OSD-136 (Ground Analog)",
+        "main": "FIVE DAYS OLD IN THIN AIR",
+        "citation": "Zhou M, Callaham JB, Reyes M, Stasiak M, Riva A, Zupanska AK, Dixon MA, Paul AL, Ferl RJ."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "> 1.8-Fold 50 kPa vs. 50 kPa/NormOx Divergence (37 genes): 23 unique to 5 d roots (enriched for lipid, sugar, water metabolism, e.g., EPF2, CWLP), 5 unique to 10 d roots, 9 shared (hypoxia/wound)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 17 (OSD-144 — The Accelerated Clock)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:19.603
+Volume 33: A Red Light for Mars. Inside EMCS Centrifuge (ISS), NASA Open Science study OSD-314 follows Arabidopsis thaliana Columbia into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:20.003 --> 00:00:30.094
+The response of plants to the spaceflight environment and microgravity is still not well understood, although there has been an increased emphasis on this topic.
+
+3
+00:00:30.444 --> 00:00:34.053
+🔬 Organism: Arabidopsis thaliana Columbia | Hardware: EMCS Centrifuge (ISS)
+
+4
+00:00:34.353 --> 00:00:48.945
+Beneath the surface, the genome shifts into action. Molecular actors including Alicia, Aránzazu, Dr. P. coordinate how Arabidopsis thaliana Columbia adapts to lunar & martian regolith.
+
+5
+00:00:49.945 --> 00:01:09.444
+Flights & Timeline: Seedling Growth 2 (SpaceX CRS-4/CRS-5, Sept 2014 to Feb 2015) & Seedling Growth 3 (SpaceX CRS-11, June 2017); one-G GRR at N-USOC (Trondheim).
+
+6
+00:01:10.444 --> 00:01:14.497
+Centrifuge & Atmosphere: EMCS (microgravity vs.
+
+7
+00:01:14.847 --> 00:01:24.494
+🔬 NASA OSDR OSD-314 · Verified Open Science Record
+
+8
+00:01:24.794 --> 00:02:00.926
+Preservation & Sequencing: MELFI −80°C for RNA-seq (17 HiSeq2500 libraries, 50 bp stranded, 27.5 ± 1M reads/sample; DESeq2, q < 0.05, Log2FC ± 1.5); FixBox aldehyde fixation for confocal (anti-fibrillarin ab4566, SCRI 2200) and JEOL 1230 TEM.

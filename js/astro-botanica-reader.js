@@ -23,6 +23,9 @@
   let filterFamily = "all";
   let filterArc = "all";
   let filterIllustratedOnly = false;
+  let filterAnimatedOnly = false;
+  let autoPlayNextAnime = true;
+  let useYoutubeEmbed = true;
   let searchQuery = "";
   let activeGeneFocus = null; // symbol string for inline cross-mission gene drawer
 
@@ -314,6 +317,7 @@
         if (filterArc === "51-68" && (v.volume < 51 || v.volume > 68)) return false;
         if (filterArc === "69-90" && (v.volume < 69 || v.volume > 90)) return false;
       }
+      if (filterAnimatedOnly && !(v.video && v.video.path)) return false;
       if (searchQuery) {
         const q = searchQuery.toLowerCase();
         const castText = (v.molecular_cast || []).map((c) => `${c.symbol} ${c.name} ${c.role}`).join(" ");
@@ -534,6 +538,7 @@
           <button class="ab-pill ${filterArc === "36-50" ? "active" : ""}" data-ab-arc="36-50">Arc III: Multi-Omics (36–50)</button>
           <button class="ab-pill ${filterArc === "51-68" ? "active" : ""}" data-ab-arc="51-68">Arc IV: Frontier &amp; Climax (51–68)</button>
           <button class="ab-pill ${filterArc === "69-90" ? "active" : ""}" data-ab-arc="69-90">🌟 Special Chronicles (69–90)</button>
+          <button class="ab-pill ab-pill-anime ${filterAnimatedOnly ? "active" : ""}" id="ab-animated-toggle" type="button">🎬 Animated Episodes (${AB_DATA.animated_episode_count || 0}/90)</button>
         </div>
       </div>
 
@@ -582,11 +587,18 @@
       render();
     });
 
+    root.querySelector("#ab-animated-toggle")?.addEventListener("click", () => {
+      filterAnimatedOnly = !filterAnimatedOnly;
+      playSfx("click");
+      render();
+    });
+
     root.querySelector("#ab-reset-filters-btn")?.addEventListener("click", () => {
       filterWorld = "all";
       filterFamily = "all";
       filterArc = "all";
       filterIllustratedOnly = false;
+      filterAnimatedOnly = false;
       searchQuery = "";
       playSfx("click");
       render();
@@ -1038,6 +1050,11 @@
     const vid = volume.video;
     if (!vid || !vid.path) return "";
     const chapters = vid.chapters || [];
+    const hasYt = Boolean(vid.youtube_id);
+    const showingYt = hasYt && useYoutubeEmbed;
+    const nextVolObj = (AB_DATA.volumes || []).find((v) => v.volume === volume.volume + 1);
+    const nextHasVideo = Boolean(nextVolObj && nextVolObj.video && nextVolObj.video.path);
+
     const chapBtns = chapters
       .map(
         (ch, idx) => `
@@ -1049,25 +1066,53 @@
       )
       .join("");
 
+    const ytEmbedUrl = hasYt
+      ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid.youtube_id)}?rel=0&modestbranding=1`
+      : "";
+
     return `
       <section class="ab-anime-theatre" id="ab-anime-theatre" aria-label="Studio Ghibli Style Animated Episode Player">
         <div class="ab-cinema-head">
           <div class="ab-cinema-title-wrap">
-            <span class="ab-cinema-pill">🎬 STUDIO GHIBLI × SCI-FI PILOT</span>
+            <span class="ab-cinema-pill">🎬 EPISODE ${String(volume.volume).padStart(2, "0")} · STUDIO GHIBLI × SCI-FI SERIES</span>
             <h3>${esc(vid.title || volume.title)}</h3>
             <p class="ab-cinema-sub">${esc(vid.style || "Animated Space Botany Short")} · ${formatDurationMMSS(vid.duration_sec)} · ${vid.width || 1920}×${vid.height || 1080} HD</p>
           </div>
           <div class="ab-cinema-head-actions">
+            ${
+              hasYt
+                ? `<button type="button" class="ab-tool-btn ${showingYt ? "active" : ""}" id="btn-ab-toggle-yt">${showingYt ? "🎞 Switch to Direct MP4" : "📺 Switch to YouTube HD"}</button>`
+                : ""
+            }
+            ${
+              vid.youtube_url
+                ? `<a class="ab-tool-btn ab-yt-watch-btn" href="${esc(vid.youtube_url)}" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>`
+                : ""
+            }
+            ${
+              vid.youtube_playlist_url
+                ? `<a class="ab-tool-btn" href="${esc(vid.youtube_playlist_url)}" target="_blank" rel="noopener">📺 YouTube Series Playlist ↗</a>`
+                : ""
+            }
+            ${
+              nextHasVideo
+                ? `<button type="button" class="ab-tool-btn ${autoPlayNextAnime ? "active" : ""}" id="btn-ab-autoplay-next" title="Automatically advance to Vol. ${volume.volume + 1} when this episode finishes">${autoPlayNextAnime ? "⏭ Auto-Next On" : "⏭ Auto-Next Off"}</button>`
+                : ""
+            }
             <a class="ab-tool-btn" href="${esc(vid.path)}" download>⬇ Download MP4</a>
           </div>
         </div>
 
         <div class="ab-cinema-stage">
-          <video id="ab-anime-video" class="ab-cinema-video" controls playsinline preload="metadata"${vid.poster ? ` poster="${esc(vid.poster)}"` : ""}>
-            <source src="${esc(vid.path)}" type="video/mp4">
-            ${vid.subtitles_vtt ? `<track kind="subtitles" srclang="en" label="English + Science Notes" src="${esc(vid.subtitles_vtt)}" default>` : ""}
-            Your browser does not support HTML5 video playback.
-          </video>
+          ${
+            showingYt
+              ? `<iframe id="ab-anime-yt-iframe" class="ab-cinema-video" src="${ytEmbedUrl}" title="${esc(vid.title || volume.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+              : `<video id="ab-anime-video" class="ab-cinema-video" controls playsinline preload="metadata"${vid.poster ? ` poster="${esc(vid.poster)}"` : ""}>
+                  <source src="${esc(vid.path)}" type="video/mp4">
+                  ${vid.subtitles_vtt ? `<track kind="subtitles" srclang="en" label="English + Science Notes" src="${esc(vid.subtitles_vtt)}" default>` : ""}
+                  Your browser does not support HTML5 video playback.
+                </video>`
+          }
         </div>
 
         ${
@@ -1078,7 +1123,7 @@
 
         <div class="ab-cinema-foot">
           <span>🔬 <strong>Scientific Fidelity:</strong> ${esc(vid.citation || volume.publication)}</span>
-          <span class="ab-cinema-tip">Tip: Toggle CC in the player for narration + NASA OSDR data notes, or switch tabs above to compare with the ${volume.pages.length}-page storyboard.</span>
+          <span class="ab-cinema-tip">Tip: Toggle CC in the player for narration + NASA OSDR data notes, or switch tabs above to compare with the ${volume.pages.length}-page storyboard.${nextHasVideo ? ` Next up: Vol. ${String(nextVolObj.volume).padStart(2, "0")} — ${esc(nextVolObj.title)}.` : ""}</span>
         </div>
       </section>
     `;
@@ -1405,10 +1450,34 @@
       })
     );
 
-    // Anime Cinema Theatre chapter seek & live active highlight
+    // Anime Cinema Theatre chapter seek, YouTube toggle & Auto-Play Next
+    document.getElementById("btn-ab-toggle-yt")?.addEventListener("click", () => {
+      useYoutubeEmbed = !useYoutubeEmbed;
+      playSfx("click");
+      render();
+    });
+    document.getElementById("btn-ab-autoplay-next")?.addEventListener("click", () => {
+      autoPlayNextAnime = !autoPlayNextAnime;
+      playSfx("click");
+      render();
+    });
+
     const animeVideoEl = document.getElementById("ab-anime-video");
+    const ytIframeEl = document.getElementById("ab-anime-yt-iframe");
+    const chapBtns = Array.from(root.querySelectorAll("[data-ab-seek]"));
+
+    if (ytIframeEl && volume.video && volume.video.youtube_id) {
+      chapBtns.forEach((btn, i) =>
+        btn.addEventListener("click", () => {
+          const sec = Math.floor(Number(btn.getAttribute("data-ab-seek")) || 0);
+          ytIframeEl.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(volume.video.youtube_id)}?rel=0&modestbranding=1&start=${sec}&autoplay=1`;
+          chapBtns.forEach((b, j) => b.classList.toggle("active", j === i));
+          playSfx("click");
+        })
+      );
+    }
+
     if (animeVideoEl) {
-      const chapBtns = Array.from(root.querySelectorAll("[data-ab-seek]"));
       chapBtns.forEach((btn) =>
         btn.addEventListener("click", () => {
           const sec = Number(btn.getAttribute("data-ab-seek")) || 0;
@@ -1427,6 +1496,18 @@
           if (cur >= start - 0.25) activeIdx = i;
         });
         chapBtns.forEach((btn, i) => btn.classList.toggle("active", i === activeIdx));
+      });
+      animeVideoEl.addEventListener("ended", () => {
+        if (!autoPlayNextAnime) return;
+        const nextVol = (AB_DATA.volumes || []).find((v) => v.volume === volume.volume + 1);
+        if (nextVol && nextVol.video && nextVol.video.path) {
+          readerExperience = "anime";
+          openVolume(nextVol.volume, 1);
+          setTimeout(() => {
+            const vEl = document.getElementById("ab-anime-video");
+            if (vEl) vEl.play().catch(() => {});
+          }, 180);
+        }
       });
     }
 

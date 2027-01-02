@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:20.947
+Volume 17: The Accelerated Clock. Inside Random Positioning Machine (RPM), NASA Open Science study OSD-144 follows Arabidopsis thaliana Landsberg erecta into Ground Analog, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:21.347 --> 00:00:26.723
+Cell cycle and cell proliferation are decoupled under altered gravity conditions.
+
+3
+00:00:27.073 --> 00:00:35.397
+🔬 Organism: Arabidopsis thaliana Landsberg erecta | Hardware: Random
+
+4
+00:00:35.697 --> 00:00:52.679
+Beneath the surface, the genome shifts into action. Molecular actors including MM2D, Aphidicolin, T7/T10 coordinate how Arabidopsis thaliana Landsberg erecta adapts to microgravity & gravitropism.
+
+5
+00:00:53.679 --> 00:01:16.249
+Cell Line & Matrix: Arabidopsis (Ler) MM2D suspension cells (MSS medium, 27°C, dark) → aphidicolin G1/S block/release (T0) → immobilized in 1% low-melting agarose → RPM vs. 1 g Earth control.
+
+6
+00:01:17.249 --> 00:01:26.529
+Platform: NimbleGen A-GEOD-17404 (Cy3/Cy5 dye-swap, loess normalization).
+
+7
+00:01:26.879 --> 00:01:31.299
+🔬 NASA OSDR OSD-144 · Verified Open Science Record
+
+8
+00:01:31.599 --> 00:01:46.789
+Cell-Cycle Acceleration: RPM induces quick entry into M phase, shortening the cell cycle and decoupling proliferation from growth (G2/M & G1/S checkpoint misregulation).

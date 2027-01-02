@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:14.611
+Vol. 6 flew four ecotypes for eight days. OSD-38 packs nearly nine hundred Col-0 seeds per plate for a seventy-six-hour sprint — and interrogates both RNA and protein.
+
+2
+00:00:15.011 --> 00:00:24.035
+On Earth plants are constantly exposed to a gravitational field of 1G. Gravity affects a plant in every step of its development.
+
+3
+00:00:24.385 --> 00:00:29.061
+🔬 Organism: Arabidopsis thaliana Col-0 | Hardware: BRIC Flight Canisters
+
+4
+00:00:29.361 --> 00:00:42.033
+RNA-seq, iTRAQ proteomics, and phosphopeptides each tell a different truth. Microgravity doesn't just turn genes on — it rewires splicing, translation, and protein turnover.
+
+5
+00:00:42.383 --> 00:00:44.411
+🔬 Key Actors: Col-0, TIP3, AT5G04120, GRP7
+
+6
+00:00:44.711 --> 00:00:51.901
+Between BRIC-19 and BRIC-20, the core signature holds — even as post-transcriptional layers diverge.
+
+7
+00:00:52.251 --> 00:00:59.761
+🔬 Pathway Focus: Light & Phototropism (OSD-38)
+
+8
+00:01:00.061 --> 00:01:24.317
+Panel A — Multi-Omic Scale (76 h, Col-0, SpaceX CRS-5): 968 DEGs (480 up, 488 down, L2FC >= ±1), 107 soluble proteins (21 up, 86 down), 103 membrane proteins (45 up, 58 down, L2FC.
+
+9
+00:01:25.317 --> 00:01:52.368
+Panel B — Post-Transcriptional Uncoupling: Only 17 loci overlapped between RNA and protein (p = 9.7e-4), and ~30% inverted direction (e.g., TIP3;2 protein up despite >4-fold mRNA drop), while dPGM (AT5G04120) rose in both and AT1G19530 fell in both.

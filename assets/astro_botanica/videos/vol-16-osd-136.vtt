@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:20.905
+Volume 16: Five Days Old in Thin Air. Inside Low-Pressure Chambers (LPGC), NASA Open Science study OSD-136 follows Arabidopsis thaliana Wassilewskija into Ground Analog, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:21.305 --> 00:00:34.830
+Controlled hypobaria presents biology with an environment that is never encountered in terrestrial ecology, yet the apparent components of hypobaria are stresses typical of terrestrial ecosystems.
+
+3
+00:00:35.830 --> 00:00:55.883
+Beneath the surface, the genome shifts into action. Molecular actors including WS, AT3G48740, AT1G34245 coordinate how Arabidopsis thaliana Wassilewskija adapts to atmosphere & hypobaria.
+
+4
+00:00:56.883 --> 00:01:22.057
+Design: 5-day-old Arabidopsis WS (Ws-0) Plant Roots | 24 h in LPGC (22 to 24°C, carbon dioxide = 0.05 kPa, RH at least 95%, 24 h light) | Affymetrix ATH1 121501 (|FC| at least 2, P < 0.01).
+
+5
+00:01:23.057 --> 00:01:34.555
+Total 50 kPa-Associated Root DEGs (221 union): 103 in 5 d roots vs. 129 in 10 d roots.
+
+6
+00:01:34.905 --> 00:01:37.107
+🔬 NASA OSDR OSD-136 · Verified Open Science Record
+
+7
+00:01:37.407 --> 00:01:58.676
+> 1.8-Fold 50 kPa vs. 50 kPa/NormOx Divergence (37 genes): 23 unique to 5 d roots (enriched for lipid, sugar, water metabolism, e.g., EPF2, CWLP), 5 unique to 10 d roots, 9 shared (hypoxia/wound).

@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:07.849
+Volume 19: The Unfolded Citadel: HSFA2 & the Non-Thermal Stress Logic of.
+
+2
+00:00:08.199 --> 00:00:13.600
+🔬 OSD-205 · ISS · BRIC Flight Canisters
+
+3
+00:00:13.900 --> 00:00:28.257
+The Heat Shock Factor A2 (HsfA2), as a part of the HSF network, is essential to the plant's response to almost any environmental stress and to the cellular homeostatic control mechanisms.
+
+4
+00:00:29.257 --> 00:00:44.617
+Beneath the surface, the genome shifts into action. Molecular actors including Col-0, HSFA2 KO, PDIL1-2 coordinate how Arabidopsis thaliana adapts to microgravity & gravitropism.
+
+5
+00:00:45.617 --> 00:01:12.945
+Flight & Hardware: BRIC-17-1 (CEL payload) | SpaceX-2 (CRS-2, 03/01/2013 to 03/26/2013) | 10 d dark growth in BRIC-PDFU (BRIC-LED LEDs off) | RNAlater at Day 10 → MELFI (-80 °C) | OES/ISSES ground control (24 to 48 h delay).
+
+6
+00:01:13.945 --> 00:01:35.023
+Sample Design (n = 16 ATH1 arrays): WT Col-0 (5 FLT, 5 GC) vs. HSFA2 KO SALK008978C (3 FLT, 3 GC) hypocotyl-derived undifferentiated callus (14 d old).
+
+7
+00:01:36.023 --> 00:01:56.588
+Knockout Validation: HSFA2 (AT2G26150) ground raw signal 4171 (WT) vs. 39 (HSFA2 KO), log2 FC = -7.27 (P = 2.9 times 10^-9).

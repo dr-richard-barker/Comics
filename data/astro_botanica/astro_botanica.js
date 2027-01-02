@@ -9,7 +9,7 @@ window.ASTRO_BOTANICA_DATA = {
   "raster_page_count": 7,
   "total_acts_cataloged": 270,
   "raster_act_count": 139,
-  "animated_episode_count": 1,
+  "animated_episode_count": 35,
   "osdr_verified_count": 88,
   "osdr_verified_at": "2026-11-24T00:37:35Z",
   "total_samples_verified": 3787,
@@ -4897,7 +4897,7 @@ window.ASTRO_BOTANICA_DATA = {
         "height": 1080,
         "fps": 24,
         "style": "Studio Ghibli × Sci-Fi Manga (Gemini 3.8 TTS + 2.5D Ghibli Science)",
-        "path": "assets/astro_botanica/videos/vol-01-osd-7.mp4",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-01-osd-7.mp4",
         "poster": "assets/astro_botanica/videos/vol-01-osd-7-poster.webp",
         "subtitles_vtt": "assets/astro_botanica/videos/vol-01-osd-7.vtt",
         "citation": "Paul AL, Zupanska AK, Schultz ER, Ferl RJ (2013) BMC Plant Biology 13:112 · DOI: 10.1186/1471-2229-13-112",
@@ -4917,7 +4917,8 @@ window.ASTRO_BOTANICA_DATA = {
             "label": "Act III · Cryo-Stasis & 26-Gene Core",
             "start_sec": 143.5
           }
-        ]
+        ],
+        "cdn_hosted": true
       }
     },
     {
@@ -6525,7 +6526,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "THE LEVITATING ABYSS — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-8",
+        "duration_sec": 99.2,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-02-osd-8.mp4",
+        "local_path": ".cache/anime_episodes/vol-02-osd-8/vol-02-osd-8.mp4",
+        "poster": "assets/astro_botanica/videos/vol-02-osd-8-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-02-osd-8.vtt",
+        "citation": "Manzano Ana I, van Loon Jack JWA, Christianen Peter CM, Gonzalez-Rubio Juana M, Medina F. Gravitational",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 27.7
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 83.2
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 3,
@@ -8064,7 +8096,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "THE DENATURED PROTEOME — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-16",
+        "duration_sec": 96.1,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-03-osd-16.mp4",
+        "local_path": ".cache/anime_episodes/vol-03-osd-16/vol-03-osd-16.mp4",
+        "poster": "assets/astro_botanica/videos/vol-03-osd-16-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-03-osd-16.vtt",
+        "citation": "Ferl RJ, Koh J, Denison F, Paul AL. Spaceflight induces specific alterations in the proteomes of",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 29.7
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 80.1
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 4,
@@ -9424,7 +9487,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "THE DARK VAULT & THE HEAT SHOCK FURNACE — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-17",
+        "duration_sec": 103.9,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-04-osd-17.mp4",
+        "local_path": ".cache/anime_episodes/vol-04-osd-17/vol-04-osd-17.mp4",
+        "poster": "assets/astro_botanica/videos/vol-04-osd-17-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-04-osd-17.vtt",
+        "citation": "Anna-Lisa Paul, Agata K. Zupanska, Dejerianne T. Ostrow, Yanping Zhang, Yijun Sun. Spaceflight",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 30.9
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 87.9
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 5,
@@ -11184,7 +11278,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Epsomite Sieve — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-22",
+        "duration_sec": 95.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-05-osd-22.mp4",
+        "local_path": ".cache/anime_episodes/vol-05-osd-22/vol-05-osd-22.mp4",
+        "poster": "assets/astro_botanica/videos/vol-05-osd-22-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-05-osd-22.vtt",
+        "citation": "Visscher AM, Paul AL, Kirst M, Guy CL, Schuerger AC, Ferl RJ. Growth performance and root transcriptome",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 27.7
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 79.3
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 6,
@@ -12834,7 +12959,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "Four Flags in the Dark Vault — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-37",
+        "duration_sec": 107.2,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-06-osd-37.mp4",
+        "local_path": ".cache/anime_episodes/vol-06-osd-37/vol-06-osd-37.mp4",
+        "poster": "assets/astro_botanica/videos/vol-06-osd-37-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-06-osd-37.vtt",
+        "citation": "Choi WG, Barker, Kim SH, Swanson SJ, Gilroy S. Variation in the transcriptome of different ecotypes of",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 29.6
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 88.1
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 7,
@@ -14414,7 +14570,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Uncoupled Proteome — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-38",
+        "duration_sec": 113.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-07-osd-38.mp4",
+        "local_path": ".cache/anime_episodes/vol-07-osd-38/vol-07-osd-38.mp4",
+        "poster": "assets/astro_botanica/videos/vol-07-osd-38-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-07-osd-38.vtt",
+        "citation": "Kruse CPS, Basu P, Luesse DR, Wyatt SE. Transcriptome and proteome responses in RNAlater preserved tissue",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 28.8
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 84.8
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 8,
@@ -15827,7 +16014,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Ruptured Tip — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-44",
+        "duration_sec": 107.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-08-osd-44.mp4",
+        "local_path": ".cache/anime_episodes/vol-08-osd-44/vol-08-osd-44.mp4",
+        "poster": "assets/astro_botanica/videos/vol-08-osd-44-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-08-osd-44.vtt",
+        "citation": "Kwon T, Sparks JA, Nakashima J, Allen SN, Tang Y, Blancaflor E. Transcriptional response of Arabidopsis",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 34.0
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 88.5
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 9,
@@ -17078,7 +17296,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Dual-Axis Pendulum — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-45",
+        "duration_sec": 119.7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-09-osd-45.mp4",
+        "local_path": ".cache/anime_episodes/vol-09-osd-45/vol-09-osd-45.mp4",
+        "poster": "assets/astro_botanica/videos/vol-09-osd-45-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-09-osd-45.vtt",
+        "citation": "None linked in OSDR (Direct GEO/ArrayExpress submission E-GEOD-39631 by Soubigou-Taconnat L, Balzergue S",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 30.3
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 84.9
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 10,
@@ -18505,7 +18754,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Iron Track and the False Dawn — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-46",
+        "duration_sec": 120.2,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-10-osd-46.mp4",
+        "local_path": ".cache/anime_episodes/vol-10-osd-46/vol-10-osd-46.mp4",
+        "poster": "assets/astro_botanica/videos/vol-10-osd-46-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-10-osd-46.vtt",
+        "citation": "Missirian V, Conklin PA, Culligan KM, Huefner ND, Britt AB. High atomic weight, high-energy radiation",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 34.5
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 92.8
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 11,
@@ -19550,7 +19830,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Single-Cell Compass — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-57",
+        "duration_sec": 93.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-11-osd-57.mp4",
+        "local_path": ".cache/anime_episodes/vol-11-osd-57/vol-11-osd-57.mp4",
+        "poster": "assets/astro_botanica/videos/vol-11-osd-57-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-11-osd-57.vtt",
+        "citation": "Bushart TJ1, Cannon AE, Ul Haque A, San Miguel P, Mostajeran K, Clark GB, Porterfield DM. RNA-seq analysis",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 32.2
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 77.3
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 12,
@@ -20625,7 +20936,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Over-Watered Greenhouse — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-59",
+        "duration_sec": 120.1,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-12-osd-59.mp4",
+        "local_path": ".cache/anime_episodes/vol-12-osd-59/vol-12-osd-59.mp4",
+        "poster": "assets/astro_botanica/videos/vol-12-osd-59-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-12-osd-59.vtt",
+        "citation": "- Sugimoto M, Oono Y, Gusev O, Matsumoto T, Yazawa T, Levinskikh MA, Sychev VN, Bingham G, Wheeler R",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 36.3
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 81.4
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 13,
@@ -21673,7 +22015,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Dispensable Alarm — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-120",
+        "duration_sec": 105.2,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-13-osd-120.mp4",
+        "local_path": ".cache/anime_episodes/vol-13-osd-120/vol-13-osd-120.mp4",
+        "poster": "assets/astro_botanica/videos/vol-13-osd-120-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-13-osd-120.vtt",
+        "citation": "Paul AL, Sng NJ, Zupanska AK, Krishnamurthy A, Schultz ER, Ferl RJ. Genetic dissection of the Arabidopsis",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 36.1
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 85.2
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 14,
@@ -23359,7 +23732,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Three Canisters and the Zero-Waste Wall — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-121",
+        "duration_sec": 112.8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-14-osd-121.mp4",
+        "local_path": ".cache/anime_episodes/vol-14-osd-121/vol-14-osd-121.mp4",
+        "poster": "assets/astro_botanica/videos/vol-14-osd-121-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-14-osd-121.vtt",
+        "citation": "Christina M. Johnson, Aswati Subramanian, Sivakumar Pattathil, Melanie J. Correll, John. Comparative",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 27.7
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 78.1
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 15,
@@ -24986,7 +25390,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Thin-Air Dissection — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-134",
+        "duration_sec": 108.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-15-osd-134.mp4",
+        "local_path": ".cache/anime_episodes/vol-15-osd-134/vol-15-osd-134.mp4",
+        "poster": "assets/astro_botanica/videos/vol-15-osd-134-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-15-osd-134.vtt",
+        "citation": "Zhou M, Callaham JB, Reyes M, Stasiak M, Riva A, Zupanska AK, Dixon MA, Paul A, Ferl RJ. Dissecting Low",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 35.0
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 92.5
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 16,
@@ -26435,7 +26870,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "Five Days Old in Thin Air — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-136",
+        "duration_sec": 119.8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-16-osd-136.mp4",
+        "local_path": ".cache/anime_episodes/vol-16-osd-136/vol-16-osd-136.mp4",
+        "poster": "assets/astro_botanica/videos/vol-16-osd-136-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-16-osd-136.vtt",
+        "citation": "Zhou M, Callaham JB, Reyes M, Stasiak M, Riva A, Zupanska AK, Dixon MA, Paul AL, Ferl RJ. Dissecting Low",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 35.3
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 96.9
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 17,
@@ -27885,7 +28351,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Accelerated Clock — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-144",
+        "duration_sec": 107.9,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-17-osd-144.mp4",
+        "local_path": ".cache/anime_episodes/vol-17-osd-144/vol-17-osd-144.mp4",
+        "poster": "assets/astro_botanica/videos/vol-17-osd-144-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-17-osd-144.vtt",
+        "citation": "Kamal KY, van Loon JJWA, Medina FJ, Herranz R. Differential transcriptional profile through cell cycle",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 35.1
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 91.0
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 18,
@@ -29516,7 +30013,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Hidden Logic of ARG1 — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-147",
+        "duration_sec": 117.9,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-18-osd-147.mp4",
+        "local_path": ".cache/anime_episodes/vol-18-osd-147/vol-18-osd-147.mp4",
+        "poster": "assets/astro_botanica/videos/vol-18-osd-147-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-18-osd-147.vtt",
+        "citation": "Zupanska AK1, Schultz ER1, Yao J2,3, Sng NJ1, Zhou M1, Callaham JB1, Ferl RJ1,2, Paul AL1. ARG1 Functions",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 35.5
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 96.4
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 19,
@@ -30890,7 +31418,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Unfolded Citadel: HSFA2 & the Non-Thermal Stress Logic of — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-205",
+        "duration_sec": 117.7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-19-osd-205.mp4",
+        "local_path": ".cache/anime_episodes/vol-19-osd-205/vol-19-osd-205.mp4",
+        "poster": "assets/astro_botanica/videos/vol-19-osd-205-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-19-osd-205.vtt",
+        "citation": "Zupanska, A.K., Collin L., Ferl, R.J, and Paul, A-L. HSFA2 Functions in the Physiological Adaptation of",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 28.7
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 95.5
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 20,
@@ -32251,7 +32810,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "Two Millimeters of Destiny: Zone 1, Zone 2 & the Dual-Lens — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-208",
+        "duration_sec": 98.9,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-20-osd-208.mp4",
+        "local_path": ".cache/anime_episodes/vol-20-osd-208/vol-20-osd-208.mp4",
+        "poster": "assets/astro_botanica/videos/vol-20-osd-208-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-20-osd-208.vtt",
+        "citation": "Krishnamurthy A, Ferl RJ, Paul AL. Comparing RNA-Seq and microarray gene expression data in two zones of",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 27.7
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 82.9
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 21,
@@ -33817,7 +34407,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "Seeds Under the Polar Sky — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-210",
+        "duration_sec": 112.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-21-osd-210.mp4",
+        "local_path": ".cache/anime_episodes/vol-21-osd-210/vol-21-osd-210.mp4",
+        "poster": "assets/astro_botanica/videos/vol-21-osd-210-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-21-osd-210.vtt",
+        "citation": "Califar BM, Tucker R, Cromie J, Sng N, Schmitz RA, Callaham JA, Barbazuk B, Paul A-L. Approaches for",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 27.7
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 85.3
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 22,
@@ -35257,7 +35878,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Centrifuge Alibi — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-213",
+        "duration_sec": 115.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-22-osd-213.mp4",
+        "local_path": ".cache/anime_episodes/vol-22-osd-213/vol-22-osd-213.mp4",
+        "poster": "assets/astro_botanica/videos/vol-22-osd-213-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-22-osd-213.vtt",
+        "citation": "Fengler, S., Spirer, I., Neef, M., Ecke, M., Nieselt, K., & Hampp, R. (2015). A Whole-Genome Microarray",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 32.8
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 89.7
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 23,
@@ -36741,7 +37393,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Methylation Veil — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-217",
+        "duration_sec": 113.9,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-23-osd-217.mp4",
+        "local_path": ".cache/anime_episodes/vol-23-osd-217/vol-23-osd-217.mp4",
+        "poster": "assets/astro_botanica/videos/vol-23-osd-217-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-23-osd-217.vtt",
+        "citation": "Zhou M, Sng NJ, LeFrois CE, Paul AL, Ferl RJ. Epigenomics in an extraterrestrial environment",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 36.2
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 88.3
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 24,
@@ -38158,7 +38841,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Skewing Compass — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-218",
+        "duration_sec": 102.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-24-osd-218.mp4",
+        "local_path": ".cache/anime_episodes/vol-24-osd-218/vol-24-osd-218.mp4",
+        "poster": "assets/astro_botanica/videos/vol-24-osd-218-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-24-osd-218.vtt",
+        "citation": "- Califar, B., Sng, N.J., Zupanska, A., Paul, A.-L., & Ferl, R.J. (2020). Root Skewing-Associated Genes",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 35.3
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 86.5
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 25,
@@ -39980,7 +40694,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Recoverable Epigenome — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-220",
+        "duration_sec": 114.8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-25-osd-220.mp4",
+        "local_path": ".cache/anime_episodes/vol-25-osd-220/vol-25-osd-220.mp4",
+        "poster": "assets/astro_botanica/videos/vol-25-osd-220-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-25-osd-220.vtt",
+        "citation": "NCBI SRA SRP134216; Xu et al. (2018), npj Microgravity 4:12, DOI 10.1038/s41526-018-0046-z (PMC6043569)",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 36.4
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 98.8
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 26,
@@ -41815,7 +42560,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Fractional Gradient — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-223",
+        "duration_sec": 128.4,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-26-osd-223.mp4",
+        "local_path": ".cache/anime_episodes/vol-26-osd-223/vol-26-osd-223.mp4",
+        "poster": "assets/astro_botanica/videos/vol-26-osd-223-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-26-osd-223.vtt",
+        "citation": "Sheppard James, Land Eric S., Toennisson Tiffany Aurora, Doherty Colleen J., Perera Imara. Uncovering",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 36.6
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 100.8
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 27,
@@ -43650,7 +44426,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "Blue Light on the Moon — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-251",
+        "duration_sec": 114.6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-27-osd-251.mp4",
+        "local_path": ".cache/anime_episodes/vol-27-osd-251/vol-27-osd-251.mp4",
+        "poster": "assets/astro_botanica/videos/vol-27-osd-251-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-27-osd-251.vtt",
+        "citation": "Vandenbrink J, Herranz R, Poehlman W, Feltus FA, Villacampa A, Ciska M, Medina FJ and. RNA-seq analyses of",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 34.5
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 96.2
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 28,
@@ -45385,7 +46192,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Outredgeous Harvest — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-267",
+        "duration_sec": 100.9,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-28-osd-267.mp4",
+        "local_path": ".cache/anime_episodes/vol-28-osd-267/vol-28-osd-267.mp4",
+        "poster": "assets/astro_botanica/videos/vol-28-osd-267-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-28-osd-267.vtt",
+        "citation": "Khodadad Christina L. M., Hummerick Mary E., Spencer LaShelle E., Dixit Anirudha R.. Microbiological and",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 34.1
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 84.9
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 29,
@@ -46322,7 +47160,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Skewed Cost of Letting Go — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-281",
+        "duration_sec": 126.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-29-osd-281.mp4",
+        "local_path": ".cache/anime_episodes/vol-29-osd-281/vol-29-osd-281.mp4",
+        "poster": "assets/astro_botanica/videos/vol-29-osd-281-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-29-osd-281.vtt",
+        "citation": "Anna-Lisa Paul, Natasha J. Sng, Agata K. Zupanska, Aparna Krishnamurthy, Eric R. Schultz. Genetic",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 35.8
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 100.0
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 30,
@@ -47246,7 +48115,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The UV-B Handshake — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-296",
+        "duration_sec": 130.8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-30-osd-296.mp4",
+        "local_path": ".cache/anime_episodes/vol-30-osd-296/vol-30-osd-296.mp4",
+        "poster": "assets/astro_botanica/videos/vol-30-osd-296-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-30-osd-296.vtt",
+        "citation": "Favory Jean-Jacques, Stec Agnieszka, Gruber Henriette, Rizzini Luca, Oravecz Attila, Funk. Interaction of",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 32.4
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 94.8
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 31,
@@ -48168,7 +49068,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Slow Clock in Dry Seeds — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-301",
+        "duration_sec": 117.1,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-31-osd-301.mp4",
+        "local_path": ".cache/anime_episodes/vol-31-osd-301/vol-31-osd-301.mp4",
+        "poster": "assets/astro_botanica/videos/vol-31-osd-301-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-31-osd-301.vtt",
+        "citation": "Chandler JO, Haas FB, Khan S, Bowden L, Ignatz M, Enfissi EMA, Gawthrop F, Griffiths A. Rocket Science",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 32.9
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 92.0
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 32,
@@ -49093,7 +50024,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "Red Light in the Nucleolus — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-313",
+        "duration_sec": 114.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-32-osd-313.mp4",
+        "local_path": ".cache/anime_episodes/vol-32-osd-313/vol-32-osd-313.mp4",
+        "poster": "assets/astro_botanica/videos/vol-32-osd-313-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-32-osd-313.vtt",
+        "citation": "Manzano A, Villacampa A, Sáez-Vásquez J, Kiss JZ, Medina FJ, Herranz R. The Importance of Earth Reference",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 34.0
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 87.9
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 33,
@@ -50020,7 +50982,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "A Red Light for Mars — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-314",
+        "duration_sec": 122.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-33-osd-314.mp4",
+        "local_path": ".cache/anime_episodes/vol-33-osd-314/vol-33-osd-314.mp4",
+        "poster": "assets/astro_botanica/videos/vol-33-osd-314-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-33-osd-314.vtt",
+        "citation": "Villacampa A, Ciska M, Manzano A, Vandebrink JP, Kiss JZ, Herranz R and Medina FJ. From Spaceflight to",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 33.8
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 84.2
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 34,
@@ -51716,7 +52709,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Iron Track and the False Night — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-320",
+        "duration_sec": 115.8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-34-osd-320.mp4",
+        "local_path": ".cache/anime_episodes/vol-34-osd-320/vol-34-osd-320.mp4",
+        "poster": "assets/astro_botanica/videos/vol-34-osd-320-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-34-osd-320.vtt",
+        "citation": "Victor Missirian, Phillip A. Conklin, Kevin M. Culligan, Neil D. Huefner, and Anne B.. High atomic weight",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 36.0
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 93.3
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 35,
@@ -53382,7 +54406,38 @@ window.ASTRO_BOTANICA_DATA = {
         }
       ],
       "raster_act_count": 3,
-      "video": null
+      "video": {
+        "title": "The Equalizer in the Dark — Studio Ghibli–Style Animated Short",
+        "accession": "OSD-321",
+        "duration_sec": 121.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "style": "Studio Ghibli × Sci-Fi Manga (Neural Voice + 2.5D Ghibli Science)",
+        "path": "https://github.com/dr-richard-barker/Comics/releases/download/anime-episodes-v1/vol-35-osd-321.mp4",
+        "local_path": ".cache/anime_episodes/vol-35-osd-321/vol-35-osd-321.mp4",
+        "poster": "assets/astro_botanica/videos/vol-35-osd-321-poster.webp",
+        "subtitles_vtt": "assets/astro_botanica/videos/vol-35-osd-321.vtt",
+        "citation": "Evan Angelos, Dae Kwan Ko, Starla Zemelis-Durfee, and Federica Brandizzi. Relevance of the Unfolded",
+        "chapters": [
+          {
+            "act": 1,
+            "label": "Act I · Mission & Awakening",
+            "start_sec": 0.0
+          },
+          {
+            "act": 2,
+            "label": "Act II · Molecular Remodeling",
+            "start_sec": 32.8
+          },
+          {
+            "act": 3,
+            "label": "Act III · Verification & Future Farms",
+            "start_sec": 96.6
+          }
+        ],
+        "cdn_hosted": true
+      }
     },
     {
       "volume": 36,

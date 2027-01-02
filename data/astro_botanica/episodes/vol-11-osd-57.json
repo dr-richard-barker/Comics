@@ -1,0 +1,336 @@
+{
+  "volume": 11,
+  "slug": "vol-11-osd-57",
+  "accession": "OSD-57",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "The Single-Cell Compass",
+  "subtitle": "NASA OSDR OSD-57 · Ceratopteris richardii · Light & Phototropism",
+  "citation": "Bushart TJ1, Cannon AE, Ul Haque A, San Miguel P, Mostajeran K, Clark GB, Porterfield DM. RNA-seq analysis",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-11-osd-57.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-11-osd-57-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-11-osd-57.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-11/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-57 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 11 OF 90 · NASA OSDR OSD-57",
+        "main": "THE SINGLE-CELL COMPASS",
+        "sub": "Ceratopteris richardii · ISS Flight Hardware"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 11: The Single-Cell Compass. Inside ISS Flight Hardware, NASA Open Science study OSD-57 follows Ceratopteris richardii into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-57 · ISS · ISS Flight Hardware"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-11/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-57",
+        "world": "ISS",
+        "organism": "Ceratopteris richardii",
+        "hardware": "ISS Flight Hardware",
+        "domain": "Light & Phototropism",
+        "sample_count": 1,
+        "factors": [
+          "Treatment"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "Rapid Signaling Changes Induced by"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Flight Hardware · n=1",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Gravity regulates the magnitude and direction of a trans-cell calcium current in germinating spores of Ceratopteris richardii."
+        }
+      ],
+      "subtitle_note": "Organism: Ceratopteris richardii | Hardware: ISS Flight Hardware"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-11/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-57",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Hn-n",
+            "direction": "neutral",
+            "role": "Signal / Sensor",
+            "desc": "A lone, armored single cell-our first non-flowering plant protagonist in"
+          },
+          {
+            "symbol": "Ca2+",
+            "direction": "neutral",
+            "role": "Signal / Sensor",
+            "desc": "An inward-at-the-bottom, outward-at-the-top calcium flux across the"
+          },
+          {
+            "symbol": "eATP",
+            "direction": "down",
+            "role": "Molecular Actor",
+            "desc": "A glowing nucleotide tide pooling outside the spore during polarization"
+          },
+          {
+            "symbol": "Apyrase",
+            "direction": "neutral",
+            "role": "Enzyme / Remodeler",
+            "desc": "The ecto-enzyme gatekeeper trimming eATP levels at the cell surface so"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-57)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Hn-n, Ca2+, eATP coordinate how Ceratopteris richardii adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Hn-n, Ca2+, eATP, Apyrase"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-11/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Hn-n (KEY)",
+            "sub": "Signal / Sensor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Ca2+ (KEY)",
+            "sub": "Signal / Sensor",
+            "dir": "neutral"
+          },
+          {
+            "title": "eATP (DOWN)",
+            "sub": "Molecular Actor",
+            "dir": "down"
+          },
+          {
+            "title": "Apyrase (KEY)",
+            "sub": "Enzyme / Remodeler",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Ceratopteris richardii",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Header Banner: OSD-57 // CERATOPTERIS RICHARDII 10-HOUR SPORE TRANSCRIPTOME (n = 1)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-57)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-11.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-57",
+        "title": "RNA-Seq analysis identifies potential modulators of gravity response",
+        "sample_count": 1,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header Banner",
+            "detail": "OSD-57 // CERATOPTERIS RICHARDII 10-HOUR SPORE TRANSCRIPTOME (n = 1)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Strain",
+            "detail": "Ceratopteris richardii cultivar Hn-n (single-celled spores).",
+            "trend": "neutral"
+          },
+          {
+            "label": "Synchronization",
+            "detail": "Surface-sterilized, dark-soaked 5-7 days at 29°C in sterile water.",
+            "trend": "neutral"
+          },
+          {
+            "label": "Plating & Trigger",
+            "detail": "Continuous light on 1/2 MS + 0.5% agar (100 x 15 mm Petri dishes)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Lysis",
+            "detail": "Retsch MM300 bead mill (max speed, 2 x 2 min), ~29 ug pooled RNA.",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-57 · PRJNA168519",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Strain: Ceratopteris richardii cultivar Hn-n (single-celled spores)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-57 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-11/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-57 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 11 · NASA OSDR OSD-57 (ISS)",
+        "main": "THE SINGLE-CELL COMPASS",
+        "citation": "Bushart TJ1, Cannon AE, Ul Haque A, San Miguel P, Mostajeran K, Clark GB, Porterfield DM."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Synchronization: Surface-sterilized, dark-soaked 5 to 7 days at 29°C in sterile water."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 12 (OSD-59 — The Over-Watered Greenhouse)"
+    }
+  ]
+}

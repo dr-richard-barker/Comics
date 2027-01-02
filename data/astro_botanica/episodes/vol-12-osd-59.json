@@ -1,0 +1,336 @@
+{
+  "volume": 12,
+  "slug": "vol-12-osd-59",
+  "accession": "OSD-59",
+  "world": "ISS",
+  "study_domain": "Space Crops & Nutrition",
+  "title": "The Over-Watered Greenhouse",
+  "subtitle": "NASA OSDR OSD-59 · Brassica rapa var. nipposinica · Space Crops & Nutrition",
+  "citation": "- Sugimoto M, Oono Y, Gusev O, Matsumoto T, Yazawa T, Levinskikh MA, Sychev VN, Bingham G, Wheeler R",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-12-osd-59.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-12-osd-59-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-12-osd-59.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-12/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-59 · ISS · SPACE CROPS & NUTRITION",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 12 OF 90 · NASA OSDR OSD-59",
+        "main": "THE OVER-WATERED GREENHOUSE",
+        "sub": "Brassica rapa var. nipposinica · LADA Greenhouse (ISS)"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 12: The Over-Watered Greenhouse. Inside LADA Greenhouse (ISS), NASA Open Science study OSD-59 follows Brassica rapa var. nipposinica into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-59 · ISS · LADA Greenhouse (ISS)"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-12/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-59",
+        "world": "ISS",
+        "organism": "Brassica rapa var. nipposinica",
+        "hardware": "LADA Greenhouse (ISS)",
+        "domain": "Space Crops & Nutrition",
+        "sample_count": 2,
+        "factors": [
+          "Spaceflight"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "Expedition 22"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · LADA Greenhouse (ISS) · n=2",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Space environment is suspected to generate reactive oxygen species (ROS) and induce oxidative stress in plants, however, little is known about the gene expression of ROS gene network in plants grown in long-term space flight."
+        }
+      ],
+      "subtitle_note": "Organism: Brassica rapa var. nipposinica | Hardware: LADA Greenhouse (ISS)"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-12/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-59",
+        "domain": "Space Crops & Nutrition",
+        "cast": [
+          {
+            "symbol": "Brassica rapa",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "A leafy Brassicaceae cousin of Arabidopsis (37.2 M flight reads vs. 37.8"
+          },
+          {
+            "symbol": "Lada",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "A rogue hardware subsystem in Zvezda that locks open for 35 hours"
+          },
+          {
+            "symbol": "RbohD",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Plasma-membrane ROS generators that deliberately fire superoxide bursts"
+          },
+          {
+            "symbol": "MEKK1-MKK4-MPK3",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Phosphorylation couriers carrying the oxidative distress signal into the"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-59)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Brassica rapa, Lada, RbohD coordinate how Brassica rapa var. nipposinica adapts to space crops & nutrition."
+        }
+      ],
+      "subtitle_note": "Key Actors: Brassica rapa, Lada, RbohD, MEKK1-MKK4-MPK3"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-12/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "botanical_energy_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Space Crops & Nutrition",
+        "nodes": [
+          {
+            "title": "Brassica rapa (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Lada (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "RbohD (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "MEKK1-MKK4-MPK3 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · SPACE CROPS & NUTRITION · Brassica rapa var.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Header Banner: OSD-59 // ISS EXPEDITION 22 MIZUNA (BRASSICA RAPA VAR. NIPPOSINICA, 27 DAYS)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Space Crops & Nutrition (OSD-59)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-12.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-59",
+        "title": "RNA-Seq transcriptome analysis of reactive oxygen species gene",
+        "sample_count": 2,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header Banner",
+            "detail": "OSD-59 // ISS EXPEDITION 22 MIZUNA (BRASSICA RAPA VAR. NIPPOSINICA, 27 DAYS)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Hardware",
+            "detail": "Lada greenhouse (Zvezda module, ISS), 24 h cool-white fluorescent light",
+            "trend": "neutral"
+          },
+          {
+            "label": "Environment",
+            "detail": "Flight 24.3 ± 0.8°C, 4,303 ± 605 ppm CO2, 40.7 ± 6.9% RH, 8.37 mGy",
+            "trend": "neutral"
+          },
+          {
+            "label": "Over-Watering Failure",
+            "detail": "Pump stuck on past 85% moisture setpoint (~2 L in 35 h); switched to",
+            "trend": "neutral"
+          },
+          {
+            "label": "Cold Chain",
+            "detail": "-80°C MELFI (ISS) ->\\rightarrow-> < -20°C GLACIER (Space Shuttle).",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-59 · PRJDB2020",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Hardware: Lada greenhouse (Zvezda module, ISS), 24 h cool-white fluorescent light (125 to 250 μmol m^-2 s^-1 PAR)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-59 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-12/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-59 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 12 · NASA OSDR OSD-59 (ISS)",
+        "main": "THE OVER-WATERED GREENHOUSE",
+        "citation": "- Sugimoto M, Oono Y, Gusev O, Matsumoto T, Yazawa T, Levinskikh MA, Sychev VN, Bingham G"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Environment: Flight 24.3 ± 0.8°C, 4,303 ± 605 ppm carbon dioxide, 40.7 ± 6.9% RH, 8.37 mGy radiation; Ground 24.5 ± 0.5°C, 4,254 ± 566 ppm carbon dioxide, 41.2 ± 2.6% RH."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 13 (OSD-120 — The Dispensable Alarm)"
+    }
+  ]
+}

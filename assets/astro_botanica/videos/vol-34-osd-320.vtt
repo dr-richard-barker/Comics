@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:20.414
+Volume 34: The Iron Track and the False Night. Inside Ground-based space radiation simulation, NASA Open Science study OSD-320 follows Arabidopsis thaliana into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:20.814 --> 00:00:35.534
+Plants exhibit a robust transcriptional response to gamma radiation which includes the induction of transcripts required for homologous recombination and the suppression of transcripts that promote cell cycle progression.
+
+3
+00:00:36.534 --> 00:00:50.209
+Beneath the surface, the genome shifts into action. Molecular actors including Dr. B., Victor, Dr. M. coordinate how Arabidopsis thaliana adapts to radiation & dna repair.
+
+4
+00:00:51.884 --> 00:01:11.127
+Study Identity: OSD-320 (GLDS-320 / GSE61484), 44 Affymetrix ATH1 arrays (22 conditions times 2 replicates; 30 to 40 pooled seedlings/sample).
+
+5
+00:01:12.127 --> 00:01:32.841
+Plant Growth: Ws (WT) and atm-1 (ATM DSB-kinase mutant), surface-sterilized (20% bleach), plated on 1 times MS Phytoagar, shipped on ice (4°C) to BNL, grown vertically 5 days at 21°C (16 h light / 8 h dark).
+
+6
+00:01:33.841 --> 00:01:54.663
+Gamma (137Cs, BNL Controlled Environment Radiation Facility): 100 Gy at 7 Gy/min (15 min, completed 8:40 am); low LET (0.2 keV/μm); dispersed 2 to 5 radical clusters (4 to 5 nm).

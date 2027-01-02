@@ -1,0 +1,338 @@
+{
+  "volume": 26,
+  "slug": "vol-26-osd-223",
+  "accession": "OSD-223",
+  "world": "ISS",
+  "study_domain": "Microgravity & Gravitropism",
+  "title": "The Fractional Gradient",
+  "subtitle": "NASA OSDR OSD-223 · Arabidopsis thaliana · Microgravity & Gravitropism",
+  "citation": "Sheppard James, Land Eric S., Toennisson Tiffany Aurora, Doherty Colleen J., Perera Imara. Uncovering",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-26-osd-223.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-26-osd-223-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-26-osd-223.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-26/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-223 · ISS · MICROGRAVITY & GRAVITROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 26 OF 90 · NASA OSDR OSD-223",
+        "main": "THE FRACTIONAL GRADIENT",
+        "sub": "Arabidopsis thaliana · EMCS Centrifuge (ISS)"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 26: The Fractional Gradient. Inside EMCS Centrifuge (ISS), NASA Open Science study OSD-223 follows Arabidopsis thaliana into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-223 · ISS · EMCS Centrifuge (ISS)"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-26/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-223",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "EMCS Centrifuge (ISS)",
+        "domain": "Microgravity & Gravitropism",
+        "sample_count": 40,
+        "factors": [
+          "Spaceflight",
+          "Genotype",
+          "Organism Part"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "STS-135"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · EMCS Centrifuge (ISS) · n=40",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Understanding the molecular mechanisms by which plants sense and adapt to changes in the space environment is essential for generating plants that are better adapted to withstand space flight, microgravity, and other adverse conditions encountered in space."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: EMCS Centrifuge (ISS)"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-26/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-223",
+        "domain": "Microgravity & Gravitropism",
+        "cast": [
+          {
+            "symbol": "Dr. Y.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Research Professor at North Carolina State University (with Co-Is"
+          },
+          {
+            "symbol": "James",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "NCSU researchers who mapped the root fractional-gravity continuum (0g to"
+          },
+          {
+            "symbol": "Dr. J.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "NCSU molecular biochemists who co-led motif/network analysis and"
+          },
+          {
+            "symbol": "EMCS",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Hardware inside the ISS Columbus module that spun 4 Experimental"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-223)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Y., James, Dr. J. coordinate how Arabidopsis thaliana adapts to microgravity & gravitropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Y., James, Dr. J., EMCS"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-26/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Microgravity & Gravitropism",
+        "nodes": [
+          {
+            "title": "Dr. Y. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "James (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. J. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "EMCS (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · MICROGRAVITY & GRAVITROPISM · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Top Banner: OSD-223 / GLDS-223 (10.26030/wdtz-v612) | Experiment: Plant Signaling in Microgravity | Flight: STS-135 (Jul 2011) → ISS EMCS → SpaceX Dragon (Mar 2013)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Microgravity & Gravitropism (OSD-223)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-26.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-223",
+        "title": "The effect of spaceflight on transgenic Arabidopsis plants with",
+        "sample_count": 40,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Top Banner",
+            "detail": "OSD-223 / GLDS-223 (10.26030/wdtz-v612) | Experiment: Plant Signaling in",
+            "trend": "neutral"
+          },
+          {
+            "label": "Facility",
+            "detail": "EMCS (ISS Columbus) - 2 rotors (ug stationary vs. fractional-g centrifuge",
+            "trend": "neutral"
+          },
+          {
+            "label": "Cassettes",
+            "detail": "27 seeds/PES membrane (Whatman #3/17 CHR, 0.5x MS no sucrose), 48 h",
+            "trend": "neutral"
+          },
+          {
+            "label": "Storage & Assay",
+            "detail": "Frozen in ISS MELFI (-80 °C), dissected in RNAlater®, RNAqueous Micro kit",
+            "trend": "neutral"
+          },
+          {
+            "label": "Genotypes",
+            "detail": "Arabidopsis Col-0 WT vs. transgenic InsP 5-ptase (hydrolyzes InsP₃).",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-223 · 10.26030/wdtz-v612",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Facility: EMCS (ISS Columbus) — 2 rotors (microgravity stationary vs. fractional-g centrifuge: 0.53g, 0.65g, 0.76g, 0.88g, 1.zero-G across 5 cassette slots/EC); ERM-2 ground control at NASA ARC."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-223 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-26/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-223 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 26 · NASA OSDR OSD-223 (ISS)",
+        "main": "THE FRACTIONAL GRADIENT",
+        "citation": "Sheppard James, Land Eric S., Toennisson Tiffany Aurora, Doherty Colleen J., Perera Imara."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Cassettes: 27 seeds/PES membrane (Whatman 3/17 CHR, 0.5 times MS no sucrose), 48 h initial one-G cue, 5 d continuous white LED, 24 °C, ~20 to 21% oxygen, carbon dioxide ~370 → ~760 ppm."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 27 (OSD-251 — Blue Light on the Moon)"
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "volume": 28,
+  "slug": "vol-28-osd-267",
+  "accession": "OSD-267",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "The Outredgeous Harvest",
+  "subtitle": "NASA OSDR OSD-267 · Lactuca sativa cv. 'Outredgeous' · Light & Phototropism",
+  "citation": "Khodadad Christina L. M., Hummerick Mary E., Spencer LaShelle E., Dixit Anirudha R.. Microbiological and",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-28-osd-267.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-28-osd-267-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-28-osd-267.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-28/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-267 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 28 OF 90 · NASA OSDR OSD-267",
+        "main": "THE OUTREDGEOUS HARVEST",
+        "sub": "Lactuca sativa cv. 'Outredgeous' · ISS Veggie Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 28: The Outredgeous Harvest. Inside ISS Veggie Facility, NASA Open Science study OSD-267 follows Lactuca sativa cv. 'Outredgeous' into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-267 · ISS · ISS Veggie Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-28/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-267",
+        "world": "ISS",
+        "organism": "Lactuca sativa cv. 'Outredgeous'",
+        "hardware": "ISS Veggie Facility",
+        "domain": "Light & Phototropism",
+        "sample_count": 12,
+        "factors": [
+          "Spaceflight",
+          "Organism Part"
+        ],
+        "assays": [
+          "Amplicon Sequencing · ITS · Illumina",
+          "Amplicon Sequencing · 16S · Illumina"
+        ],
+        "mission": "SpaceX-3"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Veggie Facility · n=12",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The ability to grow safe, fresh food to supplement packaged foods of astronauts in space has been an important goal for NASA."
+        }
+      ],
+      "subtitle_note": "Organism: Lactuca sativa cv. 'Outredgeous' | Hardware: ISS Veggie Facility"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-28/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-267",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "NASA",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "NASA Kennedy Space Center plant physiologists (with Matthew W. Romeyn &"
+          },
+          {
+            "symbol": "Christina L.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "KSC LASSO/AECOM researchers who ran heterotrophic plate counts, pathogen"
+          },
+          {
+            "symbol": "LaShelle E.",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "KSC researchers who quantified leaf elements (ICP-OES), anthocyanins"
+          },
+          {
+            "symbol": "ISS",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Crew members who hydrated plant pillows, manually syringed water during"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-267)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including NASA, Christina L., LaShelle E. coordinate how Lactuca sativa cv. 'Outredgeous' adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: NASA, Christina L., LaShelle E., ISS"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-28/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "NASA (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Christina L. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "LaShelle E. (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "ISS (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Lactuca sativa cv.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Top Banner: OSD-267 (VEG-01A) | OSD-268 (VEG-01B) | OSD-269 (VEG-03A) | Paper: Khodadad et al., 2020 (PMC7067979)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-267)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-28.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-267",
+        "title": "Microbiological and nutritional analysis of lettuce crops grown on",
+        "sample_count": 12,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Top Banner",
+            "detail": "OSD-267 (VEG-01A) | OSD-268 (VEG-01B) | OSD-269 (VEG-03A) | Paper",
+            "trend": "neutral"
+          },
+          {
+            "label": "VEG-01A (OSD-267)",
+            "detail": "May 8-Jun 10, 2014 (33 d, single harvest).",
+            "trend": "neutral"
+          },
+          {
+            "label": "VEG-01B (OSD-268)",
+            "detail": "Jul 8-Aug 10, 2015 (33 d, single harvest; first NASA space salad eaten on",
+            "trend": "neutral"
+          },
+          {
+            "label": "VEG-03A (OSD-269)",
+            "detail": "Oct 25-Dec 28, 2016 (64 d, 4 sequential harvests; 2nd [Dec 9] & 4th [Dec",
+            "trend": "neutral"
+          },
+          {
+            "label": "Hardware & Ground Controls",
+            "detail": "Veggie (SpaceX CRS-3, 12R:3B:1G LEDs ~200 umol m⁻² s⁻¹, 16 h/8 h), 6",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-267 · 10.26030/0cpc-g985",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "VEG-01A (OSD-267): May 8 to Jun 10, 2014 (33 d, single harvest)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-267 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-28/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-267 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 28 · NASA OSDR OSD-267 (ISS)",
+        "main": "THE OUTREDGEOUS HARVEST",
+        "citation": "Khodadad Christina L. M., Hummerick Mary E., Spencer LaShelle E., Dixit Anirudha R.."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "VEG-01B (OSD-268): Jul 8 to Aug 10, 2015 (33 d, single harvest; first NASA space salad eaten on orbit)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 29 (OSD-281 — The Skewed Cost of Letting Go)"
+    }
+  ]
+}

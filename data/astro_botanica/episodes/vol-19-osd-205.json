@@ -1,0 +1,337 @@
+{
+  "volume": 19,
+  "slug": "vol-19-osd-205",
+  "accession": "OSD-205",
+  "world": "ISS",
+  "study_domain": "Microgravity & Gravitropism",
+  "title": "The Unfolded Citadel: HSFA2 & the Non-Thermal Stress Logic of",
+  "subtitle": "NASA OSDR OSD-205 · Arabidopsis thaliana · Microgravity & Gravitropism",
+  "citation": "Zupanska, A.K., Collin L., Ferl, R.J, and Paul, A-L. HSFA2 Functions in the Physiological Adaptation of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-19-osd-205.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-19-osd-205-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-19-osd-205.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-19/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-205 · ISS · MICROGRAVITY & GRAVITROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 19 OF 90 · NASA OSDR OSD-205",
+        "main": "THE UNFOLDED CITADEL: HSFA2 & THE NON-THERMAL STRESS LOGIC OF",
+        "sub": "Arabidopsis thaliana · BRIC Flight Canisters"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 19: The Unfolded Citadel: HSFA2 & the Non-Thermal Stress Logic of."
+        }
+      ],
+      "subtitle_note": "OSD-205 · ISS · BRIC Flight Canisters"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-19/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-205",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "BRIC Flight Canisters",
+        "domain": "Microgravity & Gravitropism",
+        "sample_count": 16,
+        "factors": [
+          "Spaceflight",
+          "Genotype"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "SpaceX-2"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · BRIC Flight Canisters · n=16",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The Heat Shock Factor A2 (HsfA2), as a part of the HSF network, is essential to the plant's response to almost any environmental stress and to the cellular homeostatic control mechanisms."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: BRIC Flight Canisters"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-19/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-205",
+        "domain": "Microgravity & Gravitropism",
+        "cast": [
+          {
+            "symbol": "Col-0",
+            "direction": "dual",
+            "role": "Plant / Mutant Line",
+            "desc": "Five flight and five ground replicates of undifferentiated hypocotyl"
+          },
+          {
+            "symbol": "HSFA2 KO",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Three flight and three ground replicates crippled by a -7.27 log2 FC (39"
+          },
+          {
+            "symbol": "PDIL1-2",
+            "direction": "neutral",
+            "role": "Signal / Sensor",
+            "desc": "Disulfide isomerases, oxidoreductins, and ubiquitin-ligase/ER-associated"
+          },
+          {
+            "symbol": "ATCSLC12",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "In orbit, WT upregulates ATCSLC12 (+1.9 log2 FC) and PEN2 (+1.4) to"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-205)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Col-0, HSFA2 KO, PDIL1-2 coordinate how Arabidopsis thaliana adapts to microgravity & gravitropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Col-0, HSFA2 KO, PDIL1-2, ATCSLC12"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-19/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Microgravity & Gravitropism",
+        "nodes": [
+          {
+            "title": "Col-0 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "dual"
+          },
+          {
+            "title": "HSFA2 KO (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "PDIL1-2 (KEY)",
+            "sub": "Signal / Sensor",
+            "dir": "neutral"
+          },
+          {
+            "title": "ATCSLC12 (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · MICROGRAVITY & GRAVITROPISM · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Flight & Hardware: BRIC-17-1 (CEL payload) | SpaceX-2 (CRS-2, 03/01/2013 to 03/26/2013) | 10 d dark growth in BRIC-PDFU (BRIC-LED LEDs off) | RNAlater at Day 10 → MELFI (-80 °C) | OES/ISSES ground control (24 to 48 h delay)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Microgravity & Gravitropism (OSD-205)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-19.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-205",
+        "title": "HSFA2 functions in the physiological adaptation of undifferentiated",
+        "sample_count": 16,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Flight & Hardware",
+            "detail": "BRIC-17-1 (CEL payload) | SpaceX-2 (CRS-2, 03/01/2013-03/26/2013) | 10 d",
+            "trend": "neutral"
+          },
+          {
+            "label": "Sample Design (n = 16",
+            "detail": "WT Col-0 (5 FLT, 5 GC) vs. HSFA2 KO SALK008978C (3 FLT, 3 GC)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Knockout Validation",
+            "detail": "HSFA2 (AT2G26150) ground raw signal 4171 (WT) vs. 39 (HSFA2 KO), log2 FC =",
+            "trend": "neutral"
+          },
+          {
+            "label": "Physiological Adaptation",
+            "detail": "GWt ∩ FHsf:GHsf): 4 genes total - 1 concordant (AT2G03760 / SOT12 +1.1 WT",
+            "trend": "neutral"
+          },
+          {
+            "label": "Persistent Genotypic",
+            "detail": "GWt ∩ FHsf:FWt): 28 genes (e.g., GSTU1, GSTU3, GSTU24, CEF, SecY, ROL1",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-205 · 10.26030/bjyc-pj66",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Sample Design (n = 16 ATH1 arrays): WT Col-0 (5 FLT, 5 GC) vs. HSFA2 KO SALK008978C (3 FLT, 3 GC) hypocotyl-derived undifferentiated callus (14 d old)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-205 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-19/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-205 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 19 · NASA OSDR OSD-205 (ISS)",
+        "main": "THE UNFOLDED CITADEL: HSFA2 & THE NON-THERMAL STRESS LOGIC OF",
+        "citation": "Zupanska, A.K., Collin L., Ferl, R.J, and Paul, A-L. HSFA2 Functions in the Physiological"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Knockout Validation: HSFA2 (AT2G26150) ground raw signal 4171 (WT) vs. 39 (HSFA2 KO), log2 FC = -7.27 (P = 2.9 times 10^-9)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 20 (OSD-208 — Two Millimeters of Destiny: Zone 1)"
+    }
+  ]
+}

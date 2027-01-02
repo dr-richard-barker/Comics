@@ -1,0 +1,337 @@
+{
+  "volume": 35,
+  "slug": "vol-35-osd-321",
+  "accession": "OSD-321",
+  "world": "ISS",
+  "study_domain": "Microgravity & Gravitropism",
+  "title": "The Equalizer in the Dark",
+  "subtitle": "NASA OSDR OSD-321 · Arabidopsis thaliana · Microgravity & Gravitropism",
+  "citation": "Evan Angelos, Dae Kwan Ko, Starla Zemelis-Durfee, and Federica Brandizzi. Relevance of the Unfolded",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-35-osd-321.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-35-osd-321-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-35-osd-321.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-35/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-321 · ISS · MICROGRAVITY & GRAVITROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 35 OF 90 · NASA OSDR OSD-321",
+        "main": "THE EQUALIZER IN THE DARK",
+        "sub": "Arabidopsis thaliana · BRIC Flight Canisters"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 35: The Equalizer in the Dark. Inside BRIC Flight Canisters, NASA Open Science study OSD-321 follows Arabidopsis thaliana into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-321 · ISS · BRIC Flight Canisters"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-35/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-321",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "BRIC Flight Canisters",
+        "domain": "Microgravity & Gravitropism",
+        "sample_count": 44,
+        "factors": [
+          "Spaceflight",
+          "Genotype"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-12"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · BRIC Flight Canisters · n=44",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Plants are primary producers of food and oxygen on Earth and will likewise be indispensable to the establishment of large-scale sustainable ecosystems and human survival in space."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: BRIC Flight Canisters"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-35/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-321",
+        "domain": "Microgravity & Gravitropism",
+        "cast": [
+          {
+            "symbol": "Dr. Brandizzi",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Principal Investigator, Michigan State University) - ER-stress pioneer"
+          },
+          {
+            "symbol": "Evan Angelos",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(First Author, Michigan State University) - Executed the SpaceX CRS-12"
+          },
+          {
+            "symbol": "Dr. Kwan",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Bioinformatician, Michigan State University) - Led the RNA-seq"
+          },
+          {
+            "symbol": "Starla",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(Researcher, Michigan State University) - Co-led the pre-launch"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-321)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Brandizzi, Evan Angelos, Dr. Kwan coordinate how Arabidopsis thaliana adapts to microgravity & gravitropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Brandizzi, Evan Angelos, Dr. Kwan, Starla"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-35/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Microgravity & Gravitropism",
+        "nodes": [
+          {
+            "title": "Dr. Brandizzi (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Evan Angelos (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. Kwan (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Starla (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · MICROGRAVITY & GRAVITROPISM · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Study Identity: OSD-321 (GLDS-321 | DOI: 10.26030/z8mc-g359 | GSE148914), Astrobiology 2021 (PMC7987364)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Microgravity & Gravitropism (OSD-321)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-35.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-321",
+        "title": "Relevance of Unfolded Protein Response to Spaceflight-Induced",
+        "sample_count": 44,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Study Identity",
+            "detail": "OSD-321 (GLDS-321 | DOI: 10.26030/z8mc-g359 | GSE148914), Astrobiology",
+            "trend": "neutral"
+          },
+          {
+            "label": "Timeline",
+            "detail": "Integrated ~48 h pre-launch (4°C cold stowage) -> Launched Aug 14, 2017",
+            "trend": "neutral"
+          },
+          {
+            "label": "Hardware & Media",
+            "detail": "4 BRIC canisters, 22 PDFUs (60 mm dishes, 6.7 mL ½ MS + Gamborg's B5 +",
+            "trend": "neutral"
+          },
+          {
+            "label": "Genotypes",
+            "detail": "Col-0 WT (5 plates), atire1 (ire1a ire1b, 4 plates), bzip60 (4 plates)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Phenotype & RNA",
+            "detail": "Ground hypocotyls grew into air above agar; flight hypocotyls + roots",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-321 · 10.26030/z8mc-g359",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Timeline: Integrated ~48 h pre-launch (4°C cold stowage) → Launched Aug 14, 2017 (SpaceX CRS-12) → 14 days dark germination on ISS → Fixed in RNAlater (3 h room temp) → ISS -80°C MELFI."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-321 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-35/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-321 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 35 · NASA OSDR OSD-321 (ISS)",
+        "main": "THE EQUALIZER IN THE DARK",
+        "citation": "Evan Angelos, Dae Kwan Ko, Starla Zemelis-Durfee, and Federica Brandizzi. Relevance of the"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Hardware & Media: 4 BRIC canisters, 22 PDFUs (60 mm dishes, 6.7 mL ½ MS + Gamborg's B5 + 0.5% sucrose + 0.4% Phytagel, pH 5.7; 70 to 80 seeds/plate; double-foil wrapped; HOBO loggers in 2 BRICs)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 36 (OSD-375 — Three Grasses Under the Veggie Canopy)"
+    }
+  ]
+}

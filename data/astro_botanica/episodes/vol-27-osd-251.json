@@ -1,0 +1,337 @@
+{
+  "volume": 27,
+  "slug": "vol-27-osd-251",
+  "accession": "OSD-251",
+  "world": "Moon",
+  "study_domain": "Light & Phototropism",
+  "title": "Blue Light on the Moon",
+  "subtitle": "NASA OSDR OSD-251 · Arabidopsis thaliana ecotype Landsberg erecta · Light &",
+  "citation": "Vandenbrink J, Herranz R, Poehlman W, Feltus FA, Villacampa A, Ciska M, Medina FJ and. RNA-seq analyses of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-27-osd-251.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-27-osd-251-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-27-osd-251.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-27/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "lunar_dust_glow",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-251 · MOON · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 27 OF 90 · NASA OSDR OSD-251",
+        "main": "BLUE LIGHT ON THE MOON",
+        "sub": "Arabidopsis thaliana ecotype Landsberg erecta · EMCS Centrifuge (ISS)"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 27: Blue Light on the Moon. Inside EMCS Centrifuge (ISS), NASA Open Science study OSD-251 follows Arabidopsis thaliana ecotype Landsberg erecta into Moon, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-251 · Moon · EMCS Centrifuge (ISS)"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-27/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-251",
+        "world": "Moon",
+        "organism": "Arabidopsis thaliana ecotype Landsberg erecta",
+        "hardware": "EMCS Centrifuge (ISS)",
+        "domain": "Light & Phototropism",
+        "sample_count": 20,
+        "factors": [
+          "Spaceflight",
+          "Altered Gravity"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-2, SpaceX-4"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · EMCS Centrifuge (ISS) · n=20",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Traveling to nearby extraterrestrial objects having a reduced gravity level (partial gravity) compared to Earth's gravity is becoming a realistic objective for space agencies."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana ecotype Landsberg erecta | Hardware: EMCS"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-27/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-251",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Dr. Herranz",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Researchers at the Plant Microgravity Lab, Centro de Investigaciones"
+          },
+          {
+            "symbol": "US",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Biologists at UNC Greensboro and Louisiana Tech University who"
+          },
+          {
+            "symbol": "CSIC",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Pre-doctoral fellows who executed GEDI self-organizing map mosaics and"
+          },
+          {
+            "symbol": "William L.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Processed 125 bp paired-end reads through HISAT2-StringTie-DESeq2 on the"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-251)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Herranz, US, CSIC coordinate how Arabidopsis thaliana ecotype Landsberg erecta adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Herranz, US, CSIC, William L."
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-27/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Dr. Herranz (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "US (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "CSIC (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "William L. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Top Banner: OSD-251 / GLDS-251 (10.26030/9bnk-7248) | Campaign: Seedling Growth (SG1/SG2) | Paper: Herranz et al., 2019 (PMC6889863)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-251)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-27.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-251",
+        "title": "RNAseq analysis of the response of Arabidopsis thaliana to",
+        "sample_count": 20,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Top Banner",
+            "detail": "OSD-251 / GLDS-251 (10.26030/9bnk-7248) | Campaign: Seedling Growth",
+            "trend": "neutral"
+          },
+          {
+            "label": "Vehicles",
+            "detail": "SpaceX CRS-2 -> CRS-3 (Mar 2013-May 2014) & CRS-4 -> CRS-5 (Sep 2014-Feb",
+            "trend": "neutral"
+          },
+          {
+            "label": "Light & Growth",
+            "detail": "96 h white light (30-40 umol m⁻² s⁻¹) + 48 h unidirectional blue LEDs (6 d",
+            "trend": "neutral"
+          },
+          {
+            "label": "Organism & Assay",
+            "detail": "Arabidopsis Ler whole seedlings (20 samples, 10-15 seedlings each) ->",
+            "trend": "neutral"
+          },
+          {
+            "label": "6 Gravity Bins (n = 20)",
+            "detail": "ug (n = 4), Low-g 0.09 ± 0.02g (n = 3), Moon-g 0.18 ± 0.04g (n = 3)",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-251 · 10.26030/9bnk-7248",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Vehicles: SpaceX CRS-2 → CRS-3 (Mar 2013 to May 2014) & CRS-4 → CRS-5 (Sep 2014 to Feb 2015); EMCS in ISS Columbus (N-USOC remote ops)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-251 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-27/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-251 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 27 · NASA OSDR OSD-251 (Moon)",
+        "main": "BLUE LIGHT ON THE MOON",
+        "citation": "Vandenbrink J, Herranz R, Poehlman W, Feltus FA, Villacampa A, Ciska M, Medina FJ and. RNA-seq"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Light & Growth: 96 h white light (30 to 40 μmol m⁻² s⁻¹) + 48 h unidirectional blue LEDs (6 d total); frozen in GLACIER (-80 °C), preserved in RNAlater®."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 28 (OSD-267 — The Outredgeous Harvest)"
+    }
+  ]
+}

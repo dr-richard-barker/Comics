@@ -1,0 +1,338 @@
+{
+  "volume": 23,
+  "slug": "vol-23-osd-217",
+  "accession": "OSD-217",
+  "world": "ISS",
+  "study_domain": "Epigenetics & Methylome",
+  "title": "The Methylation Veil",
+  "subtitle": "NASA OSDR OSD-217 · Arabidopsis thaliana wild-type cultivar · Epigenetics &",
+  "citation": "Zhou M, Sng NJ, LeFrois CE, Paul AL, Ferl RJ. Epigenomics in an extraterrestrial environment",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-23-osd-217.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-23-osd-217-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-23-osd-217.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-23/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-217 · ISS · EPIGENETICS & METHYLOME",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 23 OF 90 · NASA OSDR OSD-217",
+        "main": "THE METHYLATION VEIL",
+        "sub": "Arabidopsis thaliana wild-type cultivar · ISS Veggie Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 23: The Methylation Veil. Inside ISS Veggie Facility, NASA Open Science study OSD-217 follows Arabidopsis thaliana wild-type cultivar into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-217 · ISS · ISS Veggie Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-23/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-217",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana wild-type cultivar",
+        "hardware": "ISS Veggie Facility",
+        "domain": "Epigenetics & Methylome",
+        "sample_count": 24,
+        "factors": [
+          "Spaceflight",
+          "Organism Part"
+        ],
+        "assays": [
+          "DNA methylation profiling · Whole",
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-5"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Veggie Facility · n=24",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "When germinated and grown on-board the ISS (International Space Station), plant do not exhibit abnormal structures but they do have altered growth habits and this project aims to investigate the molecular mechanisms that provide."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana wild-type cultivar | Hardware: ISS Veggie"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-23/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-217",
+        "domain": "Epigenetics & Methylome",
+        "cast": [
+          {
+            "symbol": "Dr. Zhou",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Epigeneticist and plant molecular biologist leading the first"
+          },
+          {
+            "symbol": "Natasha J.",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Co-authors who engineered the dormant Duvetyne-wrapped seed-plate"
+          },
+          {
+            "symbol": "Dr. Paul",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Returning from OSD-208 (Vol. 20) and OSD-210 (Vol. 21), they test a"
+          },
+          {
+            "symbol": "CDR",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Station commander who unwrapped the dormant APEX03-2 plates inside"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-217)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Zhou, Natasha J., Dr. Paul coordinate how Arabidopsis thaliana wild-type cultivar adapts to epigenetics & methylome."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Zhou, Natasha J., Dr. Paul, CDR"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-23/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "botanical_energy_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Epigenetics & Methylome",
+        "nodes": [
+          {
+            "title": "Dr. Zhou (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Natasha J. (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. Paul (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "CDR (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · EPIGENETICS & METHYLOME · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Header Banner: OSD-217 / GLDS-217 (GSE95646) — SpaceX-5 (CRS-5) Veggie Methylome & Transcriptome."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Epigenetics & Methylome (OSD-217)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-23.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-217",
+        "title": "Characterization of Epigenetic Regulation in an Extraterrestrial",
+        "sample_count": 24,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header Banner",
+            "detail": "OSD-217 / GLDS-217 (GSE95646) - SpaceX-5 (CRS-5) Veggie Methylome &",
+            "trend": "neutral"
+          },
+          {
+            "label": "Mission",
+            "detail": "SpaceX-5 (01/10/2015-02/11/2015), ISS Columbus Module Veggie (VPS) vs. KSC",
+            "trend": "neutral"
+          },
+          {
+            "label": "Organism & Growth",
+            "detail": "Arabidopsis thaliana WS (CS915), dormant Duvetyne-wrapped 10 cm^2 0.5%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Harvest & Preservation",
+            "detail": "CDR Butch Wilmore -> KFTs (RNAlater) -> -80 °C MELFI -> n = 3 root & n = 3",
+            "trend": "neutral"
+          },
+          {
+            "label": "WGBS",
+            "detail": "Modified phenol/chloroform gDNA (~5 kb, sheared to ~400 bp), EZ DNA",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-217 · 10.26030/f05z-e688",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Mission: SpaceX-5 (01/10/2015 to 02/11/2015), ISS Columbus Module Veggie (VPS) vs. KSC ISSES ground simulator (48-h telemetry delay)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-217 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-23/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-217 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 23 · NASA OSDR OSD-217 (ISS)",
+        "main": "THE METHYLATION VEIL",
+        "citation": "Zhou M, Sng NJ, LeFrois CE, Paul AL, Ferl RJ. Epigenomics in an extraterrestrial environment"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Organism & Growth: Arabidopsis thaliana WS (CS915), dormant Duvetyne-wrapped 10 cm^2 0.5% Phytagel / 0.5 times MS plates (4 to 10 °C stowage), grown 11 days vertically at 100 to 135 µmol m^-2 s^-1 LED light."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 24 (OSD-218 — The Skewing Compass)"
+    }
+  ]
+}

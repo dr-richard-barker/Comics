@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:20.329
+Volume 18: The Hidden Logic of ARG1. Inside BRIC Flight Canisters, NASA Open Science study OSD-147 follows Arabidopsis thaliana Columbia-0 into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:20.729 --> 00:00:35.001
+In this study transcriptome profiling was used to gain insight into the spaceflight adaptation role of Altered response to gravity-1 (Arg1), a gene known to affect gravity responses in plants on Earth.
+
+3
+00:00:36.001 --> 00:00:51.659
+Beneath the surface, the genome shifts into action. Molecular actors including WT, Altered Response, arg1-3 coordinate how Arabidopsis thaliana Columbia-0 adapts to light & phototropism.
+
+4
+00:00:52.659 --> 00:01:15.721
+Flight: SpaceX CRS-2 (03/01/2013 to 03/26/2013) | 10 d dark growth in BRIC-LED (A/B, LEDs off) → in-orbit RNAlater → MELFI (-80°C) | ISSES ground control (48 h delay).
+
+5
+00:01:16.721 --> 00:01:35.942
+Replicates: WT (5 FLT, 5 GC) vs. ARG1 KO SALK024542C (4 FLT, 4 GC) on ATH1-121501 (P < 0.01, |log₂ FC| > 1).
+
+6
+00:01:36.942 --> 00:01:56.803
+ARG1-Independent (3): WRKY2 (At5g56270), At3g08590, At3g30843 (75/78 WT genes depend on ARG1).

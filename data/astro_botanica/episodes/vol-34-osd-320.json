@@ -1,0 +1,338 @@
+{
+  "volume": 34,
+  "slug": "vol-34-osd-320",
+  "accession": "OSD-320",
+  "world": "ISS",
+  "study_domain": "Radiation & DNA Repair",
+  "title": "The Iron Track and the False Night",
+  "subtitle": "NASA OSDR OSD-320 · Arabidopsis thaliana · Radiation & DNA Repair",
+  "citation": "Victor Missirian, Phillip A. Conklin, Kevin M. Culligan, Neil D. Huefner, and Anne B.. High atomic weight",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-34-osd-320.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-34-osd-320-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-34-osd-320.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-34/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-320 · ISS · RADIATION & DNA REPAIR",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 34 OF 90 · NASA OSDR OSD-320",
+        "main": "THE IRON TRACK AND THE FALSE NIGHT",
+        "sub": "Arabidopsis thaliana · Ground-based space radiation simulation"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 34: The Iron Track and the False Night. Inside Ground-based space radiation simulation, NASA Open Science study OSD-320 follows Arabidopsis thaliana into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-320 · ISS · Ground-based space radiation simulation"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-34/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-320",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "Ground-based space radiation simulation",
+        "domain": "Radiation & DNA Repair",
+        "sample_count": 44,
+        "factors": [
+          "Genotype",
+          "Time of sample collection after",
+          "Ionizing Radiation"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "ISS"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Ground-based space radiation",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Plants exhibit a robust transcriptional response to gamma radiation which includes the induction of transcripts required for homologous recombination and the suppression of transcripts that promote cell cycle progression."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: Ground-based space radiation"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-34/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-320",
+        "domain": "Radiation & DNA Repair",
+        "cast": [
+          {
+            "symbol": "Dr. B.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Principal Investigator, UC Davis) - Veteran DNA repair geneticist who"
+          },
+          {
+            "symbol": "Victor",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(Co-First Authors, UC Davis) - Bioinformaticians and experimentalists"
+          },
+          {
+            "symbol": "Dr. M.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(University of New Hampshire & UC Davis) - The beamline hands at BNL who"
+          },
+          {
+            "symbol": "Dr. Rusek",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(BNL / NSRL Staff) - Accelerator physicists and radiation biologists at"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-320)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. B., Victor, Dr. M. coordinate how Arabidopsis thaliana adapts to radiation & dna repair."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. B., Victor, Dr. M., Dr. Rusek"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-34/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "radiation_shield_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Radiation & DNA Repair",
+        "nodes": [
+          {
+            "title": "Dr. B. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Victor (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. M. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. Rusek (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · RADIATION & DNA REPAIR · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Study Identity: OSD-320 (GLDS-320 / GSE61484), 44 Affymetrix ATH1 arrays (22 conditions times 2 replicates; 30 to 40 pooled seedlings/sample)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Radiation & DNA Repair (OSD-320)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-34.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-320",
+        "title": "Gamma radiation and HZE treatment of seedlings in Arabidopsis",
+        "sample_count": 44,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Study Identity",
+            "detail": "OSD-320 (GLDS-320 / GSE61484), 44 Affymetrix ATH1 arrays (22 conditions x",
+            "trend": "neutral"
+          },
+          {
+            "label": "Plant Growth",
+            "detail": "Ws (WT) and atm-1 (ATM DSB-kinase mutant), surface-sterilized (20%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Gamma (137Cs, BNL",
+            "detail": "100 Gy at 7 Gy/min (15 min, completed 8:40 am); low LET (0.2 keV/um)",
+            "trend": "neutral"
+          },
+          {
+            "label": "HZE (1 GeV/n 56Fe26+",
+            "detail": "30 Gy at 7 Gy/min (~12 min, two runs at 1:09 pm & 1:28 pm); high LET (170",
+            "trend": "neutral"
+          },
+          {
+            "label": "Time Course & Filtering",
+            "detail": "Harvested at 1.5, 3 (WT only), 6, 12, and 24 h post-IR (± unirradiated",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-320 · 10.26030/ks24-9880",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Plant Growth: Ws (WT) and atm-1 (ATM DSB-kinase mutant), surface-sterilized (20% bleach), plated on 1 times MS Phytoagar, shipped on ice (4°C) to BNL, grown vertically 5 days at 21°C (16 h light / 8 h dark)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-320 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-34/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-320 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 34 · NASA OSDR OSD-320 (ISS)",
+        "main": "THE IRON TRACK AND THE FALSE NIGHT",
+        "citation": "Victor Missirian, Phillip A. Conklin, Kevin M. Culligan, Neil D. Huefner, and Anne B.. High"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Gamma (137Cs, BNL Controlled Environment Radiation Facility): 100 Gy at 7 Gy/min (15 min, completed 8:40 am); low LET (0.2 keV/μm); dispersed 2 to 5 radical clusters (4 to 5 nm)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 35 (OSD-321 — The Equalizer in the Dark)"
+    }
+  ]
+}

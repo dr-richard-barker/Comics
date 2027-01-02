@@ -1,0 +1,337 @@
+{
+  "volume": 3,
+  "slug": "vol-03-osd-16",
+  "accession": "OSD-16",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "THE DENATURED PROTEOME",
+  "subtitle": "NASA OSDR OSD-16 · Arabidopsis thaliana · Light & Phototropism",
+  "citation": "Ferl RJ, Koh J, Denison F, Paul AL. Spaceflight induces specific alterations in the proteomes of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-03-osd-16.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-03-osd-16-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-03-osd-16.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-03/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-16 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 03 OF 90 · NASA OSDR OSD-16",
+        "main": "THE DENATURED PROTEOME",
+        "sub": "Arabidopsis thaliana · ABRS + GFP Imaging System"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Before Run 2B ever left the pad, Run 1B was already on orbit. Twelve days in December 2009. Same chamber. Different fate."
+        }
+      ],
+      "subtitle_note": "OSD-16 · ISS · ABRS + GFP Imaging System"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-03/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-16",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "ABRS + GFP Imaging System",
+        "domain": "Light & Phototropism",
+        "sample_count": 8,
+        "factors": [
+          "Spaceflight",
+          "Organism Part"
+        ],
+        "assays": [
+          "protein expression profiling · mass"
+        ],
+        "mission": "STS-129"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ABRS + GFP Imaging System · n=8",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Life in spaceflight demonstrates remarkable adaptive processes within the specialized environments of space vehicles which are subject to the myriad of attending and unique environmental issues associated with orbital trajectories."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: ABRS + GFP Imaging System"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-03/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-16",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "The RNAlater",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "A strong protein denaturant meant strictly for RNA. Surviving extraction"
+          },
+          {
+            "symbol": "Tags 113-121",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Eight mass-tag couriers (113-115 Ground Roots, 116-118 Flight Roots, 119"
+          },
+          {
+            "symbol": "The 21",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "21 shared proteins that reverse polarity between organs (up in leaves"
+          },
+          {
+            "symbol": "r = 0.49",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "The rare 34 genes that show matching differential shifts at both the"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-16)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Where leaves stockpile structural proteins, roots strip them down. Cell structure categories drop into scarcity."
+        }
+      ],
+      "subtitle_note": "Key Actors: The RNAlater, Tags 113-121, The 21, r = 0.49"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-03/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "The RNAlater (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Tags 113-121 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "The 21 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "r = 0.49 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Most mRNAs that spiked in OSD-7 never appeared in the soluble proteome — and most altered proteins showed flat mRNA. Post-transcriptional control. Turnover rates. RNAlater solubility limits. Transcriptomics and proteomics capture two different clocks."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-16)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-03.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-16",
+        "title": "Spaceflight adaptation requires organ specific alterations in the",
+        "sample_count": 8,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Core Biological Takeaway",
+            "detail": "Spaceflight drives organ-specific proteomic remodeling in 12-day-old",
+            "trend": "neutral"
+          },
+          {
+            "label": "Organ Polarity",
+            "detail": "Only 47 proteins shifted in the same direction in both organs, while 21",
+            "trend": "neutral"
+          },
+          {
+            "label": "Leaves",
+            "detail": "Upregulated translation/ribosomes, photosynthesis, stress/defense",
+            "trend": "neutral"
+          },
+          {
+            "label": "Roots",
+            "detail": "Upregulated oxidative stress response, cofactor metabolism, cellular lipid",
+            "trend": "neutral"
+          },
+          {
+            "label": "mRNA vs. Protein (OSD-7",
+            "detail": "Only 34 genes were differentially regulated in both datasets, but those 34",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-16 · 10.25966/scd9-gb35",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Organ Polarity: Only 47 proteins shifted in the same direction in both organs, while 21 shifted in opposite directions."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-16 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-03/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-16 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 03 · NASA OSDR OSD-16 (ISS)",
+        "main": "THE DENATURED PROTEOME",
+        "citation": "Ferl RJ, Koh J, Denison F, Paul AL. Spaceflight induces specific alterations in the proteomes of"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Transcripts predict the intent. Proteins execute the architecture. Next: Seedlings versus tissue culture cells — locked in the dark (OSD-17)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 04 (OSD-17 — THE DARK VAULT & THE HEAT SHOCK)"
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "volume": 24,
+  "slug": "vol-24-osd-218",
+  "accession": "OSD-218",
+  "world": "ISS",
+  "study_domain": "Space Crops & Nutrition",
+  "title": "The Skewing Compass",
+  "subtitle": "NASA OSDR OSD-218 · Arabidopsis thaliana wild-type Col-0 · Space Crops & Nutrition",
+  "citation": "- Califar, B., Sng, N.J., Zupanska, A., Paul, A.-L., & Ferl, R.J. (2020). Root Skewing-Associated Genes",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-24-osd-218.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-24-osd-218-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-24-osd-218.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-24/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-218 · ISS · SPACE CROPS & NUTRITION",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 24 OF 90 · NASA OSDR OSD-218",
+        "main": "THE SKEWING COMPASS",
+        "sub": "Arabidopsis thaliana wild-type Col-0 · ISS Veggie Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 24: The Skewing Compass. Inside ISS Veggie Facility, NASA Open Science study OSD-218 follows Arabidopsis thaliana wild-type Col-0 into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-218 · ISS · ISS Veggie Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-24/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-218",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana wild-type Col-0",
+        "hardware": "ISS Veggie Facility",
+        "domain": "Space Crops & Nutrition",
+        "sample_count": 32,
+        "factors": [
+          "Age",
+          "Spaceflight",
+          "Cultivar"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-5"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Veggie Facility · n=32",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The development of Col-0 and WS plants on orbit differs from that on the ground as demonstrated by the comparison of the gene expression profiles between 4 days old to 8 days old plant in the two environments."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana wild-type Col-0 | Hardware: ISS Veggie"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-24/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-218",
+        "domain": "Space Crops & Nutrition",
+        "cast": [
+          {
+            "symbol": "Brandon",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Returning from OSD-210 (Vol. 21), OSD-217 (Vol. 23), and OSD-205 (Vol."
+          },
+          {
+            "symbol": "Dr. Paul",
+            "direction": "dual",
+            "role": "Researcher / Crew",
+            "desc": "Architects of APEX03-2 / TAGES-ISA, testing whether root skewing-once"
+          },
+          {
+            "symbol": "ISSES",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Performing synchronized 4-day and 8-day harvests (KFT actuation verified"
+          },
+          {
+            "symbol": "Col-0",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Shows a 4d deficit in wax and suberin production in orbit relative to 8d"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-218)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Brandon, Dr. Paul, ISSES coordinate how Arabidopsis thaliana wild-type Col-0 adapts to space crops & nutrition."
+        }
+      ],
+      "subtitle_note": "Key Actors: Brandon, Dr. Paul, ISSES, Col-0"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-24/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "botanical_energy_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Space Crops & Nutrition",
+        "nodes": [
+          {
+            "title": "Brandon (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. Paul (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "dual"
+          },
+          {
+            "title": "ISSES (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Col-0 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · SPACE CROPS & NUTRITION · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Header Banner: OSD-218 / GLDS-218 (GSE95373; Companion GSE95620 / GSE95582) — SpaceX-5 Veggie Root Timecourse."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Space Crops & Nutrition (OSD-218)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-24.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-218",
+        "title": "Plant development on ISS differs from the development on the ground",
+        "sample_count": 32,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header Banner",
+            "detail": "OSD-218 / GLDS-218 (GSE95373; Companion GSE95620 / GSE95582) - SpaceX-5",
+            "trend": "neutral"
+          },
+          {
+            "label": "Wild-Type Col-0",
+            "detail": "Aligned to TAIR10 (STAR v2.5.1b).",
+            "trend": "neutral"
+          },
+          {
+            "label": "Wild-Type WS (CS915) &",
+            "detail": "Aligned to WS reference (Gan et al., 2011).",
+            "trend": "neutral"
+          },
+          {
+            "label": "Sequencing Depth",
+            "detail": "SMART-Seq v4 (10 ng RNA) + Nextera -> NextSeq 500 (5 flow cells, 2 x 75",
+            "trend": "neutral"
+          },
+          {
+            "label": "Germination",
+            "detail": "Col-0 & spr1 100% (GC & FLT); sku5 FLT drops to 48% vs. WS FLT 85%, sku5",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-218 · 10.26030/pddm-th52",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Wild-Type Col-0 (CS70000) & Mutant spr1 (CS6547): Aligned to TAIR10 (STAR v2.5.1b)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-218 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-24/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-218 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 24 · NASA OSDR OSD-218 (ISS)",
+        "main": "THE SKEWING COMPASS",
+        "citation": "- Califar, B., Sng, N.J., Zupanska, A., Paul, A.-L., & Ferl, R.J. (2020). Root"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Wild-Type WS (CS915) & Mutant sku5 (CS16268): Aligned to WS reference (Gan et al., 2011)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 25 (OSD-220 — The Recoverable Epigenome)"
+    }
+  ]
+}

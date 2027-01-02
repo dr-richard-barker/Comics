@@ -1,0 +1,338 @@
+{
+  "volume": 5,
+  "slug": "vol-05-osd-22",
+  "accession": "OSD-22",
+  "world": "ISS",
+  "study_domain": "Lunar & Martian Regolith",
+  "title": "The Epsomite Sieve",
+  "subtitle": "NASA OSDR OSD-22 · Arabidopsis thaliana · Lunar & Martian Regolith",
+  "citation": "Visscher AM, Paul AL, Kirst M, Guy CL, Schuerger AC, Ferl RJ. Growth performance and root transcriptome",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-05-osd-22.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-05-osd-22-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-05-osd-22.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-05/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-22 · ISS · LUNAR & MARTIAN REGOLITH",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 05 OF 90 · NASA OSDR OSD-22",
+        "main": "THE EPSOMITE SIEVE",
+        "sub": "Arabidopsis thaliana · Ground Mars-Regolith Simulation"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Before a single boot prints Martian dust, the soil is already waiting. Up to ten percent by weight: hydrated magnesium sulfate. Earth's answer is an abyss in a jar."
+        }
+      ],
+      "subtitle_note": "OSD-22 · ISS · Ground Mars-Regolith Simulation"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-05/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-22",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "Ground Mars-Regolith Simulation",
+        "domain": "Lunar & Martian Regolith",
+        "sample_count": 20,
+        "factors": [
+          "soil environment exposure",
+          "Time",
+          "Genotype"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "The Impact of Spaceflight on"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Ground Mars-Regolith Simulation · n=20",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Martian regolith (unconsolidated surface material) is a potential medium for plant growth in bioregenerative life support systems during manned missions on Mars."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: Ground Mars-Regolith Simulation"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-05/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-22",
+        "domain": "Lunar & Martian Regolith",
+        "cast": [
+          {
+            "symbol": "Col-0 Squad",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Veteran hydroponic root divers suspended beneath blacked-out Rockwool"
+          },
+          {
+            "symbol": "cax1-1",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "A Col-0 knockout mutant lacking the tonoplast Ca2+/H+ antiporter CAX1."
+          },
+          {
+            "symbol": "mrs2-10 &",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Plasma-membrane knockout recruits lacking AtMRS2-10 (Mg2+ channel) and"
+          },
+          {
+            "symbol": "At2g38170",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Tonoplast Ca2+/H+ gatekeeper who normally drains cytosolic Ca2+ into the"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-22)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Two hundred seventeen unique transporter genes across the time series — a frantic, coordinated triage."
+        }
+      ],
+      "subtitle_note": "Key Actors: Col-0 Squad, cax1-1, mrs2-10 &, At2g38170"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-05/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Lunar & Martian Regolith",
+        "nodes": [
+          {
+            "title": "Col-0 Squad (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "cax1-1 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "mrs2-10 & (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "At2g38170 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LUNAR & MARTIAN REGOLITH · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Every microarray comparison at ninety and one-eighty minutes is anchored to the forty-five-minute control. Circadian time is drifting beneath the data. Three hours into the Martian brine. Three thousand two hundred sixty-five genes rewritten."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Lunar & Martian Regolith (OSD-22)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-05.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-22",
+        "title": "Root transcriptome remodeling of Arabidopsis in response to high",
+        "sample_count": 20,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header",
+            "detail": "OSD-22 MISSION DEBRIEF: MARS-LIKE MgSO4·7H2O STRESS",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel A - Cation vs.",
+            "detail": "mrs2-10 (Mg2+ uptake KO) and sel1-10 (80% lower SO4^2- uptake) showed no",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel B - cax1-1 Partial",
+            "detail": "cax1-1 achieved +89% (80 mM) and +149% (100 mM) higher shoot FW biomass",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel C - Rapid",
+            "detail": "Mg = 1:15): 325 DEGs (45m) ->\\rightarrow-> 1,516 (90m) ->\\rightarrow->",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel D - cax1-1 vs.",
+            "detail": "Only 4 unique transcripts differed (q < 0.05): CAX1 (-3.05/-3.82)",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-22 · 10.25966/yr5e-ye67",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Panel A — Cation vs. Anion Verdict: mrs2-10 (Mg2+ uptake KO) and sel1-10 (80% lower SO4^2- uptake) showed no growth advantage on 20 to 100 mM MgSO4·7H2O soil."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-22 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-05/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-22 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 05 · NASA OSDR OSD-22 (ISS)",
+        "main": "THE EPSOMITE SIEVE",
+        "citation": "Visscher AM, Paul AL, Kirst M, Guy CL, Schuerger AC, Ferl RJ. Growth performance and root"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "No RNAlater soak this time. No orbital delay. Instant cryogenic arrest. From tens of thousands of unknown genes, the epsomite sieve narrows the search to five hundred."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 06 (OSD-37 — Four Flags in the Dark Vault)"
+    }
+  ]
+}

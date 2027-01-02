@@ -1,0 +1,338 @@
+{
+  "volume": 33,
+  "slug": "vol-33-osd-314",
+  "accession": "OSD-314",
+  "world": "ISS",
+  "study_domain": "Lunar & Martian Regolith",
+  "title": "A Red Light for Mars",
+  "subtitle": "NASA OSDR OSD-314 · Arabidopsis thaliana Columbia · Lunar & Martian Regolith",
+  "citation": "Villacampa A, Ciska M, Manzano A, Vandebrink JP, Kiss JZ, Herranz R and Medina FJ. From Spaceflight to",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-33-osd-314.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-33-osd-314-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-33-osd-314.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-33/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-314 · ISS · LUNAR & MARTIAN REGOLITH",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 33 OF 90 · NASA OSDR OSD-314",
+        "main": "A RED LIGHT FOR MARS",
+        "sub": "Arabidopsis thaliana Columbia · EMCS Centrifuge (ISS)"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 33: A Red Light for Mars. Inside EMCS Centrifuge (ISS), NASA Open Science study OSD-314 follows Arabidopsis thaliana Columbia into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-314 · ISS · EMCS Centrifuge (ISS)"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-33/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-314",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana Columbia",
+        "hardware": "EMCS Centrifuge (ISS)",
+        "domain": "Lunar & Martian Regolith",
+        "sample_count": 17,
+        "factors": [
+          "Spaceflight",
+          "Altered Gravity",
+          "Light"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-4, SpaceX-6"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · EMCS Centrifuge (ISS) · n=17",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The response of plants to the spaceflight environment and microgravity is still not well understood, although there has been an increased emphasis on this topic."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Columbia | Hardware: EMCS Centrifuge (ISS)"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-33/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-314",
+        "domain": "Lunar & Martian Regolith",
+        "cast": [
+          {
+            "symbol": "Alicia",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(CIB-CSIC, Madrid, Co-First Authors): Dissected the FixBox-preserved"
+          },
+          {
+            "symbol": "Aránzazu",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(CIB-CSIC, Madrid): Led the Seedling Growth (SG2/SG3) flight"
+          },
+          {
+            "symbol": "Dr. P.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Louisiana Tech University & UNC-Greensboro): U.S. Seedling Growth"
+          },
+          {
+            "symbol": "FixBox",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "The orbital aldehyde-fixation device built for EMCS cassettes"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-314)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Alicia, Aránzazu, Dr. P. coordinate how Arabidopsis thaliana Columbia adapts to lunar & martian regolith."
+        }
+      ],
+      "subtitle_note": "Key Actors: Alicia, Aránzazu, Dr. P., FixBox"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-33/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Lunar & Martian Regolith",
+        "nodes": [
+          {
+            "title": "Alicia (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Aránzazu (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. P. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "FixBox (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LUNAR & MARTIAN REGOLITH · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Flights & Timeline: Seedling Growth 2 (SpaceX CRS-4/CRS-5, Sept 2014 to Feb 2015) & Seedling Growth 3 (SpaceX CRS-11, June 2017); one-G GRR at N-USOC (Trondheim)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Lunar & Martian Regolith (OSD-314)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-33.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-314",
+        "title": "Adaptive response of Arabidopsis seedlings in microgravity and Mars",
+        "sample_count": 17,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Flights & Timeline",
+            "detail": "Seedling Growth 2 (SpaceX CRS-4/CRS-5, Sept 2014-Feb 2015) & Seedling",
+            "trend": "neutral"
+          },
+          {
+            "label": "Centrifuge & Atmosphere",
+            "detail": "EMCS (ug vs. Mars 0.34 ± 0.05 g; 10% O2, 0.45% CO2, >80% RH, 22.5°C ± 2°C",
+            "trend": "neutral"
+          },
+          {
+            "label": "Preservation & Sequencing",
+            "detail": "MELFI −80°C for RNA-seq (17 HiSeq2500 libraries, 50 bp stranded, 27.5 ± 1M",
+            "trend": "neutral"
+          },
+          {
+            "label": "Anatomy (Table 2)",
+            "detail": "Germination 96.7% (ISS) vs. 93.93% (GRR); columella statocytes (3-4",
+            "trend": "neutral"
+          },
+          {
+            "label": "Minimal Overlap (Figure 2)",
+            "detail": "Only 15 up and 55 down DEGs shared across all four FLT vs. GRR comparisons",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-314 · 10.26030/z5yf-jx91",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Centrifuge & Atmosphere: EMCS (microgravity vs."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-314 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-33/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-314 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 33 · NASA OSDR OSD-314 (ISS)",
+        "main": "A RED LIGHT FOR MARS",
+        "citation": "Villacampa A, Ciska M, Manzano A, Vandebrink JP, Kiss JZ, Herranz R and Medina FJ. From"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Preservation & Sequencing: MELFI −80°C for RNA-seq (17 HiSeq2500 libraries, 50 bp stranded, 27.5 ± 1M reads/sample; DESeq2, q < 0.05, Log2FC ± 1.5); FixBox aldehyde fixation for confocal (anti-fibrillarin ab4566, SCRI 2200) and JEOL 1230 TEM."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 34 (OSD-320 — The Iron Track and the False Night)"
+    }
+  ]
+}

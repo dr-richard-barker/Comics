@@ -1,0 +1,337 @@
+{
+  "volume": 2,
+  "slug": "vol-02-osd-8",
+  "accession": "OSD-8",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "THE LEVITATING ABYSS",
+  "subtitle": "NASA OSDR OSD-8 · Arabidopsis thaliana semi-solid MM2d · Light & Phototropism",
+  "citation": "Manzano Ana I, van Loon Jack JWA, Christianen Peter CM, Gonzalez-Rubio Juana M, Medina F. Gravitational",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-02-osd-8.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-02-osd-8-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-02-osd-8.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-02/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-8 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 02 OF 90 · NASA OSDR OSD-8",
+        "main": "THE LEVITATING ABYSS",
+        "sub": "Arabidopsis thaliana semi-solid MM2d · Ground-based multi-simulator"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Spaceflight is rare. Orbital slots are scarce. So we built a gravity well on Earth — out of copper, water, and sixteen point five Tesla."
+        }
+      ],
+      "subtitle_note": "OSD-8 · ISS · Ground-based multi-simulator campaign"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-02/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-8",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana semi-solid MM2d",
+        "hardware": "Ground-based multi-simulator campaign",
+        "domain": "Light & Phototropism",
+        "sample_count": 40,
+        "factors": [
+          "Altered Gravity",
+          "Magnetic Field"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "ISS"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Ground-based multi-simulator campaign",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Using diamagnetic levitation, we have exposed A. thaliana in vitro callus cultures to five environments with different levels of effective gravity (from levitation i.e."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana semi-solid MM2d | Hardware: Ground-based"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-02/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-8",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "MM2d",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Undifferentiated Arabidopsis suspension-derived cells flattened into a"
+          },
+          {
+            "symbol": "The Bitter",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "A towering vertical superconducting/water-cooled solenoid (22°C bath)"
+          },
+          {
+            "symbol": "ug-RPM",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "A 3D-tumbling gyroscope (60 rpm) and a roaring centrifugal arm at"
+          },
+          {
+            "symbol": "Transferases",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Frontline enzyme engineers reacting across magnet positions to the > 10"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-8)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "At microgravity, the structural corps fractures — downregulated in raw limma, upregulated under RankProd."
+        }
+      ],
+      "subtitle_note": "Key Actors: MM2d, The Bitter, ug-RPM, Transferases"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-02/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "MM2d (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "The Bitter (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "ug-RPM (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Transferases (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Tumbling in 3D is not the same as floating in a magnet. Mechanical shear leaves its own scar. Blue repressed tiles in hypogravity turn yellow and red in hypergravity."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-8)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-02.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-8",
+        "title": "Gravitational and magnetic field variations synergize to cause",
+        "sample_count": 40,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Core Biological Takeaway",
+            "detail": "Undifferentiated Arabidopsis MM2d callus cultures-lacking statoliths-still",
+            "trend": "neutral"
+          },
+          {
+            "label": "GEDI Inversion",
+            "detail": "Subtracting 1 g from xg revealed opposite global transcriptional states",
+            "trend": "neutral"
+          },
+          {
+            "label": "Whole-Genome Diagnostics",
+            "detail": "Relying solely on strict FDR or 2.5-fold cutoffs misses subtle",
+            "trend": "neutral"
+          },
+          {
+            "label": "Simulator Caveats",
+            "detail": "Ground simulators introduce non-gravitational confounders-high magnetic",
+            "trend": "neutral"
+          },
+          {
+            "label": "Statolith-Independent",
+            "detail": "Even undifferentiated plant cell cultures (MM2d) detect gravity shifts",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-8 · 10.25966/8cnp-vm86",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "GEDI Inversion: Subtracting 1 g from xg revealed opposite global transcriptional states between hypogravity (microgravity/0.1 g) and hypergravity (1.9 g/2 g), mirrored between microgravity-RPM (77 abiotic-stress genes repressed) and 1.9 g − 1 g."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-8 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-02/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-8 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 02 · NASA OSDR OSD-8 (ISS)",
+        "main": "THE LEVITATING ABYSS",
+        "citation": "Manzano Ana I, van Loon Jack JWA, Christianen Peter CM, Gonzalez-Rubio Juana M, Medina F."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Magnetic levitation isn't weightlessness in a vacuum. It's a dual-force crucible."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 03 (OSD-16 — THE DENATURED PROTEOME)"
+    }
+  ]
+}

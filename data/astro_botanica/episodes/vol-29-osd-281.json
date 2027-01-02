@@ -1,0 +1,338 @@
+{
+  "volume": 29,
+  "slug": "vol-29-osd-281",
+  "accession": "OSD-281",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "The Skewed Cost of Letting Go",
+  "subtitle": "NASA OSDR OSD-281 · Arabidopsis thaliana Wassilewskija · Light & Phototropism",
+  "citation": "Anna-Lisa Paul, Natasha J. Sng, Agata K. Zupanska, Aparna Krishnamurthy, Eric R. Schultz. Genetic",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-29-osd-281.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-29-osd-281-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-29-osd-281.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-29/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-281 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 29 OF 90 · NASA OSDR OSD-281",
+        "main": "THE SKEWED COST OF LETTING GO",
+        "sub": "Arabidopsis thaliana Wassilewskija · ISS Veggie Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 29: The Skewed Cost of Letting Go. Inside ISS Veggie Facility, NASA Open Science study OSD-281 follows Arabidopsis thaliana Wassilewskija into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-281 · ISS · ISS Veggie Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-29/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-281",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana Wassilewskija",
+        "hardware": "ISS Veggie Facility",
+        "domain": "Light & Phototropism",
+        "sample_count": 32,
+        "factors": [
+          "Spaceflight",
+          "Age",
+          "Genotype"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-5"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Veggie Facility · n=32",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The wild type WS plants and the Sku5 mutant plants in the WS background were germinated on ISS or on the ground and the gene expression profiles in roots at 4 days or 8 days were established."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Wassilewskija | Hardware: ISS Veggie Facility"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-29/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-281",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Dr. Paul",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(University of Florida, Principal Investigators): Architects of"
+          },
+          {
+            "symbol": "Brandon",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(University of Florida, Lead Analysts & Co-Authors): Dissected the"
+          },
+          {
+            "symbol": "Astronaut",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(ISS Expedition 42): Unwrapped the cold-stowed Duvetyne plates on"
+          },
+          {
+            "symbol": "SKU5",
+            "direction": "neutral",
+            "role": "Signal / Sensor",
+            "desc": "A glycosylphosphatidylinositol-anchored (GPI-AP) multi-copper"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-281)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Paul, Brandon, Astronaut coordinate how Arabidopsis thaliana Wassilewskija adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Paul, Brandon, Astronaut, SKU5"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-29/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Dr. Paul (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Brandon (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Astronaut (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "SKU5 (KEY)",
+            "sub": "Signal / Sensor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Payload & Timeline: APEX-03-2 (TAGES-ISA) on SpaceX CRS-5; launched Jan 10, 2015 → activated on ISS Jan 26, 2015 → 4d & 8d harvests into RNAlater KFTs (12 h ambient → MELFI −80°C) →."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-281)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-29.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-281",
+        "title": "During development, the Sku5 mutant roots engage different genes",
+        "sample_count": 32,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Payload & Timeline",
+            "detail": "APEX-03-2 (TAGES-ISA) on SpaceX CRS-5; launched Jan 10, 2015 -> activated",
+            "trend": "neutral"
+          },
+          {
+            "label": "Growth Environment",
+            "detail": "ISS Columbus Module Veggie (VPS) with constant overhead LEDs (100-135 umol",
+            "trend": "neutral"
+          },
+          {
+            "label": "Sampling & Sequencing",
+            "detail": "4 biological replicates/condition (5-8 roots/rep at 4d; 2-3 roots/rep at",
+            "trend": "neutral"
+          },
+          {
+            "label": "sku5 Loss-of-Function",
+            "detail": "30-1,000-fold (Log2[5 to 10]) induction of LEA dehydrins, seed storage",
+            "trend": "neutral"
+          },
+          {
+            "label": "spr1 Loss-of-Function",
+            "detail": "Enrichment of salicylic acid / defense-remodeled cell-wall genes (ALD1",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-281 · 10.26030/j07k-nm86",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Growth Environment: ISS Columbus Module Veggie (VPS) with constant overhead LEDs (100 to 135 μmol m⁻² s⁻¹) on 10-cm² (100 times 15 mm) 0.5% Phytagel plates; 48 h delayed GC in KSC ISSES chamber."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-281 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-29/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-281 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 29 · NASA OSDR OSD-281 (ISS)",
+        "main": "THE SKEWED COST OF LETTING GO",
+        "citation": "Anna-Lisa Paul, Natasha J. Sng, Agata K. Zupanska, Aparna Krishnamurthy, Eric R. Schultz."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Sampling & Sequencing: 4 biological replicates/condition (5 to 8 roots/rep at 4d; 2 to 3 roots/rep at 8d); 10 ng RNA → SMART-Seq v4 → NextSeq500 (2 times 75 bp, ~40M reads/sample, 502M aligned reads; FDR < 0.05)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 30 (OSD-296 — The UV-B Handshake)"
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "volume": 30,
+  "slug": "vol-30-osd-296",
+  "accession": "OSD-296",
+  "world": "ISS",
+  "study_domain": "Radiation & DNA Repair",
+  "title": "The UV-B Handshake",
+  "subtitle": "NASA OSDR OSD-296 · Arabidopsis thaliana Col · Radiation & DNA Repair",
+  "citation": "Favory Jean-Jacques, Stec Agnieszka, Gruber Henriette, Rizzini Luca, Oravecz Attila, Funk. Interaction of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-30-osd-296.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-30-osd-296-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-30-osd-296.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-30/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-296 · ISS · RADIATION & DNA REPAIR",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 30 OF 90 · NASA OSDR OSD-296",
+        "main": "THE UV-B HANDSHAKE",
+        "sub": "Arabidopsis thaliana Col · Ground growth chambers"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 30: The UV-B Handshake. Inside Ground growth chambers, NASA Open Science study OSD-296 follows Arabidopsis thaliana Col into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-296 · ISS · Ground growth chambers"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-30/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-296",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana Col",
+        "hardware": "Ground growth chambers",
+        "domain": "Radiation & DNA Repair",
+        "sample_count": 36,
+        "factors": [
+          "Genotype",
+          "Treatment",
+          "Light"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "ISS"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Ground growth chambers · n=36",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Interaction of COP1 and UVR8, which regulate UV-B-induced photomorphogenesis and stress acclimation in Arabidopsis thaliana."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Col | Hardware: Ground growth chambers"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-30/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-296",
+        "domain": "Radiation & DNA Repair",
+        "cast": [
+          {
+            "symbol": "Dr. Ulm",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(University of Freiburg & Biological Research Center, Szeged): Senior"
+          },
+          {
+            "symbol": "Jean-Jacques",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(University of Freiburg, Co-First & Lead Researchers): Mapped the cop1"
+          },
+          {
+            "symbol": "Catherine",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(University of Glasgow): Provided UVR8 chromatin and molecular tools"
+          },
+          {
+            "symbol": "Andreas",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(Helmholtz Zentrum München): Operated the full-spectrum sun simulators"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-296)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Ulm, Jean-Jacques, Catherine coordinate how Arabidopsis thaliana Col adapts to radiation & dna repair."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Ulm, Jean-Jacques, Catherine, Andreas"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-30/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "radiation_shield_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Radiation & DNA Repair",
+        "nodes": [
+          {
+            "title": "Dr. Ulm (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Jean-Jacques (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Catherine (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Andreas (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · RADIATION & DNA REPAIR · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Study Role: Ground-based UV-B photobiology benchmark (OSD-296 / GLDS-296) resolving how UVR8 and COP1 separate low-dose UV-B signaling from high-dose UV-B stress."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Radiation & DNA Repair (OSD-296)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-30.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-296",
+        "title": "Transcription profiling of Arabidopsis seedings exposed to UV-B",
+        "sample_count": 36,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Study Role",
+            "detail": "Ground-based UV-B photobiology benchmark (OSD-296 / GLDS-296) resolving",
+            "trend": "neutral"
+          },
+          {
+            "label": "Narrowband",
+            "detail": "4-day-old seedlings under continuous white light (Osram L18W/30, 3.6 umol",
+            "trend": "neutral"
+          },
+          {
+            "label": "Broadband Stress & Sun",
+            "detail": "Six Philips TL40W/12RS lamps (λmax 310 nm, 7 W/m²) with WG327 (0.0004 W",
+            "trend": "neutral"
+          },
+          {
+            "label": "BiFC & Co-IP Toolkit",
+            "detail": "Sinapis alba biolistic PDS-1000/He (YFP-COP1, CFP-UVR8); anti-UVR8 (47",
+            "trend": "neutral"
+          },
+          {
+            "label": "Physiological Outcome",
+            "detail": "UVR8-COP1 binding inhibits COP1-mediated HY5 degradation, driving",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-296 · 10.26030/exp5-0232",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Narrowband Photomorphogenesis Rig (ATH1 Array): 4-day-old seedlings under continuous white light (Osram L18W/30, 3.6 μmol m⁻² s⁻¹) + Philips TL20W/01RS narrowband UV-B (~312 nm, 1.5 μmol m⁻² s⁻¹); 3-mm Schott WG345 (−UV-B) swapped to."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-296 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-30/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-296 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 30 · NASA OSDR OSD-296 (ISS)",
+        "main": "THE UV-B HANDSHAKE",
+        "citation": "Favory Jean-Jacques, Stec Agnieszka, Gruber Henriette, Rizzini Luca, Oravecz Attila, Funk."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Broadband Stress & Sun Simulators: Six Philips TL40W/12RS lamps (λmax 310 nm, 7 W/m²) with WG327 (0.0004 W m⁻² UVBE), WG305 (0.12), WG295 (0.42), or quartz (1.18); Helmholtz sun simulators (14 h PAR 800."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 31 (OSD-301 — The Slow Clock in Dry Seeds)"
+    }
+  ]
+}

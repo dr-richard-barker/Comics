@@ -1,0 +1,337 @@
+{
+  "volume": 32,
+  "slug": "vol-32-osd-313",
+  "accession": "OSD-313",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "Red Light in the Nucleolus",
+  "subtitle": "NASA OSDR OSD-313 · Arabidopsis thaliana Columbia · Light & Phototropism",
+  "citation": "Manzano A, Villacampa A, Sáez-Vásquez J, Kiss JZ, Medina FJ, Herranz R. The Importance of Earth Reference",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-32-osd-313.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-32-osd-313-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-32-osd-313.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-32/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-313 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 32 OF 90 · NASA OSDR OSD-313",
+        "main": "RED LIGHT IN THE NUCLEOLUS",
+        "sub": "Arabidopsis thaliana Columbia · TROPI EMCS Phototropism Rig"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 32: Red Light in the Nucleolus. Inside TROPI EMCS Phototropism Rig, NASA Open Science study OSD-313 follows Arabidopsis thaliana Columbia into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-313 · ISS · TROPI EMCS Phototropism Rig"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-32/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-313",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana Columbia",
+        "hardware": "TROPI EMCS Phototropism Rig",
+        "domain": "Light & Phototropism",
+        "sample_count": 18,
+        "factors": [
+          "Genotype",
+          "Treatment"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "Novel Explorations Into the Interactions"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · TROPI EMCS Phototropism Rig · n=18",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Understanding plant adaptive responses to the space environment is a requisite for enabling space farming."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Columbia | Hardware: TROPI EMCS"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-32/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-313",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Dr. Herranz",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Centro de Investigaciones Biológicas Margarita Salas [CIB-CSIC]"
+          },
+          {
+            "symbol": "Aránzazu",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(CIB-CSIC, Co-First Authors): Executed the Tropi cassette ground runs"
+          },
+          {
+            "symbol": "Dr. Sáez-Vásquez",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(CNRS / Université de Perpignan): Nucleolin specialist who decoded the"
+          },
+          {
+            "symbol": "Dr. Z.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(University of North Carolina-Greensboro): U.S. Seedling Growth PI"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-313)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Herranz, Aránzazu, Dr. Sáez-Vásquez coordinate how Arabidopsis thaliana Columbia adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Herranz, Aránzazu, Dr. Sáez-Vásquez, Dr. Z."
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-32/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Dr. Herranz (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Aránzazu (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. Sáez-Vásquez (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. Z. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Hardware & Growth Protocol: Tropi EUE cassettes (5 per EC) at 22°C; 28 seeds/cassette in 1% Guar Gum on 3.1 mm gridded nitrocellulose over Whatman 17 CHR (1/2 MS)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-313)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-32.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-313",
+        "title": "Dissecting transcriptional responses of nucleolin mutants to red",
+        "sample_count": 18,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Hardware & Growth Protocol",
+            "detail": "Tropi EUE cassettes (5 per EC) at 22°C; 28 seeds/cassette in 1% Guar Gum",
+            "trend": "neutral"
+          },
+          {
+            "label": "Illumination Regimes (6",
+            "detail": "96 h (4 d) 16 h/8 h white light (30-40 umol m⁻² s⁻¹) -> 48 h (2 d)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Sampling & Sequencing",
+            "detail": "18 samples (Col-0 WT, nuc1-2 [Salk002764], nuc2-2 [GABI178D01] x 2 light",
+            "trend": "neutral"
+          },
+          {
+            "label": "Darkness",
+            "detail": "nuc1-2 vs. WT = 3,363 DEGs (nuc1-2 vs. nuc2-2 = 2,121), while nuc2-2 vs.",
+            "trend": "neutral"
+          },
+          {
+            "label": "Red Light",
+            "detail": "nuc1-2 vs. WT dropped >50% to 1,499 DEGs (nuc1-2 vs. nuc2-2 = 1,069)",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-313 · 10.26030/0g0m-dj21",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Illumination Regimes (6 Days Total): 96 h (4 d) 16 h/8 h white light (30 to 40 μmol m⁻² s⁻¹) → 48 h (2 d) Darkness vs. Unidirectional Red Light (19 μmol m⁻² s⁻¹)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-313 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-32/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-313 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 32 · NASA OSDR OSD-313 (ISS)",
+        "main": "RED LIGHT IN THE NUCLEOLUS",
+        "citation": "Manzano A, Villacampa A, Sáez-Vásquez J, Kiss JZ, Medina FJ, Herranz R. The Importance of"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Sampling & Sequencing: 18 samples (Col-0 WT, nuc1-2 [Salk002764], nuc2-2 [GABI178D01] times 2 light regimes times 3 reps; 8 to 10 seedlings/rep in RNAlater); Illumina TruSeq RNA-seq (DESeq2, p adj < 0.05)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 33 (OSD-314 — A Red Light for Mars)"
+    }
+  ]
+}

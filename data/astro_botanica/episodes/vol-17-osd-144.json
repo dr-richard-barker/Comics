@@ -1,0 +1,337 @@
+{
+  "volume": 17,
+  "slug": "vol-17-osd-144",
+  "accession": "OSD-144",
+  "world": "Ground Analog",
+  "study_domain": "Microgravity & Gravitropism",
+  "title": "The Accelerated Clock",
+  "subtitle": "NASA OSDR OSD-144 · Arabidopsis thaliana Landsberg erecta · Microgravity &",
+  "citation": "Kamal KY, van Loon JJWA, Medina FJ, Herranz R. Differential transcriptional profile through cell cycle",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-17-osd-144.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-17-osd-144-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-17-osd-144.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-17/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "lab_cleanroom",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-144 · GROUND ANALOG · MICROGRAVITY & GRAVITROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 17 OF 90 · NASA OSDR OSD-144",
+        "main": "THE ACCELERATED CLOCK",
+        "sub": "Arabidopsis thaliana Landsberg erecta · Random Positioning Machine (RPM)"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 17: The Accelerated Clock. Inside Random Positioning Machine (RPM), NASA Open Science study OSD-144 follows Arabidopsis thaliana Landsberg erecta into Ground Analog, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-144 · Ground Analog · Random Positioning Machine (RPM)"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-17/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-144",
+        "world": "Ground Analog",
+        "organism": "Arabidopsis thaliana Landsberg erecta",
+        "hardware": "Random Positioning Machine (RPM)",
+        "domain": "Microgravity & Gravitropism",
+        "sample_count": 24,
+        "factors": [
+          "Cell cycle phase",
+          "Microgravity Simulation"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "Gravitational signature of synchronized"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Random Positioning Machine (RPM) · n=24",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Cell cycle and cell proliferation are decoupled under altered gravity conditions."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Landsberg erecta | Hardware: Random"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-17/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-144",
+        "domain": "Microgravity & Gravitropism",
+        "cast": [
+          {
+            "symbol": "MM2D",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Arabidopsis Landsberg erecta suspension cells-stripped of roots, shoots"
+          },
+          {
+            "symbol": "Aphidicolin",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "The G1/S DNA-replication blocker that halts every MM2D cell at the exact"
+          },
+          {
+            "symbol": "T7/T10",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Twin timekeepers. Under RPM simulated microgravity, MM2D sprints into"
+          },
+          {
+            "symbol": "The Nucleolus",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "The nuclear factory where ribosome biogenesis slows down under simulated"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-144)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including MM2D, Aphidicolin, T7/T10 coordinate how Arabidopsis thaliana Landsberg erecta adapts to microgravity & gravitropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: MM2D, Aphidicolin, T7/T10, The Nucleolus"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-17/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Microgravity & Gravitropism",
+        "nodes": [
+          {
+            "title": "MM2D (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "Aphidicolin (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "T7/T10 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "The Nucleolus (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · MICROGRAVITY & GRAVITROPISM · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Cell Line & Matrix: Arabidopsis (Ler) MM2D suspension cells (MSS medium, 27°C, dark) → aphidicolin G1/S block/release (T0) → immobilized in 1% low-melting agarose → RPM vs. 1 g Earth control."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Microgravity & Gravitropism (OSD-144)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-17.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-144",
+        "title": "Gravitational signature of synchronized cell cultures in particular",
+        "sample_count": 24,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Cell Line & Matrix",
+            "detail": "Arabidopsis (Ler) MM2D suspension cells (MSS medium, 27°C, dark) ->",
+            "trend": "neutral"
+          },
+          {
+            "label": "Platform",
+            "detail": "NimbleGen A-GEOD-17404 (Cy3/Cy5 dye-swap, loess normalization).",
+            "trend": "neutral"
+          },
+          {
+            "label": "Cell-Cycle Acceleration",
+            "detail": "RPM induces quick entry into M phase, shortening the cell cycle and",
+            "trend": "neutral"
+          },
+          {
+            "label": "Phase Peak",
+            "detail": "Overall transcriptional inhibition across all samples, with differential",
+            "trend": "neutral"
+          },
+          {
+            "label": "Epigenetics & Nucleolus",
+            "detail": "30105864): Higher DNA methylation, lower histone acetylation, increased",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-144 · E-GEOD-60473",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Platform: NimbleGen A-GEOD-17404 (Cy3/Cy5 dye-swap, loess normalization)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-144 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-17/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-144 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 17 · NASA OSDR OSD-144 (Ground Analog)",
+        "main": "THE ACCELERATED CLOCK",
+        "citation": "Kamal KY, van Loon JJWA, Medina FJ, Herranz R. Differential transcriptional profile through"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Cell-Cycle Acceleration: RPM induces quick entry into M phase, shortening the cell cycle and decoupling proliferation from growth (G2/M & G1/S checkpoint misregulation)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 18 (OSD-147 — The Hidden Logic of ARG1)"
+    }
+  ]
+}

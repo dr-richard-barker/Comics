@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:20.265
+Volume 29: The Skewed Cost of Letting Go. Inside ISS Veggie Facility, NASA Open Science study OSD-281 follows Arabidopsis thaliana Wassilewskija into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:20.665 --> 00:00:35.363
+The wild type WS plants and the Sku5 mutant plants in the WS background were germinated on ISS or on the ground and the gene expression profiles in roots at 4 days or 8 days were established.
+
+3
+00:00:36.363 --> 00:00:50.891
+Beneath the surface, the genome shifts into action. Molecular actors including Dr. Paul, Brandon, Astronaut coordinate how Arabidopsis thaliana Wassilewskija adapts to light & phototropism.
+
+4
+00:00:51.891 --> 00:01:16.446
+Payload & Timeline: APEX-03-2 (TAGES-ISA) on SpaceX CRS-5; launched Jan 10, 2015 → activated on ISS Jan 26, 2015 → 4d & 8d harvests into RNAlater KFTs (12 h ambient → MELFI −80°C) →.
+
+5
+00:01:17.446 --> 00:01:39.547
+Growth Environment: ISS Columbus Module Veggie (VPS) with constant overhead LEDs (100 to 135 μmol m⁻² s⁻¹) on 10-cm² (100 times 15 mm) 0.5% Phytagel plates; 48 h delayed GC in KSC ISSES chamber.
+
+6
+00:01:40.547 --> 00:02:05.358
+Sampling & Sequencing: 4 biological replicates/condition (5 to 8 roots/rep at 4d; 2 to 3 roots/rep at 8d); 10 ng RNA → SMART-Seq v4 → NextSeq500 (2 times 75 bp, ~40M reads/sample, 502M aligned reads; FDR < 0.05).

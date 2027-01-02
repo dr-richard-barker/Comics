@@ -1,0 +1,338 @@
+{
+  "volume": 10,
+  "slug": "vol-10-osd-46",
+  "accession": "OSD-46",
+  "world": "ISS",
+  "study_domain": "Radiation & DNA Repair",
+  "title": "The Iron Track and the False Dawn",
+  "subtitle": "NASA OSDR OSD-46 · Arabidopsis thaliana ecotype Wassilewskija · Radiation & DNA",
+  "citation": "Missirian V, Conklin PA, Culligan KM, Huefner ND, Britt AB. High atomic weight, high-energy radiation",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-10-osd-46.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-10-osd-46-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-10-osd-46.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-10/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-46 · ISS · RADIATION & DNA REPAIR",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 10 OF 90 · NASA OSDR OSD-46",
+        "main": "THE IRON TRACK AND THE FALSE DAWN",
+        "sub": "Arabidopsis thaliana ecotype Wassilewskija · - Seeds"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 10: The Iron Track and the False Dawn. Inside - Seeds, NASA Open Science study OSD-46 follows Arabidopsis thaliana ecotype Wassilewskija into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-46 · ISS · - Seeds"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-10/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-46",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana ecotype Wassilewskija",
+        "hardware": "- Seeds",
+        "domain": "Radiation & DNA Repair",
+        "sample_count": 44,
+        "factors": [
+          "Ionizing Radiation",
+          "Exposure Duration",
+          "Time of Sample Collection After"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "Arabidopsis as a Model for the Study of"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · - Seeds · n=44",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Plants exhibit a robust transcriptional response to gamma radiation which includes the induction of transcripts required for homologous recombination and the suppression of transcripts that promote cell cycle progression."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana ecotype Wassilewskija | Hardware: - Seeds"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-10/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-46",
+        "domain": "Radiation & DNA Repair",
+        "cast": [
+          {
+            "symbol": "Ws",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "The compact 135 Mb vanguard-resilient enough that 100 Gy gamma leaves"
+          },
+          {
+            "symbol": "atm-1",
+            "direction": "up",
+            "role": "Plant / Mutant Line",
+            "desc": "Ws mutant lacking the ATM double-strand-break kinase. Deaf to the"
+          },
+          {
+            "symbol": "100 Gy",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Diffuse Compton-scattering sniper fire. Generates scattered 2-5 radical"
+          },
+          {
+            "symbol": "30 Gy",
+            "direction": "up",
+            "role": "Molecular Actor",
+            "desc": "A relativistic iron lance punching ~65 continuous radical cylinders (9"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-46)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Ws, atm-1, 100 Gy coordinate how Arabidopsis thaliana ecotype Wassilewskija adapts to radiation & dna repair."
+        }
+      ],
+      "subtitle_note": "Key Actors: Ws, atm-1, 100 Gy, 30 Gy"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-10/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "radiation_shield_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Radiation & DNA Repair",
+        "nodes": [
+          {
+            "title": "Ws (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "atm-1 (UP)",
+            "sub": "Plant / Mutant Line",
+            "dir": "up"
+          },
+          {
+            "title": "100 Gy (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "30 Gy (UP)",
+            "sub": "Molecular Actor",
+            "dir": "up"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · RADIATION & DNA REPAIR · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Header Banner: OSD-46 // BNL GROUND SPACE-RADIATION BENCHMARK (44 AFFYMETRIX ATH1 ARRAYS)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Radiation & DNA Repair (OSD-46)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-10.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-46",
+        "title": "Gamma radiation and HZE treatment of seedlings in Arabidopsis",
+        "sample_count": 44,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header Banner",
+            "detail": "OSD-46 // BNL GROUND SPACE-RADIATION BENCHMARK (44 AFFYMETRIX ATH1 ARRAYS)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Gamma (100 Gy, 15 min, 7",
+            "detail": "0.2 keV/u LET; dispersed 2-5 radical clusters (4-5 nm); 135 Mb Arabidopsis",
+            "trend": "neutral"
+          },
+          {
+            "label": "HZE (30 Gy 1 GeV/n 56Fe",
+            "detail": "170 keV/u LET; ~65 continuous 9 nm core tracks/nucleus + 15 Gy electron",
+            "trend": "neutral"
+          },
+          {
+            "label": "Circadian Filter",
+            "detail": "586 circadian + 685 1.5 vs. 24 h control genes (85 shared) masked from",
+            "trend": "neutral"
+          },
+          {
+            "label": "DNA Collateral (Table 2",
+            "detail": "XRCC1 (4.0 HZE vs. 0.57 Gamma), At1g02670 (4.9 vs. 1.2), RAD23-3 (3.5 vs.",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-46 · 10.26030/gvz9-3b88",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Gamma (100 Gy, 15 min, 7 Gy/min): 0.2 keV/μ LET; dispersed 2 to 5 radical clusters (4 to 5 nm); 135 Mb Arabidopsis 100 Gy ≈\\approx≈ 3.2 Gb human 4 Gy (LD50 = 5 Gy)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-46 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-10/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-46 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 10 · NASA OSDR OSD-46 (ISS)",
+        "main": "THE IRON TRACK AND THE FALSE DAWN",
+        "citation": "Missirian V, Conklin PA, Culligan KM, Huefner ND, Britt AB. High atomic weight, high-energy"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "HZE (30 Gy 1 GeV/n 56Fe, ~12 min, 7 Gy/min): 170 keV/μ LET; ~65 continuous 9 nm core tracks/nucleus + 15 Gy electron penumbra; two NSRL runs (1:09 pm, 1:28 pm) + ~30 min deactivation hood."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 11 (OSD-57 — The Single-Cell Compass)"
+    }
+  ]
+}

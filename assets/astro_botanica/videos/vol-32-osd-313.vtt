@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:19.795
+Volume 32: Red Light in the Nucleolus. Inside TROPI EMCS Phototropism Rig, NASA Open Science study OSD-313 follows Arabidopsis thaliana Columbia into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:20.195 --> 00:00:27.150
+Understanding plant adaptive responses to the space environment is a requisite for enabling space farming.
+
+3
+00:00:27.500 --> 00:00:34.245
+🔬 Organism: Arabidopsis thaliana Columbia | Hardware: TROPI EMCS
+
+4
+00:00:34.545 --> 00:00:49.415
+Beneath the surface, the genome shifts into action. Molecular actors including Dr. Herranz, Aránzazu, Dr. Sáez-Vásquez coordinate how Arabidopsis thaliana Columbia adapts to light & phototropism.
+
+5
+00:00:50.415 --> 00:01:08.655
+Hardware & Growth Protocol: Tropi EUE cassettes (5 per EC) at 22°C; 28 seeds/cassette in 1% Guar Gum on 3.1 mm gridded nitrocellulose over Whatman 17 CHR (1/2 MS).
+
+6
+00:01:09.655 --> 00:01:27.468
+Illumination Regimes (6 Days Total): 96 h (4 d) 16 h/8 h white light (30 to 40 μmol m⁻² s⁻¹) → 48 h (2 d) Darkness vs. Unidirectional Red Light (19 μmol m⁻² s⁻¹).
+
+7
+00:01:28.468 --> 00:01:52.916
+Sampling & Sequencing: 18 samples (Col-0 WT, nuc1-2 [Salk002764], nuc2-2 [GABI178D01] times 2 light regimes times 3 reps; 8 to 10 seedlings/rep in RNAlater); Illumina TruSeq RNA-seq (DESeq2, p adj < 0.05).

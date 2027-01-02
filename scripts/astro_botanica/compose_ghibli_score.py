@@ -178,42 +178,65 @@ def apply_hall_reverb(left: np.ndarray, right: np.ndarray, wet: float = 0.28) ->
     return left * (1.0 - wet * 0.35) + rev_l * wet, right * (1.0 - wet * 0.35) + rev_r * wet
 
 
-def compose_score(duration_sec: float, out_wav: Path) -> None:
+WORLD_THEMES = {
+    "ISS": {"transpose": 0, "bpm": 82.0},           # D major / B minor (warm orbital piano & strings)
+    "Moon": {"transpose": -2, "bpm": 74.0},         # C major / A minor (meditative lunar celesta & cello)
+    "Mars": {"transpose": -7, "bpm": 78.0},         # G major / E minor (deep heroic brass-warm strings)
+    "Polar Analog": {"transpose": 1, "bpm": 76.0},  # Eb major / C minor (crystalline Antarctic winter piano)
+    "Suborbital": {"transpose": 5, "bpm": 90.0},    # G major / E minor higher (energetic rising arpeggios)
+    "Ground Analog": {"transpose": 3, "bpm": 80.0}, # F major / D minor (curious pastoral chamber piano)
+}
+
+
+def compose_score(
+    duration_sec: float,
+    out_wav: Path,
+    world: str = "ISS",
+    act2_start: float | None = None,
+    act3_start: float | None = None,
+) -> None:
     out_wav.parent.mkdir(parents=True, exist_ok=True)
     n_total = int((duration_sec + 4.0) * SR)
     L = np.zeros(n_total, dtype=np.float64)
     R = np.zeros(n_total, dtype=np.float64)
 
-    # Lush Studio Ghibli D-major / B-minor quartal progression (82 BPM -> 1 beat = 0.7317s, 1 bar = 2.9268s)
-    beat = 60.0 / 82.0
+    theme = WORLD_THEMES.get(world, WORLD_THEMES["ISS"])
+    tr = int(theme["transpose"])
+    beat = 60.0 / float(theme["bpm"])
     bar = beat * 4.0
 
-    # (bass, pad_voicing, arp_notes, melody_phrase)
-    # D major / B minor nostalgic Hisaishi harmonic palette
+    t_act2 = act2_start if act2_start is not None else duration_sec * 0.34
+    t_act3 = act3_start if act3_start is not None else duration_sec * 0.76
+    t_coda = duration_sec * 0.90
+
+    # Transpose base D-major / B-minor quartal Hisaishi harmonic palette cleanly per world
+    def sh(xs: list[int]) -> list[int]:
+        return [x + tr for x in xs]
+
     prog_act1 = [
-        (50, [50, 57, 62, 66, 69], [62, 66, 69, 73, 74, 73, 69, 66]),  # Dmaj9
-        (47, [47, 54, 59, 62, 66], [59, 62, 66, 69, 71, 69, 66, 62]),  # Bm9
-        (43, [43, 50, 55, 59, 66], [59, 62, 66, 69, 74, 69, 66, 62]),  # Gmaj9
-        (45, [45, 52, 57, 61, 64], [57, 61, 64, 66, 69, 66, 64, 61]),  # A6/9
+        (50 + tr, sh([50, 57, 62, 66, 69]), sh([62, 66, 69, 73, 74, 73, 69, 66])),  # Imaj9
+        (47 + tr, sh([47, 54, 59, 62, 66]), sh([59, 62, 66, 69, 71, 69, 66, 62])),  # vi9
+        (43 + tr, sh([43, 50, 55, 59, 66]), sh([59, 62, 66, 69, 74, 69, 66, 62])),  # IVmaj9
+        (45 + tr, sh([45, 52, 57, 61, 64]), sh([57, 61, 64, 66, 69, 66, 64, 61])),  # V6/9
     ]
 
     prog_act2 = [
-        (47, [47, 54, 59, 62, 69], [59, 66, 62, 69, 71, 69, 66, 62]),  # Bm7(11)
-        (43, [43, 50, 55, 59, 66], [55, 62, 59, 66, 69, 66, 62, 59]),  # Gmaj7
-        (50, [50, 57, 62, 66, 73], [62, 69, 66, 73, 74, 73, 69, 66]),  # Dmaj7
-        (42, [42, 49, 54, 57, 64], [57, 61, 64, 69, 73, 69, 64, 61]),  # F#m7
-        (40, [40, 47, 52, 55, 62], [55, 59, 62, 66, 67, 66, 62, 59]),  # Em9
-        (45, [45, 52, 57, 62, 64], [57, 62, 64, 69, 73, 69, 64, 61]),  # Asus4 -> A
+        (47 + tr, sh([47, 54, 59, 62, 69]), sh([59, 66, 62, 69, 71, 69, 66, 62])),
+        (43 + tr, sh([43, 50, 55, 59, 66]), sh([55, 62, 59, 66, 69, 66, 62, 59])),
+        (50 + tr, sh([50, 57, 62, 66, 73]), sh([62, 69, 66, 73, 74, 73, 69, 66])),
+        (42 + tr, sh([42, 49, 54, 57, 64]), sh([57, 61, 64, 69, 73, 69, 64, 61])),
+        (40 + tr, sh([40, 47, 52, 55, 62]), sh([55, 59, 62, 66, 67, 66, 62, 59])),
+        (45 + tr, sh([45, 52, 57, 62, 64]), sh([57, 62, 64, 69, 73, 69, 64, 61])),
     ]
 
     # Lyrical cello/piano melody motifs for Act II (relative beat offsets, midi, dur)
     act2_melodies = [
-        [(0.0, 66, 1.5), (1.5, 69, 0.5), (2.0, 71, 1.5), (3.5, 69, 0.5)],
-        [(0.0, 66, 1.0), (1.0, 64, 1.0), (2.0, 62, 1.8)],
-        [(0.0, 69, 1.5), (1.5, 73, 0.5), (2.0, 74, 1.5), (3.5, 73, 0.5)],
-        [(0.0, 71, 1.0), (1.0, 69, 1.0), (2.0, 66, 1.8)],
-        [(0.0, 64, 1.5), (1.5, 66, 0.5), (2.0, 67, 1.5), (3.5, 66, 0.5)],
-        [(0.0, 64, 1.5), (1.5, 62, 0.5), (2.0, 61, 1.8)],
+        [(0.0, 66 + tr, 1.5), (1.5, 69 + tr, 0.5), (2.0, 71 + tr, 1.5), (3.5, 69 + tr, 0.5)],
+        [(0.0, 66 + tr, 1.0), (1.0, 64 + tr, 1.0), (2.0, 62 + tr, 1.8)],
+        [(0.0, 69 + tr, 1.5), (1.5, 73 + tr, 0.5), (2.0, 74 + tr, 1.5), (3.5, 73 + tr, 0.5)],
+        [(0.0, 71 + tr, 1.0), (1.0, 69 + tr, 1.0), (2.0, 66 + tr, 1.8)],
+        [(0.0, 64 + tr, 1.5), (1.5, 66 + tr, 0.5), (2.0, 67 + tr, 1.5), (3.5, 66 + tr, 0.5)],
+        [(0.0, 64 + tr, 1.5), (1.5, 62 + tr, 0.5), (2.0, 61 + tr, 1.8)],
     ]
 
     n_bars = int(math.ceil(duration_sec / bar))
@@ -222,8 +245,8 @@ def compose_score(duration_sec: float, out_wav: Path) -> None:
         if t_bar >= duration_sec:
             break
 
-        # Determine dramatic section matching our exact 3-Act timeline (~188s)
-        if t_bar < 63.0:
+        # Determine dramatic section matching episode's exact 3-Act timeline
+        if t_bar < t_act2:
             # ACT I: Delicate orbital awakening (piano arpeggios + twinkling celesta + soft airy pad)
             bass, pad, arp = prog_act1[b_idx % len(prog_act1)]
             add_mono(L, R, synth_piano_note(bass, bar * 0.95, 0.62), t_bar, pan=0.42)
@@ -236,9 +259,9 @@ def compose_score(duration_sec: float, out_wav: Path) -> None:
                 add_mono(L, R, synth_celesta_note(arp[4] + 12, beat * 2.0, 0.42), t_bar + beat * 2.0, pan=0.68)
                 add_mono(L, R, synth_celesta_note(arp[2] + 12, beat * 1.5, 0.35), t_bar + beat * 3.0, pan=0.32)
 
-        elif t_bar < 144.0:
+        elif t_bar < t_act3:
             # ACT II: Stirring Molecular Siege (rich strings + warm cello theme + flowing piano)
-            m_idx = (b_idx - 21) % len(prog_act2)
+            m_idx = b_idx % len(prog_act2)
             bass, pad, arp = prog_act2[m_idx]
             add_mono(L, R, synth_piano_note(bass - 12, bar * 0.9, 0.58), t_bar, pan=0.45)
             add_mono(L, R, synth_piano_note(bass, bar * 0.85, 0.62), t_bar, pan=0.48)
@@ -250,8 +273,8 @@ def compose_score(duration_sec: float, out_wav: Path) -> None:
             for off_b, mel_m, mel_d in act2_melodies[m_idx]:
                 add_mono(L, R, synth_cello_melody(mel_m, mel_d * beat, vel=0.58), t_bar + off_b * beat, pan=0.56)
 
-        elif t_bar < 173.0:
-            # ACT III (Part 1): RNAlater & MELFI Cryo-Stasis (crystalline sparse piano + shimmering celesta)
+        elif t_bar < t_coda:
+            # ACT III (Part 1): Cryo-Stasis / Verification (crystalline sparse piano + shimmering celesta)
             bass, pad, arp = prog_act1[b_idx % len(prog_act1)]
             add_mono(L, R, synth_piano_note(bass, bar * 1.1, 0.45), t_bar, pan=0.46)
             for step_i in (0, 2, 4, 6):
@@ -261,15 +284,15 @@ def compose_score(duration_sec: float, out_wav: Path) -> None:
             add_stereo(L, R, sl, sr, t_bar)
 
         else:
-            # ACT III (Finale): Warm Ghibli Orbital Sunrise Coda (resolving into glowing Dmaj9)
+            # ACT III (Finale): Warm Ghibli Orbital Sunrise Coda (resolving into glowing Imaj9)
             bass, pad, arp = prog_act1[0] if (t_bar + bar * 1.5 >= duration_sec) else prog_act1[b_idx % len(prog_act1)]
             add_mono(L, R, synth_piano_note(bass - 12, bar * 1.2, 0.60), t_bar, pan=0.48)
             add_mono(L, R, synth_piano_note(bass, bar * 1.2, 0.65), t_bar, pan=0.52)
             for step_i, note in enumerate(arp):
                 add_mono(L, R, synth_piano_note(note, beat * 1.3, 0.46), t_bar + step_i * (beat * 0.5), pan=0.35 + 0.30 * (step_i / 7.0))
-            sl, sr = synth_string_pad(pad + [74, 78], bar * 1.25, vel=0.72, swell=0.85)
+            sl, sr = synth_string_pad(pad + [74 + tr, 78 + tr], bar * 1.25, vel=0.72, swell=0.85)
             add_stereo(L, R, sl, sr, t_bar)
-            add_mono(L, R, synth_celesta_note(86, beat * 3.0, 0.42), t_bar + beat * 1.0, pan=0.62)
+            add_mono(L, R, synth_celesta_note(86 + tr, beat * 3.0, 0.42), t_bar + beat * 1.0, pan=0.62)
 
     # Apply warm concert-hall reverb and soft limiting
     L, R = apply_hall_reverb(L, R, wet=0.30)
@@ -301,9 +324,12 @@ def compose_score(duration_sec: float, out_wav: Path) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--duration", type=float, default=155.0)
+    ap.add_argument("--world", default="ISS")
+    ap.add_argument("--act2-start", type=float, default=None)
+    ap.add_argument("--act3-start", type=float, default=None)
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
-    compose_score(args.duration, Path(args.out))
+    compose_score(args.duration, Path(args.out), world=args.world, act2_start=args.act2_start, act3_start=args.act3_start)
     return 0
 
 

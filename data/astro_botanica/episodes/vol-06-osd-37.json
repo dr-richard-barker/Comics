@@ -1,0 +1,337 @@
+{
+  "volume": 6,
+  "slug": "vol-06-osd-37",
+  "accession": "OSD-37",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "Four Flags in the Dark Vault",
+  "subtitle": "NASA OSDR OSD-37 · Arabidopsis thaliana · Light & Phototropism",
+  "citation": "Choi WG, Barker, Kim SH, Swanson SJ, Gilroy S. Variation in the transcriptome of different ecotypes of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-06-osd-37.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-06-osd-37-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-06-osd-37.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-06/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-37 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 06 OF 90 · NASA OSDR OSD-37",
+        "main": "FOUR FLAGS IN THE DARK VAULT",
+        "sub": "Arabidopsis thaliana · BRIC Flight Canisters"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "One species. Four continents of evolutionary memory. In OSD-37, four natural ecotypes of Arabidopsis thaliana enter the dark together. One hundred fifty hours at four degrees Celsius."
+        }
+      ],
+      "subtitle_note": "OSD-37 · ISS · BRIC Flight Canisters"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-06/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-37",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "BRIC Flight Canisters",
+        "domain": "Light & Phototropism",
+        "sample_count": 56,
+        "factors": [
+          "Spaceflight",
+          "Ecotype"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-4"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · BRIC Flight Canisters · n=56",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "This experiment compared the spaceflight transcriptomes of four commonly used natural variants (ecotypes) of Arabidopsis thaliana using RNAseq."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: BRIC Flight Canisters"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-06/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-37",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Col-0 Squad",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Veteran central-European line; baseline orbital responder."
+          },
+          {
+            "symbol": "Ws-2 Squad",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Eastern-European line with high transcriptional plasticity."
+          },
+          {
+            "symbol": "Cvi-0 Squad",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Atlantic-island ecotype evolved under intense sun and drought-testing"
+          },
+          {
+            "symbol": "AT1G74310",
+            "direction": "up",
+            "role": "Molecular Actor",
+            "desc": "Returning molecular-chaperone titan from Vol. 4 (OSD-17). Upregulated"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-37)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Even in total darkness — without a single photon of photosynthesis — the plastid sits at the eye of the spaceflight storm."
+        }
+      ],
+      "subtitle_note": "Key Actors: Col-0 Squad, Ws-2 Squad, Cvi-0 Squad, AT1G74310"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-06/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Col-0 Squad (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "Ws-2 Squad (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "Cvi-0 Squad (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "AT1G74310 (UP)",
+            "sub": "Molecular Actor",
+            "dir": "up"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Four evolutionary histories. One orbital crucible. Whether from Columbia, Wassilewskija, Landsberg, or Cape Verde, spaceflight strikes the same nerve: hypoxia-linked oxidative stress, answered by molecular chaperones. Eight days in continuous darkness."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-37)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-06.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-37",
+        "title": "Comparison of the spaceflight transcriptome of four commonly used",
+        "sample_count": 56,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Header",
+            "detail": "OSD-37 MISSION DEBRIEF: FOUR ECOTYPES IN BRIC-19",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel A - Conserved",
+            "detail": "Across Col-0, Ws-2, Ler-0, and Cvi-0 grown 8 days in continuous darkness",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel B",
+            "detail": "Stagnant, convection-free air in sealed microgravity PDFUs induces",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel C - Ecotype",
+            "detail": "Alongside shared stress networks (2,084 original / 2,785 GeneLab DEGs)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Panel D - 6 Conserved",
+            "detail": "AT1G74310 (HOT1/HSP101), AT1G58340 (ABS4), AT5G52310 (COR78), AT4G11290",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-37 · 10.26030/zmwr-qf48",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Panel A — Conserved Orbital Signature: Across Col-0, Ws-2, Ler-0, and Cvi-0 grown 8 days in continuous darkness (BRIC-19, SpaceX CRS-4), heat-shock proteins (HSPs) were consistently upregulated, while peroxidase transcripts were downregulated (Choi et al., 2019)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-37 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-06/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-37 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 06 · NASA OSDR OSD-37 (ISS)",
+        "main": "FOUR FLAGS IN THE DARK VAULT",
+        "citation": "Choi WG, Barker, Kim SH, Swanson SJ, Gilroy S. Variation in the transcriptome of different"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Panel B — Hypoxia-Oxidative Axis: Stagnant, convection-free air in sealed microgravity PDFUs induces hypoxia-linked oxidative stress, driving HSP chaperone induction and ubiquitin-proteasome protein turnover."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 07 (OSD-38 — The Uncoupled Proteome)"
+    }
+  ]
+}

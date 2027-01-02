@@ -1,0 +1,336 @@
+{
+  "volume": 25,
+  "slug": "vol-25-osd-220",
+  "accession": "OSD-220",
+  "world": "ISS",
+  "study_domain": "Epigenetics & Methylome",
+  "title": "The Recoverable Epigenome",
+  "subtitle": "NASA OSDR OSD-220 · Arabidopsis thaliana ecotype Columbia · Epigenetics & Methylome",
+  "citation": "NCBI SRA SRP134216; Xu et al. (2018), npj Microgravity 4:12, DOI 10.1038/s41526-018-0046-z (PMC6043569)",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-25-osd-220.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-25-osd-220-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-25-osd-220.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-25/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-220 · ISS · EPIGENETICS & METHYLOME",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 25 OF 90 · NASA OSDR OSD-220",
+        "main": "THE RECOVERABLE EPIGENOME",
+        "sub": "Arabidopsis thaliana ecotype Columbia · Custom two-unit polysulfone"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 25: The Recoverable Epigenome. Inside Custom two-unit polysulfone culture, NASA Open Science study OSD-220 follows Arabidopsis thaliana ecotype Columbia into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-220 · ISS · Custom two-unit polysulfone culture"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-25/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-220",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana ecotype Columbia",
+        "hardware": "Custom two-unit polysulfone culture",
+        "domain": "Epigenetics & Methylome",
+        "sample_count": 0,
+        "factors": [
+          "Spaceflight vs Ground Control"
+        ],
+        "assays": [
+          "Transcriptomics / Phenotyping"
+        ],
+        "mission": "ISS"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Custom two-unit polysulfone culture ·",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "In NASA study OSD-220, scientists grew Arabidopsis thaliana ecotype Columbia using Custom two-unit polysulfone culture, comparing flight treatments directly against matched terrestrial controls."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana ecotype Columbia | Hardware: Custom"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-25/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-220",
+        "domain": "Epigenetics & Methylome",
+        "cast": [
+          {
+            "symbol": "Dr. Cai",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Lead scientist at the Shanghai Institute of Plant Physiology and Ecology"
+          },
+          {
+            "symbol": "Peipei Xu &",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Experimentalists who pre-cultured Col-0 seedlings three days before"
+          },
+          {
+            "symbol": "Jing Jin",
+            "direction": "neutral",
+            "role": "Enzyme / Remodeler",
+            "desc": "Bioinformatic collaborator who mapped WGBS reads with Bismark and called"
+          },
+          {
+            "symbol": "S1-S3",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Three independent polysulfone chambers, each housing 49 Col-0 seedlings"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-220)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Cai, Peipei Xu &, Jing Jin coordinate how Arabidopsis thaliana ecotype Columbia adapts to epigenetics & methylome."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Cai, Peipei Xu &, Jing Jin, S1-S3"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-25/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "botanical_energy_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Epigenetics & Methylome",
+        "nodes": [
+          {
+            "title": "Dr. Cai (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Peipei Xu & (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "Jing Jin (KEY)",
+            "sub": "Enzyme / Remodeler",
+            "dir": "neutral"
+          },
+          {
+            "title": "S1-S3 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · EPIGENETICS & METHYLOME · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Top Banner: OSD-220 / GLDS-220 | Mission: SJ-10 Recoverable Satellite (Apr 6 to 18, 2016) | SRA: SRP134216 | Paper: Xu et al., 2018 (PMC6043569)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Epigenetics & Methylome (OSD-220)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-25.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-220",
+        "title": "The Recoverable Epigenome",
+        "sample_count": 0,
+        "verified": false,
+        "rows": [
+          {
+            "label": "Top Banner",
+            "detail": "OSD-220 / GLDS-220 | Mission: SJ-10 Recoverable Satellite (Apr 6-18, 2016)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Cultivation Unit 1",
+            "detail": "Polysulfone chambers with gas-permeable membranes + RNAlater®",
+            "trend": "neutral"
+          },
+          {
+            "label": "Cultivation Unit 2",
+            "detail": "Grown 11 days in orbit (10⁻³ to 10⁻⁴ g), returned alive (n = 4 plants, n =",
+            "trend": "neutral"
+          },
+          {
+            "label": "Environment",
+            "detail": "22 ± 1 °C (~23 °C ambient), ~25% RH, 16 h light (8000 lx) / 8 h dark, 1/2",
+            "trend": "neutral"
+          },
+          {
+            "label": "Launch Control Box",
+            "detail": "330 s simulated launch (4.8g 150 s + 6.0g 180 s) -> ABA3 & DME unchanged",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-220 · OPEN SCIENCE",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Cultivation Unit 1 (Methylome): Polysulfone chambers with gas-permeable membranes + RNAlater® tube-connected fixative unit; 49 Col-0 seedlings/chamber (S1 to S3 flight, G1 to G3 one-G ground), fixed in orbit at 60 h."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-220 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-25/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-220 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 25 · NASA OSDR OSD-220 (ISS)",
+        "main": "THE RECOVERABLE EPIGENOME",
+        "citation": "NCBI SRA SRP134216; Xu et al. (2018), npj Microgravity 4:12, DOI 10.1038/s41526-018-0046-z"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Cultivation Unit 2 (Phenotype): Grown 11 days in orbit (10⁻³ to 10⁻⁴ g), returned alive (n = 4 plants, n = 8 true leaves)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 26 (OSD-223 — The Fractional Gradient)"
+    }
+  ]
+}

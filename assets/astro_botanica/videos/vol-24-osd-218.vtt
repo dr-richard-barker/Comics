@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:19.625
+Volume 24: The Skewing Compass. Inside ISS Veggie Facility, NASA Open Science study OSD-218 follows Arabidopsis thaliana wild-type Col-0 into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:20.025 --> 00:00:34.873
+The development of Col-0 and WS plants on orbit differs from that on the ground as demonstrated by the comparison of the gene expression profiles between 4 days old to 8 days old plant in the two environments.
+
+3
+00:00:35.873 --> 00:00:50.379
+Beneath the surface, the genome shifts into action. Molecular actors including Brandon, Dr. Paul, ISSES coordinate how Arabidopsis thaliana wild-type Col-0 adapts to space crops & nutrition.
+
+4
+00:00:51.379 --> 00:01:11.710
+Header Banner: OSD-218 / GLDS-218 (GSE95373; Companion GSE95620 / GSE95582) — SpaceX-5 Veggie Root Timecourse.
+
+5
+00:01:12.710 --> 00:01:26.086
+Wild-Type Col-0 (CS70000) & Mutant spr1 (CS6547): Aligned to TAIR10 (STAR v2.5.1b).
+
+6
+00:01:27.086 --> 00:01:40.633
+Wild-Type WS (CS915) & Mutant sku5 (CS16268): Aligned to WS reference (Gan et al., 2011).

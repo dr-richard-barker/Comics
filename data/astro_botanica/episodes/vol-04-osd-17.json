@@ -1,0 +1,337 @@
+{
+  "volume": 4,
+  "slug": "vol-04-osd-17",
+  "accession": "OSD-17",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "THE DARK VAULT & THE HEAT SHOCK FURNACE",
+  "subtitle": "NASA OSDR OSD-17 · Arabidopsis thaliana Wild-Type cultivar · Light & Phototropism",
+  "citation": "Anna-Lisa Paul, Agata K. Zupanska, Dejerianne T. Ostrow, Yanping Zhang, Yijun Sun. Spaceflight",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-04-osd-17.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-04-osd-17-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-04-osd-17.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-04/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-17 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 04 OF 90 · NASA OSDR OSD-17",
+        "main": "THE DARK VAULT & THE HEAT SHOCK FURNACE",
+        "sub": "Arabidopsis thaliana Wild-Type cultivar · BRIC-LED Flight Hardware"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Same launch. Same orbiter. Two completely different worlds. While TAGES waits for the bright ABRS chamber, BRIC-16 stays locked in the middeck dark."
+        }
+      ],
+      "subtitle_note": "OSD-17 · ISS · BRIC-LED Flight Hardware"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-04/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-17",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana Wild-Type cultivar",
+        "hardware": "BRIC-LED Flight Hardware",
+        "domain": "Light & Phototropism",
+        "sample_count": 24,
+        "factors": [
+          "Spaceflight",
+          "Organism Part"
+        ],
+        "assays": [
+          "transcription profiling · DNA"
+        ],
+        "mission": "STS-131"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · BRIC-LED Flight Hardware · n=24",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "We address a key baseline question of whether gene expression changes are induced by the orbital environment, and then we ask whether undifferentiated cells, cells presumably lacking the typical gravity response mechanisms, perceive spaceflight."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Wild-Type cultivar | Hardware: BRIC-LED"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-04/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-17",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Col-0",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "75 seeds per 60 mm dish growing pale and tall in total darkness (BRIC A"
+          },
+          {
+            "symbol": "ATHSFA2",
+            "direction": "neutral",
+            "role": "Master Regulator",
+            "desc": "Supreme Heat Shock Transcription Factor leading the cultured-cell"
+          },
+          {
+            "symbol": "HSP70",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Unfolded-protein crisis responders dominating 75% of all > 7-fold genes"
+          },
+          {
+            "symbol": "LTP6",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Frontline drought-lipid and pathogen-response officers leading the"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-17)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Every single gene induced more than ten-fold in cultured cells belongs to one family: Heat Shock."
+        }
+      ],
+      "subtitle_note": "Key Actors: Col-0, ATHSFA2, HSP70, LTP6"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-04/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Col-0 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "ATHSFA2 (KEY)",
+            "sub": "Master Regulator",
+            "dir": "neutral"
+          },
+          {
+            "title": "HSP70 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "LTP6 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "An organless cell can still feel spaceflight. Without roots or leaves to filter the signal, it answers with raw, unfiltered survival. No opening the dishes. No touching the gel."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-17)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-04.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-17",
+        "title": "Transcription profiling by array of the response of Arabidopsis",
+        "sample_count": 24,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Core Biological Takeaway",
+            "detail": "In BRIC-16 (STS-131, 12d 21h in total darkness inside unpowered",
+            "trend": "neutral"
+          },
+          {
+            "label": "Etiolated Seedlings",
+            "detail": "Moderate, low-abundance response led by pathogen/wounding and drought/ABA",
+            "trend": "neutral"
+          },
+          {
+            "label": "Cultured Cells",
+            "detail": "High-abundance, dramatic response dominated by Heat Shock factors and",
+            "trend": "neutral"
+          },
+          {
+            "label": "Statolithless Cells",
+            "detail": "Undifferentiated plant cells detect orbital conditions without specialized",
+            "trend": "neutral"
+          },
+          {
+            "label": "Tissue Culture vs. Whole",
+            "detail": "Biomanufacturing in space using plant cell suspensions cannot assume",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-17 · E-MTAB-1009",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Etiolated Seedlings: Moderate, low-abundance response led by pathogen/wounding and drought/ABA genes (LTP6 16.80 times , WRKY71 9.85 times , HEMC 8.28 times , ALF4 5.43 times ) and repression of XI-J myosin (0.09 times."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-17 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-04/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-17 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 04 · NASA OSDR OSD-17 (ISS)",
+        "main": "THE DARK VAULT & THE HEAT SHOCK FURNACE",
+        "citation": "Anna-Lisa Paul, Agata K. Zupanska, Dejerianne T. Ostrow, Yanping Zhang, Yijun Sun. Spaceflight"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Next: From orbital darkness to Martian-like salt stress — high magnesium sulfate in the root zone (OSD-22)."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 05 (OSD-22 — The Epsomite Sieve)"
+    }
+  ]
+}

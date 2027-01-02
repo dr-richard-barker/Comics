@@ -1,0 +1,337 @@
+{
+  "volume": 31,
+  "slug": "vol-31-osd-301",
+  "accession": "OSD-301",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "The Slow Clock in Dry Seeds",
+  "subtitle": "NASA OSDR OSD-301 · Eruca sativa Mill. · Light & Phototropism",
+  "citation": "Chandler JO, Haas FB, Khan S, Bowden L, Ignatz M, Enfissi EMA, Gawthrop F, Griffiths A. Rocket Science",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-31-osd-301.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-31-osd-301-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-31-osd-301.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-31/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-301 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 31 OF 90 · NASA OSDR OSD-301",
+        "main": "THE SLOW CLOCK IN DRY SEEDS",
+        "sub": "Eruca sativa Mill. · Three seed batches"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 31: The Slow Clock in Dry Seeds. Inside Three seed batches, NASA Open Science study OSD-301 follows Eruca sativa Mill. into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-301 · ISS · Three seed batches"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-31/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-301",
+        "world": "ISS",
+        "organism": "Eruca sativa Mill.",
+        "hardware": "Three seed batches",
+        "domain": "Light & Phototropism",
+        "sample_count": 18,
+        "factors": [
+          "Spaceflight",
+          "Treatment"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "Soyuz 44S"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Three seed batches · n=18",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "In the 'Rocket Science' citizen science project Eruca sativa (salad rocket) seeds stored for six months on board of the International Space Station caused delayed crop establishment."
+        }
+      ],
+      "subtitle_note": "Organism: Eruca sativa Mill. | Hardware: Three seed batches"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-31/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-301",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Dr. Leubner-Metzger",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Royal Holloway, University of London): Seed physiologists leading the"
+          },
+          {
+            "symbol": "Fabian B.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(University of Marburg): Bioinformaticians who built the de novo Eruca"
+          },
+          {
+            "symbol": "Safina Khan",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "(Royal Holloway & University of London): Measured germination kinetics"
+          },
+          {
+            "symbol": "Frances",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(Tozer Seeds Ltd. & Royal Horticultural Society): Supplied TZ 5007"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-301)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Fabian B., Safina Khan coordinate how Eruca sativa Mill. adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Leubner-Metzger, Fabian B., Safina Khan, Frances"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-31/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Dr. Leubner-Metzger (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Fabian B. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Safina Khan (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "Frances (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Eruca sativa Mill.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Payload & Timeline: 2 kg Eruca sativa (TZ 5007) flown on Soyuz TMA-18M (Sept 2, 2015 → March 2, 2016; 6 months on ISS, Principia / Tim Peake), followed by >5,000 UK schools."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-301)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-31.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-301",
+        "title": "Eruca sativa Rocket Science RNA-seq",
+        "sample_count": 18,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Payload & Timeline",
+            "detail": "2 kg Eruca sativa (TZ 5007) flown on Soyuz TMA-18M (Sept 2, 2015 -> March",
+            "trend": "neutral"
+          },
+          {
+            "label": "Three Seed Batches",
+            "detail": "Earth-WS (14°C, 25% RH, un-packaged), Earth (red foil, ~22°C, 6.3% ± 0.1%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Controlled Artificial",
+            "detail": "Space t50% lagged Earth by 1.2 h (0d), 2.7 h (4d), 9.5 h (8d), and 21 h",
+            "trend": "neutral"
+          },
+          {
+            "label": "Sequencing & Assembly",
+            "detail": "18 RNA-seq libraries (3 batches x dry/CAAT x 3 reps) on Illumina HiSeq V4",
+            "trend": "neutral"
+          },
+          {
+            "label": "Downregulated (Space &",
+            "detail": "40S and 60S ribosomal subunit genes (transcription/translation machinery).",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-301 · 10.26030/wnm5-8942",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Three Seed Batches: Earth-WS (14°C, 25% RH, un-packaged), Earth (red foil, ~22°C, 6.3% ± 0.1% moisture), and Space (blue foil, 8.0% ± 1.0% moisture)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-301 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-31/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-301 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 31 · NASA OSDR OSD-301 (ISS)",
+        "main": "THE SLOW CLOCK IN DRY SEEDS",
+        "citation": "Chandler JO, Haas FB, Khan S, Bowden L, Ignatz M, Enfissi EMA, Gawthrop F, Griffiths A. Rocket"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Controlled Artificial Ageing (CAAT, 70% RH, 35°C): Space t50% lagged Earth by 1.2 h (0d), 2.7 h (4d), 9.5 h (8d), and 21 h (15d) (15d CAAT increased Space t50% by 46.4 h vs."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 32 (OSD-313 — Red Light in the Nucleolus)"
+    }
+  ]
+}
