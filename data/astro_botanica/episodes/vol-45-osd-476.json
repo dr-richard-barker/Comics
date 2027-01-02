@@ -1,0 +1,332 @@
+{
+  "volume": 45,
+  "slug": "vol-45-osd-476",
+  "accession": "OSD-476",
+  "world": "Ground Analog",
+  "study_domain": "Lunar & Martian Regolith",
+  "title": "First Roots in Lunar Dust",
+  "subtitle": "NASA OSDR OSD-476 · Arabidopsis thaliana Col-0 wild-type · Lunar & Martian Regolith",
+  "citation": "Paul Anna-Lisa, Elardo Stephen M., Ferl Robert. Plants grown in Apollo lunar regolith present",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-45-osd-476.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-45-osd-476-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-45-osd-476.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-45/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "lab_cleanroom",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-476 · GROUND ANALOG · LUNAR & MARTIAN REGOLITH",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 45 OF 90 · NASA OSDR OSD-476",
+        "main": "FIRST ROOTS IN LUNAR DUST",
+        "sub": "Arabidopsis thaliana Col-0 wild-type · Apollo Lunar Receiving Lab"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 45: First Roots in Lunar Dust."
+        }
+      ],
+      "subtitle_note": "OSD-476 · Ground Analog · Apollo Lunar Receiving Lab"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-45/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-476",
+        "world": "Ground Analog",
+        "organism": "Arabidopsis thaliana Col-0 wild-type",
+        "hardware": "Apollo Lunar Receiving Lab",
+        "domain": "Lunar & Martian Regolith",
+        "sample_count": 20,
+        "factors": [
+          "Treatment"
+        ],
+        "assays": [
+          "transcription profiling · RNA",
+          "Morphometric analysis · Image"
+        ],
+        "mission": "Plants grow in lunar regolith (thale"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Apollo Lunar Receiving Lab · n=20",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The extent to which plants can enhance human life support on other worlds depends on the ability of plants to thrive in extraterrestrial environments using in situ resources."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Col-0 wild-type | Hardware: Apollo Lunar"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-45/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-476",
+        "domain": "Lunar & Martian Regolith",
+        "cast": [
+          {
+            "symbol": "10084",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "High-titanium (5-7 wt.% TiO₂), heavily space-weathered regolith rich in"
+          },
+          {
+            "symbol": "12070",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Also hydrophobic until actively stirred with 0.125x MS nutrient"
+          },
+          {
+            "symbol": "70051",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Shorter lunar surface exposure, high-Ti (5-7 wt.% TiO₂), yet wetted"
+          },
+          {
+            "symbol": "JSC-1A",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Volcanic-glass lunar simulant (1.85 wt.% TiO₂, containing Fe³⁺"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-476)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including 10084, 12070, 70051 coordinate how Arabidopsis thaliana Col-0 wild-type adapts to lunar & martian regolith."
+        }
+      ],
+      "subtitle_note": "Key Actors: 10084, 12070, 70051, JSC-1A"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-45/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Lunar & Martian Regolith",
+        "nodes": [
+          {
+            "title": "10084 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "12070 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "70051 (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "JSC-1A (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LUNAR & MARTIAN REGOLITH · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Setup (OSD-476 / GLDS-476 / LSDS-12): 900 mg <1 mm regolith per 12.5 times 15 mm well (4 times 48-well plates), Rockwool wick + 0.45 μm nylon filter, 0.125 times MS (pH 5.7), vented."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Lunar & Martian Regolith (OSD-476)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-45.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-476",
+        "title": "Plants grown in Apollo lunar regolith present stress-associated",
+        "sample_count": 20,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Apollo 11 (10084)",
+            "detail": "Mature; high-Ti (5-7 wt.% TiO₂), high nanophase Fe⁰ |",
+            "trend": "neutral"
+          },
+          {
+            "label": "Apollo 12 (12070)",
+            "detail": "Submature; basaltic mare | Hydrophobic (stirred); ~100% germ",
+            "trend": "neutral"
+          },
+          {
+            "label": "Apollo 17 (70051)",
+            "detail": "Immature; high-Ti (5-7 wt.% TiO₂) | Capillary wetting; ~100%",
+            "trend": "neutral"
+          },
+          {
+            "label": "JSC-1A (Control)",
+            "detail": "Volcanic glass, 1.85 wt.% TiO₂, Fe³⁺ oxides | Capillary",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-476 · 10.26030/z80v-wn96",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Sequencing (n = 20): Illumina NovaSeq 6000 (S4, 2 times 151 PE, 57.67M to 65.47M reads, 0.41% to 7.25% rRNA); edgeR (FDR < 0.05, >2-fold, FPKM > 0)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-476 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-45/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-476 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 45 · NASA OSDR OSD-476 (Ground Analog)",
+        "main": "FIRST ROOTS IN LUNAR DUST",
+        "citation": "Paul Anna-Lisa, Elardo Stephen M., Ferl Robert. Plants grown in Apollo lunar regolith present"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Core Overlap: 18 of 25 coordinately expressed morphology DEGs also appear in the site-wide common list — confirming that even Large lunar plants mount an ionic/oxidative stress response."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 46 (OSD-520 — Threshold of the Third Seed)"
+    }
+  ]
+}

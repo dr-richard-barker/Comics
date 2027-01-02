@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:21.075
+Volume 44: Two Rotors, One Truth. Inside EMCS Centrifuge (ISS), NASA Open Science study OSD-437 follows Arabidopsis thaliana Col-0 wild-type shoots into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:21.475 --> 00:00:32.398
+The project focuses on understanding the transcriptional and post-transcriptional mechanisms that regulate early seedling development in spaceflight and microgravity.
+
+3
+00:00:32.748 --> 00:00:35.525
+🔬 Organism: Arabidopsis thaliana Col-0 wild-type shoots | Hardware: EMCS
+
+4
+00:00:35.825 --> 00:00:53.084
+Beneath the surface, the genome shifts into action. Molecular actors including EMCS, Col-0 Shoots, miR319c coordinate how Arabidopsis thaliana Col-0 wild-type shoots adapts to radiation & dna repair.
+
+5
+00:00:54.084 --> 00:01:10.127
+Flight & Hardware: SpaceX-9 (07/18/2016 to 09/26/2016) | EMCS (ISS-Columbus, one-G rotor at EC pos. 3 vs.
+
+6
+00:01:11.127 --> 00:01:38.327
+Samples (n = 19 RNA-Seq): 4d one-G (4), 4d microgravity (4), 6d one-G (4), 6d microgravity (4), 6d ERM-2 Earth one-G (3) | Illumina HiSeq 150 bp PE (17.42M to 34.29M reads, 0.29% to 1.37% rRNA) + sRNA-Seq.
+
+7
+00:01:39.327 --> 00:01:52.319
+Preserved, sequenced, and shared openly through NASA OSDR OSD-437, these discoveries guide the design of resilient bioregenerative farms for the Moon and Mars.
+
+8
+00:01:52.669 --> 00:01:54.377
+🔬 Next: Vol. 45 (OSD-476 — First Roots in Lunar Dust)

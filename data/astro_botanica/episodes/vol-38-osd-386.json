@@ -1,0 +1,305 @@
+{
+  "volume": 38,
+  "slug": "vol-38-osd-386",
+  "accession": "OSD-386",
+  "world": "Ground Analog",
+  "study_domain": "Light & Phototropism",
+  "title": "The Mustard's Quiet Border",
+  "subtitle": "NASA OSDR OSD-386 · Brassica rapa var. japonica · Light & Phototropism",
+  "citation": "Dixit Anirudha R., Khodadad Christina L. M., Hummerick Mary E., Spern Cory J., Spencer. Persistence of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-38-osd-386.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-38-osd-386-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-38-osd-386.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-38/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "lab_cleanroom",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-386 · GROUND ANALOG · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 38 OF 90 · NASA OSDR OSD-386",
+        "main": "THE MUSTARD'S QUIET BORDER",
+        "sub": "Brassica rapa var. japonica · Kennedy Space Center"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 38: The Mustard's Quiet Border. Inside Kennedy Space Center, NASA Open Science study OSD-386 follows Brassica rapa var. japonica into Ground Analog, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-386 · Ground Analog · Kennedy Space Center"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-38/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-386",
+        "world": "Ground Analog",
+        "organism": "Brassica rapa var. japonica",
+        "hardware": "Kennedy Space Center",
+        "domain": "Light & Phototropism",
+        "sample_count": 100,
+        "factors": [
+          "Treatment",
+          "Seed Sanitization",
+          "Organism Part"
+        ],
+        "assays": [
+          "Amplicon Sequencing · 16S · Illumina"
+        ],
+        "mission": "Ground Analog"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Kennedy Space Center · n=100",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Seed sanitization via chemical processes removes/reduces microbes from the external surfaces of the seed and thereby could have an impact on the plants' health or productivity."
+        }
+      ],
+      "subtitle_note": "Organism: Brassica rapa var. japonica | Hardware: Kennedy Space Center"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-38/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-386",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "The",
+            "direction": "dual",
+            "role": "Signal / Sensor",
+            "desc": "0.5 mL concentrated HCl mixed with 30 mL 5% sodium hypochlorite bleach"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-386)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including The coordinate how Brassica rapa var. japonica adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: The"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-38/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "The (KEY)",
+            "sub": "Signal / Sensor",
+            "dir": "dual"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Brassica rapa var.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Host: Brassica rapa var. japonica (mizuna mustard, Johnny's Select Seeds); n = 100 OSDR samples."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-386)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-38.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-386",
+        "title": "Persistence of Escherichia coli in the microbiomes of mizuna mustard",
+        "sample_count": 100,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Leaves (Sanitized + E.",
+            "detail": "4.3 x 10⁴ | -",
+            "trend": "neutral"
+          },
+          {
+            "label": "Leaves (Unsanitized +",
+            "detail": "2.5 x 10⁴ | -",
+            "trend": "neutral"
+          },
+          {
+            "label": "Leaves (Sanitized",
+            "detail": "- | 1.31 x 10⁷ (p = 0.0095)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Leaves (Unsanitized",
+            "detail": "- | 7.9 x 10⁵",
+            "trend": "neutral"
+          },
+          {
+            "label": "Roots (Sanitized + E.",
+            "detail": "4.3 x 10⁴ | 1.14 x 10⁸-6.07 x 10⁹ (range)",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-386 · 10.26030/thwa-cn80",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Chamber: KSC ISS-simulated (23°C, 50% RH, 3,000 ppm carbon dioxide, 16 h / 8 h light/dark, 200 to 300 μmol m⁻² s⁻¹ PAR), 10-cm pots, ~500 mL greens-grade Turface + 7.5 g L⁻¹ 18-6-8."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-386 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-38/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-386 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 38 · NASA OSDR OSD-386 (Ground Analog)",
+        "main": "THE MUSTARD'S QUIET BORDER",
+        "citation": "Dixit Anirudha R., Khodadad Christina L. M., Hummerick Mary E., Spern Cory J., Spencer."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Sanitization & Challenge: Vapor-phase chlorine (0.5 mL conc."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 39 (OSD-406 — Two Rides to the Edge)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:04.350
+Volume 45: First Roots in Lunar Dust.
+
+2
+00:00:04.700 --> 00:00:13.600
+🔬 OSD-476 · Ground Analog · Apollo Lunar Receiving Lab
+
+3
+00:00:13.900 --> 00:00:25.313
+The extent to which plants can enhance human life support on other worlds depends on the ability of plants to thrive in extraterrestrial environments using in situ resources.
+
+4
+00:00:25.663 --> 00:00:27.950
+🔬 Organism: Arabidopsis thaliana Col-0 wild-type | Hardware: Apollo Lunar
+
+5
+00:00:28.250 --> 00:00:46.063
+Beneath the surface, the genome shifts into action. Molecular actors including 10084, 12070, 70051 coordinate how Arabidopsis thaliana Col-0 wild-type adapts to lunar & martian regolith.
+
+6
+00:00:47.063 --> 00:01:11.618
+Setup (OSD-476 / GLDS-476 / LSDS-12): 900 mg <1 mm regolith per 12.5 times 15 mm well (4 times 48-well plates), Rockwool wick + 0.45 μm nylon filter, 0.125 times MS (pH 5.7), vented.
+
+7
+00:01:12.618 --> 00:01:36.362
+Sequencing (n = 20): Illumina NovaSeq 6000 (S4, 2 times 151 PE, 57.67M to 65.47M reads, 0.41% to 7.25% rRNA); edgeR (FDR < 0.05, >2-fold, FPKM > 0).
+
+8
+00:01:37.362 --> 00:01:52.359
+Core Overlap: 18 of 25 coordinately expressed morphology DEGs also appear in the site-wide common list — confirming that even Large lunar plants mount an ionic/oxidative stress response.

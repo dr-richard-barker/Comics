@@ -1,0 +1,338 @@
+{
+  "volume": 37,
+  "slug": "vol-37-osd-385",
+  "accession": "OSD-385",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "The Clean Seed Paradox",
+  "subtitle": "NASA OSDR OSD-385 · Lactuca sativa cv. 'Outredgeous' · Light & Phototropism",
+  "citation": "Dixit AR, Khodadad CLM, Hummerick ME, Spern CJ, Spencer LE, Fischer JA, Curry AB, Gooden. Persistence of",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-37-osd-385.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-37-osd-385-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-37-osd-385.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-37/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-385 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 37 OF 90 · NASA OSDR OSD-385",
+        "main": "THE CLEAN SEED PARADOX",
+        "sub": "Lactuca sativa cv. 'Outredgeous' · Ground-based ISS-simulating"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 37: The Clean Seed Paradox. Inside Ground-based ISS-simulating, NASA Open Science study OSD-385 follows Lactuca sativa cv. 'Outredgeous' into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-385 · ISS · Ground-based ISS-simulating"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-37/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-385",
+        "world": "ISS",
+        "organism": "Lactuca sativa cv. 'Outredgeous'",
+        "hardware": "Ground-based ISS-simulating",
+        "domain": "Light & Phototropism",
+        "sample_count": 100,
+        "factors": [
+          "Treatment",
+          "Seed Sanitization",
+          "Organism Part"
+        ],
+        "assays": [
+          "Amplicon Sequencing · 16S · Illumina"
+        ],
+        "mission": "ISS"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Ground-based ISS-simulating · n=100",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Seed sanitization via chemical processes removes/reduces microbes from the external surfaces of the seed and thereby could have an impact on the plants‚health or productivity."
+        }
+      ],
+      "subtitle_note": "Organism: Lactuca sativa cv. 'Outredgeous' | Hardware: Ground-based"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-37/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-385",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Dr. R.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(First Author, AMENTUM Services Inc. / LASSO, KSC) - Microbial ecologist"
+          },
+          {
+            "symbol": "Dr. L.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Co-Authors, AMENTUM / LASSO, KSC) - Space-crop food-safety specialists"
+          },
+          {
+            "symbol": "Dr. W.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(NASA KSC) - Space-agriculture leads overseeing the Outredgeous red"
+          },
+          {
+            "symbol": "Cory J.",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "(KSC LASSO Team) - Executed horticulture, vapor sanitization, BeadRupter"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-385)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. R., Dr. L., Dr. W. coordinate how Lactuca sativa cv. 'Outredgeous' adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. R., Dr. L., Dr. W., Cory J."
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-37/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Dr. R. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. L. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. W. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Cory J. (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Lactuca sativa cv.",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Study Identity: OSD-385 (GLDS-385 | DOI: 10.26030/esef-7r30), BMC Microbiology 2021 (PMC8532290)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-385)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-37.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-385",
+        "title": "Persistence of Escherichia coli in the microbiomes of red Romaine",
+        "sample_count": 100,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Study Identity",
+            "detail": "OSD-385 (GLDS-385 | DOI: 10.26030/esef-7r30), BMC Microbiology 2021",
+            "trend": "neutral"
+          },
+          {
+            "label": "Crop & Substrate",
+            "detail": "Lactuca sativa cv. 'Outredgeous' (red Romaine lettuce), 4 seeds/pot in",
+            "trend": "neutral"
+          },
+          {
+            "label": "ISS-Simulated Chamber",
+            "detail": "23°C, 50% RH, 3,000 ppm CO2, 16 h / 8 h photoperiod (200-300 umol m⁻² s⁻¹",
+            "trend": "neutral"
+          },
+          {
+            "label": "Seed Sanitization &",
+            "detail": "Chlorine fuming (0.5 mL conc. HCl + 30 mL 5% bleach, 1 h, 24 h off-gas",
+            "trend": "neutral"
+          },
+          {
+            "label": "Lettuce Leaves",
+            "detail": "On unsanitized seeds, E. coli fell to undetectable by Days 21 & 28 (qPCR)",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-385 · 10.26030/esef-7r30",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Crop & Substrate: Lactuca sativa cv."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-385 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-37/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-385 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 37 · NASA OSDR OSD-385 (ISS)",
+        "main": "THE CLEAN SEED PARADOX",
+        "citation": "Dixit AR, Khodadad CLM, Hummerick ME, Spern CJ, Spencer LE, Fischer JA, Curry AB, Gooden."
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "ISS-Simulated Chamber (KSC): 23°C, 50% RH, 3,000 ppm carbon dioxide, 16 h / 8 h photoperiod (200 to 300 μmol m⁻² s⁻¹ PAR), automated DI bottom watering."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 38 (OSD-386 — The Mustard's Quiet Border)"
+    }
+  ]
+}

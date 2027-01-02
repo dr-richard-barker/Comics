@@ -1,0 +1,338 @@
+{
+  "volume": 36,
+  "slug": "vol-36-osd-375",
+  "accession": "OSD-375",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "Three Grasses Under the Veggie Canopy",
+  "subtitle": "NASA OSDR OSD-375 · Brachypodium distachyon · Light & Phototropism",
+  "citation": "Su, S.-H., Levine, H. G., & Masson, P. H. (2023). Brachypodium distachyon Seedlings Display",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-36-osd-375.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-36-osd-375-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-36-osd-375.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-36/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-375 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 36 OF 90 · NASA OSDR OSD-375",
+        "main": "THREE GRASSES UNDER THE VEGGIE CANOPY",
+        "sub": "Brachypodium distachyon · ISS Veggie Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 36: Three Grasses Under the Veggie Canopy. Inside ISS Veggie Facility, NASA Open Science study OSD-375 follows Brachypodium distachyon into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-375 · ISS · ISS Veggie Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-36/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-375",
+        "world": "ISS",
+        "organism": "Brachypodium distachyon",
+        "hardware": "ISS Veggie Facility",
+        "domain": "Light & Phototropism",
+        "sample_count": 48,
+        "factors": [
+          "Spaceflight",
+          "Accession",
+          "Organism Part"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-14"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Veggie Facility · n=48",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Most major cereal grain crops are monocots. Yet, most investigations of plant adaptation to the spaceflight environment have been carried out on the dicotyledonous model plant, Arabidopsis thaliana."
+        }
+      ],
+      "subtitle_note": "Organism: Brachypodium distachyon | Hardware: ISS Veggie Facility"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-36/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-375",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "Dr. Su",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(First Author, University of Wisconsin-Madison) - Plant geneticist who"
+          },
+          {
+            "symbol": "Dr. H.",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(Principal Investigator, University of Wisconsin-Madison) - Tropism and"
+          },
+          {
+            "symbol": "Dr. G.",
+            "direction": "dual",
+            "role": "Researcher / Crew",
+            "desc": "(Co-Author, NASA Kennedy Space Center) - Veteran spaceflight hardware"
+          },
+          {
+            "symbol": "Scott Tingle",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "(NASA Astronaut, ISS Expedition 55) - Unpacked the 12 APEX Growth Units"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-375)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Dr. Su, Dr. H., Dr. G. coordinate how Brachypodium distachyon adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: Dr. Su, Dr. H., Dr. G., Scott Tingle"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-36/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "Dr. Su (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. H. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          },
+          {
+            "title": "Dr. G. (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "dual"
+          },
+          {
+            "title": "Scott Tingle (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Brachypodium distachyon",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Study Identity: OSD-375 (GLDS-375 | DOI: 10.26030/2x6b-3v89), Life 2023 (PMC10058394)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-375)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-36.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-375",
+        "title": "Transcriptional profiling of roots and shoots from Brachypodium",
+        "sample_count": 48,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Study Identity",
+            "detail": "OSD-375 (GLDS-375 | DOI: 10.26030/2x6b-3v89), Life 2023 (PMC10058394).",
+            "trend": "neutral"
+          },
+          {
+            "label": "Mission",
+            "detail": "SpaceX CRS-14 (April 2 - May 5, 2018); activated on ISS by astronaut Scott",
+            "trend": "neutral"
+          },
+          {
+            "label": "APEX Growth Unit",
+            "detail": "12 flight + 12 ground Magenta boxes with Oasis Horticube LC2 foam wrapped",
+            "trend": "neutral"
+          },
+          {
+            "label": "Primary Roots",
+            "detail": "16%-18% shorter in ug across all 3 accessions (Bd21, Bd21-3, Gaz8; n > 68).",
+            "trend": "neutral"
+          },
+          {
+            "label": "Shoots",
+            "detail": "20% shorter in Bd21; unchanged in Bd21-3 and Gaz8.",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-375 · OPEN SCIENCE",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Mission: SpaceX CRS-14 (April 2 to May 5, 2018); activated on ISS by astronaut Scott Tingle (April 12, 2018); 2-day-delay ground control in KSC ISSES Veggie (HOBO telemetry)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-375 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-36/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-375 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 36 · NASA OSDR OSD-375 (ISS)",
+        "main": "THREE GRASSES UNDER THE VEGGIE CANOPY",
+        "citation": "Su, S.-H., Levine, H. G., & Masson, P. H. (2023). Brachypodium distachyon Seedlings Display"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "APEX Growth Unit: 12 flight + 12 ground Magenta boxes with Oasis Horticube LC2 foam wrapped in medical gauze + Nitex mesh (24 dry ethanol-sterilized seeds/unit, 6 per side); activated with 90 mL ½."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 37 (OSD-385 — The Clean Seed Paradox)"
+    }
+  ]
+}

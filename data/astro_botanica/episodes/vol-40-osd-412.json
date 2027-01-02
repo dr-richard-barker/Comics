@@ -1,0 +1,326 @@
+{
+  "volume": 40,
+  "slug": "vol-40-osd-412",
+  "accession": "OSD-412",
+  "world": "ISS",
+  "study_domain": "Light & Phototropism",
+  "title": "Three Greens Under One Fan",
+  "subtitle": "NASA OSDR OSD-412 · Simultaneous mixed crop · Light & Phototropism",
+  "citation": "Hummerick Mary E., Khodadad Christina L. M., Dixit Anirudha R., Spencer Lashelle E.. Spatial",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-40-osd-412.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-40-osd-412-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-40-osd-412.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-40/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-412 · ISS · LIGHT & PHOTOTROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 40 OF 90 · NASA OSDR OSD-412",
+        "main": "THREE GREENS UNDER ONE FAN",
+        "sub": "Simultaneous mixed crop · ISS Veggie Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 40: Three Greens Under One Fan. Inside ISS Veggie Facility, NASA Open Science study OSD-412 follows Simultaneous mixed crop into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-412 · ISS · ISS Veggie Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-40/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-412",
+        "world": "ISS",
+        "organism": "Simultaneous mixed crop",
+        "hardware": "ISS Veggie Facility",
+        "domain": "Light & Phototropism",
+        "sample_count": 43,
+        "factors": [
+          "Spaceflight",
+          "Organism Part"
+        ],
+        "assays": [
+          "Amplicon Sequencing · 16S · Illumina"
+        ],
+        "mission": "SpaceX-12"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Veggie Facility · n=43",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Investigates the microbial communities of plants and Veggie pillow components with culturable and non-culturable methods providing qualitative and quantitative data."
+        }
+      ],
+      "subtitle_note": "Organism: Simultaneous mixed crop | Hardware: ISS Veggie Facility"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-40/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-412",
+        "domain": "Light & Phototropism",
+        "cast": [
+          {
+            "symbol": "VEG-03D",
+            "direction": "dual",
+            "role": "Molecular Actor",
+            "desc": "Mizuna mustard (91.6% overall emergence; fast-growing canopy that shaded"
+          },
+          {
+            "symbol": "Veggie SN 002",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "The veteran ORBITEC growth chamber (16 h / 8 h LEDs, Kevlar/Nomex"
+          },
+          {
+            "symbol": "ISS",
+            "direction": "dual",
+            "role": "Plant / Mutant Line",
+            "desc": "Tended the mixed pillows, wiped visible pillow-thread mold and harvested"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-412)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including VEG-03D, Veggie SN 002, ISS coordinate how Simultaneous mixed crop adapts to light & phototropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: VEG-03D, Veggie SN 002, ISS"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-40/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "hy5_photon_compass",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Light & Phototropism",
+        "nodes": [
+          {
+            "title": "VEG-03D (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "dual"
+          },
+          {
+            "title": "Veggie SN 002 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "ISS (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "dual"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · LIGHT & PHOTOTROPISM · Simultaneous mixed crop",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Mission & Hardware: Veggie SN 002 (ISS Columbus), supplied on SpaceX-12 (08/14/2017 to 09/17/2017); initiated 9/26/17, 4 harvests (10/27/17, 11/3/17, 11/13/17, 11/23/17), returned 5/5/18."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Light & Phototropism (OSD-412)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-40.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-412",
+        "title": "Spatial characterization of microbial communities on multi-species",
+        "sample_count": 43,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Red Romaine Leaves",
+            "detail": "6.9 x 10⁶ CFU/g (avg) | 5.1 x 10⁶ CFU/g (avg)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Green Leaf Lettuce",
+            "detail": "7.9 x 10⁶ CFU/g (avg) | 9.8 x 10⁹ CFU/g (avg)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Mizuna Mustard Leaves",
+            "detail": "1.4 x 10³-2.6 x 10⁷ CFU/g (D/E range) | 2.4 x 10⁴ CFU/g (avg)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Wicks (4 pillows)",
+            "detail": "1.9 x 10⁸-1.8 x 10⁹ CFU/g | 4.7 x 10⁶-2.2 x 10⁸ CFU/g (OL)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Arcillite Substrate",
+            "detail": "2.6 x 10⁶-2.2 x 10⁷ CFU/g | -",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-412 · 10.26030/0jpd-te04",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Sequencing (OSD-412, n = 43): Illumina MiSeq (250-bp PE, 10% PhiX), 16S V4 & ITS, RDP/GreenGenes/SILVA/UNITE, QIIME 2.0."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-412 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-40/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-412 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 40 · NASA OSDR OSD-412 (ISS)",
+        "main": "THREE GREENS UNDER ONE FAN",
+        "citation": "Hummerick Mary E., Khodadad Christina L. M., Dixit Anirudha R., Spencer Lashelle E.. Spatial"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Preserved, sequenced, and shared openly through NASA OSDR OSD-412, these discoveries guide the design of resilient bioregenerative farms for the Moon and Mars."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 41 (OSD-413 — The Clean Chamber's First Crop)"
+    }
+  ]
+}

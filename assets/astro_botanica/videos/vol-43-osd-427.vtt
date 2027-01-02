@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:18.601
+Volume 43: Marks That Steer the Root. Inside ISS Veggie Facility, NASA Open Science study OSD-427 follows Arabidopsis thaliana into ISS, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:19.001 --> 00:00:30.926
+Epigenetic changes in the DNA methylome are increasingly shown to play an integral role in regulating gene expression necessary for plants adaption to environmental stressors.
+
+3
+00:00:31.276 --> 00:00:33.051
+🔬 Organism: Arabidopsis thaliana | Hardware: ISS Veggie Facility
+
+4
+00:00:33.351 --> 00:00:47.772
+Beneath the surface, the genome shifts into action. Molecular actors including Col-0, elp2-5, met1-7 coordinate how Arabidopsis thaliana adapts to epigenetics & methylome.
+
+5
+00:00:48.772 --> 00:01:04.196
+Flight & Hardware: APEX-04-EpEx (SpaceX-10, 02/19/2017 to 03/19/2017) | Veggie (ISS-Columbus) vs.
+
+6
+00:01:05.196 --> 00:01:30.049
+Design (n = 48 RNA-Seq): 3 genotypes (Col-0, met1-7, elp2-5) times 2 organs (leaf, root) times 2 conditions (Flight, GC) times 4 biological replicates (60% RNA-Seq : 40% WGBS pooled on 12 HiSeq 3000 lanes, 2 times 101 PE).
+
+7
+00:01:31.049 --> 00:01:51.999
+Cross-Organ & Cross-Genotype Coupling: Only 35 DEGs shared between 436 leaf DEGs and 288 root DEGs; only 8% (leaf) and 12% (root) DEGs overlap across genotypes; 82% of root DEGs vs.

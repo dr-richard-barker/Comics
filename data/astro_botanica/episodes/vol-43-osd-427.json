@@ -1,0 +1,328 @@
+{
+  "volume": 43,
+  "slug": "vol-43-osd-427",
+  "accession": "OSD-427",
+  "world": "ISS",
+  "study_domain": "Epigenetics & Methylome",
+  "title": "Marks That Steer the Root",
+  "subtitle": "NASA OSDR OSD-427 · Arabidopsis thaliana · Epigenetics & Methylome",
+  "citation": "Paul Anna-Lisa, Haveman Natasha, Califar Brandon, Ferl Robert J. Epigenomic Regulators Elongator Complex",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-43-osd-427.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-43-osd-427-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-43-osd-427.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-43/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-427 · ISS · EPIGENETICS & METHYLOME",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 43 OF 90 · NASA OSDR OSD-427",
+        "main": "MARKS THAT STEER THE ROOT",
+        "sub": "Arabidopsis thaliana · ISS Veggie Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 43: Marks That Steer the Root. Inside ISS Veggie Facility, NASA Open Science study OSD-427 follows Arabidopsis thaliana into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-427 · ISS · ISS Veggie Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-43/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-427",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "ISS Veggie Facility",
+        "domain": "Epigenetics & Methylome",
+        "sample_count": 48,
+        "factors": [
+          "Spaceflight",
+          "Genotype",
+          "Organism part"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-10"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · ISS Veggie Facility · n=48",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Epigenetic changes in the DNA methylome are increasingly shown to play an integral role in regulating gene expression necessary for plants adaption to environmental stressors."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: ISS Veggie Facility"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-43/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-427",
+        "domain": "Epigenetics & Methylome",
+        "cast": [
+          {
+            "symbol": "Col-0",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Wild-type Arabidopsis (TAIR CS70000). Keeps its genome-wide cytosine"
+          },
+          {
+            "symbol": "elp2-5",
+            "direction": "down",
+            "role": "Plant / Mutant Line",
+            "desc": "Mutant lacking Elongator Complex Subunit 2, an RNA Pol II co-factor"
+          },
+          {
+            "symbol": "met1-7",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Mutant lacking METHYLTRANSFERASE 1 (MET1), the direct CG maintenance"
+          },
+          {
+            "symbol": "Astronauts",
+            "direction": "neutral",
+            "role": "Researcher / Crew",
+            "desc": "Expedition 49/50 crew who unswaddled the light-tight Duvetyne-wrapped"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-427)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including Col-0, elp2-5, met1-7 coordinate how Arabidopsis thaliana adapts to epigenetics & methylome."
+        }
+      ],
+      "subtitle_note": "Key Actors: Col-0, elp2-5, met1-7, Astronauts"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-43/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "botanical_energy_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Epigenetics & Methylome",
+        "nodes": [
+          {
+            "title": "Col-0 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "elp2-5 (DOWN)",
+            "sub": "Plant / Mutant Line",
+            "dir": "down"
+          },
+          {
+            "title": "met1-7 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "Astronauts (KEY)",
+            "sub": "Researcher / Crew",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · EPIGENETICS & METHYLOME · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Flight & Hardware: APEX-04-EpEx (SpaceX-10, 02/19/2017 to 03/19/2017) | Veggie (ISS-Columbus) vs."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Epigenetics & Methylome (OSD-427)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-43.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-427",
+        "title": "Characterizing Epigenetic Changes in Methylation Mutants (elp2-5 and",
+        "sample_count": 48,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Col-0 (WT)",
+            "detail": "Healthy green leaves; negatively phototropic roots; normal",
+            "trend": "neutral"
+          },
+          {
+            "label": "elp2-5",
+            "detail": "Tangled roots within 1 cm of seed; anthocyanin/chlorotic",
+            "trend": "neutral"
+          },
+          {
+            "label": "met1-7",
+            "detail": "Healthy leaves & extended roots like Col-0; normal biomass |",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-427 · 10.26030/0qxz-qh80",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Design (n = 48 RNA-Seq): 3 genotypes (Col-0, met1-7, elp2-5) times 2 organs (leaf, root) times 2 conditions (Flight, GC) times 4 biological replicates (60% RNA-Seq : 40% WGBS pooled on 12 HiSeq 3000 lanes, 2 times 101 PE)."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-427 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-43/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-427 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 43 · NASA OSDR OSD-427 (ISS)",
+        "main": "MARKS THAT STEER THE ROOT",
+        "citation": "Paul Anna-Lisa, Haveman Natasha, Califar Brandon, Ferl Robert J. Epigenomic Regulators"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Cross-Organ & Cross-Genotype Coupling: Only 35 DEGs shared between 436 leaf DEGs and 288 root DEGs; only 8% (leaf) and 12% (root) DEGs overlap across genotypes; 82% of root DEGs vs."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 44 (OSD-437 — Two Rotors, One Truth)"
+    }
+  ]
+}

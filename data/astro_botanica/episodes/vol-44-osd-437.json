@@ -1,0 +1,338 @@
+{
+  "volume": 44,
+  "slug": "vol-44-osd-437",
+  "accession": "OSD-437",
+  "world": "ISS",
+  "study_domain": "Radiation & DNA Repair",
+  "title": "Two Rotors, One Truth",
+  "subtitle": "NASA OSDR OSD-437 · Arabidopsis thaliana Col-0 wild-type shoots · Radiation & DNA",
+  "citation": "Land Eric S., Sheppard James, Doherty Colleen J., Perera Imara Y. Conserved plant transcriptional",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-44-osd-437.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-44-osd-437-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-44-osd-437.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-44/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "orbital_sunrise",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-437 · ISS · RADIATION & DNA REPAIR",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 44 OF 90 · NASA OSDR OSD-437",
+        "main": "TWO ROTORS, ONE TRUTH",
+        "sub": "Arabidopsis thaliana Col-0 wild-type shoots · EMCS Centrifuge (ISS)"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 44: Two Rotors, One Truth. Inside EMCS Centrifuge (ISS), NASA Open Science study OSD-437 follows Arabidopsis thaliana Col-0 wild-type shoots into ISS, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-437 · ISS · EMCS Centrifuge (ISS)"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-44/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-437",
+        "world": "ISS",
+        "organism": "Arabidopsis thaliana Col-0 wild-type shoots",
+        "hardware": "EMCS Centrifuge (ISS)",
+        "domain": "Radiation & DNA Repair",
+        "sample_count": 19,
+        "factors": [
+          "Age",
+          "Altered Gravity",
+          "Spaceflight"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "SpaceX-9"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · EMCS Centrifuge (ISS) · n=19",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The project focuses on understanding the transcriptional and post-transcriptional mechanisms that regulate early seedling development in spaceflight and microgravity."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana Col-0 wild-type shoots | Hardware: EMCS"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-44/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-437",
+        "domain": "Radiation & DNA Repair",
+        "cast": [
+          {
+            "symbol": "EMCS",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Two centrifuge wheels spinning inside a single ISS-Columbus chamber."
+          },
+          {
+            "symbol": "Col-0 Shoots",
+            "direction": "dual",
+            "role": "Plant / Mutant Line",
+            "desc": "27 seeds per gridded black PES membrane, hydrated in two staggered waves"
+          },
+          {
+            "symbol": "miR319c",
+            "direction": "up",
+            "role": "Enzyme / Remodeler",
+            "desc": "Three microRNAs upregulated in microgravity whose predicted target genes"
+          },
+          {
+            "symbol": "NC",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Paired PRR (OSD-437) with their earlier PS flight (OSD-223), proving"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-437)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including EMCS, Col-0 Shoots, miR319c coordinate how Arabidopsis thaliana Col-0 wild-type shoots adapts to radiation & dna repair."
+        }
+      ],
+      "subtitle_note": "Key Actors: EMCS, Col-0 Shoots, miR319c, NC"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-44/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "radiation_shield_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Radiation & DNA Repair",
+        "nodes": [
+          {
+            "title": "EMCS (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "Col-0 Shoots (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "dual"
+          },
+          {
+            "title": "miR319c (UP)",
+            "sub": "Enzyme / Remodeler",
+            "dir": "up"
+          },
+          {
+            "title": "NC (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · RADIATION & DNA REPAIR · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Flight & Hardware: SpaceX-9 (07/18/2016 to 09/26/2016) | EMCS (ISS-Columbus, one-G rotor at EC pos. 3 vs."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Radiation & DNA Repair (OSD-437)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-44.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-437",
+        "title": "Transcriptional and Post transcriptional Regulation of Seedling",
+        "sample_count": 19,
+        "verified": true,
+        "rows": [
+          {
+            "label": "PRR Day 4 (OSD-437)",
+            "detail": "406 | 75",
+            "trend": "neutral"
+          },
+          {
+            "label": "PRR Day 6 (OSD-437)",
+            "detail": "1,792 | 599",
+            "trend": "neutral"
+          },
+          {
+            "label": "PS Day 5 (OSD-223)",
+            "detail": "1,819 | 510",
+            "trend": "neutral"
+          },
+          {
+            "label": "PS ∩ PRR Overlap",
+            "detail": "577 | 178 (p = 9.97E-185)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Combined PS + PRR",
+            "detail": "2,541 | 1,112",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-437 · 10.26030/7258-6m91",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Samples (n = 19 RNA-Seq): 4d one-G (4), 4d microgravity (4), 6d one-G (4), 6d microgravity (4), 6d ERM-2 Earth one-G (3) | Illumina HiSeq 150 bp PE (17.42M to 34.29M reads, 0.29% to 1.37% rRNA) + sRNA-Seq."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-437 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-44/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-437 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 44 · NASA OSDR OSD-437 (ISS)",
+        "main": "TWO ROTORS, ONE TRUTH",
+        "citation": "Land Eric S., Sheppard James, Doherty Colleen J., Perera Imara Y. Conserved plant"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Preserved, sequenced, and shared openly through NASA OSDR OSD-437, these discoveries guide the design of resilient bioregenerative farms for the Moon and Mars."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 45 (OSD-476 — First Roots in Lunar Dust)"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "volume": 39,
+  "slug": "vol-39-osd-406",
+  "accession": "OSD-406",
+  "world": "Mars",
+  "study_domain": "Microgravity & Gravitropism",
+  "title": "Two Rides to the Edge",
+  "subtitle": "NASA OSDR OSD-406 · Arabidopsis thaliana roots · Microgravity & Gravitropism",
+  "citation": "Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas. Shared Metabolic",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-39-osd-406.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-39-osd-406-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-39-osd-406.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-39/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "martian_horizon",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-406 · MARS · MICROGRAVITY & GRAVITROPISM",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 39 OF 90 · NASA OSDR OSD-406",
+        "main": "TWO RIDES TO THE EDGE",
+        "sub": "Arabidopsis thaliana roots · Virgin Galactic Suborbital"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 39: Two Rides to the Edge. Inside Virgin Galactic Suborbital, NASA Open Science study OSD-406 follows Arabidopsis thaliana roots into Mars, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-406 · Mars · Virgin Galactic Suborbital"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-39/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-406",
+        "world": "Mars",
+        "organism": "Arabidopsis thaliana roots",
+        "hardware": "Virgin Galactic Suborbital",
+        "domain": "Microgravity & Gravitropism",
+        "sample_count": 24,
+        "factors": [
+          "Spacecraft",
+          "Altered Gravity",
+          "Ecotype"
+        ],
+        "assays": [
+          "transcription profiling · RNA"
+        ],
+        "mission": "VSS Unity"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · Virgin Galactic Suborbital · n=24",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "The increasing availability of flights on suborbital rockets creates new avenues for the study of spaceflight effects on biological systems, in particular the transitions between hypergravity and microgravity."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana roots | Hardware: Virgin Galactic Suborbital"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-39/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-406",
+        "domain": "Microgravity & Gravitropism",
+        "cast": [
+          {
+            "symbol": "WS",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Ten-day-old (VG VP-03) and eleven-day-old (BO NS-12) Arabidopsis"
+          },
+          {
+            "symbol": "sku5",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "A root-skewing mutant in the WS background flown aboard Blue Origin"
+          },
+          {
+            "symbol": "VSS Unity",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Air-launched suborbital spaceplane reaching 82.7 km on Dec 13"
+          },
+          {
+            "symbol": "New Shepard",
+            "direction": "neutral",
+            "role": "Molecular Actor",
+            "desc": "Vertical-takeoff, vertical-landing rocket launching Dec 11"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-406)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including WS, sku5, VSS Unity coordinate how Arabidopsis thaliana roots adapts to microgravity & gravitropism."
+        }
+      ],
+      "subtitle_note": "Key Actors: WS, sku5, VSS Unity, New Shepard"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-39/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "tch4_xyloglucan_siege",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Microgravity & Gravitropism",
+        "nodes": [
+          {
+            "title": "WS (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "sku5 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "VSS Unity (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          },
+          {
+            "title": "New Shepard (KEY)",
+            "sub": "Molecular Actor",
+            "dir": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · MICROGRAVITY & GRAVITROPISM · Arabidopsis",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Study Identifiers: OSD-406 (v4) / GLDS-406 | DOI: 10.26030/m4mm-3414 | GEO: GSE160846 | Califar et al. (2021), Gravitational and Space Research 9(1):13 to 29 (10.2478/gsr-2021-0002)."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Microgravity & Gravitropism (OSD-406)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-39.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-406",
+        "title": "Transcriptomic responses of Arabidopsis thaliana lines WS and sku5",
+        "sample_count": 24,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Virgin Galactic VP-03",
+            "detail": "Dec 13, 2018; Mojave, CA (82.7 km apogee) | ~4.5g ascent (1",
+            "trend": "neutral"
+          },
+          {
+            "label": "Blue Origin NS-12 (New",
+            "detail": "Dec 11, 2019 (12:53 PM EST); West Texas | ~3g ascent (~2 min)",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-406 · 10.26030/m4mm-3414",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Growth & Hardware: 100 mm times 15 mm Petri dishes, 50 mL 0.5% Phytagel (0.5 times MS, 0.5% w/v sucrose, 1 times Gamborg's Vitamins), 3M Micropore tape, 19 ± 2°C, ~80 μmol m⁻² s⁻¹."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-406 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-39/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-406 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 39 · NASA OSDR OSD-406 (Mars)",
+        "main": "TWO RIDES TO THE EDGE",
+        "citation": "Califar Brandon, Zupanska Agata, Callaham Jordan A., Bamsey Matthew T., Graham Thomas. Shared"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Extraction & QC: QIAGEN RNeasy/QIAshredder, RIN 7.1 to 9.4; 1 μL of 1:2000 ERCC spike-in (Mix 1 Flight / Mix 2 Ground Control) per 50 ng RNA."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 40 (OSD-412 — Three Greens Under One Fan)"
+    }
+  ]
+}

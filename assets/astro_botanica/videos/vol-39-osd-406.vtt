@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:01.150 --> 00:00:18.451
+Volume 39: Two Rides to the Edge. Inside Virgin Galactic Suborbital, NASA Open Science study OSD-406 follows Arabidopsis thaliana roots into Mars, asking how living plants rewrite their biology far from Earth.
+
+2
+00:00:18.851 --> 00:00:32.867
+The increasing availability of flights on suborbital rockets creates new avenues for the study of spaceflight effects on biological systems, in particular the transitions between hypergravity and microgravity.
+
+3
+00:00:33.867 --> 00:00:48.587
+Beneath the surface, the genome shifts into action. Molecular actors including WS, sku5, VSS Unity coordinate how Arabidopsis thaliana roots adapts to microgravity & gravitropism.
+
+4
+00:00:49.587 --> 00:01:23.117
+Study Identifiers: OSD-406 (v4) / GLDS-406 | DOI: 10.26030/m4mm-3414 | GEO: GSE160846 | Califar et al. (2021), Gravitational and Space Research 9(1):13 to 29 (10.2478/gsr-2021-0002).
+
+5
+00:01:24.117 --> 00:01:48.224
+Growth & Hardware: 100 mm times 15 mm Petri dishes, 50 mL 0.5% Phytagel (0.5 times MS, 0.5% w/v sucrose, 1 times Gamborg's Vitamins), 3M Micropore tape, 19 ± 2°C, ~80 μmol m⁻² s⁻¹.
+
+6
+00:01:49.224 --> 00:02:05.757
+Extraction & QC: QIAGEN RNeasy/QIAshredder, RIN 7.1 to 9.4; 1 μL of 1:2000 ERCC spike-in (Mix 1 Flight / Mix 2 Ground Control) per 50 ng RNA.

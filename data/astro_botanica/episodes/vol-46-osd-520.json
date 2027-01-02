@@ -1,0 +1,337 @@
+{
+  "volume": 46,
+  "slug": "vol-46-osd-520",
+  "accession": "OSD-520",
+  "world": "Ground Analog",
+  "study_domain": "Radiation & DNA Repair",
+  "title": "Threshold of the Third Seed",
+  "subtitle": "NASA OSDR OSD-520 · Arabidopsis thaliana · Radiation & DNA Repair",
+  "citation": "Laanen P, Saenen E, Mysara M, Van de Walle J, Van Hees M, Nauts R, Van Nieuwerburgh F. Changes in DNA",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "output_video": "assets/astro_botanica/videos/vol-46-osd-520.mp4",
+  "output_poster": "assets/astro_botanica/videos/vol-46-osd-520-poster.webp",
+  "output_vtt": "assets/astro_botanica/videos/vol-46-osd-520.vtt",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat",
+      "default_style": "warm, poetic, documentary storyteller with gentle awe"
+    },
+    "astronaut": {
+      "voice": "Kore",
+      "default_style": "calm, crisp mission specialist"
+    },
+    "seedling": {
+      "voice": "Aoede",
+      "default_style": "delicate, curious, crystalline wonder"
+    },
+    "root_cmd": {
+      "voice": "Charon",
+      "default_style": "quiet, resolute, steady commander"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_title_approach",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-46/act-1.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "lab_cleanroom",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.12,
+        "pan_x": 0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 14,
+      "sfx_stamp": "ゴゴゴ",
+      "hud_tag": "NASA OSDR: OSD-520 · GROUND ANALOG · RADIATION & DNA REPAIR",
+      "title_overlay": {
+        "kicker": "ASTRO-BOTANICA · VOL. 46 OF 90 · NASA OSDR OSD-520",
+        "main": "THRESHOLD OF THE THIRD SEED",
+        "sub": "Arabidopsis thaliana · SCK CEN Gamma Irradiation Facility"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, poetic, hushed wonder",
+          "text": "Volume 46: Threshold of the Third Seed. Inside SCK CEN Gamma Irradiation Facility, NASA Open Science study OSD-520 follows Arabidopsis thaliana into Ground Analog, asking how living plants rewrite their biology far from Earth."
+        }
+      ],
+      "subtitle_note": "OSD-520 · Ground Analog · SCK CEN Gamma Irradiation Facility"
+    },
+    {
+      "id": "s02_hardware_experiment",
+      "act": 1,
+      "act_label": "Act I · Mission & Awakening",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-46/act-1.webp",
+      "plate_crop": [
+        0.04,
+        0.04,
+        0.96,
+        0.96
+      ],
+      "viz_mode": "mission_architecture",
+      "viz_data": {
+        "accession": "OSD-520",
+        "world": "Ground Analog",
+        "organism": "Arabidopsis thaliana",
+        "hardware": "SCK CEN Gamma Irradiation Facility",
+        "domain": "Radiation & DNA Repair",
+        "sample_count": 45,
+        "factors": [
+          "Generation",
+          "Ionizing Radiation"
+        ],
+        "assays": [
+          "DNA methylation profiling · Whole"
+        ],
+        "mission": "Ground Analog"
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_x": -0.025,
+        "pan_y": 0.01
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "EXPERIMENTAL ARCHITECTURE · SCK CEN Gamma Irradiation Facility ·",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, clear scientific storytelling",
+          "text": "Previous studies have found indications that exposure to ionising radiation (IR) results in DNA methylation changes in plants. However, this phenomenon is yet to be studied across multiple generations."
+        }
+      ],
+      "subtitle_note": "Organism: Arabidopsis thaliana | Hardware: SCK CEN Gamma Irradiation"
+    },
+    {
+      "id": "s03_molecular_cast",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-46/act-2.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "viz_mode": "molecular_cast_board",
+      "viz_data": {
+        "accession": "OSD-520",
+        "domain": "Radiation & DNA Repair",
+        "cast": [
+          {
+            "symbol": "S₁-Spike",
+            "direction": "up",
+            "role": "Plant / Mutant Line",
+            "desc": "Harvested from irradiated P0 parents and re-exposed at the same dose"
+          },
+          {
+            "symbol": "S₂-Sentinel",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "Plants whose lineage has endured two prior generations of matching gamma"
+          },
+          {
+            "symbol": "137Cs",
+            "direction": "neutral",
+            "role": "Plant / Mutant Line",
+            "desc": "SCK CEN's chronic low-LET gamma emitter (0.662 MeV, 30.1-year"
+          },
+          {
+            "symbol": "MET1",
+            "direction": "dual",
+            "role": "Plant / Mutant Line",
+            "desc": "The symmetrical cytosine methylation context (~30% genome-wide baseline"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.1,
+        "pan_x": 0.02,
+        "pan_y": 0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "ドクン",
+      "hud_tag": "ACT II · MOLECULAR CAST & STUDY ACTORS (OSD-520)",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "warm, vivid storytelling",
+          "text": "Beneath the surface, the genome shifts into action. Molecular actors including S₁-Spike, S₂-Sentinel, 137Cs coordinate how Arabidopsis thaliana adapts to radiation & dna repair."
+        }
+      ],
+      "subtitle_note": "Key Actors: S₁-Spike, S₂-Sentinel, 137Cs, MET1"
+    },
+    {
+      "id": "s04_cellular_mechanism",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-46/act-2.webp",
+      "plate_crop": [
+        0.06,
+        0.08,
+        0.94,
+        0.94
+      ],
+      "hero_fx": "radiation_shield_fx",
+      "viz_mode": "mechanism_spotlight",
+      "viz_data": {
+        "domain": "Radiation & DNA Repair",
+        "nodes": [
+          {
+            "title": "S₁-Spike (UP)",
+            "sub": "Plant / Mutant Line",
+            "dir": "up"
+          },
+          {
+            "title": "S₂-Sentinel (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "137Cs (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "neutral"
+          },
+          {
+            "title": "MET1 (KEY)",
+            "sub": "Plant / Mutant Line",
+            "dir": "dual"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.15,
+        "pan_x": -0.03,
+        "pan_y": -0.01
+      },
+      "target_duration": 16,
+      "sfx_stamp": "",
+      "hud_tag": "CELLULAR MECHANISM · RADIATION & DNA REPAIR · Arabidopsis thaliana",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "stirring, vivid, clear energy",
+          "text": "Key Enriched Pathways (γ30): Promoter hypermethylation (RNA splicing, Pol II transcription); promoter hypomethylation (ribosome biogenesis, rRNA processing); gene-body hypermethylation (DNA repair, double-strand break repair, osmotic stress, trichome branching, cell plate formation); gene-body hypomethylation (DNA."
+        }
+      ],
+      "subtitle_note": "Pathway Focus: Radiation & DNA Repair (OSD-520)"
+    },
+    {
+      "id": "s05_osdr_ledger",
+      "act": 2,
+      "act_label": "Act II · Molecular Remodeling",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/covers/vol-46.webp",
+      "plate_crop": [
+        0.0,
+        0.14,
+        1.0,
+        0.78
+      ],
+      "viz_mode": "metrics_ledger",
+      "viz_data": {
+        "accession": "OSD-520",
+        "title": "Changes in DNA Methylation in Arabidopsis thaliana Plants Exposed",
+        "sample_count": 45,
+        "verified": true,
+        "rows": [
+          {
+            "label": "Organism & Tissue",
+            "detail": "Arabidopsis thaliana (Columbia ecotype), 21-day-old rosettes",
+            "trend": "neutral"
+          },
+          {
+            "label": "Generations",
+            "detail": "P0 (naive parent), S1 (1st irradiated offspring), S2 (2nd",
+            "trend": "neutral"
+          },
+          {
+            "label": "Irradiation Source",
+            "detail": "Panoramic 137Cs (0.662 MeV) at SCK CEN for 14 days (starting",
+            "trend": "neutral"
+          },
+          {
+            "label": "Dose Rates (Total Dose)",
+            "detail": "γ0 (<0.1 uGy/h), γ30 (30 mGy/h, 7 Gy), γ60 (60 mGy/h, 13 Gy)",
+            "trend": "neutral"
+          },
+          {
+            "label": "UPLC-MS/MS Controls",
+            "detail": "P0γ0 = 5.38%, S1γ0 = 4.88%, S2γ0 = 6.03% (%5mdC, n = 5",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan_x": 0.015,
+        "pan_y": 0.0
+      },
+      "target_duration": 15,
+      "sfx_stamp": "",
+      "hud_tag": "VERIFIED NASA OSDR LEDGER · OSD-520 · 10.26030/7q4w-ej22",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "steady, confident scientific authority",
+          "text": "Using DNA methylation profiling · Whole Genome Bisulfite Sequencing · Illumina across 45 archived samples, the NASA GeneLab dataset OSD-520 locks in repeatable, statistically verified evidence of plant spaceflight remodeling."
+        }
+      ],
+      "subtitle_note": "NASA OSDR OSD-520 · Verified Open Science Record"
+    },
+    {
+      "id": "s06_verification_coda",
+      "act": 3,
+      "act_label": "Act III · Verification & Future Farms",
+      "backend": "local_25d",
+      "local_plate": "assets/astro_botanica/acts/vol-46/act-3.webp",
+      "plate_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "hero_fx": "cupola_sunrise_coda",
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x": 0.02,
+        "pan_y": -0.015
+      },
+      "target_duration": 16,
+      "sfx_stamp": "シーン...",
+      "hud_tag": "ACT III · NASA OSDR OSD-520 · BIOREGENERATIVE LIFE SUPPORT",
+      "end_card": {
+        "kicker": "END OF VOL. 46 · NASA OSDR OSD-520 (Ground Analog)",
+        "main": "THRESHOLD OF THE THIRD SEED",
+        "citation": "Laanen P, Saenen E, Mysara M, Van de Walle J, Van Hees M, Nauts R, Van Nieuwerburgh F. Changes"
+      },
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "style": "deeply warm, hopeful, lingering Ghibli finale",
+          "text": "Preserved, sequenced, and shared openly through NASA OSDR OSD-520, these discoveries guide the design of resilient bioregenerative farms for the Moon and Mars."
+        }
+      ],
+      "subtitle_note": "Next: Vol. 47 (OSD-522 — Two Ledgers, One Orbit)"
+    }
+  ]
+}
